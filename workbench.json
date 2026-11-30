@@ -1,0 +1,9 @@
+{
+ "format": 1,
+ "name": "combinatorial-geometry-and-topology-workbench",
+ "title": "Combinatorial geometry and topology",
+ "scope": "Polyhedra and maps, arrangements, stratified spaces, tame topology, the geometry of forms.",
+ "msc": "05C10; 52B15; 57N80; 03C64",
+ "index": "https://github.com/KokunoYumeto/mathematics-workbenches",
+ "licence": "CC0-1.0"
+}

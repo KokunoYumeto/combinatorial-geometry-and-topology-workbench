@@ -1,0 +1,13 @@
+{
+  "sympy_version": "1.14.0",
+  "minus_one_coefficient": "2*A*b - A - B + C",
+  "constant_coefficient": "-A*b**2 + 4*A*c - A - 2*B + C - 6*b**2 + 6*c",
+  "b": "(A + B - C)/(2*A)",
+  "c": "(A + 2*B - C + (A + 6)*(A + B - C)**2/(4*A**2))/(4*A + 6)",
+  "inverse_series": "z=w-b*w^2+(2*b^2-c)*w^3+O(w^4)",
+  "example_b": [
+    "1/2",
+    "5/4"
+  ],
+  "checks": "all assertions passed"
+}

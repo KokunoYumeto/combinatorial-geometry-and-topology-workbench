@@ -1,0 +1,555 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=29mm]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue,
+ pdftitle={One cap determines every boundary length in Grothendieck's conformal surgery}}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/combinatorial-geometry-and-topology-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\D}{\mathbb D}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\PSL}{\operatorname{PSL}}
+\newcommand{\Sch}{\mathcal S}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title{One cap determines every boundary length\\
+in Grothendieck's conformal surgery\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck's notes on conformal surgery ask how the disks obtained by
+capping geodesic boundary components depend on the boundary lengths, and
+tentatively suggest that a cap on a three-punctured sphere depends only on
+its own length. We prove the opposite form of dependence: on a fixed
+marked Riemann surface of negative Euler characteristic, one entire
+positive canonical cap determines every boundary length, including which
+other ends are cusps. The proof continues the projective developing maps
+from a common cap. Their logarithmic derivatives are proportional; a
+simple zero or pole on a deck translate forces the proportionality factor
+to have absolute value one. The known three-puncture projective connection
+also gives an explicit second-order counterexample to the tentative
+independence claim. In particular, replacing a positive end by a cusp
+cannot preserve another complete positive cap.
+\end{abstract}
+
+\section{The question and the result}
+
+This paper belongs to \emph{Shapes and stratifications, II:
+combinatorial geometry and topology, conformal surgery, and his teaching}.
+Its subject is a rigidity property of the canonical disks in
+Grothendieck's conformal surgery. In cote~67, scans~65--68, Grothendieck
+compares the circle parametrizations supplied by pointed disks with those
+supplied by the hyperbolic metric on their complement. He then considers
+the special case of a sphere with three marked points, where the
+hyperbolic core is determined by three boundary lengths. On scan~68 he
+tentatively suggests that the disk at a given point depends only on the
+length of that boundary \cite[cote~67, scans~65--68]{Grothendieck67}.
+The suggestion concerns the entire embedded disk, a stronger datum than
+its conformal radius.
+
+We use the following precise version of capping. Let $S$ be an oriented
+surface of genus $g$ with $n\geq1$ labelled ends, where
+$2g-2+n>0$. A hyperbolic core has curvature $-1$ and, at each end,
+either a geodesic boundary of length $\ell_i>0$ or a cusp, for which
+we write $\ell_i=0$. To a geodesic boundary attach a Euclidean
+half-infinite cylinder of circumference $\ell_i$, identifying the
+boundary circles by arclength. The conformal structure extends over
+the added end after one point is inserted. The interior of the cylinder
+together with that point is its \emph{canonical cap}. The resulting
+compact surface, with the filled ends labelled, is denoted
+$(X;p_1,\ldots,p_n)$. A cusp is filled conformally but contributes no
+positive cap. Markings identify the punctured surfaces with $S$.
+
+For a fixed marked $(X;p_1,\ldots,p_n)$ and prescribed nonnegative
+lengths, existence and uniqueness of the hyperbolic core are part of
+Mondello's infinite-grafting theorem
+\cite[Theorem~5.4, p.~660]{Mondello}. Thus the caps can be regarded as
+functions of the length vector on a fixed marked conformal surface.
+We write $D_i(\ell)$ for the positive cap when $\ell_i>0$.
+
+\begin{maintheorem}[Rigidity of one full cap]\label{thm-cap-rigidity}
+Let $(X;p_1,\ldots,p_n)$ be a compact marked Riemann surface of genus
+$g$, with distinct labelled points, $n\geq1$, and $2g-2+n>0$.
+Let $\ell,\widetilde\ell\in[0,\infty)^n$ be two length vectors for
+its canonical infinite graftings. Suppose that, for some index $i$,
+both $\ell_i$ and $\widetilde\ell_i$ are positive and
+\[
+             D_i(\ell)=D_i(\widetilde\ell)
+\]
+as pointed embedded open disks in $X$.
+Then $\ell_j=\widetilde\ell_j$ for every $j$.
+The associated complex projective structures on
+$X\setminus\{p_1,\ldots,p_n\}$ coincide. Consequently the marked
+hyperbolic cores and all their canonical caps coincide.
+\end{maintheorem}
+
+The theorem says that a complete canonical cap records global data.
+Even when its own circumference stays fixed, changing any other
+boundary length changes that embedded disk. The conclusion includes
+changes from a geodesic boundary to a cusp. Equality of a single
+conformal radius is not an assumption of the theorem; the argument
+uses the uniformizing coordinate on the entire cap.
+
+\subsection*{Known ingredients and the conclusion here}
+
+Mondello's theorem parametrizes the whole grafted surface together
+with its length vector. It does not assert that one of its cap domains
+determines that vector. The projective connection of a hyperbolic
+three-string vertex, including its dependence on all three lengths,
+is explicit in F\i rat's work
+\cite[equations~(3.5)--(3.6), p.~12]{Firat2021}. We use that formula
+as a known input in Section~\ref{sec-cap-jets}; its elementary
+coefficient comparison gives a concrete counterexample to the
+tentative independence claim. Ghosh and Gupta's grafting theorem
+for signed meromorphic projective structures gives a wider setting
+for the local projective models at geodesic and cuspidal ends
+\cite[Theorem~1.1 and Section~3.1]{GhoshGupta}. Their parameters
+describe a complete projective structure. The issue here is the
+information carried by one embedded cap while that projective
+structure is not initially known.
+
+The contribution of Theorem~\ref{thm-cap-rigidity} is the implication
+from one full cap to equality of every peripheral length, for arbitrary
+genus and with cusps allowed. Its proof below includes the local
+projective calculation, so it does not require a general grafting
+classification theorem for projective structures. Mondello's
+uniqueness is used only to pass from the recovered length vector to
+the final assertion about the hyperbolic core and the other caps.
+
+\section{Proof overview}
+
+The hyperbolic developing coordinate extends holomorphically across
+each seam into the attached cylinder. In a unit-disk coordinate $w$
+on a cap of circumference $\ell$, the continued coordinate is a
+M\"obius transform of $w^{\pm i\ell/(2\pi)}$. A common full cap
+therefore gives a proportionality relation between the logarithmic
+derivatives of two developing maps. The identity theorem extends
+this relation to the universal cover of the whole punctured surface.
+
+A lift of the punctured cap develops onto $\C^*$. The hyperbolic
+holonomy group does not preserve a pair of points of the projective
+line: negative Euler characteristic and the presence of an end make
+its fundamental group a nonabelian free group. A suitable deck
+translate of the lifted cap consequently contains a simple zero or
+a simple pole of the first developing map. The residues of logarithmic
+derivatives of locally univalent meromorphic functions can only be
+$0$, $1$, or $-1$. Comparing residues forces the proportionality
+constant to be $1$ or $-1$. The two developing maps thus differ by a
+M\"obius transformation, which determines all peripheral lengths.
+
+The full-cap hypothesis is used twice: it identifies the two
+pointed uniformizing coordinates up to rotation, and its universal
+cover develops onto all of $\C^*$. Neither step follows from equality
+of radii. The positivity of the chosen length gives a nonconstant
+power exponent and infinite-order peripheral holonomy. Stability
+rules out elementary holonomy. No assumption that a second cap is
+positive is needed.
+
+\section{The projective structure of a capped core}
+\label{sec-cap-projective}
+
+This section fixes the local normalization and proves the properties
+of developing maps used in the rigidity argument. Put
+$X^*=X\setminus\{p_1,\ldots,p_n\}$.
+
+\begin{definition}[Projective connection]\label{def-cap-projective}
+For a locally univalent meromorphic function $f$ in a coordinate $z$,
+write
+\[
+ \Sch_z(f)=\frac{f'''}{f'}-\frac32\left(\frac{f''}{f'}\right)^2.
+\]
+A complex projective structure is an atlas of holomorphic local
+coordinates in $\PP^1(\C)$ with M\"obius transition maps. Continuing
+these coordinates gives a locally univalent meromorphic developing
+map $f$ on the universal cover and a holonomy representation into
+$\PSL_2(\C)$. Its projective connection has coefficient
+$P(z)=\Sch_z(f)$; this is unchanged by a M\"obius transformation of
+$f$ and obeys the Schwarzian coordinate-change rule.
+\end{definition}
+
+\begin{lemma}[Local model at a capped end]\label{lem-cap-local-model}
+Infinite grafting extends the hyperbolic projective structure of
+the core to $X^*$. Its holonomy is the original faithful hyperbolic
+holonomy. On a lift of a positive cap with pointed uniformizing
+coordinate $w:D_i\longrightarrow\D$, its developing map has the
+form
+\begin{equation}\label{eq-cap-power}
+                f=M\bigl(w^{ia}\bigr),\qquad
+                a\in\R\setminus\{0\},\quad
+                |a|=\frac{\ell_i}{2\pi},
+\end{equation}
+where $M$ is M\"obius. The projective connection extends
+meromorphically over every $p_i$, with principal double-pole
+coefficient
+\begin{equation}\label{eq-cap-residue}
+             A_i=\frac12\left(1+\frac{\ell_i^2}{4\pi^2}\right).
+\end{equation}
+In a local coordinate $z$ at a positive end it satisfies
+\begin{equation}\label{eq-cap-connection}
+        P(z)=\Sch_z(w)+A_i\left(\frac{w'}w\right)^2.
+\end{equation}
+At a cusp the coefficient in \eqref{eq-cap-residue} is $1/2$.
+\end{lemma}
+
+\begin{proof}
+Normalize a lift of the boundary geodesic to the imaginary axis in
+the upper half-plane. Arclength along it is $t$ when the developing
+coordinate is $ie^t$. A holomorphic collar coordinate is
+$\zeta=t+is$, with the seam at $s=0$ and deck transformation
+$\zeta\mapsto\zeta+\ell_i$. On one side of the seam the developing
+map is $ie^\zeta$; changing the orientation convention changes
+$\zeta$ to $-\zeta$ and has no effect on what follows.
+On the attached flat cylinder $s>0$ the same expression is
+holomorphic and has nonzero derivative. It therefore continues
+the projective chart through the seam. Put
+\[
+                    w=\exp(2\pi i\zeta/\ell_i).
+\]
+This is the pointed unit-disk coordinate on the entire filled
+cylinder, up to rotation. The expression $ie^\zeta$ becomes a
+constant multiple of $w^{-i\ell_i/(2\pi)}$, proving
+\eqref{eq-cap-power}. Continuing the original charts makes their
+transition maps the original hyperbolic M\"obius transformations,
+so the holonomy is unchanged. It is faithful because the
+hyperbolic core, completed by funnels at its geodesic boundaries,
+is a quotient of the hyperbolic plane by its deck group.
+
+Direct differentiation gives
+\[
+     \Sch_w(w^{ia})=\frac{1+a^2}{2w^2}.
+\]
+The Schwarzian chain rule gives \eqref{eq-cap-connection}.
+Since $w$ has a simple zero at $p_i$, its Schwarzian is holomorphic
+there and $w'/w=z^{-1}+O(1)$ in a centered coordinate.
+This proves \eqref{eq-cap-residue}. At a cusp, the developing
+coordinate is a constant multiple of $\log w$ plus a constant.
+The identity $\Sch_w(\log w)=1/(2w^2)$ gives the same assertion
+with $\ell_i=0$. No other singularities occur because every
+projective chart on $X^*$ is locally univalent.
+\end{proof}
+
+\begin{lemma}[A zero or pole on a translated cap]
+\label{lem-cap-zero-pole}
+Normalize the developing map $f$ of a positive capped core so that
+on a lift $U$ of one punctured cap it is $w^{ia}$, as in
+Lemma~\ref{lem-cap-local-model}. Then $f(U)=\C^*$ and $f$ has a
+simple zero or a simple pole somewhere on the universal cover of
+$X^*$.
+\end{lemma}
+
+\begin{proof}
+The punctured cap is incompressible: its peripheral element has
+hyperbolic holonomy of positive translation length and hence
+infinite order. Thus $U$ is its universal cover. A logarithm of
+$w$ identifies $U$ with the half-plane $\{\operatorname{Re}v<0\}$.
+For $a\ne0$, the exponential $v\mapsto e^{iav}$ maps this
+half-plane onto $\C^*$. Indeed the imaginary part of $v$ determines
+the modulus freely, and the unbounded half-line of possible real
+parts supplies every argument modulo $2\pi$.
+
+The holonomy group cannot preserve the unordered pair
+$\{0,\infty\}$. To see this without an extra assumption on the
+other ends, recall that a surface of genus $g$ with $n\geq1$ ends
+has free fundamental group of rank $2g+n-1$. Cutting along the
+usual handle and peripheral arcs gives a graph with this rank.
+Stability makes the rank at least two. A subgroup of
+$\PSL_2(\C)$ preserving $\{0,\infty\}$ has an abelian subgroup
+of index at most two, consisting of the maps $z\mapsto cz$.
+A free group on at least two generators cannot have such a
+subgroup: the squares of two free generators would both lie in
+it, but their two products are distinct reduced words. Faithfulness
+from Lemma~\ref{lem-cap-local-model} gives the contradiction.
+
+Choose a holonomy element $h$ not preserving that pair, and a deck
+transformation $\gamma$ inducing it. Equivariance gives
+\[
+    f(\gamma U)=h(\C^*)
+       =\PP^1(\C)\setminus\{h(0),h(\infty)\}.
+\]
+At least one of $0$ and $\infty$ belongs to this image. Hence $f$
+has a zero or pole. Its order is one because $f$ is locally
+univalent as a map to $\PP^1(\C)$.
+\end{proof}
+
+\section{Proof of the rigidity theorem}
+
+We now compare two projective structures using only their common cap.
+
+\begin{proof}[Proof of Theorem~\ref{thm-cap-rigidity}]
+Let $D=D_i(\ell)=D_i(\widetilde\ell)$, and choose one pointed
+uniformizing coordinate $w:D\to\D$. Any other such coordinate
+differs by a rotation. Absorb that rotation into the M\"obius
+normalizations of the two developing maps. On a common lift of
+$D\setminus\{p_i\}$ to the universal cover of $X^*$,
+Lemma~\ref{lem-cap-local-model} then gives
+\[
+          f_1=w^{ia_1},\qquad f_2=w^{ia_2},\qquad
+          a_1a_2\ne0.
+\]
+Consequently
+\begin{equation}\label{eq-cap-log-identity}
+               \frac{df_2}{f_2}
+                    =r\frac{df_1}{f_1},
+               \qquad r=\frac{a_2}{a_1}\in\R\setminus\{0\}.
+\end{equation}
+Both sides are meromorphic one-forms on the connected universal
+cover. The identity theorem extends \eqref{eq-cap-log-identity}
+to that whole cover; it does not require a global logarithm of
+either developing map.
+
+By Lemma~\ref{lem-cap-zero-pole}, $f_1$ has a simple zero or pole
+at some ordinary point $q$ of the cover. The residue of
+$df_1/f_1$ there is respectively $1$ or $-1$. A locally univalent
+meromorphic function is either finite and nonzero, has a simple
+zero, or has a simple pole at $q$. The corresponding residues of
+$df_2/f_2$ are $0$, $1$, and $-1$. Equation
+\eqref{eq-cap-log-identity}, with $r\ne0$, therefore forces
+$r\in\{1,-1\}$.
+
+If $r=1$, the quotient $f_2/f_1$ is a nonzero constant wherever
+both functions are finite and nonzero; analytic continuation gives
+$f_2=cf_1$ everywhere. If $r=-1$, the same argument applied to
+the product gives $f_2=c/f_1$. In either case the two developing
+maps differ by one global M\"obius transformation. Their projective
+connections are consequently equal. At $p_j$, equality of the
+double-pole coefficients in \eqref{eq-cap-residue} gives
+\[
+        1+\frac{\ell_j^2}{4\pi^2}
+            =1+\frac{\widetilde\ell_j^2}{4\pi^2}.
+\]
+All lengths are nonnegative, so $\ell_j=\widetilde\ell_j$ for
+every $j$, including the zero lengths. Mondello's uniqueness at
+fixed marked conformal surface and fixed length vector
+\cite[Theorem~5.4, p.~660]{Mondello} now identifies the cores and
+their complete cap systems.
+\end{proof}
+
+\begin{corollary}[Forgetting a positive end]\label{cor-cap-forgetting}
+Fix a stable marked conformal surface. Suppose two labelled ends
+$i\ne j$ have positive lengths. Replace the length at $j$ by zero,
+allowing every other length to change arbitrarily. If the new
+length at $i$ is positive, its new canonical cap cannot equal its
+old canonical cap.
+\end{corollary}
+
+\begin{proof}
+Equality of those two cap domains would imply equality of all
+lengths by Theorem~\ref{thm-cap-rigidity}, contrary to the change
+at $j$.
+\end{proof}
+
+The corollary bears on the target of a surgery operation in which
+node caps are removed from the recorded data. If the node centers
+are then interpreted as cusps of the complementary hyperbolic
+surface, canonical external caps need not remain canonical.
+This interpretation must be specified: the manuscript's proposed
+target and its pointlike boundaries occur in cote~67, scans~75--81,
+but replacing a forgotten positive cap by a cusp is an additional
+precise convention \cite[cote~67, scans~75--81]{Grothendieck67}.
+Corollary~\ref{cor-cap-forgetting} establishes the obstruction for
+that convention. It makes no assertion about a target that instead
+remembers the existence of compatible node caps.
+
+\section{A three-puncture calculation}
+\label{sec-cap-jets}
+
+This section makes the failure of independence visible in one Taylor
+coefficient. Normalize the capped sphere to have marked points
+$0,1,\infty$, and put
+$A_j=(1+(\ell_j/2\pi)^2)/2$ for $j=0,1,\infty$.
+In the coordinate $z$ its projective connection is
+\begin{equation}\label{eq-cap-three-connection}
+ P(z)=\frac{A_0}{z^2}+\frac{A_1}{(z-1)^2}
+             +\frac{A_\infty-A_0-A_1}{z(z-1)}.
+\end{equation}
+For positive lengths this is F\i rat's formula
+\cite[equations~(3.5)--(3.6), p.~12]{Firat2021}.
+The same expression allows cusps. To justify this form directly,
+Lemma~\ref{lem-cap-local-model} gives the prescribed double-pole
+coefficients. A rational projective connection on the sphere with
+these poles is determined by them: the conditions at infinity
+fix the simple-pole terms. The difference of two candidates would
+be a quadratic differential with at most simple poles at three
+points; its divisor would have degree at least $-3$, whereas a
+quadratic differential on the sphere has degree $-4$, so it must
+vanish. This argument also explains why there are no accessory
+parameters in the three-puncture case.
+
+\begin{proposition}[The first two normalized cap coefficients]
+\label{prop-cap-coefficients}
+Suppose $\ell_0>0$. Write the pointed unit-disk coordinate on the
+canonical cap at $0$ as
+\[
+        w(z)=\kappa z(1+bz+cz^2+O(z^3)),\qquad\kappa\ne0.
+\]
+Then
+\begin{align}
+ b&=\frac{A_0+A_1-A_\infty}{2A_0},
+                      \label{eq-cap-b}\\
+ c&=\frac{A_0+2A_1-A_\infty+(A_0+6)b^2}{4A_0+6}.
+                      \label{eq-cap-c}
+\end{align}
+The numbers $b$ and $c$ depend only on the embedded pointed cap
+in the fixed coordinate $z$; they do not depend on the rotational
+choice of its uniformizer.
+\end{proposition}
+
+\begin{proof}
+Multiplication of $w$ by a nonzero constant leaves both its
+Schwarzian and $w'/w$ unchanged. Expanding the expression in
+\eqref{eq-cap-connection} gives
+\[
+ \frac{A_0}{z^2}+\frac{2A_0b}{z}
+       +(4A_0+6)c-(A_0+6)b^2+O(z).
+\]
+The corresponding expansion of \eqref{eq-cap-three-connection} is
+\[
+ \frac{A_0}{z^2}
+       +\frac{A_0+A_1-A_\infty}{z}
+       +A_0+2A_1-A_\infty+O(z).
+\]
+Equating the simple-pole and constant coefficients proves
+\eqref{eq-cap-b} and \eqref{eq-cap-c}. Rotating the uniformizer
+changes $\kappa$ only.
+\end{proof}
+
+For comparison with an embedded-disk parametrization, if
+$r=\kappa^{-1}$ the inverse series is
+\[
+     z(w)=rw-br^2w^2+(2b^2-c)r^3w^3+O(w^4).
+\]
+Its conformal radius in the coordinate $z$ is $|r|$. The coefficient
+$b$ measures information that remains after the first derivative
+has been divided out.
+
+\begin{example}[A fixed circumference with a changing cap]
+\label{ex-cap-counterexample}
+For the length triples
+\[
+     (\ell_0,\ell_1,\ell_\infty)
+         =(2\pi,2\pi,2\pi),\qquad(2\pi,4\pi,2\pi),
+\]
+formula \eqref{eq-cap-b} gives respectively $b=1/2$ and $b=5/4$.
+Both normalized capped surfaces are the same three-marked sphere,
+and the circumference at $0$ is $2\pi$ in both cases. Their full
+caps at $0$ differ, since the normalized coefficient of their
+pointed uniformizer differs. This refutes the tentative
+own-circumference dependence in cote~67, scan~68.
+\end{example}
+
+\begin{corollary}[No fixed concentric-disk model]
+\label{cor-cap-concentric}
+There do not exist three fixed pointed embedded disks at
+$0,1,\infty$ whose concentric subdisks, independently chosen,
+give every canonical cap triple of hyperbolic pairs of pants on
+the normalized three-marked sphere.
+\end{corollary}
+
+\begin{proof}
+If $u$ uniformizes a fixed pointed disk, the centered subdisk
+$|u|<\rho$ has unit-disk uniformizer $u/\rho$. Its coefficients
+$b$ and $c$ after the linear coefficient has been divided out
+are independent of $\rho$. At $0$ this contradicts the two values
+of $b$ in Example~\ref{ex-cap-counterexample}.
+\end{proof}
+
+On scans~019--020 of the same cote, in a letter of 15~April 1984 to Lipman
+Bers, Grothendieck proposes such a model, with three disks bounded by half
+great circles that join the two poles of the equator through $0,1,\infty$. He
+expects the admissible systems to be exactly the triples of concentric subdisks
+of these, and asks whether this holds \cite[cote~67, scans~019--020]{Grothendieck67}.
+The corollary answers the question negatively, for every choice of the three
+disks.
+
+\section{Scope and remaining questions}
+
+Theorem~\ref{thm-cap-rigidity} settles the dependence of a full cap
+on the length vector. It does not by itself settle the image or
+injectivity of the map that remembers only the conformal radii of
+all caps. In that problem the uniformizing maps need not agree on
+any open set, so the meromorphic identity
+\eqref{eq-cap-log-identity} is unavailable. Likewise, the theorem
+does not give a stability estimate reconstructing lengths from an
+approximate cap boundary or from finitely many Taylor coefficients.
+Those are distinct questions; no unfinished argument for them is
+used here.
+
+The choice of a complete cap is essential to the statement proved.
+Arbitrary pointed disks inside a canonical cap, or a disk germ
+without its unit boundary normalization, do not carry the datum
+used by Lemma~\ref{lem-cap-zero-pole}. The theorem also excludes
+the unstable surfaces with $2g-2+n\leq0$, precisely where the
+non-elementary holonomy step can fail.
+
+\section*{Method and records}
+
+The mathematics and text are AI-produced. The earlier mathematical
+drafts were produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in
+November 2026. An earlier targeted proof check was made by Claude Opus~5.5
+(Anthropic), at effort high, on 23 November 2026. The paragraph on the letter of 1984 was added before posting, by Claude Opus~5.5
+(Anthropic) at effort max. The proofs here were
+checked and the text prepared by
+the same model in the same mode on 30 November 2026. A separate instance of
+that model, in the same mode and on the same date, re-proved
+Theorem~\ref{thm-cap-rigidity} from its statement and the cap
+definition without seeing its proof. The coefficient identities
+were also checked by exact symbolic computation. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort
+max read every proof and every page, recomputed the coefficient formulas, and
+compared the question with the manuscript pages and the uniqueness input with
+Mondello's theorem. No human has
+checked this paper. Our text is dedicated to the public domain
+under CC0~1.0. The program \emph{Cap-coordinate coefficient check}
+and the detailed check records are in the workbench at
+\url{\workbenchurl}; the index of the records is at
+\url{\recordurl}.
+
+\begin{thebibliography}{1}
+
+\bibitem{Firat2021}
+Atakan~Hilmi F{\i}rat.
+\newblock Hyperbolic three-string vertex.
+\newblock {\em Journal of High Energy Physics}, 08:035, 2021.
+\newblock \url{https://arxiv.org/abs/2102.03936}.
+
+\bibitem{GhoshGupta}
+Spandan Ghosh and Subhojoy Gupta.
+\newblock Meromorphic projective structures: signed spaces, grafting and
+  monodromy.
+\newblock {\em Algebraic \& Geometric Topology}, 25:4787--4826, 2025.
+
+\bibitem{Grothendieck67}
+Alexandre Grothendieck.
+\newblock Notes on conformal surgery and related questions, {Montpellier}
+  archive, cote 67.
+\newblock Fonds Grothendieck, Universit\'e de Montpellier.
+
+\bibitem{Mondello}
+Gabriele Mondello.
+\newblock Riemann surfaces with boundary and natural triangulations of the
+  {Teichm\"uller} space.
+\newblock {\em Journal of the European Mathematical Society}, 13:635--684,
+  2011.
+\newblock \url{https://arxiv.org/abs/0804.0605}.
+
+\end{thebibliography}
+\end{document}

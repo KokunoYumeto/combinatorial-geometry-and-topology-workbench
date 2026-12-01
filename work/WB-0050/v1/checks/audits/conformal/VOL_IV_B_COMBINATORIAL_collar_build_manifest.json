@@ -1,0 +1,45 @@
+{
+  "paper": "collar_metrics",
+  "date": "2026-11-30",
+  "completed_utc": "2026-11-30T15:50:22.756039+00:00",
+  "pages": 11,
+  "statements": 6,
+  "current_events": 13,
+  "visual_pages_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "final_changed_pages_rechecked": [
+    2,
+    3
+  ],
+  "expert_reading": "complete",
+  "newcomer_reading": "complete",
+  "overfull_boxes": 0,
+  "underfull_boxes": 0,
+  "warnings": 0,
+  "unresolved_references": 0,
+  "files": {
+    "VOL_IV_B_COMBINATORIAL_collar_metrics.tex": {
+      "bytes": 34771,
+      "sha256": "51e17d11cd20d5ee845ba05ad2f508c4aba13b63a38bfc59686d7175bd012620"
+    },
+    "VOL_IV_B_COMBINATORIAL_collar_metrics.pdf": {
+      "bytes": 339862,
+      "sha256": "3c38089a4f640632e2db352c97909ffb667c2bbe36856a35fe3f5cb59edd179e"
+    },
+    "VOL_IV_B_COMBINATORIAL_collar_references.bib": {
+      "bytes": 1967,
+      "sha256": "f259acae53138b239c4b7904e74a9df9a540a00b4d7c6c2d246d9e7b763a2bc9"
+    }
+  }
+}

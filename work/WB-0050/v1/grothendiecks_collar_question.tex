@@ -1,0 +1,590 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{bookmark}
+\usepackage{xurl}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/combinatorial-geometry-and-topology-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\R}{\mathbb R}
+\newcommand{\sech}{\operatorname{sech}}
+\newcommand{\arsinh}{\operatorname{arsinh}}
+\newcommand{\E}{\mathcal E}
+\newcommand{\Lop}{\mathcal L}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title{Grothendieck's collar question:\protect\\ hyperbolic metrics need not increase\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck asks how the hyperbolic metric with geodesic boundary changes when an inward collar is removed from a bordered conformal surface. We give the exact nonlinear boundary problem and its shape derivative, and prove that the answer depends on the shape of the cut. Constant normal-width cuts increase the metric strictly. On every compact hyperbolic surface with nonempty geodesic boundary, however, analytic inward cuts arbitrarily close to the original boundary can produce a conformal factor with both signs. A completely specified example on a pair of pants is certified by an explicit global supersolution of the nonlinear equation. The input is classical bordered uniformization, the hyperbolic collar theorem and elementary elliptic comparison.
+\end{abstract}
+
+\section{The collar question and the answer}
+This paper belongs to \emph{Shapes and stratifications, II: combinatorial geometry and topology, conformal surgery, and his teaching}. In cote~67, scan~021, Grothendieck asks for a useful comparison between the canonical hyperbolic metrics before and after deleting an open boundary collar, with a pair of pants as a particular example~\cite{Grothendieck67}. The preceding leaf relates the question to a proposed description of pants by disks on the sphere. The collar question itself imposes no equidistance condition on the new boundary and asserts no monotonicity theorem.
+
+Throughout, $(M,g)$ is a compact connected oriented smooth surface with nonempty geodesic boundary, Gaussian curvature $-1$ and Euler characteristic $\chi(M)<0$. Write its boundary components as $B_1,\ldots,B_b$, of lengths $L_1,\ldots,L_b$. In a disjoint inward Fermi collar of $B_i$, let $r\ge0$ be distance from the old boundary and $s\in\R/L_i\mathbb Z$ its original arclength coordinate. Then
+\begin{equation}\label{eq-collar-fermi}
+                   g=dr^2+\cosh^2r\,ds^2.
+\end{equation}
+After deleting disjoint smooth open boundary collars without changing the diffeomorphism type, denote the remaining compact surface by $M'$. Bordered uniformization gives its unique conformally compatible hyperbolic metric with geodesic boundary, which we write
+\[
+                         g'=e^{2u}g|_{M'}.
+\]
+Thus $u>0$ at a point means that every nonzero tangent vector has greater length in $g'$ there; $u<0$ means the reverse.
+
+The normal $n$ always points \emph{out of $M'$}. Our signed boundary curvature is the outward component of the acceleration of a unit tangent:
+\begin{equation}\label{eq-collar-convention}
+                     k_g=g(\nabla_TT,n).
+\end{equation}
+Our Laplacian is $\Delta_g=\operatorname{div}_g\nabla$. These conventions matter: at a constant-width cut $r=d$, the normal is $-\partial_r$ and $k_g=\tanh d$.
+
+\begin{mainthm}[Shape response and failure of pointwise order]\label{thm-collar-nonorder}
+Let $(M,g)$ satisfy the hypotheses above. Choose smooth positive periodic functions $a_i(s)$, and for sufficiently small $\epsilon>0$ cut along
+\[
+                    r=\epsilon a_i(s),\qquad i=1,\ldots,b.
+\]
+Write $M_\epsilon$ for the remaining surface and $g'_\epsilon=e^{2u_\epsilon}g|_{M_\epsilon}$ for its geodesic-boundary hyperbolic metric. After any smooth family of identifications $F_\epsilon:M\to M_\epsilon$ with $F_0=\mathrm{id}$,
+\begin{equation}\label{eq-collar-shape-main}
+ u_\epsilon\circ F_\epsilon=\epsilon h+O(\epsilon^2)
+ \quad\text{in }C^2(M),\qquad
+ (\Delta_g-2)h=0,\quad \partial_nh=a_i-a_i''\text{ on }B_i.
+\end{equation}
+The derivative $h$ is independent of the identifications; the primes mean differentiation in original boundary arclength.
+
+For every sufficiently large integer $N$, take
+\begin{equation}\label{eq-collar-family}
+ k=\frac{2\pi N}{L_1},\qquad
+ a_1(s)=1+\frac12\cos(ks),\qquad a_i=1\quad(i>1).
+\end{equation}
+Then, for all sufficiently small positive $\epsilon$, the function $u_\epsilon$ is negative at the new first-boundary point with $s=\pi/k$ and positive somewhere else. The new boundaries are analytic, embedded, disjoint and strictly inward. For every fixed finite $m$ they can be made arbitrarily close to the original boundaries in $C^m$.
+\end{mainthm}
+
+The theorem applies to every compact hyperbolic pair of pants and every compact one-holed torus, as well as every other surface in the stated class. It shows why an inclusion of bordered surfaces alone does not decide the pointwise order of their geodesic-boundary metrics. The boundary curvature enters the comparison through its normal derivative, and an oscillation of the cut changes that datum by its second arclength derivative.
+
+The next result removes the unspecified frequency and perturbation threshold in one fixed example. A hyperbolic pair of pants is a sphere with three disks removed, equipped with a curvature $-1$ metric and geodesic boundary.
+
+\begin{mainthm}[A fixed analytic example]\label{thm-collar-explicit}
+Let $(M,g)$ be the hyperbolic pair of pants whose three boundary lengths are $2\pi$. On $B_1$, choose $s=0$ at the foot of the shortest perpendicular to $B_2$. Put
+\begin{equation}\label{eq-collar-fixed}
+ N=10^4,\qquad \epsilon=10^{-14},\qquad
+ a_1(s)=1+\tfrac12\cos(Ns),\qquad a_2=a_3=1.
+\end{equation}
+Delete the collars $0\le r<\epsilon a_i(s)$. They are analytic, embedded, disjoint and strictly inward. For the resulting geodesic-boundary hyperbolic metric $g'=e^{2u}g$, the point on the first new boundary with $s=\pi/N$ satisfies
+\begin{equation}\label{eq-collar-numeric-bound}
+                         u<-2999\cdot10^{-14}<0.
+\end{equation}
+The same function is positive at another point of the remaining pair of pants.
+\end{mainthm}
+
+\subsection*{Known inputs and what is proved here}
+The uniformization and curvature formulas are classical. Rupflin proves existence and uniqueness for prescribed constant boundary curvatures, including zero~\cite[Lemma~2.1, p.~3120]{Rupflin}; her linearized estimate includes the coercive Neumann operator used here~\cite[Lemma~2.9(ii), equation~(2.22), pp.~3126--3127]{Rupflin}. Her sign convention for geodesic curvature is the negative of \eqref{eq-collar-convention}. We derive the boundary condition below in our convention. The disjoint collar width is the classical collar theorem, used in the form recorded by McMullen~\cite[Theorem~2.18 and proof, pp.~22--24]{McMullen}.
+
+A nearby comparison appears in Hassannezhad, M\'etras and Perrin~\cite[Theorem~3.8 and its proof]{HMP}: their initially geodesic boundary and pinched negative Gaussian curvature allow a bounded conformal comparison with a hyperbolic metric. The newly cut boundaries in Theorems~\ref{thm-collar-nonorder} and~\ref{thm-collar-explicit} have a different boundary-curvature datum. That hypothesis is essential to the distinction between the two questions. No Steklov eigenvalue estimate is needed here.
+
+The contribution of this paper is the shape-dependent answer to Grothendieck's question: the first variation, the universal sign-changing family, and a completely specified nonlinear counterexample. The positive comparison for constant-width cuts is included as the short consequence of the exact equation that identifies the valid monotonic regime. We do not attribute a false monotonicity assertion to Grothendieck, and we do not claim a closed-form metric for every cut.
+
+\section{Proof overview}
+We first translate the geometric uniformization into an elliptic equation with Neumann boundary data. Nonnegative outward curvature gives positivity by a negative-part energy test and the boundary maximum principle. This handles equidistant cuts and fixes the signs before the perturbation argument.
+
+For a moving graph $r=\epsilon a(s)$, the linearized curvature is $a-a''$. The operator $\Delta_g-2$ with Neumann boundary condition has no constant kernel, so the implicit-function theorem gives the shape response on a fixed surface. The derivative does not depend on the chosen identification because the unperturbed conformal factor is zero.
+
+High-frequency boundary data have an explicit decaying solution in a conformal collar coordinate. A cutoff produces only an exponentially small interior error; a constant barrier controls its correction. At a negative crest the boundary value is $-k/2$ up to a bounded term. This proves Theorem~\ref{thm-collar-nonorder}. A second energy proof explains the same mechanism through a growing Fourier coefficient and a small mean, without using the exact separated solution.
+
+The fixed example needs an additional argument: an unspecified perturbation remainder cannot certify a particular $\epsilon$. We instead construct a global supersolution of the exact nonlinear equation. Disjoint collars, an explicit $C^2$ cutoff and rational bounds control every interior and boundary error. Comparison then gives \eqref{eq-collar-numeric-bound}. In both the general and fixed examples, Gauss--Bonnet forces positive values elsewhere because deleting a collar decreases the old area while preserving the new hyperbolic area.
+
+\section{The exact equation and the positive comparison}
+This section derives the equation and treats the cuts for which its boundary data have a definite sign.
+
+\begin{proposition}\label{prop-collar-equation}
+For every smooth collar cut $M'\subset M$ as above, the conformal factor is the unique smooth solution
+\begin{equation}\label{eq-collar-pde}
+          \Delta_g u=e^{2u}-1\quad\text{on }M',\qquad
+          \partial_nu=k_g\quad\text{on }\partial M'.
+\end{equation}
+Moreover,
+\begin{equation}\label{eq-collar-area-length}
+ \int_{M'}e^{2u}\,dA_g=-2\pi\chi(M),\qquad
+ L_{g'}(B)=\int_Be^u\,ds_g
+\end{equation}
+for each new boundary component $B$.
+\end{proposition}
+\begin{proof}
+Bordered uniformization gives the smooth metric $g'$~\cite[Lemma~2.1]{Rupflin}. The Gaussian curvature formula is
+\[
+ K_{e^{2u}g}=e^{-2u}(-1-\Delta_g u).
+\]
+For the boundary formula, the conformal connection satisfies
+\[
+ \nabla'_XY=\nabla_XY+du(X)Y+du(Y)X-g(X,Y)\nabla u.
+\]
+Taking the normal component at a $g$-unit tangent and then normalizing the new tangent and normal gives
+\[
+                    k_{e^{2u}g}=e^{-u}(k_g-\partial_nu).
+\]
+The equations for curvature $-1$ and geodesic boundary are therefore exactly \eqref{eq-collar-pde}. Conversely, any smooth solution defines such a metric. If $u_1,u_2$ are solutions, their difference $v$ satisfies
+\[
+ \Delta_gv=cv,\qquad\partial_nv=0,\qquad
+ c=2\int_0^1e^{2((1-t)u_2+tu_1)}\,dt>0.
+\]
+Multiplying by $v$ and integrating gives
+$-\int_{M'}|\nabla v|^2=\int_{M'}cv^2$, hence $v=0$.
+Gauss--Bonnet for the new metric, with geodesic boundary and unchanged Euler characteristic, gives the area in \eqref{eq-collar-area-length}. Conformal scaling of arclength gives its second formula.
+\end{proof}
+
+\begin{proposition}\label{prop-collar-positive}
+If $k_g\ge0$ on all of $\partial M'$ and $k_g>0$ somewhere, then $u>0$ throughout $M'$, including its boundary. In particular, for constant normal-width cuts with at least one positive width, every boundary corresponding to an old boundary of length $L_i$ and cut at width $d_i\ge0$ has
+\begin{equation}\label{eq-collar-length-bound}
+                       L_{g'}(B_i')>L_i\cosh d_i.
+\end{equation}
+This includes an unchanged boundary, $d_i=0$, when a different boundary is cut.
+\end{proposition}
+\begin{proof}
+Put $u_- =\min(u,0)$. Green's formula and \eqref{eq-collar-pde} give
+\[
+ \int_{M'}(e^{2u}-1)u_-\,dA_g
+ =\int_{\partial M'}k_gu_-\,ds_g-\int_{M'}|\nabla u_-|^2\,dA_g\le0.
+\]
+The integrand on the left is positive wherever $u<0$, so $u\ge0$. Write
+$(\Delta_g-c_u)u=0$, with $c_u=(e^{2u}-1)/u$ away from zero and $c_u=2$ at zero. This is a smooth positive coefficient. The boundary data exclude $u\equiv0$, and connectedness and the strong maximum principle give positivity in the interior. At a boundary zero the boundary-point lemma would give $\partial_nu<0$, contradicting $k_g\ge0$.
+
+For a constant-width graph $r=d_i$ in \eqref{eq-collar-fermi}, the unit tangent acceleration is $-\tanh d_i\,\partial_r$ and the outward normal is $-\partial_r$. Thus $k_g=\tanh d_i$. Its old-metric length is $L_i\cosh d_i$. Since $e^u>1$ at every boundary point, \eqref{eq-collar-area-length} proves \eqref{eq-collar-length-bound}.
+\end{proof}
+
+This is also the simplest instructive example: deleting a constant inward collar of width $d>0$ from a boundary of length $L$ first changes that curve's old-metric length to $L\cosh d$, and uniformization increases it further. The sign-changing example will use the same positive displacement with a small oscillation of its shape.
+
+\section{The shape derivative}
+We compute the boundary curvature before differentiating the moving-domain equation.
+
+\begin{lemma}\label{lem-collar-graph}
+For a graph $r=f(s)$, with the remaining region on the side $r\ge f(s)$, put $c=\cosh f$ and $p=f'$. Its outward unit normal and curvature are
+\begin{equation}\label{eq-collar-graph}
+ n=\frac{-c\partial_r+(p/c)\partial_s}{\sqrt{c^2+p^2}},\qquad
+ k_g=\frac{\sinh f(c^2+2p^2)-c f''}{(c^2+p^2)^{3/2}}.
+\end{equation}
+Consequently, for every fixed smooth $a$,
+\begin{equation}\label{eq-collar-curvature-variation}
+                k_g(\epsilon a)=\epsilon(a-a'')+O(\epsilon^3)
+\end{equation}
+in every fixed finite differentiability norm.
+\end{lemma}
+\begin{proof}
+The graph velocity is $p\partial_r+\partial_s$, of squared norm $c^2+p^2$, and the displayed vector is its outward unit normal. The nonzero connection coefficients needed here are
+\[
+ \Gamma^r_{ss}=-\sinh r\cosh r,\qquad
+ \Gamma^s_{rs}=\Gamma^s_{sr}=\tanh r.
+\]
+The acceleration of the graph velocity is
+$(f''-c\sinh f)\partial_r+2\tanh f\,p\partial_s$.
+Its scalar product with $n$, divided by the squared speed, gives \eqref{eq-collar-graph}. Substitution of $f=\epsilon a$ gives the linear term. The expression is odd in $\epsilon$, its denominator is even and nonzero near zero, and its coefficients depend smoothly on $a$ and its derivatives. This proves the stated cubic remainder in each fixed norm.
+\end{proof}
+
+\begin{proposition}\label{prop-collar-variation}
+The expansion and identification independence in \eqref{eq-collar-shape-main} hold for every fixed collection of smooth functions $a_i>0$.
+\end{proposition}
+\begin{proof}
+Choose smooth diffeomorphisms $F_\epsilon:M\to M_\epsilon$ equal to the identity at zero; a boundary collar map $r\mapsto r+\epsilon\eta(r)a_i(s)$, with a cutoff equal to one near the boundary, provides such a choice for small $\epsilon$. Let
+\[
+                 g_\epsilon=F_\epsilon^*g,\qquad
+                 U_\epsilon=u_\epsilon\circ F_\epsilon.
+\]
+Pulling \eqref{eq-collar-pde} to the fixed $M$ gives
+\[
+ \Delta_{g_\epsilon}U_\epsilon=e^{2U_\epsilon}-1,\qquad
+ \partial_{n_\epsilon}U_\epsilon=k_g(\epsilon a_i)\circ F_\epsilon.
+\]
+At $(\epsilon,U)=(0,0)$, the derivative in $U$ is
+\begin{equation}\label{eq-collar-linear-operator}
+ v\longmapsto\bigl((\Delta_g-2)v,\partial_nv\bigr).
+\end{equation}
+It is an isomorphism from $C^{2,\alpha}(M)$ to
+$C^{0,\alpha}(M)\times C^{1,\alpha}(\partial M)$ for $0<\alpha<1$. Indeed the form
+\begin{equation}\label{eq-collar-energy}
+ \E(v,w)=\int_M\bigl(\langle\nabla v,\nabla w\rangle_g+2vw\bigr)\,dA_g
+\end{equation}
+is coercive on $H^1(M)$. The trace theorem and the Hilbert-space representation theorem give a unique weak solution for arbitrary interior and boundary data; this is also the zero-boundary-curvature case of Rupflin's linear estimate~\cite[Lemma~2.9(ii)]{Rupflin}. Elliptic boundary regularity gives the stated H\"older inverse. One can reduce to homogeneous Neumann data by a collar extension and use reflection across the old geodesic boundary for local estimates. The positive zeroth-order term removes the constant kernel, so there is no mean compatibility condition.
+
+The implicit-function theorem now gives smooth dependence on $\epsilon$ and a $C^2$ Taylor expansion. Differentiating the coefficients of either pulled-back operator contributes zero because $U_0=0$. Lemma~\ref{lem-collar-graph} identifies the derivative of the boundary datum as $a_i-a_i''$, proving \eqref{eq-collar-shape-main}. If another family of identifications is chosen, its transition is the identity plus $\epsilon$ times a vector field to first order. Its effect on the derivative is the derivative of the constant function $U_0=0$ along that field, which vanishes. Thus $h$ is independent of the choice.
+\end{proof}
+
+\section{Oscillating inward cuts on every surface}
+We prove Theorem~\ref{thm-collar-nonorder} first by an explicit collar solution and then give an energy interpretation of the same sign change.
+
+\subsection{An exact collar mode}
+Set $t=\arctan(\sinh r)$. Since $dt/dr=\sech r$ and $\cosh r=\sec t$, the metric and linearized operator become
+\begin{equation}\label{eq-collar-conformal}
+ g=\sec^2t\,(dt^2+ds^2),\qquad
+ \Lop=\Delta_g-2=\cos^2t\,(\partial_t^2+\partial_s^2)-2.
+\end{equation}
+For $k>0$ define
+\begin{equation}\label{eq-collar-mode}
+ \phi_k(t)=e^{-kt}(k-\tan t).
+\end{equation}
+Direct differentiation gives
+\begin{equation}\label{eq-collar-mode-identity}
+ \phi_k''=(k^2+2\sec^2t)\phi_k,\qquad
+ \phi_k(0)=k,\qquad\phi_k'(0)=-(k^2+1).
+\end{equation}
+Thus $\phi_k(t)\cos(ks)$ solves $\Lop w=0$ on the collar.
+
+Choose a fixed smooth cutoff $\eta(t)$ supported in an embedded first-boundary collar and equal to one for $0\le t\le\delta$, where $\delta>0$ is fixed. Extend
+\[
+                  w_k=\tfrac12\eta(t)\phi_k(t)\cos(ks)
+\]
+by zero to $M$. It has outward derivative $\tfrac12(1+k^2)\cos(ks)$ on $B_1$ and zero on the other boundaries. The residual
+\[
+ E_k=\Lop w_k
+ =\cos^2t\bigl(\tfrac12\eta''\phi_k+\eta'\phi_k'\bigr)\cos(ks)
+\]
+is supported where $t\ge\delta$. Since the collar and cutoff are fixed,
+\begin{equation}\label{eq-collar-mode-error}
+                      \|E_k\|_\infty=O(k^2e^{-k\delta}).
+\end{equation}
+Let $v_k$ solve $\Lop v_k=-E_k$ with homogeneous Neumann data. Constants $\pm\|E_k\|_\infty/2$ are upper and lower comparison functions, so
+\begin{equation}\label{eq-collar-correction}
+                   \|v_k\|_\infty\le\tfrac12\|E_k\|_\infty.
+\end{equation}
+For example, subtract the upper constant, multiply the differential inequality by its positive part and integrate; the Neumann boundary term is zero and the energy \eqref{eq-collar-energy} is positive. The lower bound follows in the same way.
+
+Let $h_0$ solve $\Lop h_0=0$ with $\partial_nh_0=1$ on every boundary. Then
+\[
+                           h=h_0+w_k+v_k
+\]
+is exactly the first variation for \eqref{eq-collar-family}. At $t=0$, $s=\pi/k$,
+\[
+ h\le\|h_0\|_\infty-\frac{k}{2}+O(k^2e^{-k\delta})<0
+\]
+for all sufficiently large $N$. Fix such an $N$. Proposition~\ref{prop-collar-variation} gives a negative value of $u_\epsilon$ at the corresponding new boundary point for all sufficiently small $\epsilon>0$. The functions $a_i$ are analytic and at least $1/2$, so the cuts are strictly inward, analytic, embedded and disjoint for small $\epsilon$. Their defining graphs $\epsilon a_i$ tend to zero in every prescribed finite $C^m$ norm.
+
+The cut removes positive old-metric area. Since both old and new metrics have geodesic boundary on surfaces of the same Euler characteristic,
+\begin{equation}\label{eq-collar-positive-somewhere}
+ \int_{M_\epsilon}(e^{2u_\epsilon}-1)\,dA_g
+ =\operatorname{Area}_g(M)-\operatorname{Area}_g(M_\epsilon)>0.
+\end{equation}
+Hence $u_\epsilon>0$ somewhere. Together with the shape derivative, this proves Theorem~\ref{thm-collar-nonorder}. Continuity also gives interior regions of each sign.
+
+\subsection{A second proof from energy and Fourier coefficients}
+The existence of a negative response also follows from a variational argument, which exhibits the source of the high-frequency amplification. Fix a first-boundary Fermi collar $0\le r\le R$, and let $z_k$ solve
+\[
+ \Lop z_k=0,\qquad
+ \partial_nz_k=(1+k^2)\cos(ks)\text{ on }B_1,\qquad
+ \partial_nz_k=0\text{ on the other boundaries}.
+\]
+Let $\psi$ solve the same interior equation with boundary datum $1$ on $B_1$ and zero elsewhere. The symmetry of \eqref{eq-collar-energy} gives
+\begin{align}
+ (1+k^2)\int_{B_1}z_k\cos(ks)\,ds&=\E(z_k,z_k),\label{eq-collar-fourier-energy}\\
+ \int_{B_1}z_k\,ds&=(1+k^2)\int_{B_1}\psi\cos(ks)\,ds.\label{eq-collar-fourier-mean}
+\end{align}
+The function $\psi$ is smooth. Put $K_3=\int_{B_1}|\psi'''|\,ds$. Three integrations by parts on the periodic boundary imply, for $k\ge1$,
+\begin{equation}\label{eq-collar-small-mean}
+                  \left|\int_{B_1}z_k\,ds\right|\le\frac{2K_3}{k}.
+\end{equation}
+
+For a lower bound on the cosine coefficient, use the test function
+\[
+ v_k(r,s)=(1-r/R)e^{-kr}\cos(ks)\quad(0\le r\le R),
+ \qquad v_k=0\text{ elsewhere}.
+\]
+Its zero extension is in $H^1(M)$ because its trace at $r=R$ is zero. Writing $\zeta=1-r/R$ and integrating in $s$ gives
+\begin{align*}
+ \E(v_k,v_k)=\frac{L_1}{2}\int_0^R e^{-2kr}
+ \bigl\{\cosh r\,(\zeta'-k\zeta)^2
+ +(k^2\sech r+2\cosh r)\zeta^2\bigr\}\,dr.
+\end{align*}
+If $k\ge\max(1,R^{-1})$, then $|\zeta'|\le k$, $0\le\zeta\le1$, and
+\begin{equation}\label{eq-collar-test-energy}
+ \E(v_k,v_k)\le C_Rk,\qquad
+ C_R=\frac{L_1(6\cosh R+1)}4.
+\end{equation}
+Indeed the expression in braces is at most
+$(6\cosh R+1)k^2$, and $\int_0^R e^{-2kr}\,dr\le1/(2k)$.
+The boundary trace of $v_k$ is $\cos(ks)$, so
+$\E(z_k,v_k)=(1+k^2)L_1/2$.
+Cauchy--Schwarz for $\E$ and \eqref{eq-collar-fourier-energy} now yield
+\begin{equation}\label{eq-collar-large-coefficient}
+ \int_{B_1}z_k\cos(ks)\,ds
+ \ge\frac{(1+k^2)L_1^2}{4C_Rk}\ge c_Rk,
+ \qquad c_R=\frac{L_1}{6\cosh R+1}>0.
+\end{equation}
+
+The solution $h_0$ used above is positive by the linear version of the negative-part and boundary maximum-principle argument in Proposition~\ref{prop-collar-positive}. Let $M_0=\int_{B_1}h_0\,ds$. The response for \eqref{eq-collar-family} is $h=h_0+z_k/2$, and \eqref{eq-collar-small-mean}--\eqref{eq-collar-large-coefficient} give
+\[
+ \int_{B_1}h(1-\cos(ks))\,ds
+ \le2M_0+\frac{K_3}{k}-\frac{c_Rk}{2}<0
+\]
+for large $k$. Its weight is nonnegative, so $h$ is negative at some boundary point. The shape expansion and \eqref{eq-collar-positive-somewhere} again produce both signs for the nonlinear metric. This argument proves the existence of a negative point; the exact collar mode additionally locates one at $s=\pi/k$.
+
+\section{The completely fixed pair of pants}
+We now prove Theorem~\ref{thm-collar-explicit} by an upper comparison function for the exact nonlinear equation. All constants in this section are explicit.
+
+\subsection{Disjoint collars and a cutoff}
+Double the pair of pants across its geodesic boundaries. The collar theorem gives disjoint inward Fermi collars of width
+\[
+                         w=\arsinh\frac1{\sinh\pi}
+\]
+on the original pair of pants~\cite[Theorem~2.18 and proof]{McMullen}. In the coordinate $t=\arctan(\sinh r)$, they contain $0\le t\le1/25$. To see the strict inclusion without a decimal estimate, use
+\[
+ \pi<\frac{10}{3},\quad e<3,\quad 3^{1/3}<\frac32
+ \quad\Longrightarrow\quad \sinh\pi<\frac{81}{4}.
+\]
+Also $\sin x\le x$ and $\cos x\ge1-x$ give
+\[
+                 \tan(1/25)<\frac1{24}<\frac4{81}<\frac1{\sinh\pi}.
+\]
+All three cut curves lie in $t<1/50$, since
+$t=\arctan(\sinh r)\le r\le3\epsilon/2$.
+
+Set $d=1/50$. Choose the following explicit $C^2$ cutoff:
+\begin{equation}\label{eq-collar-cutoff}
+ \eta(t)=
+ \begin{cases}
+ 1,&0\le t\le d,\\
+ 1-10z^3+15z^4-6z^5,&d\le t\le2d,\quad z=(t-d)/d,\\
+ 0,&t\ge2d.
+ \end{cases}
+\end{equation}
+For the polynomial in the middle interval,
+\[
+ \frac{d\eta}{dz}=-30z^2(1-z)^2,\qquad
+ \frac{d^2\eta}{dz^2}=-60z(1-z)(1-2z).
+\]
+Its first two derivatives vanish at both joins, it decreases from $1$ to $0$, and
+\begin{equation}\label{eq-collar-cutoff-bounds}
+ 0\le\eta\le1,\qquad
+ |\eta'|\le\frac{375}{4}<100,\qquad
+ |\eta''|\le37500<40000.
+\end{equation}
+Only $C^2$ regularity is needed for comparison; the cut curves themselves are analytic.
+
+\subsection{A global upper comparison function}
+In each of the three disjoint collars define $q_i(t)=-t\eta(t)$ and extend it by zero outside that collar. Set
+\[
+ Q=q_1+q_2+q_3,\qquad
+ H=\tfrac12\eta(t)\phi_N(t)\cos(Ns)
+\]
+with $H$ supported only in the first collar and $\phi_N$ as in \eqref{eq-collar-mode}. On the remaining pair of pants put
+\begin{equation}\label{eq-collar-upper}
+                         U=\epsilon(2000+2Q+H).
+\end{equation}
+This is a globally defined $C^2$ function.
+
+At any point, at most one $q_i$ is nonzero. Since
+$q_i''=-2\eta'-t\eta''$ and $|q_i|\le1/25$, equations
+\eqref{eq-collar-conformal} and \eqref{eq-collar-cutoff-bounds} give
+\begin{equation}\label{eq-collar-q-bound}
+             |\Lop q_i|\le200+\frac{40000}{25}+\frac2{25}
+                           =\frac{45002}{25}.
+\end{equation}
+The exact identity \eqref{eq-collar-mode-identity} cancels the uncut part of $\Lop H$, leaving
+\[
+ \Lop H=\cos^2t\bigl(\tfrac12\eta''\phi_N+\eta'\phi_N'\bigr)\cos(Ns).
+\]
+Its support has $1/50\le t\le1/25$. On this interval
+$\tan t<1/24$, $\sec^2t<2$, and
+\[
+ 0<\phi_N\le Ne^{-Nt},\qquad
+ |\phi_N'|\le e^{-Nt}(N^2+N\tan t+\sec^2t)
+             <e^{-Nt}(N^2+1000).
+\]
+Consequently,
+\begin{align}
+ |\Lop H|
+ &<[20000N+100(N^2+1000)]e^{-200}\nonumber\\
+ &<10^{11}e^{-200}<10^{-49}<1.\label{eq-collar-H-bound}
+\end{align}
+The exponential estimate uses only $e>2$ and $2^{10}>10^3$.
+Combining \eqref{eq-collar-q-bound}--\eqref{eq-collar-H-bound} gives
+\begin{equation}\label{eq-collar-bulk-margin}
+ \frac{\Lop U}{\epsilon}
+ \le-4000+2\frac{45002}{25}+1=-\frac{9971}{25}<0.
+\end{equation}
+Since $e^{2U}-1\ge2U$ for every real $U$, this proves the exact nonlinear inequality
+\begin{equation}\label{eq-collar-upper-interior}
+                         \Delta_g U\le e^{2U}-1.
+\end{equation}
+It remains to verify the boundary derivative inequality.
+
+\subsection{The new boundary and its error bounds}
+Write a new boundary in the conformal coordinates as $t=\beta(s)$, with the remaining side $t\ge\beta(s)$. Its outward normal and curvature are
+\begin{equation}\label{eq-collar-conformal-boundary}
+ n_g=\frac{\cos\beta}{\sqrt{1+(\beta')^2}}
+           (\beta'\partial_s-\partial_t),\qquad
+ k_g=\frac{\cos\beta}{\sqrt{1+(\beta')^2}}
+       \left(\tan\beta-\frac{\beta''}{1+(\beta')^2}\right).
+\end{equation}
+For the curvature formula, the outward flat curvature of the graph is
+$-\beta''/(1+(\beta')^2)^{3/2}$. The conformal exponent of the metric is
+$-\log\cos t$, whose outward flat normal derivative is
+$-\tan\beta/\sqrt{1+(\beta')^2}$. The boundary transformation formula from Proposition~\ref{prop-collar-equation} gives \eqref{eq-collar-conformal-boundary}.
+
+Every cut lies where $\eta=1$. On the second and third boundaries,
+$f=\epsilon$, $\beta=\arctan(\sinh\epsilon)$ is constant, $Q=-\beta$ and $H=0$. Hence
+\[
+                  \partial_nU=2\epsilon\cos\beta\ge\sin\beta=k_g,
+\]
+because $\sinh\epsilon<2\epsilon$ for $0<\epsilon\le1$.
+
+On the first boundary put
+\[
+ a=1+\tfrac12\cos(Ns),\qquad f=\epsilon a,\qquad
+ \beta=\arctan(\sinh f).
+\]
+Then
+\begin{align*}
+ 0<f&\le\tfrac32\epsilon,& |f'|&\le\tfrac12\epsilon N,&
+ |a''|&\le\tfrac12N^2,\\
+ \beta'&=\sech f\,\epsilon a',&
+ \beta''&=\sech f\,\epsilon a''-\sech f\tanh f\,\epsilon^2(a')^2.
+\end{align*}
+After dividing the positive factor
+$\epsilon\cos\beta/\sqrt{1+(\beta')^2}$, the desired inequality
+$\partial_nU\ge k_g$ is
+\begin{equation}\label{eq-collar-boundary-compare}
+ 2-\tfrac12\phi_N'(\beta)\cos(Ns)
+   -\tfrac12N\beta'\phi_N(\beta)\sin(Ns)
+ \ge\frac{\tan\beta-\beta''/(1+(\beta')^2)}{\epsilon}.
+\end{equation}
+We check it uniformly, including the tangential term in the normal derivative.
+
+On the tiny interval occupied by the new boundary, $0<\phi_N\le N$ and
+$\phi_N''\le N(N^2+4)$ by \eqref{eq-collar-mode-identity}. The left side of
+\eqref{eq-collar-boundary-compare} differs from
+$2+\tfrac12(N^2+1)\cos(Ns)$ by at most
+\begin{align}
+ E_{\mathrm{left}}
+ &=\tfrac12N(N^2+4)\tfrac32\epsilon
+   +\tfrac12N\left(\tfrac12\epsilon N\right)N\nonumber\\
+ &=\frac{100000003}{10000000000}<\frac{11}{1000}.
+ \label{eq-collar-left-budget}
+\end{align}
+The first term controls $\phi_N'(\beta)-\phi_N'(0)$, using
+$\beta\le f\le3\epsilon/2$; the second controls the tangential term.
+
+The right side differs from
+$a-a''=1+\tfrac12(N^2+1)\cos(Ns)$ by less than $10^{-12}$.
+Here is a bound accounting for every term. Put
+$f_*=3\epsilon/2$ and $p_*=\epsilon N/2$. For $0\le f\le1$ use
+\[
+ \sinh f-f\le f^3,\qquad
+ 1-\sech f\le f^2/2,\qquad
+ |\tanh f|\le f,\qquad |\beta'|\le|f'|.
+\]
+The coefficient of $a''$ changes by at most
+$1-\sech f/(1+(\beta')^2)\le f^2/2+(\beta')^2$.
+The remaining derivative term in $\beta''$ is bounded by
+$\epsilon(N^2/4)f_*$. Thus the total error is at most
+\begin{align}
+ E_{\mathrm{right}}
+ &=\frac{f_*^3}{\epsilon}
+   +\frac{N^2}{2}\left(\frac{f_*^2}{2}+p_*^2\right)
+   +\epsilon\frac{N^2}{4}f_*\nonumber\\
+ &=\frac{10000000750000027}{80000000000000000000000000000}
+   <10^{-12}.\label{eq-collar-right-budget}
+\end{align}
+These inequalities can also be checked directly: $1-\sech f\le f^2/2$ follows by integrating
+$\sech f\tanh f\le f$, and the bound for $\sinh f-f$ follows from its power series on $[0,1]$.
+
+The two leading expressions in \eqref{eq-collar-boundary-compare} differ by $1$. Equations~\eqref{eq-collar-left-budget}--\eqref{eq-collar-right-budget} therefore leave a margin
+\[
+                     1-E_{\mathrm{left}}-E_{\mathrm{right}}>\frac{98}{100}.
+\]
+We have proved the strict first-boundary inequality, and hence
+\begin{equation}\label{eq-collar-upper-boundary}
+                            \partial_nU\ge k_g
+\end{equation}
+on all boundary components.
+
+\subsection{Comparison and the negative point}
+Let $u$ be the exact uniformization factor and set $w=u-U$. Equations
+\eqref{eq-collar-pde}, \eqref{eq-collar-upper-interior} and
+\eqref{eq-collar-upper-boundary} imply
+\[
+                 \Delta_gw\ge cw,\qquad \partial_nw\le0,
+\]
+where $c$ is the positive divided difference of the exponential,
+\[
+ c=2\int_0^1e^{2((1-t)U+tu)}\,dt>0.
+\]
+Multiplying the interior inequality by $w_+=\max(w,0)$ and integrating yields
+\[
+ \int_{M'}c w_+^2\,dA_g
+ \le\int_{\partial M'}w_+\partial_nw\,ds_g
+       -\int_{M'}|\nabla w_+|^2\,dA_g\le0.
+\]
+Thus $u\le U$ throughout the cut pair of pants. This comparison does not use a Taylor expansion of the unknown solution.
+
+At $s=\pi/N$ the first graph has $f=\epsilon/2$ and
+$\beta=\arctan(\sinh(\epsilon/2))\le\epsilon/2$. Here $Q=-\beta$ and
+$\cos(Ns)=-1$, so
+\[
+ \frac{U}{\epsilon}
+ =2000-2\beta-\tfrac12e^{-N\beta}(N-\tan\beta).
+\]
+Since $e^{-N\beta}\ge1-N\beta$ and
+$\tan\beta=\sinh(\epsilon/2)<\epsilon$,
+\[
+ e^{-N\beta}(N-\tan\beta)
+ \ge(1-N\epsilon/2)(N-\epsilon)
+ \ge N-N^2\epsilon/2-\epsilon>N-2.
+\]
+It follows that
+\[
+                    u\le U<\epsilon\left(2000-\frac{N-2}{2}\right)
+                              =-2999\epsilon.
+\]
+All graph widths are at least $\epsilon/2$ and lie inside the disjoint collars. They remove positive area and preserve the diffeomorphism type. Equation~\eqref{eq-collar-positive-somewhere} then proves positivity elsewhere. This completes Theorem~\ref{thm-collar-explicit}.
+
+\section{Scope and method}
+The exact Neumann problem answers the metric-comparison question for any smooth collar preserving the topological type. Nonnegative outward boundary curvature gives a strict pointwise increase when it is positive somewhere. Arbitrary analytic inward cuts admit no uniform pointwise order, even arbitrarily close to the old boundary on each fixed surface. The numerical example certifies one particular frequency and width, rather than estimating an unspecified perturbation threshold.
+
+Grothendieck's additional request for an explicit pants metric in his proposed disk parameters is not resolved by a closed-form formula here. The equation and its first variation give an exact characterization and local response. No claim is made about nonsmooth cuts, changes of topology, or a uniform frequency threshold over all surfaces. These questions require additional hypotheses beyond those used in the proofs above.
+
+The mathematics and text were produced by GPT-6 Astra (OpenAI; ChatGPT Pro mode, 19 and 23 November 2026), and revised and checked by the same model in the same mode on 30 November 2026. Earlier same-model checks of the equations, shape response and explicit example were recorded on 19 November. The 23 November readings were source-informed checks. For this paper a separate instance of the same model, given the statements and published background before seeing the proofs, independently reconstructed the general theorem and the fixed nonlinear example. Its general proof used a decaying Fermi-coordinate approximation with an $O(\sqrt{k})$ uniform error, and its separate global supersolution proved the displayed numerical bound. Both complete proofs were subsequently checked against the arguments here. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, compared the question with the manuscript page, and recomputed the collar mode, the curvature formulas and both rational error budgets. No human has checked the mathematics.
+
+The exact symbolic identity for the collar mode and the rational error budgets were recomputed. The program and its certificate, named \emph{Collar comparison bounds}, are in the \href{\workbenchurl}{workbench}; the index of the records is at \url{\recordurl}. All analytic inequalities needed for the proof are written in this paper. This text is dedicated to the public domain under CC0~1.0.
+
+\begingroup
+\raggedright
+\begin{thebibliography}{1}
+
+\bibitem{Grothendieck67}
+Alexandre Grothendieck.
+\newblock Notes on conformal surgery and related questions, {Montpellier}
+  archive, cote 67.
+\newblock Fonds Grothendieck, Universit\'e de Montpellier.
+\newblock Scans 020--021. \url{https://grothendieck.umontpellier.fr/67.pdf}.
+
+\bibitem{HMP}
+Asma Hassannezhad, Antoine M{\'e}tras, and H{\'e}l{\`e}ne Perrin.
+\newblock Geometric bounds for low {Steklov} eigenvalues of finite volume
+  hyperbolic surfaces.
+\newblock {\em The Journal of Geometric Analysis}, 35:158, 2025.
+
+\bibitem{McMullen}
+Curtis~T. McMullen.
+\newblock Complex dynamics and renormalization.
+\newblock Author's online book text.
+\newblock Theorem 2.18.
+  \url{https://abel.math.harvard.edu/~ctm/papers/home/text/papers/real/book.pdf}.
+
+\bibitem{Rupflin}
+Melanie Rupflin.
+\newblock Hyperbolic metrics on surfaces with boundary.
+\newblock {\em The Journal of Geometric Analysis}, 31:3117--3136, 2021.
+
+\end{thebibliography}
+\endgroup
+\end{document}

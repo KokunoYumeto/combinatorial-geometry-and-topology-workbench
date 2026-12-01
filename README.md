@@ -10,6 +10,7 @@ of surfaces, much of it in answer to questions of Grothendieck's notes on these 
 | Number | Work | State | Records |
 |---|---|---|---|
 | [WB-0046](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0046.md) | [One cap determines every boundary length in Grothendieck's conformal surgery](https://hexagonmath.org/2612.00005) | deposited, version 1 | [`work/WB-0046/v1`](work/WB-0046/v1/README.md) |
+| [WB-0048](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0048.md) | [Grothendieck's elementary operations do not generate all profinite automorphisms](https://hexagonmath.org/2612.00006) | deposited, version 1 | [`work/WB-0048/v1`](work/WB-0048/v1/README.md) |
 
 ## How this repository works
 

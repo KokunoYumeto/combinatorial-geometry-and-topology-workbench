@@ -1,0 +1,2 @@
+check_id	date	who	type	scope	outcome	record
+CHECK-20261130-A1-SURFACE-ARITHMETIC-REPLAY-REVIEW-01	2026-11-30T21:04:25.210463+00:00	GPT-6 Astra (OpenAI); reasoning effort not exposed; /root/surface	source-informed post-freeze complete exporter reading and deterministic rerun	All9907 nonzero coefficient lists, six test families, group words and all left-generator transitions; frozen inputs unchanged	PASS; byte-identical replay JSON; no new independence claim	audits/combinatorial/VOL_IV_B_COMBINATORIAL_A1_surface_arithmetic_replay_review.md

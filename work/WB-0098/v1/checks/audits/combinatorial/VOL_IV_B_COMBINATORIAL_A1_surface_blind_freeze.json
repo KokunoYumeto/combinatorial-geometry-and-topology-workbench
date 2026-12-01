@@ -1,0 +1,31 @@
+{
+  "event_id": "CHECK-20261130-A1-SURFACE-QUALIFIED-INDEPENDENT-01",
+  "frozen_at_utc": "2026-11-30T20:08:51.942468+00:00",
+  "checker": "GPT-6 Astra (OpenAI); reasoning effort not exposed by runtime; /root/surface",
+  "statement_packet_sha256": "83586c5f5cd19ccc8e2a70bb7bd44f4a00c0bf61b5697a0e4e2587fe056610d9",
+  "verdict": "PASS all nine finite affine models and all four packet assertions over every nonzero commutative unital base algebra.",
+  "scope": "A1-tests finite-model clause; A1-golden incidence/group clause only.",
+  "exposure": "Candidate A1 proof/programs/rerun/manuscript unopened; prior cotes80\u201384 and relevant K83 source-note exposure disclosed. Fresh independent implementation, not source-naive.",
+  "files": [
+    {
+      "path": "audits/combinatorial/VOL_IV_B_COMBINATORIAL_A1_surface_blind_reproof.md",
+      "sha256": "80360a0b6ec6e7ba7c3c4862aa5b4ccb22ae2855d48e2f1099bad7ff784138b9",
+      "bytes": 12254
+    },
+    {
+      "path": "code/VOL_IV_B_COMBINATORIAL_A1_surface_blind_check.py",
+      "sha256": "86335e6bb7ae07a6c559b871ef63ec99849df90f189c893e13c34d0906621ac0",
+      "bytes": 7265
+    },
+    {
+      "path": "audits/combinatorial/VOL_IV_B_COMBINATORIAL_A1_surface_blind_check.json",
+      "sha256": "09fa22e2ff021fc92dd73132d39796a986d9c6beb52a2d3dde44fdf1f73ca897",
+      "bytes": 1196585
+    },
+    {
+      "path": "audits/combinatorial/VOL_IV_B_COMBINATORIAL_A1_surface_blind_check.log",
+      "sha256": "d394140b9e76218a65fbec056226a717a2242202110011b542f519c9270c3250",
+      "bytes": 5907
+    }
+  ]
+}

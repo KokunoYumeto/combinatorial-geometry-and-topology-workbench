@@ -12,6 +12,7 @@ of surfaces, much of it in answer to questions of Grothendieck's notes on these 
 | [WB-0046](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0046.md) | [One cap determines every boundary length in Grothendieck's conformal surgery](https://hexagonmath.org/2612.00005) | deposited, version 1 | [`work/WB-0046/v1`](work/WB-0046/v1/README.md) |
 | [WB-0048](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0048.md) | [Grothendieck's elementary operations do not generate all profinite automorphisms](https://hexagonmath.org/2612.00006) | deposited, version 1 | [`work/WB-0048/v1`](work/WB-0048/v1/README.md) |
 | [WB-0050](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0050.md) | [Grothendieck's collar question: hyperbolic metrics need not increase](https://hexagonmath.org/2612.00007) | deposited, version 1 | [`work/WB-0050/v1`](work/WB-0050/v1/README.md) |
+| [WB-0051](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0051.md) | [The radius domain and geodesic-gluing image in Grothendieck's conformal surgery](https://hexagonmath.org/2612.00008) | deposited, version 1 | [`work/WB-0051/v1`](work/WB-0051/v1/README.md) |
 
 ## How this repository works
 

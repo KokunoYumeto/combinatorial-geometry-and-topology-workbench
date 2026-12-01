@@ -1,0 +1,7 @@
+# The radius domain and geodesic-gluing image in Grothendieck's conformal surgery
+
+WB-0051, version 1: [hexagon:2612.00008](https://hexagonmath.org/2612.00008), deposited 1 December 2026.
+
+Grothendieck's notes on conformal surgery ask how canonical caps depend on geodesic boundary lengths and which tangent data arise by gluing their boundary circles. Starting from Mondello's infinite-grafting theorem, we prove that the logarithms of the full cap radii are global analytic coordinates: their domain is exactly the intersection of the strict support inequalities for disjoint pointed conformal disks. A positive energy identity gives the symmetric positive definite Jacobian, and a uniform area estimate proves surjectivity. The same estimate identifies every diverging length limit with the weighted Jenkins-Strebel disks; the weights are squared lengths, including limits with zero weights. For every stable gluing graph we obtain the exact joint domain of edge tensors and external cap radii. The image is proper, its inclusion in the full nonzero tensor fiber is a homotopy equivalence, and the surgery map is not proper to that unrestricted fiber. Explicit three-puncture examples give sharp tensor bounds and the symmetric orange limit.
+
+Files: the paper (`the_radius_domain_in_grothendiecks_conformal_surgery.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

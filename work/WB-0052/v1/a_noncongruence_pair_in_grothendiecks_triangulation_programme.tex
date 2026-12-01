@@ -1,0 +1,468 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{bookmark}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/combinatorial-geometry-and-topology-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\SL}{\operatorname{SL}}
+\newcommand{\PSL}{\operatorname{PSL}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\Cent}{\operatorname{Cent}}
+\newcommand{\Fix}{\operatorname{Fix}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\neigh}{\mathcal N}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title{A noncongruence pair in Grothendieck's\protect\\ triangulation programme\thanks{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Grothendieck's Montpellier notes propose recognizing congruence models from triangulated surfaces and centralizing permutations of their vertices. We construct two edge-disjoint triangulations of genus 601 on the same 1,200 vertices. Their full automorphism groups coincide, their common permutation centralizer has order two, and its nonidentity element transforms either graph into the other by acting on one endpoint of each edge. On the resulting common neighbour sets, the two links are twelve-cycles with steps one and five. Thus all unit-power classes modulo twelve occur. The example also satisfies the source's requirement that an ordered product of three marked subgroups be injective, but its oriented modular kernel is noncongruence. The construction combines known affine modular quotients with a principal quotient; the noncongruence deduction uses Wohlfahrt's level theorem. The result limits the sufficiency of the stated geometric conditions without resolving the broader recognition programme.
+\end{abstract}
+
+\section{The recognition question and the counterexample}
+This paper belongs to \emph{Shapes and stratifications, II: combinatorial geometry and topology, conformal surgery, and his teaching}. In cote~79 of his Montpellier notes, Grothendieck studies triangular complexes obtained from primitive vectors over residue rings and asks how their congruence origin can be recognized from geometry~\cite{Grothendieck79}. The proposed conditions involve both a single triangulation and a family of triangulations on one vertex set. A centralizing permutation changes a graph by acting on one endpoint of every edge; the changed graph should again be a regular triangulated surface, with controlled powers of the cycles around vertices. The example below meets these requirements, including a nontrivial family and faithful typing, meaning unique expression in a specified three-subgroup product, while its modular kernel is noncongruence.
+
+We use finite simple undirected graphs. A \emph{triangulation} is a finite abstract simplicial complex realizing a connected closed surface, with three vertices in every face. All triangulations considered here have their faces exactly equal to the three-cliques of their edge graphs. Consequently their graph and simplicial automorphisms coincide. A \emph{flag} is an incident vertex, edge and face. A triangulation is \emph{regular} if its full automorphism group acts transitively on flags. The link of a vertex is the cycle on its neighbours in which two neighbours are adjacent when they form a face with that vertex.
+
+If $E$ is an edge relation and $\lambda$ an involution on its vertex set, write
+\begin{equation}\label{eq-tri-twist}
+ E^\lambda(p,q)\quad\Longleftrightarrow\quad E(p,\lambda q).
+\end{equation}
+When $\lambda$ is a graph automorphism, this relation is symmetric. It need not be irreflexive: that additionally requires that $p$ and $\lambda p$ are never adjacent. Both requirements will be proved in our example.
+
+\begin{mainthm}\label{thm-tri-pair}
+There is a set $S$ of $1,200$ vertices with two triangulations $K_0=(S,E_0,F_0)$ and $K_1=(S,E_1,F_1)$ having the following properties.
+\begin{enumerate}
+\item Both triangulations are orientable of genus $601$, every link is a twelve-cycle, and every graph triangle is a face. Each has $7,200$ edges and $4,800$ faces. The edge sets, and hence the face sets, are disjoint.
+\item Their common full automorphism group $G_0$ has order $28,800$ and acts freely and transitively on flags. Their common orientation-preserving subgroup $H$ has order $14,400$ and acts freely and transitively on directed edges.
+\item The full centralizer of $G_0$ in $\Sym(S)$ is $T=\{1,\lambda\}$, where $\lambda$ is an involution, and $E_1=E_0^\lambda$. An involution $f$ exchanges $K_0$ and $K_1$, normalizes $G_0$ and $H$, and commutes with $\lambda$. The full group $G$ preserving the two-element family $\{K_0,K_1\}$ has order $57,600$ and centre exactly $T$.
+\item Let $\neigh_i(p)$ be the neighbours of $p$ in $E_i$. For every $p\in S$,
+\begin{equation}\label{eq-tri-common-neighbours}
+ \neigh_0(p)=\neigh_1(\lambda p).
+\end{equation}
+This common set can be indexed by $\Z/12$ so that the link in $K_0$ at $p$ has steps $\pm1$, whereas the link in $K_1$ at $\lambda p$ has steps $\pm5$. The identity comparison and this comparison realize, respectively, the two elements of
+\[
+ (\Z/12)^\times/\{1,-1\}.
+\]
+Their assignment from $T$ to this unit group modulo sign is an isomorphism.
+\end{enumerate}
+The group $H$ can be generated by elements $x,r$ satisfying
+\[
+ x^2=(xr)^3=1,\qquad |r|=12,
+\]
+with a vertex $s$ such that $H_s=\langle r\rangle$ and $x$ exchanges $s$ with a neighbour in $K_0$. The involution $f$ satisfies
+\[
+ fxf=\lambda x,\qquad frf=r^5.
+\]
+\end{mainthm}
+
+The common-neighbour identity compares different centres in different triangulations. It does not identify the two old links at $p$ and $\lambda p$. This displacement is part of the geometric operation in the notes.
+
+Write the usual generators of the modular group as
+\begin{equation}\label{eq-tri-modular-generators}
+ X=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
+ U=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+\end{equation}
+We use their classes when the ambient group is projective. The classical presentation~\cite[\S1, (1.5), p.~1351]{Hsu1996} is
+\begin{equation}\label{eq-tri-modular-presentation}
+ \PSL_2(\Z)=\langle X,U\mid X^2=(XU)^3=1\rangle.
+\end{equation}
+The principal congruence subgroup $\Gamma(n)$ is the kernel of reduction to $\SL_2(\Z/n)/\{I,-I\}$. A subgroup is \emph{congruence} if it contains some $\Gamma(n)$. The \emph{geometric level} of a finite-index subgroup is the order of the permutation induced by $U$ on its cosets, equivalently the least common multiple of its cusp widths.
+
+\begin{mainthm}\label{thm-tri-noncongruence}
+For the construction in Theorem~\ref{thm-tri-pair}, the surjection
+\[
+ \rho:\PSL_2(\Z)\longrightarrow H,\qquad X\longmapsto x,\quad U\longmapsto r
+\]
+has noncongruence kernel. In the same group put
+\[
+ U_0=\langle r\rangle,\quad U_1=xU_0x^{-1},\quad
+ T=\langle\lambda\rangle,\quad N=\langle\lambda,x\rangle,\quad B_0=TU_0.
+\]
+Then $|U_0|=|U_1|=12$, $|T|=2$, $|N|=4$ and $|B_0|=24$. The group $T$ centralizes $U_0$, intersects $U_0$ trivially, and is normal of index two in $N$. Every element of $N\setminus T$ squares to one. Furthermore
+\begin{equation}\label{eq-tri-pinned-intersections}
+ U_0\cap U_1=1,\qquad B_0\cap N=T,\qquad B_0\cap U_1=1,
+\end{equation}
+and the ordered product map
+\begin{equation}\label{eq-tri-faithful-typing}
+ U_0\times T\times U_1\longrightarrow H,\qquad (u,t,v)\longmapsto utv
+\end{equation}
+is injective. Its image has $288$ elements.
+
+For the noncongruence deduction we use Wohlfahrt's level theorem: a congruence subgroup of geometric level $n$ contains the principal congruence subgroup $\Gamma(n)$.
+\end{mainthm}
+
+Thus regularity, the full centralizer, a nontrivial family, all unit-power comparisons and faithful typing together do not force the oriented modular kernel to be congruence. This is a bounded obstruction to the stated sufficiency conditions. Grothendieck's broader programme allows further conditions; the theorem does not assert that every possible geometric recognition criterion fails.
+
+\subsection*{Credit and relation to earlier work}
+The geometry and the question are Grothendieck's. The connected triangular-surface conditions and endpoint compatibility occur in scans~130--131; the centralizing group, nontrivial-family margin and centre condition in scans~132--133; the recognition programme in scan~136; the link-power conditions in scans~137--143; and regularity and orientability in scan~144. Scans~160--164 develop the graph-with-homotheties formulation and its strict isomorphisms. The injectivity requirement in \eqref{eq-tri-faithful-typing} appears in scans~248--249 and is stronger than the four pinned-subgroup conditions later listed in scan~270. That last leaf already proves the elementary identity $B_0\cap N=T$ under its assumptions; that identity is not a new general theorem here.
+
+Hua's modern treatment proves a collection of the notes' algebraic and geometric assertions, including the scalar-commutant calculation, affine stars, semilocal diameter, and the conditional displacement and link-power statements~\cite[\S59, pp.~295--305]{Hua2026}. Its hypotheses retain the necessary triangle condition and the exceptional octahedral case. These results provide the clarified setting; they do not assert an abstract congruence-recognition theorem. We determine every required group and graph of one explicit configuration in that setting.
+
+The affine modular factor is established mathematics. Babei, Fiori and Franc describe quotients with a rank-two translation group and cyclic rotation quotient, and the associated genus-one noncongruence kernels~\cite[\S\S3.1, 3.2.1--3.2.2]{BabeiFioriFranc2022}, following Newman's earlier classification. Our factor over $\F_5$ is one of these affine quotients after a change of basis. Combining it with the principal level-twelve quotient is the common-quotient, or parallel-product, construction for regular maps. Wilson introduced parallel products; an explicit account with the relevant group construction appears in Asciak, Conder, Pavl\'ikov\'a and \v Sir\'a\v n~\cite[\S3]{AsciakEtAl2023}. We prove the generated group directly rather than treating either ingredient as new.
+
+There is a closely related theory of unit-power operations. Wilson's hole operations change the rotation system while keeping the underlying graph~\cite[pp.~560--564]{Wilson1979}. Conder and \v Sir\'a\v n realize arbitrary exponent groups for orientably regular maps~\cite[Theorem~1]{ConderSiran2016}; Asciak and coauthors extend that theory~\cite{AsciakEtAl2023}. In those exponent comparisons the edge involution is fixed and the vertex rotation is powered. Here $x$ is changed to $\lambda x$ as $r$ is changed to $r^5$: the two edge sets are disjoint, and their links are compared at displaced centres. This additional simultaneous configuration is the assertion of Theorem~\ref{thm-tri-pair}.
+
+The choice of the residue factors two and three was suggested by the small-residue exceptions in the elementary-matrix presentation literature of Cohn~\cite[\S2]{Cohn1966} and Mirzaii--Torres P\'erez~\cite[\S3]{MirzaiiTorresPerez2025}. The character needed here is constructed explicitly in Lemma~\ref{lem-tri-character}. The only external input in the final noncongruence argument is Wohlfahrt's theorem, in the precise form stated by Hsu~\cite[Theorem~2.3, p.~1352]{Hsu1996}.
+
+\subsection*{Proof overview}
+The construction joins two modular actions that share a cyclic quotient of order six. One acts on a two-dimensional vector space over $\F_5$; the other acts on primitive vectors modulo twelve, with a vector identified only with its negative. An explicit word in the two modular generators gives a nonzero translation. Its conjugate gives an independent translation, which proves that the generated group is the entire semidirect product.
+
+The primitive-vector coordinate makes the geometry transparent. The neighbours of one vertex have representatives $(j,1)$ for $j\in\Z/12$. A determinant test shows that two of them can be adjacent only when their indices differ by one. This identifies every link, rules out additional graph triangles and makes the usual oriented map into a simplicial surface. A flag determines any automorphism, so the constructed rotations and one reflection give the full group.
+
+For the centralizer, it is enough to find the fixed points of a vertex rotation. There are exactly two. The second is scalar multiplication by five in the primitive-vector coordinate. A separate coordinate check excludes transformed loops. A diagonal matrix then exchanges the two edge sets and multiplies the local index by five. The same coordinates prove all pinned intersections and faithful typing. Finally, Wohlfahrt's theorem would force a congruence kernel to factor through the principal level-twelve group of order $576$, whereas our image has order $14,400$.
+
+\section{The finite modular action}
+This section constructs the common quotient and proves generation and faithfulness of the action used for the triangulations.
+
+Set $R=\Z/12$, and let
+\[
+ P=\{(c,d)\in R^2:Rc+Rd=R\}/\{v\sim-v\},\qquad
+ Q=\SL_2(R)/\{I,-I\}.
+\]
+We call the vectors in the numerator \emph{primitive}. The notation $[v]$ always means this quotient by sign, not a quotient by every unit of $R$. Write $e_1=(1,0)$ and $e_2=(0,1)$ for the standard column vectors over whichever ring is in use. The matrices $X,U$ in \eqref{eq-tri-modular-generators} will also denote their classes in $Q$.
+
+\begin{lemma}\label{lem-tri-character}
+The group $Q$ has order $576$, acts transitively and faithfully on the $48$-element set $P$, and is generated by $X,U$. There is a character
+\[
+ \psi:Q\longrightarrow\Z/6,
+ \qquad \psi(X)=3,\quad\psi(U)=5,\quad\psi(5I)=0.
+\]
+\end{lemma}
+\begin{proof}
+Chinese remaindering identifies $\SL_2(R)$ with
+$\SL_2(\Z/4)\times\SL_2(\F_3)$. Reduction of the first factor modulo two is onto the six-element group $\SL_2(\F_2)$: the reductions of $X,U$ generate its permutations of the three nonzero vectors. Its kernel consists of $I+2M$ with $\operatorname{tr}(M)=0$ over $\F_2$, and has order eight. The second factor has order $3(3^2-1)=24$. Dividing by the simultaneous central sign gives $|Q|=48\cdot24/2=576$.
+
+There are $12^2(1-2^{-2})(1-3^{-2})=96$ primitive vectors. Negation fixes none of them, since $2(c,d)=0$ forces both coordinates to be multiples of six. Hence $|P|=48$. A primitive vector extends to a determinant-one matrix, proving transitivity. If a matrix acts trivially on $P$, its columns are respectively $\pm e_1$ and $\pm e_2$. The determinant condition forces the same sign, so its class is trivial. This proves faithfulness.
+
+To prove generation, take a primitive first column $(a,c)$. Choose $t\in R$ for which $a+tc$ is a unit: modulo either prime two or three there is at most one forbidden residue if $c\ne0$, and no forbidden residue if $c=0$. The Chinese remainder theorem makes the choices simultaneous. Upper and lower elementary row operations then reduce the matrix to $\operatorname{diag}(v,v^{-1})$ for a unit $v$. Write $E_{ij}(a)$ for the identity matrix with $a$ in its off-diagonal position $(i,j)$. Upper elementary matrices are powers of $U$, and lower ones are their conjugates by $X$. Finally
+\[
+ \bigl(E_{12}(v)E_{21}(-v^{-1})E_{12}(v)\bigr)X
+ =\operatorname{diag}(v,v^{-1}),
+\]
+so $X,U$ generate $Q$.
+
+Modulo two, take the sign character on the three nonzero vectors. Modulo three, the matrices
+\[
+ i=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
+ j=\begin{pmatrix}1&1\\1&-1\end{pmatrix}
+\]
+satisfy $i^2=j^2=-I$ and $ij=-ji$. Their quaternion subgroup consists of $\pm I$ and the six trace-zero determinant-one matrices. This description makes it normal in $\SL_2(\F_3)$, with quotient of order three. Identify that quotient with $\Z/3$ by sending $U$ to $2$. Both characters kill $-I$, so together they define $\psi$ by $\Z/6\simeq\Z/2\times\Z/3$. The matrix $X$ has odd sign modulo two and belongs to the quaternion subgroup modulo three; $U$ has odd sign and image two. These give the stated values. The matrix $5I$ is identity modulo two and $-I$ modulo three, giving the last value.
+\end{proof}
+
+Let $V=\F_5^2$ and set
+\begin{equation}\label{eq-tri-affine-matrices}
+ A=\begin{pmatrix}1&-1\\1&0\end{pmatrix},\qquad
+ B=\begin{pmatrix}1&-1\\0&-1\end{pmatrix}.
+\end{equation}
+They satisfy
+\begin{equation}\label{eq-tri-affine-identities}
+ A^3=-I,\quad A^6=B^2=I,\quad BAB=A^{-1},\quad Be_1=e_1.
+\end{equation}
+The order of $A$ is six. On $S=V\times P$ define
+\begin{align}
+ x(u,[v])&=(e_1-u,[Xv]),& r(u,[v])&=(A^5u,[Uv]),\label{eq-tri-x-r}\\
+ \theta(u,[(c,d)])&=(Bu,[(c,-d)]),&
+ \lambda(u,[v])&=(u,[5v]),\label{eq-tri-theta-lambda}\\
+ f(u,[(c,d)])&=(Bu,[(5c,d)]),&s&=(0,[e_1]).\label{eq-tri-f-s}
+\end{align}
+Products of permutations act from right to left.
+
+\begin{proposition}\label{prop-tri-generated-group}
+The group $H=\langle x,r\rangle$ is the faithful, transitive semidirect-product action
+\[
+ V\rtimes Q,\qquad q\cdot u=A^{\psi(q)}u,
+\]
+on $S$, and has order $14,400$. Its stabilizer at $s$ is $\langle r\rangle$ of order twelve. Moreover $x^2=(xr)^3=1$.
+\end{proposition}
+\begin{proof}
+For $(w,q)\in V\rtimes Q$, the action and multiplication are
+\[
+ (w,q)(u,[v])=(w+A^{\psi(q)}u,[qv]),\qquad
+ (w,q)(z,t)=(w+A^{\psi(q)}z,qt).
+\]
+Lemma~\ref{lem-tri-character} makes these definitions well defined. The displayed permutations are $x=(e_1,X)$ and $r=(0,U)$, and their projection generates $Q$.
+
+Set $y=xr^3$ and $M=XU^3$. Then $\psi(M)=0$ and
+\[
+ M=\begin{pmatrix}0&-1\\1&3\end{pmatrix},\qquad
+ M^2=3M-I,\quad M^3=8M-3I,\quad M^6=5I
+\]
+over $R$. Thus $y$ has translation part $e_1$ and identity linear part, and
+\[
+ y^{12}=(2e_1,I),\qquad y^{36}=(e_1,I).
+\]
+The group generated by $x,r$ therefore contains translation by $e_1$. Conjugation by $r$ gives translation by $A^5e_1=(0,-1)$, which is independent of $e_1$. These translations generate $V$, proving $H=V\rtimes Q$ and the claimed order.
+
+An element acting trivially has translation zero, by evaluating at points with first coordinate zero, and then has trivial $Q$-coordinate by Lemma~\ref{lem-tri-character}. The action is faithful. It is transitive because $Q$ is transitive on $P$ and $V$ acts by translations. An element fixing $s$ has translation zero and a matrix whose first column is $\pm e_1$. Changing its representative sign gives the matrix $U^j$ for a unique $j\in R$. Hence $H_s=\langle r\rangle$ and $|r|=12$.
+
+The relation $x^2=1$ follows from $A^3=-I$ and $X^2=-I$. The linear part of $xr$ is $A^2$, its translation is $e_1$, and $(XU)^3=-I$. Since $I+A^2+A^4=0$, its cube is identity too.
+\end{proof}
+
+\section{The first triangulation and its full automorphism group}
+The local determinant calculation in this section shows that the group action gives a simplicial surface, with no hidden triangles in its graph.
+
+Define
+\begin{equation}\label{eq-tri-edge-face-orbits}
+ E_0=H\{s,xs\},\qquad F_0=H\{s,xs,xrxs\}.
+\end{equation}
+
+\begin{proposition}\label{prop-tri-surface}
+The complex $K_0=(S,E_0,F_0)$ is an orientable triangulation of genus $601$. Its faces are precisely the graph's three-cliques, and the neighbours of $s$ are
+\begin{equation}\label{eq-tri-neighbour-coordinates}
+ n_j=r^jxs=(A^{5j}e_1,[(j,1)]),\qquad j\in\Z/12.
+\end{equation}
+Its link at $s$ joins $n_j$ to $n_{j\pm1}$.
+\end{proposition}
+\begin{proof}
+First construct an oriented map with dart set $H$. A dart $h$ starts at $hs$ and ends at $hxs$. Right multiplication by $r$ rotates the darts at a vertex, and right multiplication by $x$ reverses a dart. Place a small oriented disc at each vertex, order its dart ends cyclically by $r$, and join the paired ends by orientation-compatible bands. The boundary cycles are the orbits of right multiplication by $xr$; cap each with a disc. By Proposition~\ref{prop-tri-generated-group}, those cycles have length three, and their vertices are $hs,hxs,hxrxs$. The result is connected because $x,r$ generate $H$, and the disc-and-band construction gives an orientable closed surface.
+
+We now check that its vertices, edges and faces have the simplicial incidences in \eqref{eq-tri-edge-face-orbits}. The twelve darts leaving $s$ end at the points \eqref{eq-tri-neighbour-coordinates}. They are distinct: equality of $[(j,1)]$ and $[(k,1)]$ cannot use a negative sign since $1\ne-1$ in $R$, and equality with a positive sign forces $j=k$. None is $s$. Thus there are no loops or parallel edges at $s$, and transitivity gives the same assertion everywhere.
+
+Direct substitution gives $xrxs=n_{-1}$. The faces through $s$ are therefore the twelve distinct triples
+\[
+ \{s,n_j,n_{j-1}\},\qquad j\in\Z/12.
+\]
+They form a simple twelve-cycle in the link. In particular no face has repeated vertices, no face is duplicated, and every edge has two distinct incident faces. The map is a triangulation.
+
+For every edge, the determinant of representatives of its two $P$-coordinates is $\pm1$. This is true for the base edge, whose coordinates are $[e_1],[e_2]$, and is preserved by $H$. For two neighbours of $s$ the determinant is
+\[
+ \det\begin{pmatrix}j&k\\1&1\end{pmatrix}=j-k.
+\]
+Their adjacency can therefore occur only for $j-k=\pm1$, and those edges already occur in the displayed faces. A graph triangle can be transported to one containing $s$, so every graph triangle is a face.
+
+The dart, edge and face counts are
+\[
+ |S|=\frac{14400}{12}=1200,\qquad
+ |E_0|=\frac{14400}{2}=7200,\qquad
+ |F_0|=\frac{14400}{3}=4800.
+\]
+The Euler characteristic is $-1200$. Since the surface is connected and orientable, its genus is $601$.
+\end{proof}
+
+\begin{proposition}\label{prop-tri-full-automorphisms}
+The full graph and simplicial automorphism group of $K_0$ is
+\[
+ G_0=H\rtimes\langle\theta\rangle,
+ \qquad |G_0|=28800.
+\]
+It is regular on flags, and $H$ is its orientation-preserving subgroup.
+\end{proposition}
+\begin{proof}
+The formulas \eqref{eq-tri-x-r}--\eqref{eq-tri-f-s} give
+\[
+ \theta^2=1,\qquad \theta s=s,\qquad
+ \theta x\theta=x,\qquad \theta r\theta=r^{-1}.
+\]
+For the matrix coordinate, use $D=\operatorname{diag}(1,-1)$: $DXD=-X$ and $DUD=U^{-1}$. For the affine coordinate, use \eqref{eq-tri-affine-identities}. Thus $\theta$ preserves the base edge and normalizes $H$, so preserves $E_0$. It takes $n_j$ to $n_{-j}$ and reverses the cyclic order at $s$. It is not in $H$, since $H_s$ acts on this link by rotations. We have obtained $28,800$ automorphisms.
+
+By Proposition~\ref{prop-tri-surface}, every graph automorphism preserves the face set. An automorphism fixing a flag fixes all three vertices of its face. Across an edge there is exactly one other face, so its third vertex is then fixed as well. The dual face-adjacency graph is connected: on darts, the face rotation $xr$ and edge reversal $x$ generate $r$ and hence $H$. Propagation across this graph shows that a flag stabilizer is trivial. There are $6|F_0|=28,800$ flags, so the constructed subgroup is the full automorphism group and is regular on them.
+
+The left action of $H$ preserves the orientation of the disc-and-band construction and is regular on its darts. The element $\theta$ reverses the local cyclic order, hence reverses the surface orientation. This identifies the orientation-preserving subgroup as $H$.
+\end{proof}
+
+\section{The centralizer and the second triangulation}
+We determine the entire permutation centralizer before forming the twist, and then check that the twist is simple and isomorphic to the first triangulation.
+
+\begin{lemma}\label{lem-tri-centralizer}
+The element $\lambda$ lies in the centre of $G_0$, and
+\[
+ \Cent_{\Sym(S)}(G_0)=\{1,\lambda\}.
+\]
+No vertex is adjacent in $E_0$ to its image under $\lambda$.
+\end{lemma}
+\begin{proof}
+The scalar $5I$ has determinant one modulo twelve, has order two in $Q$, and is not $\pm I$. Since $\psi(5I)=0$, the group element $(0,5I)\in H$ acts as $\lambda$. It commutes with $H$ and with $\theta$, giving the first assertion.
+
+A permutation commuting with a transitive group is determined by the image of one point. The image of $s$ must be fixed by $r\in(G_0)_s$. We compute $\Fix(r)$. The matrix $A^5-I$ is invertible over $\F_5$, so a fixed point has first coordinate zero. Its primitive-vector coordinate satisfies
+\[
+ [(c+d,d)]=[(c,d)].
+\]
+With the positive sign, $d=0$, and the units $c\in R^\times$ give precisely the two classes $[(1,0)]$ and $[(5,0)]$. With the negative sign we have $2d=0$ and $2c+d=0$. For $d=0$ this makes $c=0$ or $6$; for $d=6$ it makes $c=3$ or $9$. None of these vectors is primitive. Consequently
+\[
+ \Fix(r)=\{s,\lambda s\}.
+\]
+The centralizer has at most two elements, and $1,\lambda$ give both.
+
+To exclude adjacency of a vertex to its image, use transitivity and centrality to reduce to $s$. The point $\lambda s$ has coordinate $[(5,0)]$, while the neighbours in \eqref{eq-tri-neighbour-coordinates} have representatives $(j,1)$. These cannot agree up to sign. Thus $E_0(p,\lambda p)$ never holds.
+\end{proof}
+
+Set $E_1=E_0^\lambda$ as in \eqref{eq-tri-twist}, and let $F_1$ consist of all three-cliques in $E_1$.
+
+\begin{proposition}\label{prop-tri-second-surface}
+The relation $E_1$ is a simple graph, disjoint from $E_0$. The permutation $f$ is an involutive isomorphism $K_0\to K_1$ and satisfies
+\begin{equation}\label{eq-tri-f-conjugations}
+ fxf=\lambda x,\qquad frf=r^5,\qquad
+ f\theta=\theta f,\qquad f\lambda=\lambda f.
+\end{equation}
+It normalizes $H$ and $G_0$. In particular $K_1$ has the same full automorphism group $G_0$ and the same orientation-preserving subgroup $H$.
+\end{proposition}
+\begin{proof}
+Since $\lambda$ is an involutive graph automorphism,
+\[
+ E_0(p,\lambda q)\Longleftrightarrow E_0(\lambda p,q)
+ \Longleftrightarrow E_0(q,\lambda p),
+\]
+which proves symmetry. Lemma~\ref{lem-tri-centralizer} excludes loops. The new neighbours of $s$ are $\lambda n_j$, with coordinates $[(5j,5)]$. None is an old neighbour $n_k$, because $5\ne\pm1$ in $R$. As $H$ preserves both relations, this proves disjointness of their edge sets everywhere.
+
+Put $C=\operatorname{diag}(5,1)$ over $R$. The permutation $f$ acts by $B$ and $C$ on the two factors, and is an involution. The matrix identities
+\[
+ CXC=5X,\qquad CUC=U^5
+\]
+together with $Be_1=e_1$ and $BA^5B=A^{-5}=A^{25}$ prove the first two equations in \eqref{eq-tri-f-conjugations}. The last two follow from the commuting diagonal matrices and $B^2=I$. As $\lambda\in H$, these equations and $f^2=1$ imply that $f$ normalizes $H$ and $G_0$.
+
+We have $fs=\lambda s$ and $fxs=xs$. The image of the base edge is therefore $\{\lambda s,xs\}$, which belongs to $E_1$. Both edge sets are single $H$-orbits, and $f$ normalizes $H$, so $fE_0=E_1$. The faces of $K_0$ are exactly its three-cliques by Proposition~\ref{prop-tri-surface}; hence $fF_0=F_1$. This proves the isomorphism and transfers orientability, genus and all local properties. Edge disjointness also implies face disjointness.
+
+Conjugating the full group from Proposition~\ref{prop-tri-full-automorphisms} gives $\Aut(K_1)=fG_0f=G_0$. The orientation-preserving subgroup transfers as $fHf=H$, independent of the choice of either surface orientation.
+\end{proof}
+
+\begin{proposition}\label{prop-tri-family-and-powers}
+The full group preserving the family $\{K_0,K_1\}$ is $G=\langle G_0,f\rangle$ of order $57,600$, and $Z(G)=\{1,\lambda\}$. The common-neighbour and local-power assertions in Theorem~\ref{thm-tri-pair} hold at every vertex.
+\end{proposition}
+\begin{proof}
+A family-preserving permutation either fixes each member or exchanges them. In the first case it belongs to $G_0$; in the second, its composition with $f$ belongs to $G_0$. Thus $G=G_0\sqcup G_0f$ and has the claimed order. Every central element of $G$ belongs to $\Cent_{\Sym(S)}(G_0)$, which is $\{1,\lambda\}$ by Lemma~\ref{lem-tri-centralizer}. Both elements commute with $f$, so both are central.
+
+The definition of $E_1$ and the fact that $\lambda$ preserves $E_0$ give
+\[
+ \neigh_1(\lambda p)=\lambda\neigh_0(\lambda p)=\neigh_0(p).
+\]
+At $s$, the common set is $\{n_j:j\in\Z/12\}$, whose old link has steps $\pm1$. Direct substitution into \eqref{eq-tri-f-s} gives
+\[
+ fn_j=(BA^{5j}e_1,[(5j,1)])
+      =(A^{25j}e_1,[(5j,1)])=n_{5j}.
+\]
+Here $BA^{5j}=A^{-5j}B$ and $-5j\equiv25j\pmod6$. Since $fs=\lambda s$, the new link at $\lambda s$ consequently has steps $\pm5$ on this same set. The group $H$ is transitive on vertices, preserves both triangulations and commutes with $\lambda$, so it transports this comparison to every vertex.
+
+Finally $(\Z/12)^\times/\{1,-1\}$ consists of the two classes represented by $1$ and $5$. Since $5^2=1$ modulo twelve, the assignment $1\mapsto[1]$, $\lambda\mapsto[5]$ is an isomorphism. This proves the last assertion and, with Propositions~\ref{prop-tri-generated-group}--\ref{prop-tri-second-surface}, completes Theorem~\ref{thm-tri-pair}.
+\end{proof}
+
+\begin{example}\label{ex-tri-common-cycle}
+At the old centre $s$, the link follows the indices
+\[
+ 0,1,2,3,4,5,6,7,8,9,10,11,0.
+\]
+At the new centre $\lambda s$, on the very same twelve neighbours, it follows
+\[
+ 0,5,10,3,8,1,6,11,4,9,2,7,0.
+\]
+For instance $n_0=(e_1,[(0,1)])$ and
+$n_1=((0,-1),[(1,1)])$ are adjacent in the old link, while their images $n_0$ and $n_5$ are adjacent in the new one. The old neighbours of $\lambda s$ itself have representatives $(5j,5)$ and are disjoint from this common set. These coordinates distinguish the displaced-centre comparison from an equality of old stars.
+\end{example}
+
+\section{Faithful typing and the congruence obstruction}
+We finish by checking the subgroup conditions at the chosen edge and applying the modular-level criterion.
+
+\begin{proposition}\label{prop-tri-typing}
+The groups defined in Theorem~\ref{thm-tri-noncongruence} satisfy all the stated order, square, intersection and injectivity assertions.
+\end{proposition}
+\begin{proof}
+Proposition~\ref{prop-tri-generated-group} gives $U_0=H_s$ of order twelve, and hence $U_1=H_{xs}$ has the same order. The central involution $\lambda$ does not fix $s$, so $T\cap U_0=1$ and $B_0=TU_0$ has order twenty-four. The elements $\lambda,x$ are commuting involutions. They are distinct, since $xs=n_0$ is neither $s$ nor $\lambda s$. Thus $N\simeq C_2\times C_2$, and all its asserted square and index properties follow.
+
+An element of $U_0\cap U_1$ fixes both ends of the chosen directed edge. Its form $r^j$ sends $xs$ to $n_j$, whose twelve values are distinct, so the intersection is trivial. Elements of $B_0$ send $s$ into $\{s,\lambda s\}$, whereas $x$ and $\lambda x$ send it outside that pair. This proves $B_0\cap N=T$.
+
+For the stronger intersection, every element of $B_0$ has the unique form $\lambda^a r^j$ with $a\in\{0,1\}$ and $j\in\Z/12$. It sends $xs=n_0$ to $\lambda^a n_j$. If $a=1$, the second projective coordinate is $5$ up to sign, so the image cannot have the coordinate $[(0,1)]$ of $n_0$. If $a=0$, equality forces $j=0$. Hence $B_0\cap U_1=1$.
+
+The map $U_0\times T\to B_0$ is bijective because its factors commute and meet trivially. If $bv=b'v'$ with $b,b'\in B_0$ and $v,v'\in U_1$, then $b'^{-1}b=v'v^{-1}$ belongs to $B_0\cap U_1$, so both factors agree. Composing these two facts gives the injectivity in \eqref{eq-tri-faithful-typing} and the image size $12\cdot2\cdot12=288$.
+\end{proof}
+
+\begin{proposition}\label{prop-tri-level-obstruction}
+The kernel of $\rho:\PSL_2(\Z)\to H$ is noncongruence.
+\end{proposition}
+\begin{proof}
+The modular presentation \eqref{eq-tri-modular-presentation} and Proposition~\ref{prop-tri-generated-group} give the surjection. Let $K$ be its kernel. The permutation induced by the standard parabolic $U$ on the cosets of $K$ has exact order twelve, since its image is $r$. Because $K$ is normal, all cusp widths are twelve; equivalently its geometric level is twelve.
+
+If $K$ were congruence, Wohlfahrt's theorem would give $\Gamma(12)\subseteq K$~\cite[Theorem~2.3, p.~1352]{Hsu1996}. Then $H$ would be a quotient of $\PSL_2(\Z)/\Gamma(12)=Q$. Lemma~\ref{lem-tri-character} gives $|Q|=576$, but Proposition~\ref{prop-tri-generated-group} gives $|H|=14,400$. This contradiction proves the assertion. Together with Proposition~\ref{prop-tri-typing}, it proves Theorem~\ref{thm-tri-noncongruence}.
+\end{proof}
+
+\begin{remark}\label{rem-tri-source-actions}
+The ordinary action of $T$ on the two-member family fixes each triangulation, while the one-endpoint operation by $\lambda$ interchanges them. These are different actions. In particular ordinary transport by an element of $T$ agrees with its square on this family, since both are trivial. Moreover $f$ gives an isomorphism of the two triangulations that centralizes the entire scalar group $T$. These consequences of Propositions~\ref{prop-tri-second-surface} and~\ref{prop-tri-family-and-powers} verify the source's square-action and strict-isomorphism requirements in this example.
+\end{remark}
+
+\section{Scope and records}
+The construction proves that the specified local and global conditions, even with faithful typing, do not recognize congruence kernels. It leaves open which additional geometric or arithmetic condition would do so. The obstruction is that the affine translation factor survives every displayed geometric test while enlarging the oriented group beyond the principal quotient at the same parabolic order. We make no minimality assertion about the genus or number of vertices, and no classification of other examples. None is needed for the failure of sufficiency.
+
+The starting construction was produced by GPT-6 Astra (OpenAI; ChatGPT Pro mode, 20 November 2026). The source comparison, literature checks, analytic rewriting and proof checks were performed by the same model in the same mode, on 30 November 2026. A separate instance of the same model reconstructed all clauses of Theorem~\ref{thm-tri-pair} and the noncongruence argument from their statements before reading the source proof. It separately proved the stronger faithful-typing clause, granting the already checked construction. Wohlfahrt's theorem was an explicitly identified known input. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, compared the stated conditions with the manuscript leaves, and rebuilt the whole configuration with a program of its own (all group orders, both triangulations and their links, the two fixed points of $r$, the common neighbours and steps, the intersections and the $288$ products). No human has checked the mathematics.
+
+An independently written exact computation checks the quotient character on all ordered group products, generates the group, constructs both edge and face sets, and verifies every vertex link and common-neighbour identity. A second bounded computation checks the $288$ distinct products in \eqref{eq-tri-faithful-typing}. The full automorphism and centralizer conclusions have the analytic proofs given here; they do not rely on a search through all permutations of $S$. The programs and certificates, named \emph{Simultaneous-triangulation certificates}, are in the \href{\workbenchurl}{workbench}; the index of the records is at \url{\recordurl}. This text is dedicated to the public domain under CC0~1.0.
+
+\begingroup
+\raggedright
+\begin{thebibliography}{1}
+
+\bibitem{AsciakEtAl2023}
+Kirstie Asciak, Marston D.~E. Conder, So{\v n}a Pavl{\'i}kov{\'a}, and Jozef
+  {\v S}ir{\'a}{\v n}.
+\newblock Orientable and non-orientable regular maps with given exponent group.
+\newblock {\em Journal of Algebra}, 620:519--533, 2023.
+
+\bibitem{BabeiFioriFranc2022}
+Angelica Babei, Andrew Fiori, and Cameron Franc.
+\newblock Families of $\phi$-congruence subgroups of the modular group.
+\newblock arXiv:2206.12442v2, 2022.
+\newblock Revised 15 December 2022.
+
+\bibitem{Cohn1966}
+Paul~M. Cohn.
+\newblock On the structure of the {$GL_2$} of a ring.
+\newblock {\em Publications Math{\'e}matiques de l'IH{\'E}S}, 30:5--53, 1966.
+
+\bibitem{ConderSiran2016}
+Marston Conder and Jozef {\v S}ir{\'a}{\v n}.
+\newblock Orientably-regular maps with given exponent group.
+\newblock {\em Bulletin of the London Mathematical Society}, 48(6):1013--1017,
+  2016.
+
+\bibitem{Grothendieck79}
+Alexander Grothendieck.
+\newblock Notes on triangular polyhedra, homotheties and congruence
+  recognition.
+\newblock Fonds Grothendieck, Universit\'e de Montpellier, cote 79, especially scans
+  130--144, 160--164, 244, 248--249 and 270.
+
+\bibitem{Hsu1996}
+Tim Hsu.
+\newblock Identifying congruence subgroups of the modular group.
+\newblock {\em Proceedings of the American Mathematical Society},
+  124(5):1351--1359, 1996.
+
+\bibitem{Hua2026}
+Grothendieck {Montpellier}. {\'e}nonc\'es des lectures modernis\'ees
+  d\'emontr\'es.
+\newblock Hexagon:2611.00125v3. Contributed by Michel Hua, 2026.
+\newblock Revision dated 23 November 2026; 466 pages.
+
+\bibitem{MirzaiiTorresPerez2025}
+Behrooz Mirzaii and Elvis Torres~P{\'e}rez.
+\newblock The low-dimensional homology of projective linear group of degree
+  two.
+\newblock {\em Documenta Mathematica}, 30(5):1157--1199, 2025.
+
+\bibitem{Wilson1979}
+Stephen~E. Wilson.
+\newblock Operators over regular maps.
+\newblock {\em Pacific Journal of Mathematics}, 81(2):559--568, 1979.
+
+\end{thebibliography}
+\endgroup
+\end{document}

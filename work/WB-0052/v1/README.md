@@ -1,0 +1,7 @@
+# A noncongruence pair in Grothendieck's triangulation programme
+
+WB-0052, version 1: [hexagon:2612.00009](https://hexagonmath.org/2612.00009), deposited 1 December 2026.
+
+Grothendieck's Montpellier notes propose recognizing congruence models from triangulated surfaces and centralizing permutations of their vertices. We construct two edge-disjoint triangulations of genus 601 on the same 1,200 vertices. Their full automorphism groups coincide, their common permutation centralizer has order two, and its nonidentity element transforms either graph into the other by acting on one endpoint of each edge. On the resulting common neighbour sets, the two links are twelve-cycles with steps one and five. Thus all unit-power classes modulo twelve occur. The example also satisfies the source's requirement that an ordered product of three marked subgroups be injective, but its oriented modular kernel is noncongruence. The construction combines known affine modular quotients with a principal quotient; the noncongruence deduction uses Wohlfahrt's level theorem. The result limits the sufficiency of the stated geometric conditions without resolving the broader recognition programme.
+
+Files: the paper (`a_noncongruence_pair_in_grothendiecks_triangulation_programme.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

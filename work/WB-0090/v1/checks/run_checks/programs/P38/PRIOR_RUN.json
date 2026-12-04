@@ -1,0 +1,166 @@
+{
+  "id": "P38",
+  "representative": "audit/convolution_final_referee/VOL_IV_B_COMBINATORIAL_papers_render_referee.py",
+  "duplicates": [
+    "audit/convolution_final_referee/VOL_IV_B_COMBINATORIAL_papers_render_referee.py"
+  ],
+  "program_sha256": "44150ccbc653e2d519fdfcb90e69533d70684bdfa757d5caa1bad6fa04358b70",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_render_referee.py VOL_IV_B_COMBINATORIAL_papers_convolution_chains.pdf out",
+  "inputs": [
+    "audit/convolution_final_referee/VOL_IV_B_COMBINATORIAL_papers_render_referee.py",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_chains.pdf"
+  ],
+  "input_hashes": {
+    "audit/convolution_final_referee/VOL_IV_B_COMBINATORIAL_papers_render_referee.py": "44150ccbc653e2d519fdfcb90e69533d70684bdfa757d5caa1bad6fa04358b70",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_chains.pdf": "d5ed4ac615e157ff2f30604cf000a7d4e6aabf19acedd3ecdab454999541dd44"
+  },
+  "outputs": [
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_render_manifest.json",
+      "bytes": 11546,
+      "sha256": "ffaeeb8632d79d89394c2ecbcade63187d1855816afc7fd0bf283d4b6aca91be"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_25.png",
+      "bytes": 63095,
+      "sha256": "2f82edea99bee2a202dcdfbdc0bcf7558b4344945b2ab4f2322c213ec246b96e"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_24.png",
+      "bytes": 223963,
+      "sha256": "86025c53a5e3aed53b53163227bc90b57b66054944a1af0c10d305227bf28820"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_23.png",
+      "bytes": 218997,
+      "sha256": "6f1d3adb0b5a63da9852fe980c53bffb89f36efd893d10cf19c49c978544da36"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_22.png",
+      "bytes": 192752,
+      "sha256": "10e259874896191948b2c350b3a74dc7cc4ce19a76a65c9e6f0858a21d73cc12"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_21.png",
+      "bytes": 188047,
+      "sha256": "6afc25c24eec97fc9a2c6811d021048d6ae34cfac8b3fb5180862d6bc9ec3d62"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_20.png",
+      "bytes": 174325,
+      "sha256": "c7d4fcc9cfe0564bd5778a08f226408c247f1cb15c41d2574e296d0a29aa8807"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_19.png",
+      "bytes": 181804,
+      "sha256": "43be575264efb2e83e6e856be91e76f5dd8969f902992215937539f8b64a28ff"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_18.png",
+      "bytes": 169561,
+      "sha256": "be3d5c9c053bcec4384c81fe4130c13859138131fa02604fb68d0527987a03f1"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_17.png",
+      "bytes": 199787,
+      "sha256": "55b0fd21bd4b9c4c107dd7727beb92d09f84eafb8754593e12e3f0336491a767"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_16.png",
+      "bytes": 186624,
+      "sha256": "0f2428a8d33e1cb811ec6793ed5b86560a53ceace1fb3c1b7bf36525c7b68890"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_15.png",
+      "bytes": 192226,
+      "sha256": "fe70976efe05eb0dfd840930e7808a64828f450a23a3966dfe7608407f096886"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_14.png",
+      "bytes": 165557,
+      "sha256": "449202defafc5304cc745dd50c638ed362086d866dfb7476fd316efbd8412220"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_13.png",
+      "bytes": 193142,
+      "sha256": "e41f0d75734bc1f431847342988362c21273c9b9e72ebacc5f218fbad15dcc1f"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_12.png",
+      "bytes": 207771,
+      "sha256": "b9d63fdf82441187e047e7bb2712fd09dc2f58148dc492c6ec5e46b173e7f4ff"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_11.png",
+      "bytes": 161933,
+      "sha256": "2cc741b21b4fa3fa1425775233624a41504337d2de26939a444ed9ba591316dc"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_10.png",
+      "bytes": 180798,
+      "sha256": "b95ed74a277013fdf6e07a736a80a2c0536cc410eaacbf83c47be9ffff0579d8"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_09.png",
+      "bytes": 155104,
+      "sha256": "fab6a2d3b021be294884792159a8a0a3844a0e568bff25b50ea188ce6f94715a"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_08.png",
+      "bytes": 199644,
+      "sha256": "d405a0f03396a0d9baad050e68f5681c8e78f4e93a12e4ba745e614918d18f5b"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_07.png",
+      "bytes": 153023,
+      "sha256": "c93296e8a4fdf3ae03a35d6428138d8823cb2ef78215d3ac282a24a0bb6c9525"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_06.png",
+      "bytes": 200729,
+      "sha256": "ae7643d26d53ae4c1d22f59d8e22805ad24b4e42df4f10615e0c9303b2b60d34"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_05.png",
+      "bytes": 242264,
+      "sha256": "64c968ecf95553b44e988c1d0514108a2eead817099e0a3d4cead16516aaf2c6"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_04.png",
+      "bytes": 178380,
+      "sha256": "74f02b18475a527b16681be3742b450e4670a7b42f176d075972793fd9455177"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_03.png",
+      "bytes": 190179,
+      "sha256": "419efaaf25930ca282ecfdb3c60b0a4d7efeae03ea36c773ff39f43cb56ac729"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_02.png",
+      "bytes": 187723,
+      "sha256": "f2eb3ad085c1a1517996c33409549e616976926f62c618bcd3adae994f806105"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_referee_page_01.png",
+      "bytes": 129908,
+      "sha256": "2833635244315e746d38837c6ee83d94950650ecac10a00e1621b7ae0994997c"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 1.096,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P38_closed",
+  "run_utc": "2026-12-03T16:21:45.115606+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_render_manifest.json",
+      "saved_as": "audit/continuation_code/results/P38/out/VOL_IV_B_COMBINATORIAL_papers_render_manifest.json",
+      "sha256": "ffaeeb8632d79d89394c2ecbcade63187d1855816afc7fd0bf283d4b6aca91be",
+      "comparison": "no identical saved output; fresh result",
+      "expected": null,
+      "candidate_count": 8
+    }
+  ],
+  "comparison_summary": "no identical saved output; fresh result"
+}

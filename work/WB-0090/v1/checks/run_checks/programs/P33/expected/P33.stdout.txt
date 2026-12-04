@@ -1,0 +1,44 @@
+Weighted exhaustive: C2 3 set/displacement cases
+Weighted exhaustive: C3 14 set/displacement cases
+Weighted exhaustive: C4 45 set/displacement cases
+Weighted exhaustive: C5 124 set/displacement cases
+Weighted exhaustive: C6 315 set/displacement cases
+Weighted exhaustive: C7 762 set/displacement cases
+Weighted exhaustive: C8 1785 set/displacement cases
+Weighted exhaustive: C9 4088 set/displacement cases
+Weighted exhaustive: C10 9207 set/displacement cases
+Weighted exhaustive: C11 20470 set/displacement cases
+Weighted exhaustive: C12 45045 set/displacement cases
+Weighted exhaustive: C2^2 45 set/displacement cases
+Weighted exhaustive: C2^3 1785 set/displacement cases
+Weighted exhaustive: D6 315 set/displacement cases
+Weighted exhaustive: D8 1785 set/displacement cases
+Weighted exhaustive: D10 9207 set/displacement cases
+Weighted exhaustive: D12 45045 set/displacement cases
+Weighted exhaustive: Q8 1785 set/displacement cases
+Weighted exhaustive: A4 45045 set/displacement cases
+Grading exhaustive: C2 16 K/v/r cases
+Grading exhaustive: C3 24 K/v/r cases
+Grading exhaustive: C4 64 K/v/r cases
+Grading exhaustive: C5 40 K/v/r cases
+Grading exhaustive: C6 144 K/v/r cases
+Grading exhaustive: C7 56 K/v/r cases
+Grading exhaustive: C8 192 K/v/r cases
+Grading exhaustive: C9 144 K/v/r cases
+Grading exhaustive: C10 240 K/v/r cases
+Grading exhaustive: C11 88 K/v/r cases
+Grading exhaustive: C12 480 K/v/r cases
+Grading exhaustive: C2^2 128 K/v/r cases
+Grading exhaustive: C2^3 960 K/v/r cases
+Grading exhaustive: D6 144 K/v/r cases
+Grading exhaustive: D8 448 K/v/r cases
+Grading exhaustive: D10 240 K/v/r cases
+Grading exhaustive: D12 864 K/v/r cases
+Grading exhaustive: Q8 320 K/v/r cases
+Grading exhaustive: A4 384 K/v/r cases
+Grading exhaustive: S3xC3 1152 K/v/r cases
+PASS: all independent assertions, true/false controls, and replay checks completed.
+Weighted literal convolutions: 560610
+Weak replacement samples: 16560
+Grading cases: 6128
+Output SHA-256: 258a540643aef45f55cba033adb923df3bff9e40006564cc15e9264b72f6f2f4

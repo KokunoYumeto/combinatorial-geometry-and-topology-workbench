@@ -1,0 +1,61 @@
+{
+  "paper": "convolution_chains",
+  "completed_utc": "2026-12-02T18:36:45.196168+00:00",
+  "root": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; separate effort setting not exposed",
+  "pdf_sha256": "a1bd0583990a8c17206c2b50ad6e35987baf9b4db098914e51db5a15c307e14a",
+  "pages": 25,
+  "tex_sha256": {
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_background.tex": "a9a8176bb54d28d44182d18796251c00641126636d1dddfd17212204043aa857",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_chains.tex": "4b3d11b3c953d049b9ff39b5fad9f49551f4068942de34f6c786d8424971a63d",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_core.tex": "22128ce4a73c08a4362b520434e31e4bc5a53dbdb59dadd46de12883ee2e7703",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_cosets.tex": "098998c3c4d7bba13d399409d6507c3a154962f7e0a067f9bd48d2053e9a7331",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_intervals.tex": "45effc7cdd56cf3ded854205062392cd5ccd499ab26baab8f0a56cefcbf4caed",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_references.tex": "4307ea598876e6402bbdb83556becedcb1dd781b5ce9eb56807d917e793cde2e",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_symmetry.tex": "fc36d36328e2e7923005561bfe3dafe906a0e1bfc25a4d9a0459d4914d39615a",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_two_point.tex": "b3f14b1d4caccb3c524ace5e5e3eb701265cfb0b60e567d71405abfa06d794d4"
+  },
+  "whole_readings": [
+    "Complete source and all seven local inputs, proof by proof, including references and newest primary comparison",
+    "Complete rendered text and all 25 pages as a reader, with every page visually inspected"
+  ],
+  "root_visually_inspected_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "visual_outcome": "No visible typesetting defect requiring repair",
+  "formal_statements": 36,
+  "old_claims_disposed": 32,
+  "fresh_referee_report_sha256": "8413567989b090224252b619fe9bef7bebb2288fdaa85801ce7c4c210da7b5c3",
+  "referee_status": "accepted after all revisions",
+  "log_diagnostics": {
+    "LaTeX Warning": 0,
+    "Overfull": 0,
+    "Underfull": 0,
+    "undefined": 0,
+    "Missing character": 0
+  },
+  "qualification": "Same-model reviews; no human verification or proof-assistant certification. Author 23-page artifacts are historical."
+}

@@ -1,0 +1,26 @@
+{
+  "paper": "convolution_chains",
+  "review_completed_utc": "2026-12-03T16:30:52.388167+00:00",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "human_checked": false,
+  "pages": 25,
+  "all_pages_visually_inspected": true,
+  "visual_findings": "No clipping, overlap, broken glyphs, malformed displays, or page-layout defect found.",
+  "reading_scope": "The complete mathematical text and all pages were read again. The continuation shortens the abstract and normalizes attribution/date; the complete coset, torsion-lift, weighted two-point and core-majorization proofs are unchanged. Strict reconstructions and the full referee report retain their original dates.",
+  "sha256": {
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_background.tex": "a9a8176bb54d28d44182d18796251c00641126636d1dddfd17212204043aa857",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_chains.tex": "cc4286e97e835f0db14a2242b1993d7fe0df126a8b350fc8e5e916368f694f8b",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_core.tex": "22128ce4a73c08a4362b520434e31e4bc5a53dbdb59dadd46de12883ee2e7703",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_cosets.tex": "098998c3c4d7bba13d399409d6507c3a154962f7e0a067f9bd48d2053e9a7331",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_intervals.tex": "45effc7cdd56cf3ded854205062392cd5ccd499ab26baab8f0a56cefcbf4caed",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_references.tex": "4307ea598876e6402bbdb83556becedcb1dd781b5ce9eb56807d917e793cde2e",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_symmetry.tex": "fc36d36328e2e7923005561bfe3dafe906a0e1bfc25a4d9a0459d4914d39615a",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_two_point.tex": "b3f14b1d4caccb3c524ace5e5e3eb701265cfb0b60e567d71405abfa06d794d4"
+  },
+  "pdf_sha256": "d5ed4ac615e157ff2f30604cf000a7d4e6aabf19acedd3ecdab454999541dd44",
+  "log_findings": {
+    "overfull_boxes": 0,
+    "undefined_reference_warnings": 0
+  },
+  "historical_checks_relabelled_as_fresh": false
+}

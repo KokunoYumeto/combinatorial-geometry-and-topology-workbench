@@ -1,0 +1,54 @@
+{
+  "category": "finite mathematical checker",
+  "command": "python -B VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.py",
+  "expected_outputs": [
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stdout",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P19/expected/P19.stdout.txt"
+    },
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stderr",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P19/expected/P19.stderr.txt"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "stdout",
+      "original_expected_locator": "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.json",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P19/expected/files/stdout"
+    }
+  ],
+  "inputs": [
+    {
+      "exported_sha256": "d791d0add39d316996e82c584ced092d80b1574dc01f1c0aaaf8354824d0b217",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "d791d0add39d316996e82c584ced092d80b1574dc01f1c0aaaf8354824d0b217",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P19/inputs/VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.py",
+      "source_locator": "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.py"
+    },
+    {
+      "exported_sha256": "1fbbce3a5cbad7e53e8cb4e8963ec5df0c9c3160ffeee3dc6d8354dd7927a531",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "1fbbce3a5cbad7e53e8cb4e8963ec5df0c9c3160ffeee3dc6d8354dd7927a531",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P18/inputs/VOL_IV_B_COMBINATORIAL_papers_check_convolution.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_check_convolution.py",
+      "source_locator": "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_convolution.py"
+    }
+  ],
+  "owner": "convolution_chains",
+  "prior_run": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P19/PRIOR_RUN.json",
+  "prior_run_date": "2026-12-03T16:22:36.517924+00:00",
+  "prior_status": "PASS",
+  "program_aliases": [
+    {
+      "sha256": "d791d0add39d316996e82c584ced092d80b1574dc01f1c0aaaf8354824d0b217",
+      "source_locator": "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.py"
+    }
+  ],
+  "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+  "run_id": "P19",
+  "runtime": "Python3; standard library only",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+}

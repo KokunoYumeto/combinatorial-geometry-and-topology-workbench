@@ -1,0 +1,26 @@
+{
+  "candidate_proof_access_before_freeze": false,
+  "external_literature_access_before_freeze": false,
+  "files": {
+    "VOL_IV_B_COMBINATORIAL_papers_check_output.json": "258a540643aef45f55cba033adb923df3bff9e40006564cc15e9264b72f6f2f4",
+    "VOL_IV_B_COMBINATORIAL_papers_check_stdout.txt": "8715503f632678613ef666d3ebadc5a75667050911fc3fa9412d5456ca9a5194",
+    "VOL_IV_B_COMBINATORIAL_papers_clean_replay/VOL_IV_B_COMBINATORIAL_papers_check_output.json": "258a540643aef45f55cba033adb923df3bff9e40006564cc15e9264b72f6f2f4",
+    "VOL_IV_B_COMBINATORIAL_papers_clean_replay/VOL_IV_B_COMBINATORIAL_papers_check_stdout.txt": "8715503f632678613ef666d3ebadc5a75667050911fc3fa9412d5456ca9a5194",
+    "VOL_IV_B_COMBINATORIAL_papers_clean_replay/VOL_IV_B_COMBINATORIAL_papers_coset_statement_addendum.md": "a8b818953b555ef19304ebaee1fd68355a97a75659f19ecb4c17ba429a7a5519",
+    "VOL_IV_B_COMBINATORIAL_papers_clean_replay/VOL_IV_B_COMBINATORIAL_papers_independent_check.py": "6cbcbe52b1e10fafb3669c855a6f7b08f407ca9d910804db8986c8072eebce11",
+    "VOL_IV_B_COMBINATORIAL_papers_clean_replay/VOL_IV_B_COMBINATORIAL_papers_statement_packet.md": "ecbbce380f6ff43c7f4d553e24b1155189fcae28c539b0097f15bb4321f6526f",
+    "VOL_IV_B_COMBINATORIAL_papers_clean_replay_record.json": "87fa9de178ea12dc4b018d86c6acbc0a051b983bbd96097dc3d318973169af79",
+    "VOL_IV_B_COMBINATORIAL_papers_coset_statement_addendum.md": "a8b818953b555ef19304ebaee1fd68355a97a75659f19ecb4c17ba429a7a5519",
+    "VOL_IV_B_COMBINATORIAL_papers_independent_check.py": "6cbcbe52b1e10fafb3669c855a6f7b08f407ca9d910804db8986c8072eebce11",
+    "VOL_IV_B_COMBINATORIAL_papers_independent_freeze_report.md": "a4530a19eb446271d6351659fb2e006d2442e448faa375b36c8bd5d2f026f629",
+    "VOL_IV_B_COMBINATORIAL_papers_independent_reconstruction.md": "b398c838e364d3a7c1a09a5451bfe985567711dfcabf1c8d42d41c208d10fcfc",
+    "VOL_IV_B_COMBINATORIAL_papers_statement_packet.md": "ecbbce380f6ff43c7f4d553e24b1155189fcae28c539b0097f15bb4321f6526f"
+  },
+  "formal_proof_assistant_check": false,
+  "freeze_time_utc": "2026-12-02T16:57:03.301095+00:00",
+  "human_check": false,
+  "model": "GPT-6 Astra Pro (OpenAI)",
+  "same_model_independence": true,
+  "separate_reasoning_effort": "not exposed",
+  "status": "PASS; general proofs complete; clean replay byte-identical"
+}

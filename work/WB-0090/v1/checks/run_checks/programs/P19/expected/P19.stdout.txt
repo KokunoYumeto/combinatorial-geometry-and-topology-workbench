@@ -1,0 +1,154 @@
+{
+  "C9_parity_only_core_claim_rejected": true,
+  "all_assertions_passed": true,
+  "direct_power_identity_cases": 26850,
+  "generator_products_in_bare_constructions": 2771166,
+  "groups": [
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C2xC2",
+    "C2xC2xC2",
+    "C2xC4",
+    "C3xC3",
+    "S3",
+    "D8",
+    "Q8"
+  ],
+  "index_one_zero_boundary_verified": true,
+  "index_two_cases": 2944,
+  "local_order_cases": 8950,
+  "positive_core_lifts": 5093,
+  "positive_cyclic_gradings": 5105,
+  "sample_lift_failures": [
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 6,
+      "v": 1
+    },
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 12,
+      "v": 1
+    },
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 6,
+      "v": 2
+    },
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 12,
+      "v": 2
+    },
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 6,
+      "v": 4
+    },
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 12,
+      "v": 4
+    },
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 6,
+      "v": 5
+    },
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 12,
+      "v": 5
+    },
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 6,
+      "v": 7
+    },
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 12,
+      "v": 7
+    },
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 6,
+      "v": 8
+    },
+    {
+      "K": [
+        0,
+        3,
+        6
+      ],
+      "group": "C9",
+      "label_order": 12,
+      "v": 8
+    }
+  ],
+  "schema": "coset-complement-exact-checks-2026-12-02"
+}

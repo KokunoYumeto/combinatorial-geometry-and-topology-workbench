@@ -1,0 +1,15 @@
+{
+  "date_utc": "2026-12-02T16:35:20.627800+00:00",
+  "files": {
+    "VOL_IV_B_COMBINATORIAL_papers_ROOT_CONVOLUTION_REPROOF.md": "613a9e615b5389663b9610b2be67562472450fbd8839ea984b1324f1256e09ae",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_root_checks.py": "f53d9ba0bcc12458ee1769f95f3b41b9f4cd823538e77c3bc429cbacaf03146c",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_root_checks_output.json": "4173cb68a914c8ad9de0dcc31722ea38c71755cff1b5c8df47dcf4c89830b97d",
+    "VOL_IV_B_COMBINATORIAL_papers_CONVOLUTION_EMPTY_REPLAY.json": "0b9e76ce51363f50089e2bbba5f52af4c81715bd06a0bd75097e4d90aa81d5d4"
+  },
+  "statement_inputs": {
+    "VOL_IV_B_COMBINATORIAL_papers_statement_packet.md": "ecbbce380f6ff43c7f4d553e24b1155189fcae28c539b0097f15bb4321f6526f",
+    "VOL_IV_B_COMBINATORIAL_papers_coset_statement_addendum.md": "a8b818953b555ef19304ebaee1fd68355a97a75659f19ecb4c17ba429a7a5519"
+  },
+  "unopened": "No candidate-author convolution proof packet, earlier manuscript proof, or author program has been opened by root.",
+  "scope": "Strict independent reproof of original weighted/co-singleton/complement and framework statements from statements; coset extension separately reconstructed after averaging-method suggestion and therefore not labeled strictly blind. Further fresh-reader gate retained."
+}

@@ -1,0 +1,13 @@
+{
+  "current_formal_items": 36,
+  "old_formal_items_with_explicit_disposition": 32,
+  "new_items": [
+    "cor-convolution-binary-core",
+    "cor-convolution-involution",
+    "ex-convolution-coset-lift",
+    "ex-convolution-eight-three-five",
+    "ex-convolution-odd-involution",
+    "prop-convolution-complement-invariance",
+    "thm-convolution-cosets"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "P08",
+  "representative": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py",
+  "duplicates": [
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py"
+  ],
+  "program_sha256": "beb7064a99c4476c1b8392f1a7babd920224a70c57d43586188a4274b54a205b",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py --paper . --inventory VOL_IV_B_COMBINATORIAL_papers_formal_result_inventory.tsv",
+  "inputs": [
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_two_point.tex",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_symmetry.tex",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_core.tex",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_chains.tex",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_cosets.tex",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_background.tex",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_intervals.tex",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_references.tex",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_label_numbers.tsv",
+    "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_formal_result_inventory.tsv"
+  ],
+  "input_hashes": {
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py": "beb7064a99c4476c1b8392f1a7babd920224a70c57d43586188a4274b54a205b",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_two_point.tex": "b3f14b1d4caccb3c524ace5e5e3eb701265cfb0b60e567d71405abfa06d794d4",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_symmetry.tex": "fc36d36328e2e7923005561bfe3dafe906a0e1bfc25a4d9a0459d4914d39615a",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_core.tex": "22128ce4a73c08a4362b520434e31e4bc5a53dbdb59dadd46de12883ee2e7703",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_chains.tex": "cc4286e97e835f0db14a2242b1993d7fe0df126a8b350fc8e5e916368f694f8b",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_cosets.tex": "098998c3c4d7bba13d399409d6507c3a154962f7e0a067f9bd48d2053e9a7331",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_background.tex": "a9a8176bb54d28d44182d18796251c00641126636d1dddfd17212204043aa857",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_intervals.tex": "45effc7cdd56cf3ded854205062392cd5ccd499ab26baab8f0a56cefcbf4caed",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_references.tex": "4307ea598876e6402bbdb83556becedcb1dd781b5ce9eb56807d917e793cde2e",
+    "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_label_numbers.tsv": "db7539d897bec10be278edcab98b73a2efb3a6b458cc3c0e19540c8387522dc8",
+    "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_formal_result_inventory.tsv": "8e4af5ac7098cd078f0de95664f462c869fb7ef95e403d7237959d3b8626f63b"
+  },
+  "outputs": [
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_old_convolution_disposition.tsv",
+      "bytes": 10927,
+      "sha256": "0230d8ba094ca61c28ad93822b5ff1756b5ff6979ef7b8a5bc78bf765e45eb20"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_convolution_statements.tsv",
+      "bytes": 31630,
+      "sha256": "36a20a9c4ca8fbd71825ca98a22d2407c80fabfc9257ea1f34eb2cc6d51cca7c"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P08_closed",
+  "run_utc": "2026-12-03T16:22:55.803406+00:00",
+  "scope": "Extraction and placement-table serialization, not fresh mathematical checking.",
+  "comparison_records": [
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_old_convolution_disposition.tsv",
+      "saved_as": "audit/continuation_code/results/P08/VOL_IV_B_COMBINATORIAL_papers_old_convolution_disposition.tsv",
+      "sha256": "0230d8ba094ca61c28ad93822b5ff1756b5ff6979ef7b8a5bc78bf765e45eb20",
+      "comparison": "byte-identical",
+      "expected": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_old_convolution_disposition.tsv",
+      "candidate_count": 1
+    },
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_convolution_statements.tsv",
+      "saved_as": "audit/continuation_code/results/P08/VOL_IV_B_COMBINATORIAL_papers_convolution_statements.tsv",
+      "sha256": "36a20a9c4ca8fbd71825ca98a22d2407c80fabfc9257ea1f34eb2cc6d51cca7c",
+      "comparison": "byte-identical",
+      "expected": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_statements.tsv",
+      "candidate_count": 1
+    },
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_statement_extraction.json",
+      "sha256": "1035669ca9384ce087092ff1c7d0745a39b6b4321a001c8b8e459d6a0035cc27"
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

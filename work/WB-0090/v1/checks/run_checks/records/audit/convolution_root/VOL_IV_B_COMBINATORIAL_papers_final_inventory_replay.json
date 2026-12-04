@@ -1,0 +1,34 @@
+{
+  "date_utc": "2026-12-02T18:37:05.641642+00:00",
+  "input_files": {
+    "VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py": "beb7064a99c4476c1b8392f1a7babd920224a70c57d43586188a4274b54a205b",
+    "VOL_IV_B_COMBINATORIAL_papers_formal_result_inventory.tsv": "8e4af5ac7098cd078f0de95664f462c869fb7ef95e403d7237959d3b8626f63b",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_label_numbers.tsv": "db7539d897bec10be278edcab98b73a2efb3a6b458cc3c0e19540c8387522dc8",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_background.tex": "a9a8176bb54d28d44182d18796251c00641126636d1dddfd17212204043aa857",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_chains.tex": "4b3d11b3c953d049b9ff39b5fad9f49551f4068942de34f6c786d8424971a63d",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_core.tex": "22128ce4a73c08a4362b520434e31e4bc5a53dbdb59dadd46de12883ee2e7703",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_cosets.tex": "098998c3c4d7bba13d399409d6507c3a154962f7e0a067f9bd48d2053e9a7331",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_intervals.tex": "45effc7cdd56cf3ded854205062392cd5ccd499ab26baab8f0a56cefcbf4caed",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_references.tex": "4307ea598876e6402bbdb83556becedcb1dd781b5ce9eb56807d917e793cde2e",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_symmetry.tex": "fc36d36328e2e7923005561bfe3dafe906a0e1bfc25a4d9a0459d4914d39615a",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_two_point.tex": "b3f14b1d4caccb3c524ace5e5e3eb701265cfb0b60e567d71405abfa06d794d4"
+  },
+  "initial_contents": "Exactly the eleven delivered files listed above",
+  "command": [
+    "runtime/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-S",
+    "VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py",
+    "--paper",
+    ".",
+    "--inventory",
+    "VOL_IV_B_COMBINATORIAL_papers_formal_result_inventory.tsv"
+  ],
+  "stdout_sha256": "1035669ca9384ce087092ff1c7d0745a39b6b4321a001c8b8e459d6a0035cc27",
+  "stdout": "{\n  \"current_formal_items\": 36,\n  \"old_formal_items_with_explicit_disposition\": 32,\n  \"new_items\": [\n    \"cor-convolution-binary-core\",\n    \"cor-convolution-involution\",\n    \"ex-convolution-coset-lift\",\n    \"ex-convolution-eight-three-five\",\n    \"ex-convolution-odd-involution\",\n    \"prop-convolution-complement-invariance\",\n    \"thm-convolution-cosets\"\n  ]\n}\n",
+  "output_sha256": {
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_statements.tsv": "f8457e22df3e441b893df804482aa91338cebfa24493697d1ab8d14eef99a16b",
+    "VOL_IV_B_COMBINATORIAL_papers_old_convolution_disposition.tsv": "0230d8ba094ca61c28ad93822b5ff1756b5ff6979ef7b8a5bc78bf765e45eb20"
+  },
+  "result": "PASS: byte-identical stdout and both tables; empty stderr"
+}

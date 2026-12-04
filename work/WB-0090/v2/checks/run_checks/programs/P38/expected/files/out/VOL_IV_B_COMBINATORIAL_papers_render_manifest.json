@@ -1,0 +1,459 @@
+{
+  "page_records": [
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_01.png",
+      "image_sha256": "2833635244315e746d38837c6ee83d94950650ecac10a00e1621b7ae0994997c",
+      "page": 1,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.90899658203125,
+        120.67306518554688,
+        517.4573364257812,
+        794.8048095703125
+      ],
+      "words": 292
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_02.png",
+      "image_sha256": "f2eb3ad085c1a1517996c33409549e616976926f62c618bcd3adae994f806105",
+      "page": 2,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.5,
+        79.1527328491211,
+        518.28564453125,
+        794.8048095703125
+      ],
+      "words": 489
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_03.png",
+      "image_sha256": "419efaaf25930ca282ecfdb3c60b0a4d7efeae03ea36c773ff39f43cb56ac729",
+      "page": 3,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        77.65301513671875,
+        81.66178894042969,
+        518.0415649414062,
+        794.8048095703125
+      ],
+      "words": 529
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_04.png",
+      "image_sha256": "74f02b18475a527b16681be3742b450e4670a7b42f176d075972793fd9455177",
+      "page": 4,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.46700286865234,
+        81.90228271484375,
+        518.2882080078125,
+        794.8048095703125
+      ],
+      "words": 490
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_05.png",
+      "image_sha256": "64c968ecf95553b44e988c1d0514108a2eead817099e0a3d4cead16516aaf2c6",
+      "page": 5,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        77.65299987792969,
+        81.80323791503906,
+        518.2737426757812,
+        794.8048095703125
+      ],
+      "words": 573
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_06.png",
+      "image_sha256": "ae7643d26d53ae4c1d22f59d8e22805ad24b4e42df4f10615e0c9303b2b60d34",
+      "page": 6,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.97699737548828,
+        81.73202514648438,
+        518.2913818359375,
+        794.8048095703125
+      ],
+      "words": 518
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_07.png",
+      "image_sha256": "c93296e8a4fdf3ae03a35d6428138d8823cb2ef78215d3ac282a24a0bb6c9525",
+      "page": 7,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        77.65299987792969,
+        81.66184997558594,
+        518.1298828125,
+        794.8048095703125
+      ],
+      "words": 428
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_08.png",
+      "image_sha256": "d405a0f03396a0d9baad050e68f5681c8e78f4e93a12e4ba745e614918d18f5b",
+      "page": 8,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        77.65299987792969,
+        80.03787994384766,
+        517.4594116210938,
+        794.8048095703125
+      ],
+      "words": 565
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_09.png",
+      "image_sha256": "fab6a2d3b021be294884792159a8a0a3844a0e568bff25b50ea188ce6f94715a",
+      "page": 9,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.97699737548828,
+        81.81672668457031,
+        517.4243774414062,
+        794.8048095703125
+      ],
+      "words": 469
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_10.png",
+      "image_sha256": "b95ed74a277013fdf6e07a736a80a2c0536cc410eaacbf83c47be9ffff0579d8",
+      "page": 10,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.97699737548828,
+        81.66184997558594,
+        518.0244140625,
+        794.8048095703125
+      ],
+      "words": 534
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_11.png",
+      "image_sha256": "2cc741b21b4fa3fa1425775233624a41504337d2de26939a444ed9ba591316dc",
+      "page": 11,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.96600341796875,
+        81.73202514648438,
+        518.0239868164062,
+        794.8048095703125
+      ],
+      "words": 463
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_12.png",
+      "image_sha256": "b9d63fdf82441187e047e7bb2712fd09dc2f58148dc492c6ec5e46b173e7f4ff",
+      "page": 12,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.09400177001953,
+        81.01541900634766,
+        518.13037109375,
+        794.8048095703125
+      ],
+      "words": 648
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_13.png",
+      "image_sha256": "e41f0d75734bc1f431847342988362c21273c9b9e72ebacc5f218fbad15dcc1f",
+      "page": 13,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        77.65299987792969,
+        81.66184997558594,
+        518.2212524414062,
+        794.8048095703125
+      ],
+      "words": 541
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_14.png",
+      "image_sha256": "449202defafc5304cc745dd50c638ed362086d866dfb7476fd316efbd8412220",
+      "page": 14,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.09400177001953,
+        80.15103149414062,
+        517.7000122070312,
+        794.8048095703125
+      ],
+      "words": 485
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_15.png",
+      "image_sha256": "fe70976efe05eb0dfd840930e7808a64828f450a23a3966dfe7608407f096886",
+      "page": 15,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.5,
+        81.73202514648438,
+        518.28466796875,
+        794.8048095703125
+      ],
+      "words": 535
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_16.png",
+      "image_sha256": "0f2428a8d33e1cb811ec6793ed5b86560a53ceace1fb3c1b7bf36525c7b68890",
+      "page": 16,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        77.65299987792969,
+        81.66184997558594,
+        518.1663208007812,
+        794.8048095703125
+      ],
+      "words": 588
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_17.png",
+      "image_sha256": "55b0fd21bd4b9c4c107dd7727beb92d09f84eafb8754593e12e3f0336491a767",
+      "page": 17,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.53399658203125,
+        81.66184997558594,
+        518.2197265625,
+        794.8048095703125
+      ],
+      "words": 590
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_18.png",
+      "image_sha256": "be3d5c9c053bcec4384c81fe4130c13859138131fa02604fb68d0527987a03f1",
+      "page": 18,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.09400177001953,
+        81.66184997558594,
+        518.0244750976562,
+        794.8048095703125
+      ],
+      "words": 489
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_19.png",
+      "image_sha256": "43be575264efb2e83e6e856be91e76f5dd8969f902992215937539f8b64a28ff",
+      "page": 19,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.09400177001953,
+        81.80323791503906,
+        517.53369140625,
+        794.8048095703125
+      ],
+      "words": 549
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_20.png",
+      "image_sha256": "c7d4fcc9cfe0564bd5778a08f226408c247f1cb15c41d2574e296d0a29aa8807",
+      "page": 20,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        77.65299987792969,
+        81.80323791503906,
+        518.2360229492188,
+        794.8048095703125
+      ],
+      "words": 509
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_21.png",
+      "image_sha256": "6afc25c24eec97fc9a2c6811d021048d6ae34cfac8b3fb5180862d6bc9ec3d62",
+      "page": 21,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        77.65299987792969,
+        81.66184997558594,
+        518.1172485351562,
+        794.8048095703125
+      ],
+      "words": 586
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_22.png",
+      "image_sha256": "10e259874896191948b2c350b3a74dc7cc4ce19a76a65c9e6f0858a21d73cc12",
+      "page": 22,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.5,
+        81.77851104736328,
+        518.2769775390625,
+        794.8048095703125
+      ],
+      "words": 578
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_23.png",
+      "image_sha256": "6f1d3adb0b5a63da9852fe980c53bffb89f36efd893d10cf19c49c978544da36",
+      "page": 23,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        78.09400177001953,
+        81.73202514648438,
+        518.2708129882812,
+        794.8048095703125
+      ],
+      "words": 560
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_24.png",
+      "image_sha256": "86025c53a5e3aed53b53163227bc90b57b66054944a1af0c10d305227bf28820",
+      "page": 24,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        79.08599853515625,
+        81.79122924804688,
+        519.9164428710938,
+        794.8048095703125
+      ],
+      "words": 384
+    },
+    {
+      "image": "VOL_IV_B_COMBINATORIAL_papers_referee_page_25.png",
+      "image_sha256": "2f82edea99bee2a202dcdfbdc0bcf7558b4344945b2ab4f2322c213ec246b96e",
+      "page": 25,
+      "page_box": [
+        0.0,
+        0.0,
+        595.2760009765625,
+        841.8900146484375
+      ],
+      "text_bounds": [
+        79.37000274658203,
+        81.8593978881836,
+        517.4453735351562,
+        794.8048095703125
+      ],
+      "words": 94
+    }
+  ],
+  "pages": 25,
+  "pdf": "VOL_IV_B_COMBINATORIAL_papers_convolution_chains.pdf",
+  "pdf_sha256": "d5ed4ac615e157ff2f30604cf000a7d4e6aabf19acedd3ecdab454999541dd44",
+  "render_scale": 1.4,
+  "renderer": "1.26.6"
+}

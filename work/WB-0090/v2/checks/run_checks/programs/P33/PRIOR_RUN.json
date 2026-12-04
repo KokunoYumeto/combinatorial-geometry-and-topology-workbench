@@ -1,0 +1,44 @@
+{
+  "id": "P33",
+  "representative": "audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_independent_check.py",
+  "duplicates": [
+    "audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_independent_check.py",
+    "audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_clean_replay/VOL_IV_B_COMBINATORIAL_papers_independent_check.py"
+  ],
+  "program_sha256": "6cbcbe52b1e10fafb3669c855a6f7b08f407ca9d910804db8986c8072eebce11",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_independent_check.py --output result.json",
+  "inputs": [
+    "audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_independent_check.py",
+    "audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_statement_packet.md",
+    "audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_coset_statement_addendum.md"
+  ],
+  "input_hashes": {
+    "audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_independent_check.py": "6cbcbe52b1e10fafb3669c855a6f7b08f407ca9d910804db8986c8072eebce11",
+    "audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_statement_packet.md": "ecbbce380f6ff43c7f4d553e24b1155189fcae28c539b0097f15bb4321f6526f",
+    "audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_coset_statement_addendum.md": "a8b818953b555ef19304ebaee1fd68355a97a75659f19ecb4c17ba429a7a5519"
+  },
+  "outputs": [
+    {
+      "path": "result.json",
+      "bytes": 19193,
+      "sha256": "258a540643aef45f55cba033adb923df3bff9e40006564cc15e9264b72f6f2f4"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 6.75,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P33_closed",
+  "run_utc": "2026-12-03T16:21:44.015635+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "result.json",
+      "saved_as": "audit/continuation_code/results/P33/result.json",
+      "sha256": "258a540643aef45f55cba033adb923df3bff9e40006564cc15e9264b72f6f2f4",
+      "comparison": "byte-identical",
+      "expected": "audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_check_output.json",
+      "candidate_count": 2
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

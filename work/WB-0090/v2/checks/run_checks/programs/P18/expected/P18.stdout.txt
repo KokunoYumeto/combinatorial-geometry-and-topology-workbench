@@ -1,0 +1,224 @@
+{
+  "all_assertions_passed": true,
+  "complementation_and_controls": {
+    "MWW_entrywise_false_control": {
+      "a": [
+        1,
+        0,
+        0
+      ],
+      "b": [
+        0,
+        1,
+        0
+      ],
+      "correct_partial_sum_lemma_passed": true,
+      "false_bound": 0,
+      "second_statistic": 1,
+      "sum": [
+        1,
+        1,
+        0
+      ]
+    },
+    "common_order_hypothesis_false_control": true,
+    "complement_pair_cases": 70912,
+    "odd_index_obstruction": {
+      "cube": [
+        2,
+        3,
+        3
+      ],
+      "doubled_index_positive_control": true,
+      "incompatible_levels": true,
+      "sixth": [
+        22,
+        21,
+        21
+      ]
+    },
+    "omitted_scratch_profile_F2cubed": {
+      "all_3136_equal_size_competitors_dominated": true,
+      "profile": [
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    "peak_does_not_imply_majorization": {
+      "f_square": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "false_claim_rejected": true,
+      "h_square": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "positive_peak": 2
+    },
+    "weak_rational_replacement_pairs_C3": 3519
+  },
+  "interval_cores": [
+    {
+      "N": 2,
+      "all_indicator_pairs_extremal": true,
+      "generator_products": 36
+    },
+    {
+      "N": 3,
+      "all_indicator_pairs_extremal": true,
+      "generator_products": 144
+    },
+    {
+      "N": 4,
+      "all_indicator_pairs_extremal": false,
+      "generator_products": 400
+    },
+    {
+      "N": 5,
+      "all_indicator_pairs_extremal": true,
+      "generator_products": 900
+    },
+    {
+      "N": 6,
+      "all_indicator_pairs_extremal": false,
+      "generator_products": 1764
+    },
+    {
+      "N": 7,
+      "all_indicator_pairs_extremal": true,
+      "generator_products": 3136
+    },
+    {
+      "N": 8,
+      "all_indicator_pairs_extremal": false,
+      "generator_products": 5184
+    },
+    {
+      "N": 9,
+      "all_indicator_pairs_extremal": null,
+      "generator_products": 8100
+    },
+    {
+      "N": 10,
+      "all_indicator_pairs_extremal": null,
+      "generator_products": 12100
+    },
+    {
+      "N": 11,
+      "all_indicator_pairs_extremal": null,
+      "generator_products": 17424
+    },
+    {
+      "N": 12,
+      "all_indicator_pairs_extremal": null,
+      "generator_products": 24336
+    }
+  ],
+  "label_parity": {
+    "finite_label_cases": 1538,
+    "generator_products_in_positive_constructions": 335646,
+    "positive_constructions": 631
+  },
+  "odd_nonabelian_obstruction": {
+    "cosingletons_checked": 21,
+    "exponent": 21,
+    "group_order": 21
+  },
+  "schema": "convolution-exact-checks-2026-12-02",
+  "two_point": {
+    "groups": [
+      {
+        "global_profile_maxima_checked": 9,
+        "group": "C2",
+        "ordered_weighted_support_pairs": 24
+      },
+      {
+        "global_profile_maxima_checked": 12,
+        "group": "C3",
+        "ordered_weighted_support_pairs": 144
+      },
+      {
+        "global_profile_maxima_checked": 15,
+        "group": "C4",
+        "ordered_weighted_support_pairs": 576
+      },
+      {
+        "global_profile_maxima_checked": 18,
+        "group": "C5",
+        "ordered_weighted_support_pairs": 1920
+      },
+      {
+        "global_profile_maxima_checked": 21,
+        "group": "C6",
+        "ordered_weighted_support_pairs": 5760
+      },
+      {
+        "global_profile_maxima_checked": 24,
+        "group": "C7",
+        "ordered_weighted_support_pairs": 16128
+      },
+      {
+        "global_profile_maxima_checked": 27,
+        "group": "C8",
+        "ordered_weighted_support_pairs": 43008
+      },
+      {
+        "global_profile_maxima_checked": 30,
+        "group": "C9",
+        "ordered_weighted_support_pairs": 110592
+      },
+      {
+        "global_profile_maxima_checked": 33,
+        "group": "C10",
+        "ordered_weighted_support_pairs": 276480
+      },
+      {
+        "global_profile_maxima_checked": 15,
+        "group": "C2xC2",
+        "ordered_weighted_support_pairs": 576
+      },
+      {
+        "global_profile_maxima_checked": 27,
+        "group": "C2xC2xC2",
+        "ordered_weighted_support_pairs": 43008
+      },
+      {
+        "global_profile_maxima_checked": 27,
+        "group": "C2xC4",
+        "ordered_weighted_support_pairs": 43008
+      },
+      {
+        "global_profile_maxima_checked": 30,
+        "group": "C3xC3",
+        "ordered_weighted_support_pairs": 110592
+      },
+      {
+        "global_profile_maxima_checked": 21,
+        "group": "S3",
+        "ordered_weighted_support_pairs": 5760
+      },
+      {
+        "global_profile_maxima_checked": 27,
+        "group": "D8",
+        "ordered_weighted_support_pairs": 43008
+      },
+      {
+        "global_profile_maxima_checked": 27,
+        "group": "Q8",
+        "ordered_weighted_support_pairs": 43008
+      }
+    ],
+    "total_ordered_weighted_support_pairs": 743592
+  }
+}

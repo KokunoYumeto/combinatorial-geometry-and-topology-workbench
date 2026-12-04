@@ -1,0 +1,54 @@
+{
+  "category": "rendering helper",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_render_referee.py VOL_IV_B_COMBINATORIAL_papers_convolution_chains.pdf out",
+  "expected_outputs": [
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stdout",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P38/expected/P38.stdout.txt"
+    },
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stderr",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P38/expected/P38.stderr.txt"
+    },
+    {
+      "comparison": "no identical saved output; fresh result",
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_render_manifest.json",
+      "original_expected_locator": null,
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P38/expected/files/out/VOL_IV_B_COMBINATORIAL_papers_render_manifest.json"
+    }
+  ],
+  "inputs": [
+    {
+      "exported_sha256": "44150ccbc653e2d519fdfcb90e69533d70684bdfa757d5caa1bad6fa04358b70",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "44150ccbc653e2d519fdfcb90e69533d70684bdfa757d5caa1bad6fa04358b70",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P38/inputs/VOL_IV_B_COMBINATORIAL_papers_render_referee.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_render_referee.py",
+      "source_locator": "audit/convolution_final_referee/VOL_IV_B_COMBINATORIAL_papers_render_referee.py"
+    },
+    {
+      "exported_sha256": "d5ed4ac615e157ff2f30604cf000a7d4e6aabf19acedd3ecdab454999541dd44",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "d5ed4ac615e157ff2f30604cf000a7d4e6aabf19acedd3ecdab454999541dd44",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/paper/VOL_IV_B_COMBINATORIAL_papers_convolution_chains.pdf",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_convolution_chains.pdf",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_chains.pdf"
+    }
+  ],
+  "owner": "convolution_chains",
+  "prior_run": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P38/PRIOR_RUN.json",
+  "prior_run_date": "2026-12-03T16:21:45.115606+00:00",
+  "prior_status": "PASS",
+  "program_aliases": [
+    {
+      "sha256": "44150ccbc653e2d519fdfcb90e69533d70684bdfa757d5caa1bad6fa04358b70",
+      "source_locator": "audit/convolution_final_referee/VOL_IV_B_COMBINATORIAL_papers_render_referee.py"
+    }
+  ],
+  "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+  "run_id": "P38",
+  "runtime": "Python3; fitz",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+}

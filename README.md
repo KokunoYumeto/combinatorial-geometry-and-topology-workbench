@@ -16,7 +16,7 @@ of surfaces, much of it in answer to questions of Grothendieck's notes on these 
 | [WB-0052](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0052.md) | [A noncongruence pair in Grothendieck's triangulation programme](https://hexagonmath.org/2612.00009) | deposited, version 1 | [`work/WB-0052/v1`](work/WB-0052/v1/README.md) |
 | [WB-0098](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0098.md) | [Counterexamples and integral models for Grothendieck's regular-polyhedron axioms](https://hexagonmath.org/2612.00011) | deposited, version 1 | [`work/WB-0098/v1`](work/WB-0098/v1/README.md) |
 | [WB-0053](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0053.md) | [Toric sewing and isotopy in Grothendieck's conformal surgery](https://hexagonmath.org/2612.00028) | deposited, version 1 | [`work/WB-0053/v1`](work/WB-0053/v1/README.md) |
-| [WB-0090](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0090.md) | [Grothendieck's convolution programme: coset gradings, torsion lifts, and sharp two-point concentration](https://hexagonmath.org/2612.00472) | deposited, version 1 | [`work/WB-0090/v1`](work/WB-0090/v1/README.md) |
+| [WB-0090](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0090.md) | [Grothendieck's convolution programme: coset gradings, torsion lifts, and sharp two-point concentration](https://hexagonmath.org/2612.00472) | deposited, version 2 | [`work/WB-0090/v2`](work/WB-0090/v2/README.md) |
 
 ## How this repository works
 

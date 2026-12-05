@@ -1,0 +1,198 @@
+{
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "reasoning_effort": "not separately exposed",
+  "date_utc": "2026-12-02T18:16:50.362590+00:00",
+  "human_check": false,
+  "source_copies_in_deliverables": false,
+  "new_external_copy_directory": "external/basis_referee",
+  "sources": [
+    {
+      "id": "BH2001",
+      "url": "https://www.geometrie.tuwien.ac.at/havlicek/pub/compon.pdf",
+      "scope": "Theorem 3.2 and proof; Section 4 including Theorem 4.1 and wreath-product paragraph",
+      "claims": "Established component/stabilizer theorem; established piecewise/wreath mechanism; different projective structure",
+      "files": [
+        {
+          "path": "external/nets_bases/blunck_havlicek2001_source/source.tex",
+          "sha256": "65a51afc8986ef99f28e26c8736f9fb5c34f8f03246e38075eff344da4bb790a"
+        },
+        {
+          "path": "external/nets_bases/blunck_havlicek2001.pdf",
+          "sha256": "d0b8c78ee681657f8ffb90261951f18449b45c43f9931c400b7bb7bcd0f340c9"
+        }
+      ]
+    },
+    {
+      "id": "Hutchinson2022",
+      "url": "https://arxiv.org/abs/2108.11241",
+      "scope": "Section 3 through Theorem 3.3 and Corollary 3.5; Section 4 group definitions; Section 7 clique chain definitions",
+      "claims": "Projective rows; GE2 component description; U(A) is a nonabelian-presentation kernel, not the current envelope",
+      "files": [
+        {
+          "path": "external/nets_bases/hutchinson2022_source/source.tex",
+          "sha256": "d93e94af7f1cee90120faf9450ba957f172c87e2aac451ac82e81731751bfe15"
+        }
+      ]
+    },
+    {
+      "id": "MirzaiiTorres2025",
+      "url": "https://arxiv.org/abs/2405.08950v2",
+      "scope": "Section 4 definitions and Lemmas 4.1-4.2 with complete proofs",
+      "metadata_url": "https://ems.press/journals/dm/articles/14298960",
+      "claims": "Projective tuple complex and induced complex, distinct relations",
+      "files": [
+        {
+          "path": "external/nets_bases/mirzaii_torres2025_source/source.tex",
+          "sha256": "9c2e91639af78c25fffe9afb7035a9af7a7f8ce211fb1a2ea9ec4575642ab1a6"
+        }
+      ]
+    },
+    {
+      "id": "Lerbet2024",
+      "url": "https://arxiv.org/abs/2206.11688",
+      "scope": "Introduction historical and topological comparison paragraphs; Section 5 Theorem 5.1 and setup",
+      "metadata_url": "https://www.sciencedirect.com/science/article/abs/pii/S0001870823005583",
+      "claims": "Classical stable-range comparison; motivic analogue; full proof of external Theorem 5.1 not re-refereed",
+      "files": [
+        {
+          "path": "external/nets_bases/lerbet2024_source/unimod_revised.tex",
+          "sha256": "e08711a82e17937f5687c2faaf6acfbc3fc54b95a5cebb8f665e47138ab3334a"
+        }
+      ]
+    },
+    {
+      "id": "Torres2026",
+      "url": "https://arxiv.org/abs/2608.08890",
+      "scope": "Introduction and Section 2; X_k definitions, deletion boundary, H0/H1 statements",
+      "claims": "Projective primitive classes, not actual-vector addition quotient",
+      "files": [
+        {
+          "path": "external/basis_root/scissors2026_source/SL2_3-v3.tex",
+          "sha256": "dff19521cc7a248fee89cec8b65d499205188a8390e0f8763129096cb8f353c7"
+        }
+      ]
+    },
+    {
+      "id": "Hatcher2002",
+      "url": "https://pi.math.cornell.edu/~hatcher/AT/AT.pdf",
+      "scope": "Corollary 4.25 with proof p.361; Theorem 4.57 statement and unbased discussion pp.393-394",
+      "claims": "Degree for sphere self-maps and unbased K(Z,1) representing property",
+      "files": [
+        {
+          "path": "external/nets_bases/hatcher2002.pdf",
+          "sha256": "bebb3032bf9021b956da3bd070eb6c67dc662cf849be9cdf6679f677560e5618"
+        }
+      ]
+    },
+    {
+      "id": "vanderKallen1989",
+      "url": "https://webspace.science.uu.nl/~kalle101/modulestructure.pdf",
+      "scope": "Introduction; Section 3.2 p.293; Theorem 4.1 p.297 (also visually inspected); Section 7.6-7.7 p.311",
+      "metadata_url": "https://research-portal.uu.nl/en/publications/a-module-structure-on-certain-orbit-sets-of-unimodular-rows/",
+      "claims": "Elementary invariance of weak Mennicke symbols; n>=3 and stable dimension <=2n-4; real-function stable-range comparison",
+      "files": [
+        {
+          "path": "external/basis_referee/VOL_IV_B_COMBINATORIAL_papers_vanderkallen1989.pdf",
+          "sha256": "081cd682858da147a569dd0537c58dc7515d5b1b94cde963fd517259eeab9e40"
+        }
+      ]
+    },
+    {
+      "id": "MirzaiiTorres2026",
+      "url": "https://arxiv.org/pdf/2407.17632",
+      "version_observed": "arXiv 2407.17632v3, 1 November 2025",
+      "scope": "Introduction; Section 2 definitions through Theorem 2.5 and proof, pp.4-6; Section 3 line stabilizers",
+      "metadata_urls": [
+        "https://cris.pucp.edu.pe/entities/publication/f5d4228a-dac5-4fc0-b2e6-7f840c8fc8ca",
+        "https://sites.google.com/site/bmirzaii/publications"
+      ],
+      "claims": "Projective complexes; coset H0 and unstable-K H1; journal body not separately read",
+      "files": [
+        {
+          "path": "external/basis_referee/VOL_IV_B_COMBINATORIAL_papers_mirzaii_torres2026.pdf",
+          "sha256": "a88c8e1b05ba4e189f40ca5a8366f9e12c0b43549f81e5201c8d3517340f4471"
+        }
+      ]
+    },
+    {
+      "id": "Grothendieck79_text_of_record",
+      "url": "https://grothendieck.umontpellier.fr/79.pdf",
+      "scope": "All four designated transcriptions and entire K79-06 note read",
+      "facsimile_status": "Web open failed; direct urllib request with per-operation 40-second timeout did not complete during the review and was stopped by interrupt after approximately nine minutes. No downloaded PDF or image was obtained; no fresh handwriting inspection is claimed.",
+      "files": [
+        {
+          "path": "source/his_text/79/79_scan081.tex",
+          "sha256": "cb84b981824b9e01147323be5435eb437a19a6a3a0ce9353d3d298f79c386fbb"
+        },
+        {
+          "path": "source/his_text/79/79_scan082.tex",
+          "sha256": "44dffb1b54f853c1bb0c1ed38b50e6baf726f253ca71cbd67fc4e834d6a5297c"
+        },
+        {
+          "path": "source/his_text/79/79_scan083.tex",
+          "sha256": "48dabdd96554929557a95c54cf78ed8fe6f3e58532197f3e5d53a95f40e6a5ca"
+        },
+        {
+          "path": "source/his_text/79/79_scan084.tex",
+          "sha256": "2aeb179c0033a59823fc766e39b3dfb8c1b83e5d5344a8d09347701fc66f0a6e"
+        },
+        {
+          "path": "source/notes/reading_passes/codex_web_and_work/K79-06/K79-06_mathnotes.md",
+          "sha256": "43cad52eac0b5746ac5e590ebeaf1873fd4ca302c9022e42cb861800093c1e07"
+        }
+      ]
+    },
+    {
+      "id": "EarlierBasis2026",
+      "scope": "Entire manuscript and all twelve formal mathematical claims read",
+      "claims": "Prior winding-sign subgroup and partial kernel, not the complete A-C result",
+      "files": [
+        {
+          "path": "source/first_run/papers/ring_reconstruction/VOL_IV_B_COMBINATORIAL_ring_reconstruction.tex",
+          "sha256": "7c4c7f2fe466c29b02886fd7b918c06ec12aecefc73907d76ba5ee35118f71c8"
+        }
+      ]
+    },
+    {
+      "id": "CompanionArithmetic2026",
+      "scope": "Only section The primitive-vector additive presentation, Theorem 7.1 and full proof",
+      "claims": "Exact Z and Z/n presentation; no other companion proofs or flags/cartographic material opened",
+      "files": [
+        {
+          "path": "VOL_IV_B_COMBINATORIAL_papers/papers/triangulated_surfaces/VOL_IV_B_COMBINATORIAL_papers_tri_auxiliary.tex",
+          "sha256": "ea7c0e3a02ea1915a4dbf51e9dc0d204ee3a05b1a2bf3142d0128cb602978594"
+        }
+      ]
+    }
+  ],
+  "additional_web_only_primary_read": {
+    "url": "https://webspace.science.uu.nl/~kalle101/Mennicke2Euler.pdf",
+    "scope": "Section 2 definitions MS1/MS2 and universal symbol, Section 3 Theorem 3.3 statement",
+    "use": "Terminology comparison only; uncertain proceedings year not imported into bibliography"
+  },
+  "not_verified_or_not_relied_on": [
+    "Vaserstein 1988 full text",
+    "all 52 K79/K85 note files personally reread",
+    "original handwriting scans 81-84",
+    "exhaustive global priority claim"
+  ],
+  "fresh_search_terms": [
+    "basis triangles ring additive universal",
+    "unimodular vectors abelian relations",
+    "unimodular additive functions ring",
+    "primitive vectors partial addition",
+    "unimodular universal abelian symbols",
+    "unimodular rows universal additive presentation",
+    "unimodular Cauchy ring",
+    "basis additive envelope ring",
+    "Grothendieck primitive vectors triangles",
+    "Remarks on the refined scissors congruence group Torres 2026",
+    "The low-dimensional homology groups of the elementary group of degree two 2026",
+    "A module structure on certain orbit sets of unimodular rows DOI"
+  ],
+  "engines_used": [
+    "system2",
+    "system1 authoritative and recent-event verification"
+  ],
+  "novelty_scope": "No exact antecedent located among checked closest constructions; no claim of exhaustive absence."
+}

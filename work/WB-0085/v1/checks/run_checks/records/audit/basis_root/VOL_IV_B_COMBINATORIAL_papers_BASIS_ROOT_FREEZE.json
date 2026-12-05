@@ -1,0 +1,6 @@
+{
+  "utc": "2026-12-02T17:11:18.109143+00:00",
+  "root_proof_sha256": "83d60eb5c15a03c5f0659f48aea8bc65e15cb9d6896ae54f67446a125a31f2a3",
+  "statement_packet_sha256": "158ef034a1c25ea2b531e594bfed8e6585bb9d772ac42598cec5edfef568b038",
+  "exposure": "Statements and broad additive-extension hint only; no candidate proof or old manuscript read before freeze. Separate derivation, not strict blind checking."
+}

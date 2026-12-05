@@ -1,0 +1,33 @@
+{
+  "reviewed_at_utc": "2026-12-02T18:26:54.254659+00:00",
+  "who": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; reasoning effort not separately exposed",
+  "tex_sha256": "6bb33cfa18bf5aaa2b030081e7b3157dc8f47a517814f2092108c908efde3968",
+  "pdf_sha256": "e4fc4e36708453bb239102bfcb1b1f24331889389169293d618e0c444da6b5ed",
+  "pdf_pages": 14,
+  "root_complete_source_reading": true,
+  "root_complete_rendered_reading": true,
+  "visual_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "final_changed_pages_reopened": [
+    2,
+    14
+  ],
+  "referee_report_sha256": "000be04562f137134934b555a8136c7f0b23596611a8b7be550072e06134a10c",
+  "layout_warnings": 0,
+  "unresolved_references": 0,
+  "human_check": false
+}

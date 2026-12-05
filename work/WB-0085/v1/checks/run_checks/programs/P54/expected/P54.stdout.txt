@@ -1,0 +1,20 @@
+{
+  "byte_identical": true,
+  "checker_sha256": "027ab3ce51550a73fced355fbc0314e0aa81b3d9fe7b984314a1824750788962",
+  "empty_replay_directory": "VOL_IV_B_COMBINATORIAL_papers_lifts_empty_replay_vka391v8",
+  "execution": [
+    "runtime/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "VOL_IV_B_COMBINATORIAL_papers_lifts_finite_check.py"
+  ],
+  "initial_contents": [
+    "VOL_IV_B_COMBINATORIAL_papers_lifts_finite_check.py"
+  ],
+  "network_used": false,
+  "original_result_sha256": "07d0afe1d05817214177c4c28a01bd7d0679ef1fde3ae840abb5c386b1956e85",
+  "project_imports_used": false,
+  "python": "3.12.16",
+  "replayed_result_sha256": "07d0afe1d05817214177c4c28a01bd7d0679ef1fde3ae840abb5c386b1956e85",
+  "status": "PASS",
+  "third_party_dependencies": []
+}

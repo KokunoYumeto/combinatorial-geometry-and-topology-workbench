@@ -1,0 +1,72 @@
+{
+  "id": "P54",
+  "representative": "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_lifts_reproduce.py",
+  "duplicates": [
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_lifts_reproduce.py"
+  ],
+  "program_sha256": "b783b3aeebddf50fe33d1d1007b6c4bf0325d228373a8428b5f474d6a214eeff",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_lifts_reproduce.py",
+  "inputs": [
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_lifts_reproduce.py",
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_lifts_finite_check.py"
+  ],
+  "input_hashes": {
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_lifts_reproduce.py": "b783b3aeebddf50fe33d1d1007b6c4bf0325d228373a8428b5f474d6a214eeff",
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_lifts_finite_check.py": "027ab3ce51550a73fced355fbc0314e0aa81b3d9fe7b984314a1824750788962"
+  },
+  "outputs": [
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_lifts_replay_report.json",
+      "bytes": 790,
+      "sha256": "593d137d139ee8f7d1476200777d47162b00aa952327a2810eeaf9f93ac12bda"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_lifts_finite_results.json",
+      "bytes": 3180,
+      "sha256": "07d0afe1d05817214177c4c28a01bd7d0679ef1fde3ae840abb5c386b1956e85"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_lifts_empty_replay_vka391v8/VOL_IV_B_COMBINATORIAL_papers_lifts_finite_results.json",
+      "bytes": 3180,
+      "sha256": "07d0afe1d05817214177c4c28a01bd7d0679ef1fde3ae840abb5c386b1956e85"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_lifts_empty_replay_vka391v8/VOL_IV_B_COMBINATORIAL_papers_lifts_finite_check.py",
+      "bytes": 10016,
+      "sha256": "027ab3ce51550a73fced355fbc0314e0aa81b3d9fe7b984314a1824750788962"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.476,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P54_closed",
+  "run_utc": "2026-12-03T16:21:39.588005+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_lifts_replay_report.json",
+      "saved_as": "audit/continuation_code/results/P54/VOL_IV_B_COMBINATORIAL_papers_lifts_replay_report.json",
+      "sha256": "593d137d139ee8f7d1476200777d47162b00aa952327a2810eeaf9f93ac12bda",
+      "comparison": "no identical saved output; fresh result",
+      "expected": null,
+      "candidate_count": 1
+    },
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_lifts_finite_results.json",
+      "saved_as": "audit/continuation_code/results/P54/VOL_IV_B_COMBINATORIAL_papers_lifts_finite_results.json",
+      "sha256": "07d0afe1d05817214177c4c28a01bd7d0679ef1fde3ae840abb5c386b1956e85",
+      "comparison": "byte-identical",
+      "expected": "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_lifts_finite_results.json",
+      "candidate_count": 2
+    },
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_lifts_empty_replay_vka391v8/VOL_IV_B_COMBINATORIAL_papers_lifts_finite_results.json",
+      "saved_as": "audit/continuation_code/results/P54/VOL_IV_B_COMBINATORIAL_papers_lifts_empty_replay_vka391v8/VOL_IV_B_COMBINATORIAL_papers_lifts_finite_results.json",
+      "sha256": "07d0afe1d05817214177c4c28a01bd7d0679ef1fde3ae840abb5c386b1956e85",
+      "comparison": "byte-identical",
+      "expected": "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_lifts_finite_results.json",
+      "candidate_count": 2
+    }
+  ],
+  "comparison_summary": "byte-identical; no identical saved output; fresh result"
+}

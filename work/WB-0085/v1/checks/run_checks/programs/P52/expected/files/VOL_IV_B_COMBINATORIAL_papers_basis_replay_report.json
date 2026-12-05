@@ -1,0 +1,20 @@
+{
+  "byte_identical": true,
+  "checker_sha256": "d0b04ff24c7d5b46271949f4970a342acee1c9a8cf010a7dacf5b865ddab216a",
+  "empty_replay_directory": "VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_c0revffw",
+  "execution": [
+    "runtime/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py"
+  ],
+  "initial_contents": [
+    "VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py",
+    "VOL_IV_B_COMBINATORIAL_papers_basis_requirements.txt"
+  ],
+  "network_used": false,
+  "original_result_sha256": "f7efbb04184d39db0088c0612220167c60a178a5df144d3a819d51cf5cc2109c",
+  "project_imports_used": false,
+  "python": "3.12.16",
+  "replayed_result_sha256": "f7efbb04184d39db0088c0612220167c60a178a5df144d3a819d51cf5cc2109c",
+  "status": "PASS"
+}

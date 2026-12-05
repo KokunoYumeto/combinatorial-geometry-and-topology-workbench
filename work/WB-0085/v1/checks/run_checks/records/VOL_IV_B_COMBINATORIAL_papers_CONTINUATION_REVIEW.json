@@ -1,0 +1,19 @@
+{
+  "paper": "basis_triangles",
+  "review_completed_utc": "2026-12-03T16:30:52.388167+00:00",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "human_checked": false,
+  "pages": 14,
+  "all_pages_visually_inspected": true,
+  "visual_findings": "No clipping, overlap, broken glyphs, malformed displays, or page-layout defect found.",
+  "reading_scope": "The complete unchanged mathematical body and all pages were read again. The continuation adjusts title/abstract attribution and date only; the strict A\u2013C reconstruction and answered fresh referee report keep their original 2 December dates.",
+  "sha256": {
+    "papers/basis_triangles/VOL_IV_B_COMBINATORIAL_papers_basis_triangles.tex": "dccaa2d7a22e6406321553ad07292e929d349b8108f2e7c40ddc5af0c600fd85"
+  },
+  "pdf_sha256": "6450eb793d95d4f89ada5db6bba701fb22e92b0f24b2a54d26b2e9f1ad76fe52",
+  "log_findings": {
+    "overfull_boxes": 0,
+    "undefined_reference_warnings": 0
+  },
+  "historical_checks_relabelled_as_fresh": false
+}

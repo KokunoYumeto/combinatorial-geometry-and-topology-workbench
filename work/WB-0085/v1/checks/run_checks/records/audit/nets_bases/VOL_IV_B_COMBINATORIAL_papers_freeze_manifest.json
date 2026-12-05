@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-02",
+  "status": "preparation handoff; new strongest proofs require fresh statement-only reconstruction",
+  "files": [
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_check_events.tsv",
+      "bytes": 18885,
+      "sha256": "25492feeed8767afae1eef2ec3ae26d979c00d6c86de9d0e79d0509a6bfdd0f2"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_definition_checks.py",
+      "bytes": 16090,
+      "sha256": "d44afd6957598bdc0e31c08e0f784a3a0a576ed8792148d6bd8e88680929505e"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_definition_checks_output.json",
+      "bytes": 8260,
+      "sha256": "5918c63011860b158b51b72b5fae9529819ca2a3b2a3f904d63c7ea07099c944"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_initial_claim_inventory.tsv",
+      "bytes": 38510,
+      "sha256": "955e9fb6f2f20c9568aec7bccecd928935dcba04d15c01511b6f844fc566e7da"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_lifts_statements_only.md",
+      "bytes": 1828,
+      "sha256": "8348e92c6bfbe88f1682bf6e36999b344040f760fdc84ea960dbd0479e2b8f3e"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_literature.tsv",
+      "bytes": 12162,
+      "sha256": "55c387f6491da4bd4d453008cc636746d5d42cad528d17833cd4239400c1d3bc"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_new_proof_packet.md",
+      "bytes": 16164,
+      "sha256": "2f27b3266388d2b97bbe26ab27af4c336b183d92a927b49659a365c261a20317"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_note_item_inventory.tsv",
+      "bytes": 272974,
+      "sha256": "b9115f83e9a96bff590f8853dce256f12786ec213aa3f35a637dcf05480dedc8"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_preparation_handoff.md",
+      "bytes": 22237,
+      "sha256": "81d74a001493a7121f470a280949fb2c4348b31fff830e3764e73297bc307095"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_prior_comparison.tsv",
+      "bytes": 12744,
+      "sha256": "77c248ea15530151a6550582414555c7cb91a56c26a192eb245c5cde1e55a1a3"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_reading_manifest.json",
+      "bytes": 13921,
+      "sha256": "e6d21e651a1222ad499b10cb119800e0c35e0fce62d06b00cb740dc3553cc9b9"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_reproduction_record.json",
+      "bytes": 537,
+      "sha256": "1f12e2cf84d9318b49f5313af0d2d842c579fee2eb2c8074c22ad82055ef22a9"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_search_and_source_record.md",
+      "bytes": 12672,
+      "sha256": "64fb5ba948f8541b228ccd19608f742a3cc822f9db9641d96b69e06955fbcdba"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_statements_only.md",
+      "bytes": 4974,
+      "sha256": "158ef034a1c25ea2b531e594bfed8e6585bb9d772ac42598cec5edfef568b038"
+    }
+  ],
+  "not_a_publication": "No final manuscript authored; no fresh referee certification claimed."
+}

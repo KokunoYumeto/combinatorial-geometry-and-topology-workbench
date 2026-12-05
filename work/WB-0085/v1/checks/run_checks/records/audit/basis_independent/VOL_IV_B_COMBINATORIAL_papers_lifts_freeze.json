@@ -1,0 +1,79 @@
+{
+  "author": "GPT-6 Astra (OpenAI)",
+  "date_attribution": "2 December 2026",
+  "exposure_boundary": {
+    "additional_external_sources_opened": [],
+    "earlier_lift_manuscript_opened": false,
+    "only_additional_project_input": "VOL_IV_B_COMBINATORIAL_papers/audit/nets_bases/VOL_IV_B_COMBINATORIAL_papers_lifts_statements_only.md",
+    "other_nets_bases_files_opened_for_D": false,
+    "other_worker_proof_audit_handoff_output_or_reasoning_opened": false,
+    "own_artifacts_read": true,
+    "packet_sha256": "8348e92c6bfbe88f1682bf6e36999b344040f760fdc84ea960dbd0479e2b8f3e",
+    "prior_basis_freeze_manifest_sha256": "5a3c176293a940f655a7c7e3b32d2b6e29c608168e55366822f03a36b25a169e",
+    "prior_basis_freeze_utc": "2026-12-02T17:24:24+00:00",
+    "prior_basis_proof_unchanged": true
+  },
+  "files": [
+    {
+      "bytes": 10016,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_lifts_empty_replay_eevhvimn/VOL_IV_B_COMBINATORIAL_papers_lifts_finite_check.py",
+      "sha256": "027ab3ce51550a73fced355fbc0314e0aa81b3d9fe7b984314a1824750788962"
+    },
+    {
+      "bytes": 3180,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_lifts_empty_replay_eevhvimn/VOL_IV_B_COMBINATORIAL_papers_lifts_finite_results.json",
+      "sha256": "07d0afe1d05817214177c4c28a01bd7d0679ef1fde3ae840abb5c386b1956e85"
+    },
+    {
+      "bytes": 10016,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_lifts_finite_check.py",
+      "sha256": "027ab3ce51550a73fced355fbc0314e0aa81b3d9fe7b984314a1824750788962"
+    },
+    {
+      "bytes": 3180,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_lifts_finite_results.json",
+      "sha256": "07d0afe1d05817214177c4c28a01bd7d0679ef1fde3ae840abb5c386b1956e85"
+    },
+    {
+      "bytes": 16487,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_lifts_independent_proof.md",
+      "sha256": "0a1ae94cdd87ae385e4202ac7249a6020192890ba115c835a2bec84d36ff0cb4"
+    },
+    {
+      "bytes": 790,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_lifts_replay_report.json",
+      "sha256": "e818ef4faf72af9102ac2f7dcdb3f71cf6f962ae1120bf0eac70fa76de6aaf53"
+    },
+    {
+      "bytes": 1773,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_lifts_reproduce.py",
+      "sha256": "b783b3aeebddf50fe33d1d1007b6c4bf0325d228373a8428b5f474d6a214eeff"
+    }
+  ],
+  "finite_check": {
+    "all_labeled_Latin_squares_through_order": 4,
+    "byte_identical_outputs": true,
+    "deliberately_false_relaxations": 2,
+    "empty_directory_replay": "PASS",
+    "factorizable_counts_by_order": {
+      "1": 1,
+      "2": 2,
+      "3": 0,
+      "4": 144
+    },
+    "gauge_checks_and_nonidentity_isomorphism_lift_check": "PASS",
+    "independently_enumerated_isotope_sets_equal": true,
+    "network_used": false,
+    "project_imports_used": false,
+    "rejection_controls": 3,
+    "status": "PASS",
+    "third_party_dependencies": []
+  },
+  "freeze_utc": "2026-12-02T17:38:53+00:00",
+  "human_check": false,
+  "mathematical_disposition": "Factorization equivalence and gauge uniqueness proved; two-lift theorem proved in explicitly defined signed pair-cover model",
+  "mode": "ChatGPT Pro mode",
+  "reasoning_effort": "not separately exposed",
+  "remaining_comparison": "The phrase admissible double cover is not defined in the packet; equivalence with an earlier manuscript definition is not claimed",
+  "scope": "Independent reconstruction of signed-Latin statement Candidate D"
+}

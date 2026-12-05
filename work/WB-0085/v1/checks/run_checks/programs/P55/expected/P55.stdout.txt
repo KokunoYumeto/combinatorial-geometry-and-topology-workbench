@@ -1,0 +1,152 @@
+{
+  "construction": "all labeled Latin squares through order four; literal F2 factor equations",
+  "deliberately_false_relaxations": {
+    "constraints_only_on_Gamma": {
+      "complete_solution_dimension": 5,
+      "restricted_solution_dimension": 8
+    },
+    "omit_Latin_condition": {
+      "factorizable": true,
+      "order": 3,
+      "three_net": false
+    }
+  },
+  "exhaustive_classification": [
+    {
+      "factorizable_squares": 1,
+      "literal_latin_squares": 1,
+      "order": 1,
+      "separately_enumerated_xor_isotopes": 1,
+      "sets_equal": true,
+      "solution_nullities": [
+        2
+      ]
+    },
+    {
+      "factorizable_squares": 2,
+      "literal_latin_squares": 2,
+      "order": 2,
+      "separately_enumerated_xor_isotopes": 2,
+      "sets_equal": true,
+      "solution_nullities": [
+        5
+      ]
+    },
+    {
+      "factorizable_squares": 0,
+      "literal_latin_squares": 12,
+      "order": 3,
+      "separately_enumerated_xor_isotopes": 0,
+      "sets_equal": true,
+      "solution_nullities": []
+    },
+    {
+      "factorizable_squares": 144,
+      "literal_latin_squares": 576,
+      "order": 4,
+      "separately_enumerated_xor_isotopes": 144,
+      "sets_equal": true,
+      "solution_nullities": [
+        11
+      ]
+    }
+  ],
+  "gauge_checks": [
+    {
+      "factorizations": 4,
+      "gauge_fiber_sizes": [
+        2
+      ],
+      "gauge_image_equals_entire_kernel": true,
+      "kernel_dimension": 2,
+      "linear_system_rank": 1,
+      "order": 1
+    },
+    {
+      "factorizations": 32,
+      "gauge_fiber_sizes": [
+        2
+      ],
+      "gauge_image_equals_entire_kernel": true,
+      "kernel_dimension": 5,
+      "linear_system_rank": 7,
+      "order": 2
+    },
+    {
+      "factorizations": 2048,
+      "gauge_fiber_sizes": [
+        2
+      ],
+      "gauge_image_equals_entire_kernel": true,
+      "kernel_dimension": 11,
+      "linear_system_rank": 37,
+      "order": 4
+    }
+  ],
+  "nonidentity_quotient_isomorphism_lifts": {
+    "lifts_differ_by_global_flip": true,
+    "number_of_lifts": 2,
+    "order": 4
+  },
+  "rejection_controls": [
+    {
+      "explicit_odd_box": {
+        "columns": [
+          0,
+          1
+        ],
+        "relation_points_in_box": 3,
+        "rows": [
+          0,
+          1
+        ],
+        "symbols": [
+          0,
+          1
+        ]
+      },
+      "factorizable": false,
+      "name": "cyclic_order_3"
+    },
+    {
+      "explicit_odd_box": {
+        "columns": [
+          0,
+          1
+        ],
+        "relation_points_in_box": 3,
+        "rows": [
+          0,
+          1
+        ],
+        "symbols": [
+          0,
+          1
+        ]
+      },
+      "factorizable": false,
+      "name": "cyclic_order_4"
+    },
+    {
+      "explicit_odd_box": {
+        "columns": [
+          0,
+          2
+        ],
+        "relation_points_in_box": 1,
+        "rows": [
+          0,
+          1
+        ],
+        "symbols": [
+          0,
+          4
+        ]
+      },
+      "factorizable": false,
+      "name": "xor_order_8"
+    }
+  ],
+  "scope_limit": "Finite evidence only; exclusion of initially infinite nets is proved in the written argument.",
+  "status": "PASS"
+}

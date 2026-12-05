@@ -1,0 +1,32 @@
+{
+  "id": "P53",
+  "representative": "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py",
+  "duplicates": [
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py",
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_2z046jz1/VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py"
+  ],
+  "program_sha256": "d0b04ff24c7d5b46271949f4970a342acee1c9a8cf010a7dacf5b865ddab216a",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py",
+  "inputs": [
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 4.768,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P53",
+  "run_utc": "2026-12-03T16:19:42.945692+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_finite_results.json",
+      "sha256": "f7efbb04184d39db0088c0612220167c60a178a5df144d3a819d51cf5cc2109c"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py": "d0b04ff24c7d5b46271949f4970a342acee1c9a8cf010a7dacf5b865ddab216a"
+  }
+}

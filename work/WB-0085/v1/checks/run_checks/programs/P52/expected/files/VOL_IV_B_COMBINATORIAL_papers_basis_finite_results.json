@@ -1,0 +1,299 @@
+{
+  "automorphism_enumerations": [
+    {
+      "literal_unit_equivariant_triangle_automorphisms": 6,
+      "matrix_permutations": 6,
+      "ring": "Z/2Z",
+      "sets_equal": true
+    },
+    {
+      "literal_unit_equivariant_triangle_automorphisms": 48,
+      "matrix_permutations": 48,
+      "ring": "Z/3Z",
+      "sets_equal": true
+    },
+    {
+      "literal_unit_equivariant_triangle_automorphisms": 72,
+      "matrix_permutations": 36,
+      "ring": "Z/2Z x Z/2Z",
+      "sets_equal": false
+    }
+  ],
+  "construction": "literal finite definitions plus integer Smith normal form",
+  "deliberately_false_controls": {
+    "F2_product_factor_swap_without_unit_generation": {
+      "matrix_induced": false,
+      "triangle_automorphism": true,
+      "unit_equivariant": true
+    },
+    "F4_frobenius_without_unit_equivariance": {
+      "matrix_induced": false,
+      "triangle_automorphism": true,
+      "unit_equivariant": false
+    },
+    "F5_determinant_type": {
+      "determinant_2": [
+        2,
+        3
+      ],
+      "determinant_minus_1": [
+        1,
+        4
+      ],
+      "original": [
+        1,
+        4
+      ]
+    },
+    "omit_basis_relations_over_F2": {
+      "coordinate_codomain_order": 4,
+      "coordinate_image_sizes": [
+        4
+      ],
+      "coordinate_map_isomorphism": false,
+      "coordinate_map_onto": true,
+      "free_rank": 0,
+      "presentation_order": 8,
+      "relation_rows": 3,
+      "torsion_invariant_factors": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "rings": [
+    {
+      "additively_generated_by_units": true,
+      "basis_edges": 3,
+      "basis_triangles": 1,
+      "graph_components": 1,
+      "presentation": {
+        "coordinate_codomain_order": 4,
+        "coordinate_image_sizes": [
+          4
+        ],
+        "coordinate_map_isomorphism": true,
+        "coordinate_map_onto": true,
+        "free_rank": 0,
+        "presentation_order": 4,
+        "relation_rows": 6,
+        "torsion_invariant_factors": [
+          2,
+          2
+        ]
+      },
+      "primitive_vectors": 3,
+      "ring": "Z/2Z",
+      "ring_order": 2,
+      "units": 1
+    },
+    {
+      "additively_generated_by_units": true,
+      "basis_edges": 24,
+      "basis_triangles": 8,
+      "graph_components": 1,
+      "presentation": {
+        "coordinate_codomain_order": 9,
+        "coordinate_image_sizes": [
+          9
+        ],
+        "coordinate_map_isomorphism": true,
+        "coordinate_map_onto": true,
+        "free_rank": 0,
+        "presentation_order": 9,
+        "relation_rows": 32,
+        "torsion_invariant_factors": [
+          3,
+          3
+        ]
+      },
+      "primitive_vectors": 8,
+      "ring": "Z/3Z",
+      "ring_order": 3,
+      "units": 2
+    },
+    {
+      "additively_generated_by_units": true,
+      "basis_edges": 48,
+      "basis_triangles": 16,
+      "graph_components": 1,
+      "presentation": {
+        "coordinate_codomain_order": 16,
+        "coordinate_image_sizes": [
+          16
+        ],
+        "coordinate_map_isomorphism": true,
+        "coordinate_map_onto": true,
+        "free_rank": 0,
+        "presentation_order": 16,
+        "relation_rows": 60,
+        "torsion_invariant_factors": [
+          4,
+          4
+        ]
+      },
+      "primitive_vectors": 12,
+      "ring": "Z/4Z",
+      "ring_order": 4,
+      "units": 2
+    },
+    {
+      "additively_generated_by_units": true,
+      "basis_edges": 240,
+      "basis_triangles": 80,
+      "graph_components": 1,
+      "presentation": {
+        "coordinate_codomain_order": 25,
+        "coordinate_image_sizes": [
+          25
+        ],
+        "coordinate_map_isomorphism": true,
+        "coordinate_map_onto": true,
+        "free_rank": 0,
+        "presentation_order": 25,
+        "relation_rows": 264,
+        "torsion_invariant_factors": [
+          5,
+          5
+        ]
+      },
+      "primitive_vectors": 24,
+      "ring": "Z/5Z",
+      "ring_order": 5,
+      "units": 4
+    },
+    {
+      "additively_generated_by_units": true,
+      "basis_edges": 144,
+      "basis_triangles": 48,
+      "graph_components": 1,
+      "presentation": {
+        "coordinate_codomain_order": 36,
+        "coordinate_image_sizes": [
+          36
+        ],
+        "coordinate_map_isomorphism": true,
+        "coordinate_map_onto": true,
+        "free_rank": 0,
+        "presentation_order": 36,
+        "relation_rows": 168,
+        "torsion_invariant_factors": [
+          6,
+          6
+        ]
+      },
+      "primitive_vectors": 24,
+      "ring": "Z/6Z",
+      "ring_order": 6,
+      "units": 2
+    },
+    {
+      "additively_generated_by_units": true,
+      "basis_edges": 768,
+      "basis_triangles": 256,
+      "graph_components": 1,
+      "presentation": {
+        "coordinate_codomain_order": 64,
+        "coordinate_image_sizes": [
+          64
+        ],
+        "coordinate_map_isomorphism": true,
+        "coordinate_map_onto": true,
+        "free_rank": 0,
+        "presentation_order": 64,
+        "relation_rows": 816,
+        "torsion_invariant_factors": [
+          8,
+          8
+        ]
+      },
+      "primitive_vectors": 48,
+      "ring": "Z/8Z",
+      "ring_order": 8,
+      "units": 4
+    },
+    {
+      "additively_generated_by_units": true,
+      "basis_edges": 90,
+      "basis_triangles": 30,
+      "graph_components": 1,
+      "presentation": {
+        "coordinate_codomain_order": 16,
+        "coordinate_image_sizes": [
+          16
+        ],
+        "coordinate_map_isomorphism": true,
+        "coordinate_map_onto": true,
+        "free_rank": 0,
+        "presentation_order": 16,
+        "relation_rows": 105,
+        "torsion_invariant_factors": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "primitive_vectors": 15,
+      "ring": "F4",
+      "ring_order": 4,
+      "units": 3
+    },
+    {
+      "additively_generated_by_units": false,
+      "basis_edges": 18,
+      "basis_triangles": 6,
+      "graph_components": 1,
+      "presentation": {
+        "coordinate_codomain_order": 16,
+        "coordinate_image_sizes": [
+          16
+        ],
+        "coordinate_map_isomorphism": true,
+        "coordinate_map_onto": true,
+        "free_rank": 0,
+        "presentation_order": 16,
+        "relation_rows": 27,
+        "torsion_invariant_factors": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "primitive_vectors": 9,
+      "ring": "Z/2Z x Z/2Z",
+      "ring_order": 4,
+      "units": 1
+    },
+    {
+      "additively_generated_by_units": true,
+      "basis_edges": 144,
+      "basis_triangles": 48,
+      "graph_components": 1,
+      "presentation": {
+        "coordinate_codomain_order": 36,
+        "coordinate_image_sizes": [
+          36
+        ],
+        "coordinate_map_isomorphism": true,
+        "coordinate_map_onto": true,
+        "free_rank": 0,
+        "presentation_order": 36,
+        "relation_rows": 168,
+        "torsion_invariant_factors": [
+          6,
+          6
+        ]
+      },
+      "primitive_vectors": 24,
+      "ring": "Z/2Z x Z/3Z",
+      "ring_order": 6,
+      "units": 2
+    }
+  ],
+  "scope_limit": "Finite evidence only; it does not prove the infinite-ring or compact-space results.",
+  "status": "PASS",
+  "sympy_version": "1.14.0"
+}

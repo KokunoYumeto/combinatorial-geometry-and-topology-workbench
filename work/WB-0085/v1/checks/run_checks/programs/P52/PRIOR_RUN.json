@@ -1,0 +1,87 @@
+{
+  "id": "P52",
+  "representative": "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_reproduce.py",
+  "duplicates": [
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_reproduce.py"
+  ],
+  "program_sha256": "1da20556577cbfcbf1ff5daabe7c0ffedbc5b776053043ca553f67d178048c69",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_basis_reproduce.py",
+  "inputs": [
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_reproduce.py",
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py",
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_requirements.txt"
+  ],
+  "input_hashes": {
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_reproduce.py": "1da20556577cbfcbf1ff5daabe7c0ffedbc5b776053043ca553f67d178048c69",
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py": "d0b04ff24c7d5b46271949f4970a342acee1c9a8cf010a7dacf5b865ddab216a",
+    "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_requirements.txt": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+  },
+  "outputs": [
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_replay_report.json",
+      "bytes": 816,
+      "sha256": "8259b326c2cc2032f0c494817aafb0fffb76f28555ca7adb123599607f693023"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_finite_results.json",
+      "bytes": 7235,
+      "sha256": "f7efbb04184d39db0088c0612220167c60a178a5df144d3a819d51cf5cc2109c"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_c0revffw/VOL_IV_B_COMBINATORIAL_papers_basis_finite_results.json",
+      "bytes": 7235,
+      "sha256": "f7efbb04184d39db0088c0612220167c60a178a5df144d3a819d51cf5cc2109c"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_c0revffw/VOL_IV_B_COMBINATORIAL_papers_basis_requirements.txt",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_c0revffw/VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py",
+      "bytes": 12230,
+      "sha256": "d0b04ff24c7d5b46271949f4970a342acee1c9a8cf010a7dacf5b865ddab216a"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 11.684,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P52_closed",
+  "run_utc": "2026-12-03T16:21:49.353519+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_basis_replay_report.json",
+      "saved_as": "audit/continuation_code/results/P52/VOL_IV_B_COMBINATORIAL_papers_basis_replay_report.json",
+      "sha256": "8259b326c2cc2032f0c494817aafb0fffb76f28555ca7adb123599607f693023",
+      "comparison": "no identical saved output; fresh result",
+      "expected": null,
+      "candidate_count": 1
+    },
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_basis_finite_results.json",
+      "saved_as": "audit/continuation_code/results/P52/VOL_IV_B_COMBINATORIAL_papers_basis_finite_results.json",
+      "sha256": "f7efbb04184d39db0088c0612220167c60a178a5df144d3a819d51cf5cc2109c",
+      "comparison": "byte-identical",
+      "expected": "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_finite_results.json",
+      "candidate_count": 2
+    },
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_c0revffw/VOL_IV_B_COMBINATORIAL_papers_basis_finite_results.json",
+      "saved_as": "audit/continuation_code/results/P52/VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_c0revffw/VOL_IV_B_COMBINATORIAL_papers_basis_finite_results.json",
+      "sha256": "f7efbb04184d39db0088c0612220167c60a178a5df144d3a819d51cf5cc2109c",
+      "comparison": "byte-identical",
+      "expected": "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_finite_results.json",
+      "candidate_count": 2
+    },
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_c0revffw/VOL_IV_B_COMBINATORIAL_papers_basis_requirements.txt",
+      "saved_as": "audit/continuation_code/results/P52/VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_c0revffw/VOL_IV_B_COMBINATORIAL_papers_basis_requirements.txt",
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "comparison": "byte-identical",
+      "expected": "audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_requirements.txt",
+      "candidate_count": 2
+    }
+  ],
+  "comparison_summary": "byte-identical; no identical saved output; fresh result"
+}

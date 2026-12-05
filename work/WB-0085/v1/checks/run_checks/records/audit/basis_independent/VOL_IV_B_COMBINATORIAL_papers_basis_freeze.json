@@ -1,0 +1,95 @@
+{
+  "author": "GPT-6 Astra (OpenAI)",
+  "date_attribution": "2 December 2026",
+  "exposure_boundary": {
+    "earlier_ring_reconstruction_opened": false,
+    "lifts_statement_packet_opened": false,
+    "only_project_input": "VOL_IV_B_COMBINATORIAL_papers/audit/nets_bases/VOL_IV_B_COMBINATORIAL_papers_statements_only.md",
+    "other_nets_bases_files_opened": false,
+    "other_worker_proof_handoff_output_or_reasoning_opened": false,
+    "own_artifacts_read": true,
+    "packet_sha256": "158ef034a1c25ea2b531e594bfed8e6585bb9d772ac42598cec5edfef568b038",
+    "published_sources_opened": [
+      {
+        "author": "Blunck and Havlicek",
+        "locations": "Theorem 3.2 and Section 4",
+        "url": "https://www.geometrie.tuwien.ac.at/havlicek/pub/compon.pdf",
+        "year": 2001
+      },
+      {
+        "author": "Hatcher",
+        "locations": "Corollary 4.25 and Theorem 4.57",
+        "url": "https://pi.math.cornell.edu/~hatcher/AT/AT.pdf",
+        "year": 2002
+      }
+    ]
+  },
+  "files": [
+    {
+      "bytes": 12230,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_2z046jz1/VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py",
+      "sha256": "d0b04ff24c7d5b46271949f4970a342acee1c9a8cf010a7dacf5b865ddab216a"
+    },
+    {
+      "bytes": 7235,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_2z046jz1/VOL_IV_B_COMBINATORIAL_papers_basis_finite_results.json",
+      "sha256": "f7efbb04184d39db0088c0612220167c60a178a5df144d3a819d51cf5cc2109c"
+    },
+    {
+      "bytes": 14,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_empty_replay_2z046jz1/VOL_IV_B_COMBINATORIAL_papers_basis_requirements.txt",
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+    },
+    {
+      "bytes": 12230,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_finite_check.py",
+      "sha256": "d0b04ff24c7d5b46271949f4970a342acee1c9a8cf010a7dacf5b865ddab216a"
+    },
+    {
+      "bytes": 7235,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_finite_results.json",
+      "sha256": "f7efbb04184d39db0088c0612220167c60a178a5df144d3a819d51cf5cc2109c"
+    },
+    {
+      "bytes": 31683,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_independent_proof.md",
+      "sha256": "895af42fbcc63ec8675156c513ee9817981f09a30a3547e2937fdcae4866ce86"
+    },
+    {
+      "bytes": 816,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_replay_report.json",
+      "sha256": "3b15d4ea8d04873b74c2a0a949fc3cc57784bfd473a0d258795e2e0083f5b210"
+    },
+    {
+      "bytes": 1847,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_reproduce.py",
+      "sha256": "1da20556577cbfcbf1ff5daabe7c0ffedbc5b776053043ca553f67d178048c69"
+    },
+    {
+      "bytes": 2873,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_reproduction.md",
+      "sha256": "31b8a6d77b84c376e1ac2afa02f0d25e00a355dd8a407fc727c2d755a3576933"
+    },
+    {
+      "bytes": 14,
+      "path": "VOL_IV_B_COMBINATORIAL_papers_basis_requirements.txt",
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc"
+    }
+  ],
+  "finite_check": {
+    "byte_identical_outputs": true,
+    "deliberately_false_controls": 4,
+    "empty_directory_replay": "PASS",
+    "exhaustive_automorphism_cases": 3,
+    "network_used": false,
+    "project_imports_used": false,
+    "rings": 9,
+    "status": "PASS"
+  },
+  "freeze_utc": "2026-12-02T17:24:24+00:00",
+  "human_check": false,
+  "mathematical_disposition": "All candidates proved under their stated hypotheses; novelty remains unaudited",
+  "mode": "ChatGPT Pro mode",
+  "reasoning_effort": "not separately exposed",
+  "scope": "Independent reconstruction of revision-2 basis-triangle candidates A, B, C"
+}

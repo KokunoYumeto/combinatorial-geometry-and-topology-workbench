@@ -1,0 +1,1 @@
+{"circle_closed_walks_examined": 1736, "circle_equivariant_maps": 38, "status": "all checks passed, including expected false controls"}

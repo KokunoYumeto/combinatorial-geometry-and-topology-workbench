@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-12-02T19:02:04.385502+00:00",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; reasoning effort not separately exposed",
+  "human_check": false,
+  "scope": "Whole current manuscript and reference input read in bounded complete chunks, proof by proof; entire strict pre-exposure derivation read and compared. This is a source-reading record, not the final PDF gate.",
+  "files": [
+    {
+      "path": "papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_papers_cartographic_flags.tex",
+      "bytes": 80442,
+      "sha256": "8e077b93a891f54bfbcabea1c0fbf71b3796a7880a52c4191da9ac8abfdfacc7",
+      "lines": 577
+    },
+    {
+      "path": "papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_papers_flags_references.tex",
+      "bytes": 3080,
+      "sha256": "95c091603ed356e847a3d63b1fd8a32ee6254be5f27dbbd976f1ae288812071c",
+      "lines": 63
+    },
+    {
+      "path": "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_DERIVATION.md",
+      "bytes": 41683,
+      "sha256": "09c3dc5cfac6466e314dcb5e0e97b5a004178029d14032f62fbc4913afbf6f4d",
+      "lines": 318
+    }
+  ],
+  "findings": [
+    "All A\u2013E derivations checked; independent proof of B uses two coned chambers over a hard manifold, while manuscript uses the full simplicial suspension flags. Both reductions retain their precise hypotheses.",
+    "Finite-sheet and parameter lemmas checked including compact connected cluster sets and finiteness of both composite and target map.",
+    "Same-cascade cancellation is restricted to a specified normalized incidence; no global cancellation through a many-sheeted map.",
+    "Boundary-isotopy lift and initial-value correction to be made explicit by fresh referee; unique flag-trivial precomposition can be stated.",
+    "Earlier A\u2013B prepared manuscript provenance and Hua current bibliographic metadata to be corrected by fresh referee."
+  ],
+  "pending": [
+    "Read exact final editorial changes after referee",
+    "Final PDF newcomer reading and every-page visual review",
+    "Final referee acceptance and current build metadata"
+  ]
+}

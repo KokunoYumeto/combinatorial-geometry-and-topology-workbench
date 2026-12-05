@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-03",
+  "reader": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; separate reasoning-effort setting not exposed",
+  "files": [
+    {
+      "source_locator": "source/notes/reading_passes/codex_web_and_work/K76-01/K76-01_mathnotes.md",
+      "bytes": 11380,
+      "sha256": "46885b08bd298fbdb4502028fce4f7188ba88f5c7ab31244ca9474fcf0d78fdb",
+      "lines": 78,
+      "scope": "read in full for this per-result inventory; source text not copied into deliverable",
+      "original_reader_as_indexed": "GPT-6 Astra or GPT-6.2 Astra (Codex web / Work, effort max)"
+    },
+    {
+      "source_locator": "source/notes/reading_passes/codex_web_and_work/K76-01/K76-01_notes.md",
+      "bytes": 3994,
+      "sha256": "39fd7427b90c5a3760b4834d72a29548397bcc90580c379a7079da4e47d6ff58",
+      "lines": 34,
+      "scope": "read in full for this per-result inventory; source text not copied into deliverable",
+      "original_reader_as_indexed": "GPT-6 Astra or GPT-6.2 Astra (Codex web / Work, effort max)"
+    },
+    {
+      "source_locator": "source/notes/reading_passes/codex_web_and_work/K76-02/K76-02_mathnotes.md",
+      "bytes": 8746,
+      "sha256": "56e11a672c59627f45f87df6b46fa7ea388e52c9f4d2c0ce9099cff0a28c935c",
+      "lines": 58,
+      "scope": "read in full for this per-result inventory; source text not copied into deliverable",
+      "original_reader_as_indexed": "GPT-6 Astra or GPT-6.2 Astra (Codex web / Work, effort max)"
+    },
+    {
+      "source_locator": "source/notes/reading_passes/codex_web_and_work/K76-02/K76-02_notes.md",
+      "bytes": 2541,
+      "sha256": "30ed32df37a3b4095a7d460740735acfccaca2524ce622f5c0045af410ccb5a8",
+      "lines": 19,
+      "scope": "read in full for this per-result inventory; source text not copied into deliverable",
+      "original_reader_as_indexed": "GPT-6 Astra or GPT-6.2 Astra (Codex web / Work, effort max)"
+    },
+    {
+      "source_locator": "source/notes/reading_passes/codex_web_and_work/K76-03/K76-03_mathnotes.md",
+      "bytes": 15724,
+      "sha256": "f94dbf5aa42134993d753c7f6ce285c06c69f96168ba06aa64f5dea2e2fdbe17",
+      "lines": 105,
+      "scope": "read in full for this per-result inventory; source text not copied into deliverable",
+      "original_reader_as_indexed": "Codex (GPT-6), effort not reported, K76-03 single-reader run"
+    },
+    {
+      "source_locator": "source/notes/reading_passes/codex_web_and_work/K76-03/K76-03_notes.md",
+      "bytes": 3671,
+      "sha256": "f5b2def4404ea68791e49be26c348fbf809427be72e669de6a02b07e6241e53a",
+      "lines": 31,
+      "scope": "read in full for this per-result inventory; source text not copied into deliverable",
+      "original_reader_as_indexed": "Codex (GPT-6), effort not reported, K76-03 single-reader run"
+    },
+    {
+      "source_locator": "source/notes/reading_passes/codex_web_and_work/K76-04/K76-04_mathnotes.md",
+      "bytes": 10306,
+      "sha256": "807ce4094cf59bad67204dfb1ca1760263267df590a214246637af33881b62ec",
+      "lines": 77,
+      "scope": "read in full for this per-result inventory; source text not copied into deliverable",
+      "original_reader_as_indexed": "GPT-6 Astra or GPT-6.2 Astra (Codex web / Work, effort max)"
+    },
+    {
+      "source_locator": "source/notes/reading_passes/codex_web_and_work/K76-04/K76-04_notes.md",
+      "bytes": 2406,
+      "sha256": "fde58f74bc2396aba38f0ad40aba6e03eb247a6287ca0dd31c4f790ec6276662",
+      "lines": 30,
+      "scope": "read in full for this per-result inventory; source text not copied into deliverable",
+      "original_reader_as_indexed": "GPT-6 Astra or GPT-6.2 Astra (Codex web / Work, effort max)"
+    },
+    {
+      "source_locator": "source/his_text/76/76_scan039.tex",
+      "bytes": 1763,
+      "sha256": "6238d81f5f8c32834b3f3306d2e4c1dd6ad2211c3d3f008269b56901f3d80174",
+      "lines": 15,
+      "scope": "complete supplied transcription reopened for exact source wording; no new facsimile or palaeographic claim"
+    },
+    {
+      "source_locator": "source/his_text/76/76_scan043.tex",
+      "bytes": 775,
+      "sha256": "7542a44018bb65b5435329d2807063c50ba9b530181ae3df68f97108ef4c02a8",
+      "lines": 11,
+      "scope": "complete supplied transcription reopened for exact source wording; no new facsimile or palaeographic claim"
+    },
+    {
+      "source_locator": "source/his_text/76/76_scan046.tex",
+      "bytes": 3585,
+      "sha256": "08e54d52b3027c937637b4c61b753172f7d051628c1528cc42c60368dd275970",
+      "lines": 30,
+      "scope": "complete supplied transcription reopened for exact source wording; no new facsimile or palaeographic claim"
+    },
+    {
+      "source_locator": "source/his_text/76/76_scan050.tex",
+      "bytes": 2978,
+      "sha256": "b48796b7213efa0454794275556d3e62faab03a642f5fc8d27bddafb0730d810",
+      "lines": 23,
+      "scope": "complete supplied transcription reopened for exact source wording; no new facsimile or palaeographic claim"
+    },
+    {
+      "source_locator": "source/his_text/76/76_scan063.tex",
+      "bytes": 1944,
+      "sha256": "23f942ef8dda19c6ab97c2294ab5b979d491d8c7ff14788ba06d975365875ed1",
+      "lines": 25,
+      "scope": "complete supplied transcription reopened for exact source wording; no new facsimile or palaeographic claim"
+    }
+  ],
+  "additional_targeted_reading": [
+    "source/RESULTS_LEDGER_20261201/QUESTIONS.tex:8142–8174",
+    "source/RESULTS_LEDGER_20261201/results/OTHER_other_sources_notes_papers_outside_results.tex:132901–132953;148320–148352",
+    "source/notes/reading_passes/codex_web_and_work/K76-03/K76-03_audit.md:714",
+    "source/notes/reading_passes/codex_web_and_work/K76-04/K76-04_audit.md:144–148;162–166"
+  ],
+  "candidate_scope": "All26 current cartographic statement blocks and exact relevant credit/definition passages inspected; this continuation does not claim another complete proof review.",
+  "recorded_utc": "2026-12-03T17:13:24.193151+00:00"
+}

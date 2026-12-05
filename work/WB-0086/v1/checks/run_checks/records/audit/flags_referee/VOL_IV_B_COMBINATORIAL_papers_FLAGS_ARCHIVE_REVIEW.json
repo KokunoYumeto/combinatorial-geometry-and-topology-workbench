@@ -1,0 +1,80 @@
+{
+  "utc": "2026-12-02T19:57:16.843352+00:00",
+  "files": [
+    {
+      "path": "source/his_text/76/76_scan036.tex",
+      "sha256": "a358d8fc634227a01d3d6bef60d03dfd28c6f981b8a12a2a87e9973f55391bc6",
+      "scope": "entire designated transcription, after independent freeze"
+    },
+    {
+      "path": "source/his_text/76/76_scan037.tex",
+      "sha256": "ba8c39a48cf7d21dde6e46e4d4c0a13daddeef1d62858c2abd9c2c5eb182ea6d",
+      "scope": "entire designated transcription, after independent freeze"
+    },
+    {
+      "path": "source/his_text/76/76_scan038.tex",
+      "sha256": "b20d19b46daeadbc4be01ee051b6f718e546f0d27e246f56862a6b4749f6026a",
+      "scope": "entire designated transcription, after independent freeze"
+    },
+    {
+      "path": "source/his_text/76/76_scan039.tex",
+      "sha256": "6238d81f5f8c32834b3f3306d2e4c1dd6ad2211c3d3f008269b56901f3d80174",
+      "scope": "entire designated transcription, after independent freeze"
+    },
+    {
+      "path": "source/his_text/76/76_scan040.tex",
+      "sha256": "6dd1d56e3fb78431437e280dcd58866a41d0a9d988adb9b1a88a1f83adb80fe4",
+      "scope": "entire designated transcription, after independent freeze"
+    },
+    {
+      "path": "source/his_text/76/76_scan041.tex",
+      "sha256": "b06015307473613828a426b62762dff6d27099ad62903ac66f10a253c7250cc7",
+      "scope": "entire designated transcription, after independent freeze"
+    },
+    {
+      "path": "source/his_text/76/76_scan042.tex",
+      "sha256": "f30062a6db7a63afa8be90de19660eb322d8c1e154ff7df44766adc6b8d9dcd7",
+      "scope": "entire designated transcription, after independent freeze"
+    },
+    {
+      "path": "source/his_text/76/76_scan043.tex",
+      "sha256": "7542a44018bb65b5435329d2807063c50ba9b530181ae3df68f97108ef4c02a8",
+      "scope": "entire designated transcription, after independent freeze"
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K76-03/K76-03_notes.md",
+      "sha256": "f5b2def4404ea68791e49be26c348fbf809427be72e669de6a02b07e6241e53a",
+      "scope": "entire file"
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K76-03/K76-03_mathnotes.md",
+      "sha256": "f94dbf5aa42134993d753c7f6ce285c06c69f96168ba06aa64f5dea2e2fdbe17",
+      "scope": "entire file; non-cartographic topics are not claimed solved"
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K76-03/K76-03_audit.md",
+      "sha256": "4e78d61b527ec216e71a0d1dbcf72a5fffd5659ed50ef4eb695032c8022bcc70",
+      "scope": "all scan36–43 sections, lines93–568 in reviewed version"
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K76-03/K76-03_doubts.md",
+      "sha256": "860af0db57a02531d4f0da4e20c127d571f90f3b99ae5dcaed1d842ef87b7401",
+      "scope": "all rows concerning scans36–43, including retained slips and witness comparison"
+    }
+  ],
+  "optional_facsimile": {
+    "url": "https://grothendieck.umontpellier.fr/76.pdf",
+    "status": "unavailable after bounded 30-second transfer attempt",
+    "elapsed_seconds": 30.19,
+    "usable_pdf_saved": false,
+    "fresh_handwriting_verification_claimed": false
+  },
+  "text_of_record": "designated transcription supplied in source/his_text/76",
+  "doubt_dispositions": [
+    "Boundary dimension slip regularized explicitly by recursive definition.",
+    "Missing sigma0 in one commutation range corrected mathematically, not claimed as different handwriting.",
+    "Generator-wise freedom distinguished from free action of entire infinite group.",
+    "Archive full faithfulness and unrestricted cascade fullness need the precise morphism corrections in C–E.",
+    "No adjunction, product, fibration or duality result inferred."
+  ]
+}

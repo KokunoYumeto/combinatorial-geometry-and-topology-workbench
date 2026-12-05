@@ -1,0 +1,172 @@
+{
+  "utc": "2026-12-02T19:57:16.843352+00:00",
+  "pdf": "VOL_IV_B_COMBINATORIAL_papers/papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_papers_cartographic_flags.pdf",
+  "pdf_sha256": "4804a812f2d85a1ba74496416a8ea385ce6e0b5fccdc421bdb2b78f59431884e",
+  "pages": 23,
+  "renderer": "Poppler pdftoppm -png -r 110",
+  "inspection": "Every individual rendered page opened with view_image and visually read, not just a contact sheet or text extraction.",
+  "results": [
+    {
+      "page": 1,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-01.png",
+      "image_sha256": "088bd7b91579bf05a96bf155b65a5a73ef6f4131326e92440018fb776a8055db",
+      "pass": true,
+      "notes": "Title, abstract and category introduction readable."
+    },
+    {
+      "page": 2,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-02.png",
+      "image_sha256": "ec9a064b3e8af297115c8391d756409bafd9270232d31f9a14b013e5f8b298a2",
+      "pass": true,
+      "notes": "Definitions and group/chamber displays readable; bottom equation not clipped."
+    },
+    {
+      "page": 3,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-03.png",
+      "image_sha256": "99b008a1b0fe6ca5729b05fb921f7293415a0cffd764516392abc6c4df1d8640",
+      "pass": true,
+      "notes": "TheoremA and orthogonality statement readable."
+    },
+    {
+      "page": 4,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-04.png",
+      "image_sha256": "ba7681462490cd0bc82db559ebba67397e904408fb6208645e4e13d4a15ebcae",
+      "pass": true,
+      "notes": "Orthogonality proof, B and C readable."
+    },
+    {
+      "page": 5,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-05.png",
+      "image_sha256": "b515bb34aa8016e088337a4d3b48c22c7d2e2cd3de5d6ea74b08e4d80c97ef5d",
+      "pass": true,
+      "notes": "D and E including unique h readable."
+    },
+    {
+      "page": 6,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-06.png",
+      "image_sha256": "f6e8bbc4c17bde7b7b99bad08d02955f93927cd2cc8d5c1a0d8247a10a77b3ef",
+      "pass": true,
+      "notes": "Prior-work credit, category comparison and Hua locator readable."
+    },
+    {
+      "page": 7,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-07.png",
+      "image_sha256": "cfc056a43b600796c58e4269561c6102ed21878163a018a4e3e82015b5bc4f83",
+      "pass": true,
+      "notes": "Proof overview and coordinate lemma opening readable."
+    },
+    {
+      "page": 8,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-08.png",
+      "image_sha256": "58178ea1af3f06435ab55f129abc38e10d2048691b0c1e0594ea4635a54afabc",
+      "pass": true,
+      "notes": "Coordinate quotient and sheet lemma readable."
+    },
+    {
+      "page": 9,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-09.png",
+      "image_sha256": "87b221be50c5c3358e919ab5be7551c80f92a3a7eac06fd4a998025395aee9dc",
+      "pass": true,
+      "notes": "Parameter lemma and residue lemma readable."
+    },
+    {
+      "page": 10,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-10.png",
+      "image_sha256": "72b87a25f1a313b534b489bce13942d798ef116dbd0c60fb5eace4e6d269e383",
+      "pass": true,
+      "notes": "Normal residue and normalized-cell decomposition proof readable."
+    },
+    {
+      "page": 11,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-11.png",
+      "image_sha256": "0a5996406c3878402ae4d52d47e1c2d594888ccabf0bf6d6b506a4ac292da336",
+      "pass": true,
+      "notes": "Cascade conclusion and manifold lemma readable."
+    },
+    {
+      "page": 12,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-12.png",
+      "image_sha256": "ce14f3e4ad67cd3b670db455124586fcc4737d678d0300a9f1b274646ee8acbf",
+      "pass": true,
+      "notes": "Dimension4 completion and A induction readable."
+    },
+    {
+      "page": 13,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-13.png",
+      "image_sha256": "6b5e077853b90754ce31e9fb1154bcc9b7942434dae1a08bb934f749df56a5e6",
+      "pass": true,
+      "notes": "A conclusion and two-dart obstruction readable."
+    },
+    {
+      "page": 14,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-14.png",
+      "image_sha256": "fe2e086a58ebc53d30d9cffa9b02544fedbaea1750c97bb0c8b4ee60c836e776",
+      "pass": true,
+      "notes": "Low-dimensional algorithms and suspension lemma readable."
+    },
+    {
+      "page": 15,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-15.png",
+      "image_sha256": "639166563d5b9ee06ded16d5b39dfa8174f348c824540ecb944035fbf86819dd",
+      "pass": true,
+      "notes": "Suspension proof and negative reduction opening readable."
+    },
+    {
+      "page": 16,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-16.png",
+      "image_sha256": "d7af24d338a700cfda3122e0502a820bcc6b771b75521094b7dadf519ac96fe6",
+      "pass": true,
+      "notes": "Negative reduction and arbitrary-filtration coordinate lemma readable."
+    },
+    {
+      "page": 17,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-17.png",
+      "image_sha256": "d4fcccf12fb5ec901403b8e1fd1fd4fb2baf3db8de392a9678e191329d88fbf6",
+      "pass": true,
+      "notes": "Map lifts, Alexander formula and sheetwise isotopy lift readable."
+    },
+    {
+      "page": 18,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-18.png",
+      "image_sha256": "c454e69efb64a50103a90d4601bcbe35d8f66af1cace61cca9fdb586da84e829",
+      "pass": true,
+      "notes": "Exact initial-value formula, E proof and propagation lemma readable."
+    },
+    {
+      "page": 19,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-19.png",
+      "image_sha256": "dee20c4f3b9b1d824275e48410a0f02a8aa2c7bda7ae16492038475b025c1045",
+      "pass": true,
+      "notes": "Two-sides lemma and C proof readable."
+    },
+    {
+      "page": 20,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-20.png",
+      "image_sha256": "0dae6b7d9148f5cf6e5e43d914c32f94fccaafd0ba6c6181fee41f29cd9bcb9f",
+      "pass": true,
+      "notes": "Circle and polygon examples and D3 statement readable."
+    },
+    {
+      "page": 21,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-21.png",
+      "image_sha256": "13a4ad9eea909ad458253cf4d54ee35a0e126106b6d40d4ea8d734772ec5e375",
+      "pass": true,
+      "notes": "Literal functor kernel, open questions and method opening readable."
+    },
+    {
+      "page": 22,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-22.png",
+      "image_sha256": "253b98ea2cff39425a176bf0a1fde2dcc0cdd5e595669d6f60eccd952fbb4404",
+      "pass": true,
+      "notes": "Method, reference heading and first bibliography entries readable."
+    },
+    {
+      "page": 23,
+      "image": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGES/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE-23.png",
+      "image_sha256": "f0bfc3c71df1de54daca37bc3e2f2fa9ecfd62c90036d517810b58e85f59ffb1",
+      "pass": true,
+      "notes": "Remaining bibliography entries readable; intentional partial final page."
+    }
+  ],
+  "defects": []
+}

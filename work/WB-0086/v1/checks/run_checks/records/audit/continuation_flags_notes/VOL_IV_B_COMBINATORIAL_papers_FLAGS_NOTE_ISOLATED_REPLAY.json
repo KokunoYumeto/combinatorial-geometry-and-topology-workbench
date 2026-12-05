@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "date_utc": "2026-12-03T17:13:24.193151+00:00",
+  "command": "python -I -S VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py --input VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_ROWS.json --output-dir out",
+  "inputs": [
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py",
+      "sha256": "532f3595f2f6d7652e60f7568f22dc5d32c122ba7be11a886f8720a4a8b21026"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_ROWS.json",
+      "sha256": "ac7ae8532a5c8ef497ab5adf5a4b127df6b4c93e448923c81ddf2024d4309ad6"
+    }
+  ],
+  "rows": 80,
+  "output_sha256": "bcf1cde3bc87d4a88d86defbcbd7bb95b484ca37fb50df4de8f3e0a54eb33e04",
+  "comparison": "byte-identical TSV; full parsed export summary passed",
+  "scope": "Executed in a new empty directory containing only these two delivered own files; no raw source attachments or previous workspace dependencies."
+}

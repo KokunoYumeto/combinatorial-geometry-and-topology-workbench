@@ -1,0 +1,162 @@
+[
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P21/expected/P21.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P21/expected/P21.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "audit/flags_root/VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks_output.json",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P21/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "2d58d12aceefb4c7299b0150083919254ca404da20d8a495ce3b795415915fee",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "2d58d12aceefb4c7299b0150083919254ca404da20d8a495ce3b795415915fee",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P21/inputs/VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks.py",
+        "source_locator": "audit/flags_root/VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks.py"
+      }
+    ],
+    "owner": "cartographic_flags",
+    "prior_run": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P21/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:16.295035+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "2d58d12aceefb4c7299b0150083919254ca404da20d8a495ce3b795415915fee",
+        "source_locator": "audit/flags_root/VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P21",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py VOL_IV_B_COMBINATORIAL_papers_flags_definition_inputs.json results.json",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P42/expected/P42.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P42/expected/P42.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "results.json",
+        "original_expected_locator": "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_results.json",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P42/expected/files/results.json"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "4409494bff6ce8ee7219a317d204a4e090113b9bd4e777bdafec8209317c6e0f",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "4409494bff6ce8ee7219a317d204a4e090113b9bd4e777bdafec8209317c6e0f",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P42/inputs/VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py",
+        "source_locator": "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py"
+      },
+      {
+        "exported_sha256": "a555399c791a04b59cf888bb914611d6e0a857b243f5dc49aa9d965f077c5110",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "a555399c791a04b59cf888bb914611d6e0a857b243f5dc49aa9d965f077c5110",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P42/inputs/VOL_IV_B_COMBINATORIAL_papers_flags_definition_inputs.json",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_flags_definition_inputs.json",
+        "source_locator": "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_inputs.json"
+      }
+    ],
+    "owner": "cartographic_flags",
+    "prior_run": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P42/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:21:37.462268+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "4409494bff6ce8ee7219a317d204a4e090113b9bd4e777bdafec8209317c6e0f",
+        "source_locator": "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P42",
+    "runtime": "Python3; standard library only",
+    "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+  },
+  {
+    "category": "metadata exporter or validator",
+    "command": "python -I -S VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py --input VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_ROWS.json --output-dir out",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P71/expected/P71.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P71/expected/P71.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "out/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT_CHECK.json",
+        "original_expected_locator": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT_CHECK.json",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P71/expected/files/out/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT_CHECK.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "out/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv",
+        "original_expected_locator": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P71/expected/files/out/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "532f3595f2f6d7652e60f7568f22dc5d32c122ba7be11a886f8720a4a8b21026",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "532f3595f2f6d7652e60f7568f22dc5d32c122ba7be11a886f8720a4a8b21026",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P71/inputs/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py",
+        "source_locator": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py"
+      },
+      {
+        "exported_sha256": "ac7ae8532a5c8ef497ab5adf5a4b127df6b4c93e448923c81ddf2024d4309ad6",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "ac7ae8532a5c8ef497ab5adf5a4b127df6b4c93e448923c81ddf2024d4309ad6",
+        "repository_path": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P71/inputs/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_ROWS.json",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_ROWS.json",
+        "source_locator": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_ROWS.json"
+      }
+    ],
+    "owner": "cartographic_flags",
+    "prior_run": "predeposit/LOCAL-cartographic_flags/v0-predeposit/checks/programs/P71/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T17:21:32.803698+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "532f3595f2f6d7652e60f7568f22dc5d32c122ba7be11a886f8720a4a8b21026",
+        "source_locator": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P71",
+    "runtime": "Python3; standard library only",
+    "scope": "Serialization and integrity of 80 explicit flags-note placement judgments. No new source reading or mathematical proof certification."
+  }
+]

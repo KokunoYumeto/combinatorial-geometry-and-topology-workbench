@@ -18,6 +18,7 @@ of surfaces, much of it in answer to questions of Grothendieck's notes on these 
 | [WB-0053](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0053.md) | [Toric sewing and isotopy in Grothendieck's conformal surgery](https://hexagonmath.org/2612.00028) | deposited, version 1 | [`work/WB-0053/v1`](work/WB-0053/v1/README.md) |
 | [WB-0090](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0090.md) | [Grothendieck's convolution programme: coset gradings, torsion lifts, and sharp two-point concentration](https://hexagonmath.org/2612.00472) | deposited, version 2 | [`work/WB-0090/v2`](work/WB-0090/v2/README.md) |
 | [WB-0095](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0095.md) | [Contact enumeration in alternating arrangements: Boolean intervals and Grothendieck's relative-position surfaces](https://hexagonmath.org/2612.00475) | deposited, version 1 | [`work/WB-0095/v1`](work/WB-0095/v1/README.md) |
+| [WB-0086](https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0086.md) | [Grothendieck's finite cartographic sets: normalized cells, recognition, and isotopy](https://hexagonmath.org/2612.00478) | deposited, version 1 | [`work/WB-0086/v1`](work/WB-0086/v1/README.md) |
 
 ## How this repository works
 

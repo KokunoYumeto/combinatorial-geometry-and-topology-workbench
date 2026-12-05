@@ -1,0 +1,143 @@
+{
+  "frozen_utc": "2026-12-02T19:59:06.942165+00:00",
+  "status": "pass after authorized clarifications and explicit prior-work correction",
+  "model": "GPT-6 Astra (OpenAI)",
+  "mode": "ChatGPT Pro",
+  "reasoning_effort": "not separately exposed",
+  "human_check": false,
+  "main_results": "A–E independently reconstructed without deferred proof gap before candidate exposure; subsequently every formal item reviewed",
+  "post_exposure_amendments": [
+    "Explicit sheetwise boundary lift and exact initial value formula",
+    "Uniqueness of flag-fixing factorization h",
+    "30-Nov prepared A–B provenance",
+    "Actual Hua v3 title/date/locus",
+    "Classical orthogonality equivalence and adjacent-level simplification, with Brisson/Cardoze attribution"
+  ],
+  "candidate_pages": 23,
+  "page_inspection": "Every page individually viewed",
+  "build": "three successful pdflatex passes; no warnings or bad boxes",
+  "archive_limitation": "Designated transcription and relevant audits read; optional cote76 original facsimile unavailable after bounded transfer",
+  "search_limitation": "Bounded field-name/platform search, no absolute novelty certificate",
+  "files": [
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_ARCHIVE_REVIEW.json",
+      "sha256": "95c368ed84b343b576a3f113a297daa864528447d5cbb1d53c7bcce7e482efbc",
+      "bytes": 3714
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_EXTRA_DOWNLOADS.json",
+      "sha256": "aa698b2e1b08209049b3e9203df327e167ec93b2831fd1db99fd6fd8f8dee4dd",
+      "bytes": 1798
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_FORMAL_CLAIM_REVIEW.json",
+      "sha256": "43aa09358e7e88b3c482ae5ed0ea3d4a840e2bce32a406f1d7afbbadaa2f29eb",
+      "bytes": 19749
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_FRESH_LITERATURE_SEARCH.json",
+      "sha256": "1794a0bfe41662b6b7b8a847129427b794f97418cb103db0721d80f132c2fd15",
+      "bytes": 5588
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_DERIVATION.md",
+      "sha256": "09c3dc5cfac6466e314dcb5e0e97b5a004178029d14032f62fbc4913afbf6f4d",
+      "bytes": 41683
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_FREEZE.json",
+      "sha256": "7e51bdbc349f4f64455c11322d5f10f0b818c4752664d6c805d7e87f3730c35f",
+      "bytes": 2559
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_REPLAY.json",
+      "sha256": "50f503e71fa62b5d47ec34cb5a7b5e111df6eb241101c9a163d9718156d7b6bf",
+      "bytes": 939
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PAGE_INSPECTION.json",
+      "sha256": "7c0c24f06762345d4771e1a37a1b89527f18b63df0af97e776379756fabf05b2",
+      "bytes": 9040
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_PRIMARY_SOURCE_REVIEW.json",
+      "sha256": "10c4a0a677486aa1cbdaa561857c5fdf901e71daa272ac29ea83802f5cc8e53f",
+      "bytes": 8004
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_REFEREE_BUILD.json",
+      "sha256": "3fc0cf3bf27eba9d9329a7cb6546f2cfd556f7bd2d9efbcf7fe055a66ff261a8",
+      "bytes": 1277
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_REFEREE_BUILD_INITIAL_ENV_FAILURE.json",
+      "sha256": "37003231169503cef3e4ad8ee56fa120d2fa026cfb12c24fbf81f02d7edc32a9",
+      "bytes": 808
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_REFEREE_BUILD_PASS_1.txt",
+      "sha256": "d6fd1f9b170fa88c6545590d6ba7345ec585ef1646f3eb4cb6b9421cb718ab71",
+      "bytes": 7443
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_REFEREE_BUILD_PASS_1_INITIAL_ENV_FAILURE.txt",
+      "sha256": "9329b131d74f9ddc35250536c8c8fb6718bd5a396e150689beb93de42c2d2a27",
+      "bytes": 4963
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_REFEREE_BUILD_PASS_2.txt",
+      "sha256": "bfa866406e3c23defaaf6df9e89bd5b4084179071e2c0992b2d04796eff2d8e2",
+      "bytes": 6684
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_REFEREE_BUILD_PASS_3.txt",
+      "sha256": "bfa866406e3c23defaaf6df9e89bd5b4084179071e2c0992b2d04796eff2d8e2",
+      "bytes": 6684
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_ROOT_CHECKER_REPLAY.json",
+      "sha256": "5e111fca28c89dce61e53ada6a9be98f1286b92847ece6fed3b41fb879ff7dd0",
+      "bytes": 1025
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_HUA_DOWNLOAD.json",
+      "sha256": "a33f57ad3ea2eee36a16f829fa6db23f6244640f0972540cebe05f015f004ddd",
+      "bytes": 2053
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py",
+      "sha256": "4409494bff6ce8ee7219a317d204a4e090113b9bd4e777bdafec8209317c6e0f",
+      "bytes": 9712
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_inputs.json",
+      "sha256": "a555399c791a04b59cf888bb914611d6e0a857b243f5dc49aa9d965f077c5110",
+      "bytes": 231
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_results.json",
+      "sha256": "d9d5f73f067bf754b3f0c94e055ddf2a1eb6bd0299392e12ec16532da07817f0",
+      "bytes": 4489
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_papers_REFEREE_FLAGS.md",
+      "sha256": "9fb87a7c8b18e82e1db759d3aa19a6a724741eeb0e6db35e61bf8db711e28ac4",
+      "bytes": 33525
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_papers_cartographic_flags.pdf",
+      "sha256": "4804a812f2d85a1ba74496416a8ea385ce6e0b5fccdc421bdb2b78f59431884e",
+      "bytes": 387211
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_papers_cartographic_flags.tex",
+      "sha256": "f57ea95eaaca0702495d2b5450bc546e6ce6e1f16b8e0806ed0956af8cbc5e51",
+      "bytes": 85040
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers/papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_papers_flags_references.tex",
+      "sha256": "8fcca6fb319537140fcd0fd8e59925337059bddd2cf761991cb6dca535c7f044",
+      "bytes": 3937
+    }
+  ]
+}

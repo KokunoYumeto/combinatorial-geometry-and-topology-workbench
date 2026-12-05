@@ -1,0 +1,147 @@
+{
+  "utc": "2026-12-02T19:57:16.843352+00:00",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "reasoning_effort": "not separately exposed",
+  "human_check": false,
+  "sources": [
+    {
+      "source": "Voevodsky 1990",
+      "url": "https://www.math.ias.edu/Voevodsky/other/Voevodsky1990.pdf",
+      "reading_scope": "All four pages; especially §§2.0–2.5 and 3.1,3.5–3.6.",
+      "comparison": "Cartographic chamber construction and distinct covering category; normalization issue.",
+      "path": "external/flags_root/voevodsky.pdf",
+      "sha256": "01d175b73ac79472baab46f7d4383f5836566a9655055007266ab03e80b4ef11",
+      "bytes": 191589
+    },
+    {
+      "source": "Brisson 1993",
+      "url": "https://www.cs.cmu.edu/afs/cs/academic/class/15456-s13/Handouts/Brisson-93.pdf",
+      "reading_scope": "§3 pp393–395, Theorem2 pp409–410, introductory scope.",
+      "comparison": "Finite regular CW subdivisions; object reconstruction, not all-map isotopy classification.",
+      "path": "external/flags_referee/VOL_IV_B_COMBINATORIAL_papers_brisson1993.pdf",
+      "sha256": "0bf11be672455d12de80cb554dc82164cbe22e8ec1e1ac9d72dbf36c113353f2",
+      "bytes": 2684408
+    },
+    {
+      "source": "Cardoze, Miller and Phillips 2006",
+      "url": "https://www.cs.cmu.edu/~tp517/papers/cardoze06representing.pdf",
+      "reading_scope": "pp249–255; §§5–6 pp260–262; relevant later discussion pp263–264. Definition3 p255.",
+      "comparison": "Condition (R) is exactly the prior orthogonality axiom; adjacent-level test derived during referee stage.",
+      "path": "external/flags_referee/VOL_IV_B_COMBINATORIAL_papers_cardoze2006.pdf",
+      "sha256": "6bb0569763d24f0e816fcbd1224a6b5d526902bbf4ab9588294b0c6a1b986448",
+      "bytes": 588932
+    },
+    {
+      "source": "Alayrangues et al. 2008",
+      "url": "https://doi.org/10.1007/s10851-008-0084-3",
+      "reading_scope": "Definition5; §2.4 pp8–9; Theorems21–24 and surrounding text; Figure14 p16 visually inspected.",
+      "comparison": "Two-dart example is prior work; equivalence for generalized maps without multi-incidence and n-surfaces.",
+      "path": "external/flags_root/alayrangues2008.pdf",
+      "sha256": "b4305c5f231dffab88af5fe925ee1aabde80690270cbe3f575b0eb47a8770124",
+      "bytes": 1360183
+    },
+    {
+      "source": "Edwards 1980",
+      "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/rde001.pdf",
+      "reading_scope": "Entire cited §8 pp118–119.",
+      "comparison": "Polyhedral-topological manifold criterion, printed with dimension4 exception.",
+      "path": "external/flags_root/edwards.pdf",
+      "sha256": "d83a1c216c922c587bca051cd4db2dead7796e89553e10337abedff711bba619",
+      "bytes": 1783291
+    },
+    {
+      "source": "Edwards electronic suspension manuscript",
+      "url": "https://bpb-us-w2.wpmucdn.com/sites.uwm.edu/dist/3/337/files/2016/10/suspensions-yrvtyw.pdf",
+      "reading_scope": "Title/editorial abstract; Prologue §1.2 Theorem2 and definitions/proof pp4–6.",
+      "comparison": "Independent verification of classical link criterion; not full manuscript read.",
+      "path": "external/flags_referee/VOL_IV_B_COMBINATORIAL_papers_edwards_suspensions.pdf",
+      "sha256": "4463501069848a679dd5eb30ccf79003756e1072a1e195f285f2bb029e28247d",
+      "bytes": 1235134
+    },
+    {
+      "source": "Freedman 1982",
+      "url": "https://doi.org/10.4310/jdg/1214437136",
+      "reading_scope": "Corollaries1.3 and1.3-prime with proof context p367.",
+      "comparison": "Historical four-dimensional end characterization; current manuscript supplies separate Poincare argument.",
+      "path": "external/flags_root/freedman1982.pdf",
+      "sha256": "e1f8fa0954129889038b709a41e5583488e8527831351558af176b8326a713c7",
+      "bytes": 8643334
+    },
+    {
+      "source": "Morgan and Tian 2007",
+      "url": "https://www.claymath.org/wp-content/uploads/2022/03/Ricci-pdf.pdf",
+      "reading_scope": "Printed ix opening footnote and printed x Corollary0.2(a), plus immediate context.",
+      "comparison": "Closed simply connected topological3-manifold is S3; category passage explicit.",
+      "path": "external/flags_referee/VOL_IV_B_COMBINATORIAL_papers_morgan_tian2007.pdf",
+      "sha256": "7c9db0c1577c0c59b2c0fb90a4a7dcf8cc7a45388fc9a39f1998cc636f2d5276",
+      "bytes": 4362939
+    },
+    {
+      "source": "Thompson 1994",
+      "url": "https://math.ucdavis.edu/~thompson/thin-paper.aat.pdf",
+      "reading_scope": "Theorem1 and introductory algorithm discussion p613.",
+      "comparison": "Sphere recognition requires verified3-manifold input.",
+      "path": "external/flags_referee/VOL_IV_B_COMBINATORIAL_papers_thompson1994.pdf",
+      "sha256": "ff6df67f7650424bbee6e1806bdf8ce7020040559ee26c9d3ca314b31e02db13",
+      "bytes": 192170
+    },
+    {
+      "source": "Novikov in Volodin et al.1974",
+      "url": "https://homepage.mi-ras.ru/~snovikov/177.pdf",
+      "reading_scope": "All original scanned pp169–171, §10 Theorem and Lemmas1–2, visually read.",
+      "comparison": "Fixed dimension at least5 effective sphere/nontrivial-pi1 family; no reliance on earlier3-sphere proposal.",
+      "path": "external/flags_root/novikov.pdf",
+      "sha256": "4b64567160358834cc683d05e7da6c9d554bd4f195b8fa96aa2966e8ece55bff",
+      "bytes": 1457035
+    },
+    {
+      "source": "Hatcher 2002",
+      "url": "https://pi.math.cornell.edu/~hatcher/AT/AT.pdf",
+      "reading_scope": "Theorem1.38 p67 through primary PDF web retrieval.",
+      "comparison": "Connected covering of simply connected open ball."
+    },
+    {
+      "source": "Putman n.d.",
+      "url": "https://academicweb.nd.edu/~andyp/notes/ClassificationSurfacesLong.pdf",
+      "reading_scope": "Theorem4.12 p13 and proof opening p17 via author PDF.",
+      "comparison": "Classification of connected closed surfaces."
+    },
+    {
+      "source": "Jones and Singerman 1978",
+      "url": "https://www.academia.edu/54164268/Theory_of_maps_on_orientable_surfaces",
+      "reading_scope": "Article text §2 pp279–280; §3 Proposition3.1/Corollary3.2 pp281–282; §5 Propositions5.3/5.5 pp292–293.",
+      "comparison": "Actual morphisms and dart-fixing kernel directly read. Publisher PDF retrieval unavailable; no full article review claimed."
+    },
+    {
+      "source": "Hua 2026 v3",
+      "url": "https://hexagonmath.org/pdf/2611.00125v3",
+      "reading_scope": "Title page; all §57 pp286–288; landing history and author version comments.",
+      "comparison": "Theorem57.2 is partial-flag group gluing for scans27–28. No Lean execution. Actual title differs from landing title.",
+      "path": "external/flags_referee/VOL_IV_B_COMBINATORIAL_papers_hua_2611_00125v3.pdf",
+      "sha256": "91bca0c58d8622873bf6e208dcc95dd63612e20723d6e17ddf2a268cb98c4656",
+      "bytes": 3610273
+    },
+    {
+      "source": "Tancer and Tonkonog 2012",
+      "url": "https://arxiv.org/pdf/1205.6082v2",
+      "reading_scope": "Theorem3.1 and immediate explanation PDF p8 via web.",
+      "comparison": "Separate primary exposition of the exact Novikov promise; underlying cited appendix not thereby certified."
+    },
+    {
+      "source": "Pascual et al.2022",
+      "url": "https://romainpascual.fr/publication/2022/scp2022topology/scp2022topology.pdf",
+      "reading_scope": "Publisher and author abstract/metadata; Definition10 in author PDF.",
+      "comparison": "Graph rewrite consistency, a different map question; partial reading only.",
+      "path": "external/flags_referee/VOL_IV_B_COMBINATORIAL_papers_pascual2022.pdf",
+      "sha256": "3c1b210b629e3843e2c404768c94625993bc9730b563a133e5c8ac8cadfe94ba",
+      "bytes": 5278196
+    },
+    {
+      "source": "Wilson 2012",
+      "url": "https://www.mdpi.com/2073-8994/4/2/265",
+      "reading_scope": "Publisher abstract and §5 construction/definitions.",
+      "comparison": "Neighboring maniplex terminology, not a source for E."
+    }
+  ],
+  "full_source_claims_are_limited_to_explicit_scopes": true
+}

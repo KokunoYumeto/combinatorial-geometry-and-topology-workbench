@@ -1,0 +1,601 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./VOL_IV_B_COMBINATORIAL_papers_cartographic_flags.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(runtime/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(runtime/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(runtime/usr/share/texmf/tex/latex/lm/lmodern.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(runtime/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/mathtools/mathtools.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(runtime/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(runtime/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(runtime/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(runtime/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(runtime/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(runtime/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(runtime/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(runtime/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(runtime/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/bookmark/bookmark.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
+(runtime/usr/share/texmf/tex/latex/lm/t1lmr.fd)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file VOL_IV_B_COMBINATORIAL_papers_cartographic_flags.aux.
+(runtime/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(runtime/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(runtime/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (runtime/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(runtime/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(runtime/usr/share/texmf/tex/latex/lm/ot1lmr.fd)
+(runtime/usr/share/texmf/tex/latex/lm/omllmm.fd)
+(runtime/usr/share/texmf/tex/latex/lm/omslmsy.fd)
+(runtime/usr/share/texmf/tex/latex/lm/omxlmex.fd)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(runtime/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+Package natbib Warning: Citation `Grothendieck76' on page 1 undefined on input 
+line 39.
+
+
+[1{runtime/tmp/vol_ivb_tex_local/pdftex.map}{runtime/usr/share/texmf/fonts/enc/dvips/lm/lm-ec
+.enc}{runtime/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{runtime/usr/share/texmf/fonts/enc
+/dvips/lm/lm-mathit.enc}{runtime/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}]
+
+LaTeX Warning: Reference `def-flags-filtration' on page 2 undefined on input li
+ne 59.
+
+
+LaTeX Warning: Reference `sec-flags-necessity' on page 2 undefined on input lin
+e 61.
+
+
+LaTeX Warning: Reference `def-flags-chambers' on page 2 undefined on input line
+ 100.
+
+
+[2{runtime/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}]
+
+LaTeX Warning: Reference `lem-flags-coordinate' on page 3 undefined on input li
+ne 102.
+
+
+LaTeX Warning: Reference `eq-flags-group' on page 3 undefined on input line 116
+.
+
+
+LaTeX Warning: Reference `def-flags-filtration' on page 3 undefined on input li
+ne 116.
+
+
+LaTeX Warning: Reference `thm-flags-recognition' on page 3 undefined on input l
+ine 128.
+
+
+[3]
+
+LaTeX Warning: Reference `eq-flags-top-bijection' on page 4 undefined on input 
+line 150.
+
+
+LaTeX Warning: Reference `thm-flags-maps' on page 4 undefined on input line 162
+.
+
+
+[4]
+
+LaTeX Warning: Reference `thm-flags-maps' on page 5 undefined on input line 172
+.
+
+
+LaTeX Warning: Reference `thm-flags-cascade-maps' on page 5 undefined on input 
+line 172.
+
+
+Package natbib Warning: Citation `Voevodsky1990' on page 5 undefined on input l
+ine 178.
+
+
+Package natbib Warning: Citation `Alayrangues2008' on page 5 undefined on input
+ line 180.
+
+
+LaTeX Warning: Reference `prop-flags-two-darts' on page 5 undefined on input li
+ne 180.
+
+
+Package natbib Warning: Citation `Edwards1980' on page 5 undefined on input lin
+e 182.
+
+
+Package natbib Warning: Citation `Freedman1982' on page 5 undefined on input li
+ne 182.
+
+
+Package natbib Warning: Citation `MorganTian2007' on page 5 undefined on input 
+line 182.
+
+
+Package natbib Warning: Citation `Thompson1994' on page 5 undefined on input li
+ne 182.
+
+
+Package natbib Warning: Citation `Novikov1974' on page 5 undefined on input lin
+e 182.
+
+
+LaTeX Warning: Reference `thm-flags-obstructions' on page 5 undefined on input 
+line 184.
+
+
+Package natbib Warning: Citation `JonesSingerman1978' on page 5 undefined on in
+put line 186.
+
+
+Package natbib Warning: Citation `Voevodsky1990' on page 5 undefined on input l
+ine 186.
+
+
+LaTeX Warning: Reference `prop-flags-js' on page 5 undefined on input line 186.
+
+
+
+LaTeX Warning: Reference `prop-flags-polygon-map' on page 5 undefined on input 
+line 186.
+
+
+[5]
+
+Package natbib Warning: Citation `HuaFlags2026' on page 6 undefined on input li
+ne 188.
+
+
+LaTeX Warning: Reference `eq-flags-cascade' on page 6 undefined on input line 1
+94.
+
+
+LaTeX Warning: Reference `thm-flags-maps' on page 6 undefined on input line 202
+.
+
+
+[6]
+
+LaTeX Warning: Reference `eq-flags-chamber' on page 7 undefined on input line 2
+09.
+
+
+LaTeX Warning: Reference `def-flags-chambers' on page 7 undefined on input line
+ 215.
+
+
+[7]
+
+Package natbib Warning: Citation `HatcherFlags' on page 8 undefined on input li
+ne 242.
+
+
+LaTeX Warning: Reference `lem-flags-sheet' on page 8 undefined on input line 24
+2.
+
+
+LaTeX Warning: Reference `lem-flags-sheet' on page 8 undefined on input line 25
+3.
+
+
+LaTeX Warning: Reference `lem-flags-sheet' on page 8 undefined on input line 25
+5.
+
+
+[8]
+
+LaTeX Warning: Reference `def-flags-filtration' on page 9 undefined on input li
+ne 274.
+
+
+LaTeX Warning: Reference `eq-flags-group' on page 9 undefined on input line 274
+.
+
+
+LaTeX Warning: Reference `eq-flags-cascade' on page 9 undefined on input line 2
+74.
+
+
+LaTeX Warning: Reference `lem-flags-sheet' on page 9 undefined on input line 27
+7.
+
+
+[9]
+
+LaTeX Warning: Reference `eq-flags-group' on page 10 undefined on input line 28
+3.
+
+
+LaTeX Warning: Reference `lem-flags-residues' on page 10 undefined on input lin
+e 285.
+
+
+LaTeX Warning: Reference `eq-flags-cascade' on page 10 undefined on input line 
+287.
+
+
+LaTeX Warning: Reference `lem-flags-residues' on page 10 undefined on input lin
+e 289.
+
+
+LaTeX Warning: Reference `lem-flags-sheet' on page 10 undefined on input line 2
+89.
+
+
+LaTeX Warning: Reference `def-flags-linktest' on page 10 undefined on input lin
+e 297.
+
+
+Package natbib Warning: Citation `Edwards1980' on page 10 undefined on input li
+ne 300.
+
+
+Package natbib Warning: Citation `Freedman1982' on page 10 undefined on input l
+ine 300.
+
+
+[10]
+
+Package natbib Warning: Citation `PutmanSurfaces' on page 11 undefined on input
+ line 302.
+
+
+Package natbib Warning: Citation `MorganTian2007' on page 11 undefined on input
+ line 304.
+
+
+LaTeX Warning: Reference `thm-flags-recognition' on page 11 undefined on input 
+line 313.
+
+
+LaTeX Warning: Reference `prop-flags-cascade' on page 11 undefined on input lin
+e 314.
+
+
+LaTeX Warning: Reference `lem-flags-coordinate' on page 11 undefined on input l
+ine 314.
+
+
+LaTeX Warning: Reference `lem-flags-manifold' on page 11 undefined on input lin
+e 314.
+
+
+LaTeX Warning: Reference `lem-flags-coordinate' on page 11 undefined on input l
+ine 316.
+
+
+[11]
+
+LaTeX Warning: Reference `lem-flags-manifold' on page 12 undefined on input lin
+e 331.
+
+
+LaTeX Warning: Reference `def-flags-filtration' on page 12 undefined on input l
+ine 335.
+
+
+LaTeX Warning: Reference `lem-flags-coordinate' on page 12 undefined on input l
+ine 335.
+
+
+LaTeX Warning: Reference `lem-flags-manifold' on page 12 undefined on input lin
+e 337.
+
+
+LaTeX Warning: Reference `prop-flags-cascade' on page 12 undefined on input lin
+e 348.
+
+
+Package natbib Warning: Citation `Alayrangues2008' on page 12 undefined on inpu
+t line 350.
+
+
+LaTeX Warning: Reference `def-flags-filtration' on page 12 undefined on input l
+ine 350.
+
+
+[12]
+
+LaTeX Warning: Reference `thm-flags-algorithms' on page 13 undefined on input l
+ine 357.
+
+
+Package natbib Warning: Citation `PutmanSurfaces' on page 13 undefined on input
+ line 365.
+
+
+LaTeX Warning: Reference `lem-flags-manifold' on page 13 undefined on input lin
+e 367.
+
+
+Package natbib Warning: Citation `Thompson1994' on page 13 undefined on input l
+ine 367.
+
+
+LaTeX Warning: Reference `lem-flags-manifold' on page 13 undefined on input lin
+e 369.
+
+
+Package natbib Warning: Citation `MorganTian2007' on page 13 undefined on input
+ line 369.
+
+
+Package natbib Warning: Citation `Voevodsky1990' on page 13 undefined on input 
+line 372.
+
+
+[13]
+
+LaTeX Warning: Reference `lem-flags-residues' on page 14 undefined on input lin
+e 392.
+
+
+LaTeX Warning: Reference `thm-flags-algorithms' on page 14 undefined on input l
+ine 403.
+
+
+LaTeX Warning: Reference `lem-flags-coordinate' on page 14 undefined on input l
+ine 406.
+
+
+LaTeX Warning: Reference `prop-flags-lowtests' on page 14 undefined on input li
+ne 406.
+
+
+LaTeX Warning: Reference `thm-flags-recognition' on page 14 undefined on input 
+line 406.
+
+
+[14]
+
+Package natbib Warning: Citation `Novikov1974' on page 15 undefined on input li
+ne 408.
+
+
+LaTeX Warning: Reference `lem-flags-suspension' on page 15 undefined on input l
+ine 410.
+
+
+LaTeX Warning: Reference `lem-flags-suspension' on page 15 undefined on input l
+ine 412.
+
+
+LaTeX Warning: Reference `thm-flags-recognition' on page 15 undefined on input 
+line 412.
+
+
+LaTeX Warning: Reference `thm-flags-recognition' on page 15 undefined on input 
+line 415.
+
+
+LaTeX Warning: Reference `thm-flags-algorithms' on page 15 undefined on input l
+ine 415.
+
+
+LaTeX Warning: Reference `thm-flags-cascade-maps' on page 15 undefined on input
+ line 420.
+
+
+LaTeX Warning: Reference `prop-flags-cascade' on page 15 undefined on input lin
+e 420.
+
+
+LaTeX Warning: Reference `prop-flags-cascade' on page 15 undefined on input lin
+e 426.
+
+
+[15]
+
+LaTeX Warning: Reference `lem-flags-sheet' on page 16 undefined on input line 4
+35.
+
+
+LaTeX Warning: Reference `lem-flags-parameter' on page 16 undefined on input li
+ne 439.
+
+
+LaTeX Warning: Reference `lem-flags-parameter' on page 16 undefined on input li
+ne 459.
+
+
+[16]
+
+LaTeX Warning: Reference `thm-flags-cascade-maps' on page 17 undefined on input
+ line 462.
+
+
+LaTeX Warning: Reference `lem-flags-map-lifts' on page 17 undefined on input li
+ne 463.
+
+
+LaTeX Warning: Reference `lem-flags-general-coordinates' on page 17 undefined o
+n input line 463.
+
+
+LaTeX Warning: Reference `lem-flags-flag-isotopy' on page 17 undefined on input
+ line 469.
+
+
+LaTeX Warning: Reference `lem-flags-map-lifts' on page 17 undefined on input li
+ne 469.
+
+
+LaTeX Warning: Reference `eq-flags-top-bijection' on page 17 undefined on input
+ line 475.
+
+
+LaTeX Warning: Reference `prop-flags-cascade' on page 17 undefined on input lin
+e 489.
+
+
+[17]
+
+LaTeX Warning: Reference `thm-flags-maps' on page 18 undefined on input line 49
+4.
+
+
+LaTeX Warning: Reference `thm-flags-recognition' on page 18 undefined on input 
+line 495.
+
+
+LaTeX Warning: Reference `lem-flags-map-lifts' on page 18 undefined on input li
+ne 495.
+
+
+LaTeX Warning: Reference `lem-flags-two-sides' on page 18 undefined on input li
+ne 495.
+
+
+LaTeX Warning: Reference `eq-flags-top-bijection' on page 18 undefined on input
+ line 497.
+
+
+LaTeX Warning: Reference `lem-flags-top-propagation' on page 18 undefined on in
+put line 497.
+
+
+LaTeX Warning: Reference `thm-flags-cascade-maps' on page 18 undefined on input
+ line 497.
+
+
+LaTeX Warning: Reference `thm-flags-obstructions' on page 18 undefined on input
+ line 505.
+
+
+[18]
+
+LaTeX Warning: Reference `lem-flags-sheet' on page 19 undefined on input line 5
+35.
+
+
+LaTeX Warning: Reference `eq-flags-top-bijection' on page 19 undefined on input
+ line 535.
+
+
+Package natbib Warning: Citation `JonesSingerman1978' on page 19 undefined on i
+nput line 539.
+
+
+LaTeX Warning: Reference `thm-flags-cascade-maps' on page 19 undefined on input
+ line 549.
+
+
+[19]
+
+LaTeX Warning: Reference `thm-flags-obstructions' on page 20 undefined on input
+ line 552.
+
+
+LaTeX Warning: Reference `prop-flags-fold' on page 20 undefined on input line 5
+53.
+
+
+LaTeX Warning: Reference `prop-flags-polygon-map' on page 20 undefined on input
+ line 553.
+
+
+LaTeX Warning: Reference `prop-flags-js' on page 20 undefined on input line 553
+.
+
+
+LaTeX Warning: Reference `prop-flags-polygon-map' on page 20 undefined on input
+ line 556.
+
+
+LaTeX Warning: Reference `thm-flags-maps' on page 20 undefined on input line 56
+2.
+
+
+LaTeX Warning: Reference `thm-flags-cascade-maps' on page 20 undefined on input
+ line 562.
+
+
+Package natbib Warning: Citation `Edwards1980' on page 20 undefined on input li
+ne 564.
+
+(runtime/usr/share/texmf/tex/latex/lm/t1lmtt.fd)
+(./VOL_IV_B_COMBINATORIAL_papers_flags_references.tex
+[20])
+
+Package natbib Warning: There were undefined citations.
+
+
+[21] (./VOL_IV_B_COMBINATORIAL_papers_cartographic_flags.aux
+
+Package natbib Warning: Citation(s) may have changed.
+(natbib)                Rerun to get citations correct.
+
+)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )<runtime/usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb><runtime/usr/share/texmf/fonts/ty
+pe1/public/lm/lmbx12.pfb><runtime/usr/share/texmf/fonts/type1/public/lm/lmex10.pfb></u
+sr/share/texmf/fonts/type1/public/lm/lmmi10.pfb><runtime/usr/share/texmf/fonts/type1/p
+ublic/lm/lmmi6.pfb><runtime/usr/share/texmf/fonts/type1/public/lm/lmmi8.pfb><runtime/usr/shar
+e/texmf/fonts/type1/public/lm/lmr10.pfb><runtime/usr/share/texmf/fonts/type1/public/lm
+/lmr12.pfb><runtime/usr/share/texmf/fonts/type1/public/lm/lmr17.pfb><runtime/usr/share/texmf/
+fonts/type1/public/lm/lmr8.pfb><runtime/usr/share/texmf/fonts/type1/public/lm/lmri10.p
+fb><runtime/usr/share/texmf/fonts/type1/public/lm/lmsy10.pfb><runtime/usr/share/texmf/fonts/t
+ype1/public/lm/lmsy8.pfb><runtime/usr/share/texmf/fonts/type1/public/lm/lmtt10.pfb></u
+sr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on VOL_IV_B_COMBINATORIAL_papers_cartographic_flags.pdf (21 page
+s, 371817 bytes).
+Transcript written on VOL_IV_B_COMBINATORIAL_papers_cartographic_flags.log.

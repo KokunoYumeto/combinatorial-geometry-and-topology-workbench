@@ -1,0 +1,499 @@
+{
+  "utc": "2026-12-02T19:57:16.843352+00:00",
+  "current_source": "VOL_IV_B_COMBINATORIAL_papers/papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_papers_cartographic_flags.tex",
+  "current_sha256": "f57ea95eaaca0702495d2b5450bc546e6ce6e1f16b8e0806ed0956af8cbc5e51",
+  "formal_item_count": 26,
+  "items": [
+    {
+      "type": "definition",
+      "title": "Admissible ball filtration",
+      "label": "def-flags-filtration",
+      "line": 47,
+      "verdict": "pass",
+      "reason": "Coherent recursive finite-ball definition; finite characteristic fibres, inverse-image boundary filtration, and empty sheet collections are explicit.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "definition",
+      "title": "Chambers and lower quotients",
+      "label": "def-flags-chambers",
+      "line": 75,
+      "verdict": "pass",
+      "reason": "Quotients and operator descent use the correct separated indices; no unsupported descent of the top operator on a lower quotient.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "definition",
+      "title": "The topological link test",
+      "label": "def-flags-linktest",
+      "line": 104,
+      "verdict": "pass",
+      "reason": "Integral local homology, vertex fundamental groups, purity and empty-sphere convention have the required scope.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "maintheorem",
+      "title": "Exact recognition",
+      "label": "thm-flags-recognition",
+      "line": 115,
+      "verdict": "pass",
+      "reason": "A holds in both directions; recursive boundaries, finite attachment, normal residues and connected/transitive equivalence checked.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "remark",
+      "title": "The classical orthogonality form of (R)",
+      "label": "rem-flags-orthogonality",
+      "line": 127,
+      "verdict": "pass",
+      "reason": "Complete equivalence with the prior axiom; adjacent instances imply the whole family by successively shrinking the higher orbit. Added after the blind freeze.",
+      "stage": "post-freeze literature derivation"
+    },
+    {
+      "type": "maintheorem",
+      "title": "Decision and undecidability",
+      "label": "thm-flags-algorithms",
+      "line": 143,
+      "verdict": "pass",
+      "reason": "B has correct input promises and exact ranges; no result asserted in dimension five.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "maintheorem",
+      "title": "The corrected cartographic equivalence",
+      "label": "thm-flags-maps",
+      "line": 155,
+      "verdict": "pass",
+      "reason": "C is a category equivalence after both restrictions; morphism composition and restricted uniqueness isotopies checked.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "maintheorem",
+      "title": "Three failures without the morphism qualifications",
+      "label": "thm-flags-obstructions",
+      "line": 169,
+      "verdict": "pass",
+      "reason": "D’s three failures are separate and valid, including the literal classical functor qualification.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "maintheorem",
+      "title": "All admissible maps through incidence cascades",
+      "label": "thm-flags-cascade-maps",
+      "line": 182,
+      "verdict": "pass",
+      "reason": "E holds for arbitrary finite admissible spaces; existence, exact gluing, unique factorization and isotopy proved.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "lemma",
+      "title": "The coordinate quotient",
+      "label": "lem-flags-coordinate",
+      "line": 228,
+      "verdict": "pass",
+      "reason": "Retained and checked, including actual face identities.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "lemma",
+      "title": "Extension of a finite sheet",
+      "label": "lem-flags-sheet",
+      "line": 247,
+      "verdict": "pass",
+      "reason": "Retained; supplies the map extension argument as well.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "lemma",
+      "title": "Extension with a compact interval parameter",
+      "label": "lem-flags-parameter",
+      "line": 265,
+      "verdict": "pass",
+      "reason": "Joint extension works at boundary and parameter endpoints; no unjustified inverse-family continuity assumption.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "lemma",
+      "title": "Connectivity of normal residues",
+      "label": "lem-flags-residues",
+      "line": 278,
+      "verdict": "pass",
+      "reason": "Retained; needed both for A and the negative reduction.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "proposition",
+      "title": "The flag cascade of an admissible manifold",
+      "label": "prop-flags-cascade",
+      "line": 293,
+      "verdict": "pass",
+      "reason": "Retained; checked against normalized attachments.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "lemma",
+      "title": "The manifold test, including dimension four",
+      "label": "lem-flags-manifold",
+      "line": 316,
+      "verdict": "pass",
+      "reason": "Retained with precise Edwards/Freedman/Morgan–Tian source comparison.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "proposition",
+      "title": "The known two-dart example as a filtration obstruction",
+      "label": "prop-flags-two-darts",
+      "line": 362,
+      "verdict": "pass",
+      "reason": "Retained; exact Alayrangues et al. figure freshly inspected.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "proposition",
+      "title": "Effective tests in the required low dimensions",
+      "label": "prop-flags-lowtests",
+      "line": 379,
+      "verdict": "pass",
+      "reason": "Retained; manifold promises before Thompson explicitly checked.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "lemma",
+      "title": "Flags recover these suspensions",
+      "label": "lem-flags-suspension",
+      "line": 394,
+      "verdict": "pass",
+      "reason": "Retained; no normalization loss in the reduction.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "lemma",
+      "title": "Coordinates for arbitrary admissible filtrations",
+      "label": "lem-flags-general-coordinates",
+      "line": 442,
+      "verdict": "pass",
+      "reason": "Finite sheet uniqueness makes boundary coordinate pullbacks compatible in arbitrary admissible spaces.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "lemma",
+      "title": "Admissible maps and their normalized lifts",
+      "label": "lem-flags-map-lifts",
+      "line": 451,
+      "verdict": "pass",
+      "reason": "Open-cell covering, normalized lift, lower transition compatibility, and isotopy constancy checked.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "lemma",
+      "title": "Homeomorphisms fixing incidence flags",
+      "label": "lem-flags-flag-isotopy",
+      "line": 462,
+      "verdict": "pass",
+      "reason": "Sheetwise lift, exact initial-value extension and relative-boundary Alexander formula now explicit.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "lemma",
+      "title": "Top-residue bijectivity propagates",
+      "label": "lem-flags-top-propagation",
+      "line": 506,
+      "verdict": "pass",
+      "reason": "Top-orbit bijection propagates down via quotient diagrams and (R), including (j=0).",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "lemma",
+      "title": "The two sides of a codimension-one stratum",
+      "label": "lem-flags-two-sides",
+      "line": 517,
+      "verdict": "pass",
+      "reason": "Two-half-ball local test proves the exact relation between top equivariance and the restricted condition.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "proposition",
+      "title": "A stratum-covering map can fold",
+      "label": "prop-flags-fold",
+      "line": 536,
+      "verdict": "pass",
+      "reason": "Six-to-three circle example has finite fibres and stratum coverings but fails top equivariance.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "proposition",
+      "title": "Equivariance does not fill a normalized cell",
+      "label": "prop-flags-polygon-map",
+      "line": 549,
+      "verdict": "pass",
+      "reason": "Divisibility reduction is equivariant; a proper residue collapse obstructs extension over normalized disks.",
+      "stage": "independent reconstruction then full manuscript review"
+    },
+    {
+      "type": "proposition",
+      "title": "The literal classical functor has a kernel",
+      "label": "prop-flags-js",
+      "line": 570,
+      "verdict": "pass",
+      "reason": "Actual-map kernel follows from a face-supported homeomorphism; claims about the cited source are carefully delimited.",
+      "stage": "independent reconstruction then full manuscript review"
+    }
+  ],
+  "earlier_versions": [
+    {
+      "path": "source/OUR_PAPERS/prepared/E_IVB_FLAGS/paper.tex",
+      "sha256": "448fad6acef9e27120bda0346fdeb58cd310ca16d595095924f2008a1503d4ba",
+      "reading_scope": "all nonmatching text blocks read in full; remaining blocks verified identical to fully read current text",
+      "formal_items": [
+        {
+          "type": "definition",
+          "title": "Admissible ball filtration",
+          "label": "def-flags-filtration",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "definition",
+          "title": "Chambers and lower quotients",
+          "label": "def-flags-chambers",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "definition",
+          "title": "The topological link test",
+          "label": "def-flags-linktest",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "maintheorem",
+          "title": "Exact recognition",
+          "label": "thm-flags-recognition",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "maintheorem",
+          "title": "Decision and undecidability",
+          "label": "thm-flags-algorithms",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "The coordinate quotient",
+          "label": "lem-flags-coordinate",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "Extension of a finite sheet",
+          "label": "lem-flags-sheet",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "Connectivity of normal residues",
+          "label": "lem-flags-residues",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "proposition",
+          "title": "The flag cascade of an admissible manifold",
+          "label": "prop-flags-cascade",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "The manifold test, including dimension four",
+          "label": "lem-flags-manifold",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "proposition",
+          "title": "The known two-dart example as a filtration obstruction",
+          "label": "prop-flags-two-darts",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "proposition",
+          "title": "Effective tests in the required low dimensions",
+          "label": "prop-flags-lowtests",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "Flags recover these suspensions",
+          "label": "lem-flags-suspension",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        }
+      ]
+    },
+    {
+      "path": "source/held_back/E_IVB_FLAGS/paper.tex",
+      "sha256": "448fad6acef9e27120bda0346fdeb58cd310ca16d595095924f2008a1503d4ba",
+      "reading_scope": "all nonmatching text blocks read in full; remaining blocks verified identical to fully read current text",
+      "formal_items": [
+        {
+          "type": "definition",
+          "title": "Admissible ball filtration",
+          "label": "def-flags-filtration",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "definition",
+          "title": "Chambers and lower quotients",
+          "label": "def-flags-chambers",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "definition",
+          "title": "The topological link test",
+          "label": "def-flags-linktest",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "maintheorem",
+          "title": "Exact recognition",
+          "label": "thm-flags-recognition",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "maintheorem",
+          "title": "Decision and undecidability",
+          "label": "thm-flags-algorithms",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "The coordinate quotient",
+          "label": "lem-flags-coordinate",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "Extension of a finite sheet",
+          "label": "lem-flags-sheet",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "Connectivity of normal residues",
+          "label": "lem-flags-residues",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "proposition",
+          "title": "The flag cascade of an admissible manifold",
+          "label": "prop-flags-cascade",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "The manifold test, including dimension four",
+          "label": "lem-flags-manifold",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "proposition",
+          "title": "The known two-dart example as a filtration obstruction",
+          "label": "prop-flags-two-darts",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "proposition",
+          "title": "Effective tests in the required low dimensions",
+          "label": "prop-flags-lowtests",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "Flags recover these suspensions",
+          "label": "lem-flags-suspension",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        }
+      ]
+    },
+    {
+      "path": "source/first_run/papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_cartographic_flags.tex",
+      "sha256": "d589e7cfd3900fead2cfdc812fb165b880091dbd6d38bff6d496642ae21df8f9",
+      "reading_scope": "all nonmatching text blocks read in full; remaining blocks verified identical to fully read current text",
+      "formal_items": [
+        {
+          "type": "definition",
+          "title": "Admissible ball filtration",
+          "label": "def-flags-filtration",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "definition",
+          "title": "Chambers and lower quotients",
+          "label": "def-flags-chambers",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "definition",
+          "title": "The topological link test",
+          "label": "def-flags-linktest",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "maintheorem",
+          "title": "Exact recognition",
+          "label": "thm-flags-recognition",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "maintheorem",
+          "title": "Decision and undecidability",
+          "label": "thm-flags-algorithms",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "The coordinate quotient",
+          "label": "lem-flags-coordinate",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "Extension of a finite sheet",
+          "label": "lem-flags-sheet",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "Connectivity of normal residues",
+          "label": "lem-flags-residues",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "proposition",
+          "title": "The flag cascade of an admissible manifold",
+          "label": "prop-flags-cascade",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "The manifold test, including dimension four",
+          "label": "lem-flags-manifold",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "proposition",
+          "title": "The known two-dart example as a filtration obstruction",
+          "label": "prop-flags-two-darts",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "proposition",
+          "title": "Effective tests in the required low dimensions",
+          "label": "prop-flags-lowtests",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        },
+        {
+          "type": "lemma",
+          "title": "Flags recover these suspensions",
+          "label": "lem-flags-suspension",
+          "disposition": "retained, checked and earlier-version credit supplied"
+        }
+      ]
+    }
+  ]
+}

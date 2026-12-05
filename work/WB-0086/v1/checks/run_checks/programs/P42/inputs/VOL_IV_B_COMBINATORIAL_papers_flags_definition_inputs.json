@@ -1,0 +1,9 @@
+{
+  "minimum_cycle": 3,
+  "maximum_source_cycle": 8,
+  "maximum_target_cycle": 5,
+  "maximum_source_polygon": 8,
+  "maximum_target_polygon": 6,
+  "true_circle_cover": [0, 1, 2, 0, 1, 2],
+  "false_circle_fold": [0, 1, 2, 0, 2, 1]
+}

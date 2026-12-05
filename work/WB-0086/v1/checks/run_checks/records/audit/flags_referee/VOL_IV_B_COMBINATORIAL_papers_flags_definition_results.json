@@ -1,0 +1,193 @@
+{
+  "actual_face_control": {
+    "actual_edges": 2,
+    "actual_vertices": 2,
+    "edges_after_wrong_vertex_set_collapse": 1
+  },
+  "circle_closed_walks_examined": 1736,
+  "circle_equivariant_maps": 38,
+  "deliberately_false_assertions_rejected": [
+    "Every edgewise admissible circle map commutes with the top switch",
+    "Every equivariant two-polygon sphere map is bijective on face flags",
+    "Replacing actual faces by vertex sets preserves the chamber complex"
+  ],
+  "false_circle_fold": {
+    "distinct_incident_edge_images": false,
+    "equivariant_generators": [
+      true,
+      false
+    ],
+    "surjective_on_edges": true,
+    "surjective_on_vertices": true
+  },
+  "false_polygon_control": {
+    "equivariant_maps": 12,
+    "face_bijective_maps": 0,
+    "source_polygon": 6,
+    "target_polygon": 3
+  },
+  "input_sha256": "a555399c791a04b59cf888bb914611d6e0a857b243f5dc49aa9d965f077c5110",
+  "polygon_cases": [
+    {
+      "equivariant_maps": 12,
+      "face_bijective_maps": 12,
+      "source_polygon": 3,
+      "target_polygon": 3
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 3,
+      "target_polygon": 4
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 3,
+      "target_polygon": 5
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 3,
+      "target_polygon": 6
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 4,
+      "target_polygon": 3
+    },
+    {
+      "equivariant_maps": 16,
+      "face_bijective_maps": 16,
+      "source_polygon": 4,
+      "target_polygon": 4
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 4,
+      "target_polygon": 5
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 4,
+      "target_polygon": 6
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 5,
+      "target_polygon": 3
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 5,
+      "target_polygon": 4
+    },
+    {
+      "equivariant_maps": 20,
+      "face_bijective_maps": 20,
+      "source_polygon": 5,
+      "target_polygon": 5
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 5,
+      "target_polygon": 6
+    },
+    {
+      "equivariant_maps": 12,
+      "face_bijective_maps": 0,
+      "source_polygon": 6,
+      "target_polygon": 3
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 6,
+      "target_polygon": 4
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 6,
+      "target_polygon": 5
+    },
+    {
+      "equivariant_maps": 24,
+      "face_bijective_maps": 24,
+      "source_polygon": 6,
+      "target_polygon": 6
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 7,
+      "target_polygon": 3
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 7,
+      "target_polygon": 4
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 7,
+      "target_polygon": 5
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 7,
+      "target_polygon": 6
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 8,
+      "target_polygon": 3
+    },
+    {
+      "equivariant_maps": 16,
+      "face_bijective_maps": 0,
+      "source_polygon": 8,
+      "target_polygon": 4
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 8,
+      "target_polygon": 5
+    },
+    {
+      "equivariant_maps": 0,
+      "face_bijective_maps": 0,
+      "source_polygon": 8,
+      "target_polygon": 6
+    }
+  ],
+  "scope": "finite incidence examples; no claim to verify the topological theorems",
+  "status": "all checks passed, including expected false controls",
+  "true_circle_cover": {
+    "distinct_incident_edge_images": true,
+    "equivariant_generators": [
+      true,
+      true
+    ],
+    "surjective_on_edges": true,
+    "surjective_on_vertices": true
+  },
+  "true_polygon_control": {
+    "equivariant_maps": 12,
+    "face_bijective_maps": 12,
+    "source_polygon": 3,
+    "target_polygon": 3
+  }
+}

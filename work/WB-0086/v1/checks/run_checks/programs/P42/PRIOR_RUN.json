@@ -1,0 +1,41 @@
+{
+  "id": "P42",
+  "representative": "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py",
+  "duplicates": [
+    "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py"
+  ],
+  "program_sha256": "4409494bff6ce8ee7219a317d204a4e090113b9bd4e777bdafec8209317c6e0f",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py VOL_IV_B_COMBINATORIAL_papers_flags_definition_inputs.json results.json",
+  "inputs": [
+    "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py",
+    "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_inputs.json"
+  ],
+  "input_hashes": {
+    "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py": "4409494bff6ce8ee7219a317d204a4e090113b9bd4e777bdafec8209317c6e0f",
+    "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_inputs.json": "a555399c791a04b59cf888bb914611d6e0a857b243f5dc49aa9d965f077c5110"
+  },
+  "outputs": [
+    {
+      "path": "results.json",
+      "bytes": 4489,
+      "sha256": "d9d5f73f067bf754b3f0c94e055ddf2a1eb6bd0299392e12ec16532da07817f0"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.145,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P42_closed",
+  "run_utc": "2026-12-03T16:21:37.462268+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "results.json",
+      "saved_as": "audit/continuation_code/results/P42/results.json",
+      "sha256": "d9d5f73f067bf754b3f0c94e055ddf2a1eb6bd0299392e12ec16532da07817f0",
+      "comparison": "byte-identical",
+      "expected": "audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_results.json",
+      "candidate_count": 1
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

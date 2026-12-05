@@ -1,0 +1,31 @@
+{
+  "id": "P21",
+  "representative": "audit/flags_root/VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks.py",
+  "duplicates": [
+    "audit/flags_root/VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks.py"
+  ],
+  "program_sha256": "2d58d12aceefb4c7299b0150083919254ca404da20d8a495ce3b795415915fee",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks.py",
+  "inputs": [
+    "audit/flags_root/VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.06,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P21",
+  "run_utc": "2026-12-03T16:19:16.295035+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/flags_root/VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks_output.json",
+      "sha256": "25993204ff3fd24ba009c5538a6c9f1553276b22e20542c9ed47a71061322137"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/flags_root/VOL_IV_B_COMBINATORIAL_papers_flags_morphism_checks.py": "2d58d12aceefb4c7299b0150083919254ca404da20d8a495ce3b795415915fee"
+  }
+}

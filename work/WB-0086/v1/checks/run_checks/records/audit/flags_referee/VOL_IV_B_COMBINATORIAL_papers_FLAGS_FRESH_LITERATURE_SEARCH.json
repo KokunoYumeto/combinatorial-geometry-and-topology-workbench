@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-02",
+  "recorded_utc": "2026-12-02T19:58:27.981931+00:00",
+  "engines": "authoritative-source search engine1 predominantly; routine bibliographic lookup engine2; primary-source opening and local PDF passage reads",
+  "coverage": [
+    {
+      "platform": "general journals/author pages",
+      "queries": [
+        "\"generalized maps\" \"isotopy\"",
+        "\"cartographic\" \"manifold\" recognition",
+        "\"cellular\" \"flags\" \"isotopy\" category",
+        "\"n-G-maps\" \"manifold\" recognition",
+        "\"generalized maps\" \"morphisms\" topology",
+        "\"cartographic group\" \"equivalence\""
+      ],
+      "outcome": "Voevodsky, Alayrangues and graph-transformation literature identified; ambiguous harmonic/Lie-groupoid uses excluded."
+    },
+    {
+      "platform": "journals/author pages, extended field terms",
+      "queries": [
+        "\"cell-tuple structure\" \"manifold\" Brisson",
+        "\"maniplex\" \"manifold\" recognition",
+        "\"generalized maps\" \"isotopy\" combinatorial",
+        "\"Representing Topological Structures Using Cell-Chains\" \"doi\"",
+        "\"generalized maps\" \"normalization\" \"manifold\""
+      ],
+      "outcome": "Brisson1993 and Cardoze–Miller–Phillips2006 are close primary precedents; exact equivalence of (R) with Definition3 orthogonality was proved and credited. Wilson2012 supplies neighboring maniplex language."
+    },
+    {
+      "platform": "arXiv",
+      "queries": [
+        "site:arxiv.org (\"cartographic group\" OR \"generalized maps\") (recognition OR isotopy OR manifold)",
+        "site:arxiv.org \"generalized maps\" \"combinatorial\"",
+        "site:arxiv.org \"maniplex\" \"manifold\"",
+        "site:arxiv.org \"cell-maps\" topology"
+      ],
+      "recency_days_on_latest_queries": 730,
+      "outcome": "2026 Highly symmetric unstable maniplexes, arXiv2602.03807; 2023 faithful/thin maniplexes, arXiv2305.01372; 2025 Generalized cell maps, arXiv2501.14126 screened at abstract level. These concern symmetry, polytopality or inverse limits rather than the exact normalized-ball isotopy category. Tancer–Tonkonog1205.6082v2 separately opened for exact Novikov promise."
+    },
+    {
+      "platform": "ECCC",
+      "queries": [
+        "site:eccc.weizmann.ac.il (\"manifold recognition\" OR \"sphere recognition\" OR \"cartographic\" OR \"generalized maps\")",
+        "\"sphere recognition\" [domain:eccc.weizmann.ac.il]",
+        "site:eccc.weizmann.ac.il \"manifold recognition\""
+      ],
+      "outcome": "Search returned broad ECCC title indexes and homepage but no relevant exact theorem in the displayed results. This is a bounded nonhit, not a priority proof."
+    },
+    {
+      "platform": "MathOverflow",
+      "queries": [
+        "\"cartographic\" \"isotopy\" [domain:mathoverflow.net]",
+        "site:mathoverflow.net \"manifold\" \"recognition\""
+      ],
+      "outcome": "Questions88842 and91994 supplied classical manifold/sphere-recognition leads. Primary Edwards and Novikov sources were read; no theorem relied on MathOverflow alone. Older thread statements do not establish the current state of all open problems.",
+      "urls": [
+        "https://mathoverflow.net/questions/88842/when-is-a-finite-cw-complex-a-compact-topological-manifold",
+        "https://mathoverflow.net/questions/91994/recognizing-the-4-sphere-and-the-adjan-rabin-theorem"
+      ]
+    },
+    {
+      "platform": "Zenodo",
+      "queries": [
+        "site:zenodo.org \"generalized maps\"",
+        "site:zenodo.org \"cartographic\" topology"
+      ],
+      "outcome": "No exact normalized-ball cascade/isotopy classification was found in displayed results. MANTRA triangulation dataset record19093748 was screened at metadata/description level; ordinary geographic-cartography hits were irrelevant. Not exhaustive database coverage.",
+      "urls": [
+        "https://zenodo.org/records/19093748"
+      ]
+    },
+    {
+      "platform": "Hexagon",
+      "queries": [
+        "\"Grothendieck\" \"cartographic\" 2026",
+        "\"Grothendieck Montpellier\" \"2611.00125\"",
+        "site:hexagonmath.org \"cartographic\"",
+        "site:hexagonmath.org Grothendieck \"flags\""
+      ],
+      "recency_days_on_latest_queries": 365,
+      "outcome": "Current Hua2611.00125v3 downloaded and §57 read; title/date correction documented. Related regular-polyhedron work2612.00011v1 screened at abstract level; concerns affine configurations and parabolic residues, not this finite topological map category.",
+      "urls": [
+        "https://hexagonmath.org/2611.00125v3",
+        "https://hexagonmath.org/pdf/2611.00125v3",
+        "https://hexagonmath.org/pdf/2612.00011v1"
+      ]
+    },
+    {
+      "platform": "recent related field queries",
+      "queries": [
+        "\"maniplex\" \"isotopy\" 2025 2026",
+        "\"colored graphs\" \"manifold recognition\" 2025 2026"
+      ],
+      "recency_days": 730,
+      "outcome": "Neighboring maniplex and crystallization material; no exact C/E predecessor established by these displayed hits. No unseen paper is counted as read."
+    }
+  ],
+  "limitations": [
+    "One earlier oversized four-query result was wholly truncated and is not counted as read; later narrower queries supplied the recorded evidence.",
+    "Search engines sometimes returned off-domain fallback results; only actual displayed primary pages are used as positive evidence.",
+    "No absence-of-prior-work theorem or exhaustive priority certificate is claimed.",
+    "Download hashes and exact reading scopes are in FLAGS_PRIMARY_SOURCE_REVIEW.json."
+  ]
+}

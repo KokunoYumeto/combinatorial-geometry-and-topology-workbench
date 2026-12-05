@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-03",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "scope": "Four source-note questions treated in this continuation but not stated as new current-paper theorems.",
+  "rows": [
+    {
+      "paper": "retained_cartographic_source_audit",
+      "paper_labels": "",
+      "credit": "Grothendieck, cote 76, and the earlier K76 reader notes retain their source attribution. The continuation supplies the explicit elementary correction at candidate-exposed scope; no new main theorem or blind reconstruction is claimed.",
+      "source_question_ids": "",
+      "ledger_ids": "",
+      "evidence": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_REVIEW.md; audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv §2; K76-03-N22 and K76-03-N23; source/his_text/76/76_scan050.tex:16–22",
+      "question_id": "Q-note76-partial-section-fullness",
+      "question": "Is the partial-section construction from the groupoid of finite surjections full into the category of posets with all monotone maps?",
+      "status": "refuted",
+      "answer_or_current_gate": "No. The singleton surjection has one automorphism while its two-element section chain has three monotone endomorphisms. The corrected functor into poset isomorphisms is fully faithful: its atoms recover the source, common-upper-bound failure recovers each fibre, and surjectivity recovers the target.",
+      "obstruction": "The two constant monotone maps have no inducing isomorphism of surjections. Restricting the target to isomorphisms removes exactly this category error."
+    },
+    {
+      "paper": "retained_cartographic_source_audit",
+      "paper_labels": "",
+      "credit": "Grothendieck, cote 76, and the earlier K76 reader notes retain their source attribution. The continuation supplies the explicit elementary correction at candidate-exposed scope; no new main theorem or blind reconstruction is claimed.",
+      "source_question_ids": "",
+      "ledger_ids": "",
+      "evidence": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_REVIEW.md; audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv §3; K76-03-N21; source/his_text/76/76_scan050.tex:5–11",
+      "question_id": "Q-note76-open-face-incidence",
+      "question": "Do the partial-section pieces defined with strict inequalities satisfy the closed-face reverse-incidence relation as literal subsets?",
+      "status": "refuted",
+      "answer_or_current_gate": "No. The strict-inequality pieces are relative interiors. In one dimension an endpoint is not a subset of the open interval associated with the empty section; the usual face-incidence statement uses closures.",
+      "obstruction": "Open relative interiors do not retain closed-cell containment. The mathematical correction does not resolve an uncertain handwritten word in the source."
+    },
+    {
+      "paper": "retained_cartographic_source_audit",
+      "paper_labels": "",
+      "credit": "Grothendieck, cote 76, and the earlier K76 reader notes retain their source attribution. The continuation supplies the explicit elementary correction at candidate-exposed scope; no new main theorem or blind reconstruction is claimed.",
+      "source_question_ids": "",
+      "ledger_ids": "",
+      "evidence": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_REVIEW.md; audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv §3; K76-04-N19; source/his_text/76/76_scan063.tex:2–4",
+      "question_id": "Q-note76-antipodal-face-incidence",
+      "question": "For nonempty proper closed cube faces F,F′, does projected containment under the antipodal quotient imply F is contained in the chosen representative F′?",
+      "status": "refuted",
+      "answer_or_current_gate": "The exact equivalence is p(F)⊆p(F′) if and only if F⊆F′ or F⊆−F′. It follows because p⁻¹(p(F′)) is the disjoint closed union F′∪−F′ and F is connected.",
+      "obstruction": "A square's lower-left vertex projects onto a point of the projected top edge, although it is not on that chosen top edge. A choice of antipodal representative cannot be silently fixed."
+    },
+    {
+      "paper": "retained_cartographic_source_audit",
+      "paper_labels": "",
+      "credit": "Earlier DOSSIER_COMBINATORIAL_1 result D17-683, dated 27 November 2026, following Grothendieck cote 76 scan 63. Its McMullen–Schulte §6C literature access was publisher contents/summary only; it is not represented as a book-proof check.",
+      "source_question_ids": "Q:dossier-combinatorial-1-mp-d17-25",
+      "ledger_ids": "E:DOSSIER_COMBINATORIAL_1:D17-683",
+      "evidence": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_REVIEW.md; audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv §4; source/RESULTS_LEDGER_20261201/tables/ENTRIES.tsv:16649; source/RESULTS_LEDGER_20261201/tables/QUESTIONS.tsv:3005; source/RESULTS_LEDGER_20261201/results/OTHER_other_sources_notes_papers_outside_results.tex:132901–132953",
+      "question_id": "Q-note76-skew-cube-all-parities",
+      "question": "For n≥3, does every face-poset automorphism of the antipodal quotient of the n-cube boundary come from a cube symmetry modulo the central involution, for both parities of n?",
+      "status": "known",
+      "answer_or_current_gate": "Yes, as already proved in the earlier dossier using the universal spherical cover: the group is B_n/{±I}. The orientation-cover shortcut only applies for odd n; the universal cover treats both parities.",
+      "obstruction": "There is no remaining parity gate in this earlier result. This record carries its established earlier proof provenance rather than claiming a new independent reconstruction."
+    }
+  ]
+}

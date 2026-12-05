@@ -1,0 +1,43 @@
+{
+  "author": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "dependencies": [
+    "Edwards polyhedral manifold characterization in dimensions other than four",
+    "Three-dimensional Poincare theorem for the dimension-four case",
+    "Thompson three-sphere recognition",
+    "Novikov effective family in Tancer-Tonkonog Theorem 3.1",
+    "Classical covering and surface classification facts"
+  ],
+  "exposure_boundary": "No cartographic candidate manuscript, reference input, other flags_root file, archival text, old source, or another worker proof was opened before this freeze.",
+  "files": {
+    "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_DERIVATION.md": {
+      "bytes": 41683,
+      "sha256": "09c3dc5cfac6466e314dcb5e0e97b5a004178029d14032f62fbc4913afbf6f4d"
+    },
+    "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_REPLAY.json": {
+      "bytes": 939,
+      "sha256": "50f503e71fa62b5d47ec34cb5a7b5e111df6eb241101c9a163d9718156d7b6bf"
+    },
+    "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_checks.py": {
+      "bytes": 9712,
+      "sha256": "4409494bff6ce8ee7219a317d204a4e090113b9bd4e777bdafec8209317c6e0f"
+    },
+    "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_inputs.json": {
+      "bytes": 231,
+      "sha256": "a555399c791a04b59cf888bb914611d6e0a857b243f5dc49aa9d965f077c5110"
+    },
+    "VOL_IV_B_COMBINATORIAL_papers/audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_flags_definition_results.json": {
+      "bytes": 4489,
+      "sha256": "d9d5f73f067bf754b3f0c94e055ddf2a1eb6bd0299392e12ec16532da07817f0"
+    }
+  },
+  "freeze_timestamp_utc": "2026-12-02T18:52:16.539549+00:00",
+  "human_check": false,
+  "independent_proof_gaps": [],
+  "project_inputs": {
+    "VOL_IV_B_COMBINATORIAL_papers/audit/flags_root/VOL_IV_B_COMBINATORIAL_papers_FLAGS_D3_STATEMENT_ADDENDUM.md": "2528a1e0c5b7f325cafdb4a02d011899d665bafb3e4643a212c6567e5f122f40",
+    "VOL_IV_B_COMBINATORIAL_papers/audit/flags_root/VOL_IV_B_COMBINATORIAL_papers_FLAGS_STATEMENTS_ONLY.md": "73ae7c4f925cfcf3a7bab2cabfdcfb04263b266742d2a19f418e085f683751db"
+  },
+  "reasoning_effort": "not separately exposed",
+  "task": "Independent statement-only reconstruction of A-E and D3 before candidate-proof exposure",
+  "verdict": "A-E reconstructed with complete derivations relative to stated classical theorems; D3 confirmed under the original literal morphism convention."
+}

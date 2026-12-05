@@ -1,0 +1,54 @@
+{
+  "id": "P71",
+  "representative": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py",
+  "duplicates": [
+    "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py"
+  ],
+  "program_sha256": "532f3595f2f6d7652e60f7568f22dc5d32c122ba7be11a886f8720a4a8b21026",
+  "command": "python -I -S VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py --input VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_ROWS.json --output-dir out",
+  "inputs": [
+    "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py",
+    "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_ROWS.json"
+  ],
+  "input_hashes": {
+    "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT.py": "532f3595f2f6d7652e60f7568f22dc5d32c122ba7be11a886f8720a4a8b21026",
+    "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_ROWS.json": "ac7ae8532a5c8ef497ab5adf5a4b127df6b4c93e448923c81ddf2024d4309ad6"
+  },
+  "outputs": [
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT_CHECK.json",
+      "bytes": 2028,
+      "sha256": "15b64e360d7f937608bb843c36bb9b864fe87990fc8a58fa3c728ec9b88da6e2"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv",
+      "bytes": 72639,
+      "sha256": "bcf1cde3bc87d4a88d86defbcbd7bb95b484ca37fb50df4de8f3e0a54eb33e04"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "isolated_directory": "runtime/tmp/vol_ivb_P71_5om8t8el",
+  "run_utc": "2026-12-03T17:21:32.803698+00:00",
+  "scope": "Serialization and integrity of 80 explicit flags-note placement judgments. No new source reading or mathematical proof certification.",
+  "comparison_records": [
+    {
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT_CHECK.json",
+      "saved_as": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT_CHECK.json",
+      "sha256": "15b64e360d7f937608bb843c36bb9b864fe87990fc8a58fa3c728ec9b88da6e2",
+      "comparison": "byte-identical",
+      "expected": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_EXPORT_CHECK.json",
+      "candidate_count": 1
+    },
+    {
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv",
+      "saved_as": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv",
+      "sha256": "bcf1cde3bc87d4a88d86defbcbd7bb95b484ca37fb50df4de8f3e0a54eb33e04",
+      "comparison": "byte-identical",
+      "expected": "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv",
+      "candidate_count": 1
+    }
+  ],
+  "comparison_summary": "Both TSV and JSON byte-identical to final 80-row authored export"
+}

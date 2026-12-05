@@ -1,0 +1,89 @@
+{
+  "checks": {
+    "closed_edgewise_homeomorphic_circle_maps": 2254,
+    "doubled_polygon_reduction_tests": 253,
+    "equivariant_polygon_maps": 48,
+    "nondivisibility_negative_controls": 205,
+    "nonrealizable_equivariant_polygon_maps": 26,
+    "surjective_circle_maps": 1186,
+    "surjective_folded_circle_maps": 1170,
+    "top_equivariant_circle_maps": 16
+  },
+  "fold_counterexample": {
+    "false_claim_rejected": "Every admissible filtered map is top-equivariant",
+    "map_after_top_change": [
+      0,
+      0
+    ],
+    "source_flag": [
+      0,
+      0
+    ],
+    "target_open_edge_sheet_counts": [
+      2,
+      2,
+      2
+    ],
+    "top_change_after_map": [
+      2,
+      1
+    ],
+    "vertex_images": [
+      0,
+      1,
+      2,
+      0,
+      2,
+      1,
+      0
+    ]
+  },
+  "negative_controls": [
+    "Surjective circle fold",
+    "Equivariant six-gon to triangle map has degree two on a face boundary",
+    "Nondividing polygon reductions fail equivariance"
+  ],
+  "polygon_examples": [
+    {
+      "all_generators_commute": true,
+      "boundary_degree": 1,
+      "source_cell_flags": 6,
+      "source_polygon": 3,
+      "target_cell_flags": 6,
+      "target_polygon": 3,
+      "top_cell_flag_bijection": true
+    },
+    {
+      "all_generators_commute": true,
+      "boundary_degree": 2,
+      "source_cell_flags": 12,
+      "source_polygon": 6,
+      "target_cell_flags": 6,
+      "target_polygon": 3,
+      "top_cell_flag_bijection": false
+    },
+    {
+      "all_generators_commute": true,
+      "boundary_degree": 4,
+      "source_cell_flags": 24,
+      "source_polygon": 12,
+      "target_cell_flags": 6,
+      "target_polygon": 3,
+      "top_cell_flag_bijection": false
+    },
+    {
+      "all_generators_commute": true,
+      "boundary_degree": 2,
+      "source_cell_flags": 24,
+      "source_polygon": 12,
+      "target_cell_flags": 12,
+      "target_polygon": 6,
+      "top_cell_flag_bijection": false
+    }
+  ],
+  "positive_controls": [
+    "Identity doubled-polygon maps",
+    "Unfolded closed circle walks"
+  ],
+  "scope": "Finite permutations and incidences only; disk extension and isotopy classification are proved separately."
+}

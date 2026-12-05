@@ -1,0 +1,20 @@
+{
+  "paper": "cartographic_flags",
+  "review_completed_utc": "2026-12-03T16:30:52.388167+00:00",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "human_checked": false,
+  "pages": 23,
+  "all_pages_visually_inspected": true,
+  "visual_findings": "No clipping, overlap, broken glyphs, malformed displays, or page-layout defect found.",
+  "reading_scope": "The complete final mathematical text and all pages were read again, including normalized cellwise lifts, the specified lower-boundary data, joint continuity, and the repaired morphism category. The strict A\u2013E reconstruction and answered referee report retain their original dates. This continuation changes abstract/title attribution/date only.",
+  "sha256": {
+    "papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_papers_cartographic_flags.tex": "98d3c94ed04c62e208dda3979627f5c8ac39e524305cbdaa32e4d468da607486",
+    "papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_papers_flags_references.tex": "8fcca6fb319537140fcd0fd8e59925337059bddd2cf761991cb6dca535c7f044"
+  },
+  "pdf_sha256": "64272a9ef9e9720aff0e1dbbf95f2867a8ff7cc586a82a119979a8a3480c4bc1",
+  "log_findings": {
+    "overfull_boxes": 0,
+    "undefined_reference_warnings": 0
+  },
+  "historical_checks_relabelled_as_fresh": false
+}

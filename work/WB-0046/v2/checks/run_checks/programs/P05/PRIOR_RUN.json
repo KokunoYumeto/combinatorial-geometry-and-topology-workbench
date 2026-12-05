@@ -1,0 +1,31 @@
+{
+  "id": "P05",
+  "representative": "code/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py",
+  "duplicates": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py"
+  ],
+  "program_sha256": "f64897efe80f07364789ed5b0ed297b630178267bce6daa581f4eedbb8918f40",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_finite_jets.py",
+  "inputs": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 25.356,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P05",
+  "run_utc": "2026-12-03T16:19:25.102001+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "code/VOL_IV_B_COMBINATORIAL_papers_finite_jets_output.txt",
+      "sha256": "4cf7f681899bbdb04c28ce183dbc6421f319edbbb48d2d0553a6551ceceb891c"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "code/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py": "f64897efe80f07364789ed5b0ed297b630178267bce6daa581f4eedbb8918f40"
+  }
+}

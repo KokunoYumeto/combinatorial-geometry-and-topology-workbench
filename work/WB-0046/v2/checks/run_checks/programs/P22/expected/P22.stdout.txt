@@ -1,0 +1,50 @@
+{
+  "N": 10000,
+  "collar_hat_width": {
+    "decimal_for_reading": 0.02,
+    "denominator": 50,
+    "numerator": 1
+  },
+  "curvature_error_bound": {
+    "decimal_for_reading": 1.875000243750001e-27,
+    "denominator": 8000000000000000000000000000000000000000000,
+    "numerator": 15000001950000009
+  },
+  "cutoff_L_residual_bound": {
+    "decimal_for_reading": 6.0176996423170405e-12,
+    "denominator": 17077205777145911318565976446714724011305305789837187499838313179434534373324019788232682753520555882765667690576941624356012171431489,
+    "numerator": 102765495096905445424328194676561481219164913831661889212740801699429573790286945550392139624251721534228863412456562223400
+  },
+  "epsilon": {
+    "decimal_for_reading": 1e-14,
+    "denominator": 100000000000000,
+    "numerator": 1
+  },
+  "hat_normal_lower_bound": {
+    "decimal_for_reading": 0.99999999999925,
+    "denominator": 800000000000000000000,
+    "numerator": 799999999999399999999
+  },
+  "method": "exact rational inequalities, not floating-point PDE numerics",
+  "negative_control_point_bound_without_oscillation": {
+    "decimal_for_reading": 150.03,
+    "denominator": 100,
+    "numerator": 15003
+  },
+  "normal_supersolution_margin_divided_by_epsilon": {
+    "decimal_for_reading": 1.9899999996975,
+    "denominator": 80000000000000000000000000000,
+    "numerator": 159199999975799999995899999973
+  },
+  "oscillatory_normal_error_bound": {
+    "decimal_for_reading": 0.0100000003000625,
+    "denominator": 40000000000000000000000000000,
+    "numerator": 400000012002500000925000009
+  },
+  "point_supersolution_divided_by_epsilon_upper_bound": {
+    "decimal_for_reading": -4849.96999975,
+    "denominator": 4000000000000000000000000,
+    "numerator": -19399879998999999980000000001
+  },
+  "status": "PASS"
+}

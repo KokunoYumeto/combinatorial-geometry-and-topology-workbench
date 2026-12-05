@@ -1,0 +1,66 @@
+{
+  "id": "P57",
+  "representative": "audit/conformal_independent/notes_66_68/build_inventory.py",
+  "duplicates": [
+    "audit/conformal_independent/notes_66_68/build_inventory.py"
+  ],
+  "program_sha256": "9609055dd26cf031b268dd7bbc6b2c63ac7ede658b4d508485346f5c7ce006c1",
+  "command": "python -I build_inventory.py",
+  "inputs": [
+    "audit/conformal_independent/notes_66_68/build_inventory.py",
+    "audit/conformal_independent/notes_66_68/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json",
+    "audit/conformal_independent/notes_66_68/reading_manifest.json",
+    "audit/conformal_independent/notes_66_68/supplemental_rows.json",
+    "audit/conformal_independent/notes_66_68/inventory_N01.txt",
+    "audit/conformal_independent/notes_66_68/inventory_N02.txt",
+    "audit/conformal_independent/notes_66_68/inventory_N03.txt",
+    "audit/conformal_independent/notes_66_68/inventory_N04.txt"
+  ],
+  "input_hashes": {
+    "audit/conformal_independent/notes_66_68/build_inventory.py": "9609055dd26cf031b268dd7bbc6b2c63ac7ede658b4d508485346f5c7ce006c1",
+    "audit/conformal_independent/notes_66_68/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json": "cd110c25dcfeae04d4b6587a6d530ce89facb0a9eb6c1586fafca42244cd2e67",
+    "audit/conformal_independent/notes_66_68/reading_manifest.json": "8cc956434aa9a4cea3876bc3f13d01416c5f1fbf868d5975dbcb59ae01e2bcb6",
+    "audit/conformal_independent/notes_66_68/supplemental_rows.json": "0c45a3b90280827a0999805f014395e71cc60d58b42f946652e90529a2958560",
+    "audit/conformal_independent/notes_66_68/inventory_N01.txt": "4cb90a1c22f345b63ed9851159eae038cc24a39898a50bd3bc575f202110346d",
+    "audit/conformal_independent/notes_66_68/inventory_N02.txt": "48ff6353163f03004c60824488b3cf5bfa8bf24452572c4178225148bfb0c884",
+    "audit/conformal_independent/notes_66_68/inventory_N03.txt": "99430158ccb153d012582eb060f2f569011deb3b4a565332c70bc3845fce739f",
+    "audit/conformal_independent/notes_66_68/inventory_N04.txt": "a4b2ec8a3fabba13b21ef58b557d9a78a3c3150c9a6382c31bd392c7190d6364"
+  },
+  "outputs": [
+    {
+      "path": "original_inventory.json",
+      "bytes": 307534,
+      "sha256": "30d791293d71cf41fabb9b57b783120076525b44eafb1ca69c4b45abc3ddb5aa"
+    },
+    {
+      "path": "original_inventory.tsv",
+      "bytes": 230681,
+      "sha256": "1ddca6128270657c9e0429977bc3317567499303fb05169aec8d58f837ea08bb"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.041,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P57_closed",
+  "run_utc": "2026-12-03T16:21:39.678521+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "original_inventory.json",
+      "saved_as": "audit/continuation_code/results/P57/original_inventory.json",
+      "sha256": "30d791293d71cf41fabb9b57b783120076525b44eafb1ca69c4b45abc3ddb5aa",
+      "comparison": "byte-identical",
+      "expected": "audit/conformal_independent/notes_66_68/original_inventory.json",
+      "candidate_count": 1
+    },
+    {
+      "generated": "original_inventory.tsv",
+      "saved_as": "audit/continuation_code/results/P57/original_inventory.tsv",
+      "sha256": "1ddca6128270657c9e0429977bc3317567499303fb05169aec8d58f837ea08bb",
+      "comparison": "byte-identical",
+      "expected": "audit/conformal_independent/notes_66_68/original_inventory.tsv",
+      "candidate_count": 1
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "P06",
+  "representative": "code/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py",
+  "duplicates": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py"
+  ],
+  "program_sha256": "4bd8455d6628dd5c50602e6812699a527296133c1f5263e25ca7a9b0f1db740f",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py",
+  "inputs": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 1.753,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P06",
+  "run_utc": "2026-12-03T16:19:01.499693+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+      "expected": "code/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients_clean_output.txt",
+      "sha256": "2e478c51ababd6d0bb3804be524ec0046c409f2434dd4d54ba0ddd33596c4c24"
+    }
+  ],
+  "comparison_summary": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+  "input_hashes": {
+    "code/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py": "4bd8455d6628dd5c50602e6812699a527296133c1f5263e25ca7a9b0f1db740f"
+  }
+}

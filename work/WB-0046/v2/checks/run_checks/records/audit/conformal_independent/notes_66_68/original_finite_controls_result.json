@@ -1,0 +1,291 @@
+{
+  "model": "GPT-6 Astra Pro",
+  "role": "targeted mathematical finite controls",
+  "human_or_formal_check": "none",
+  "source_programs_imported": false,
+  "events": [
+    {
+      "name": "S3 forward convolution profile",
+      "actual": [
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "name": "S3 reversed convolution profile",
+      "actual": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z4 three-point self-convolution",
+      "actual": {
+        "0": 2,
+        "1": 2,
+        "2": 3,
+        "3": 2
+      },
+      "expected": {
+        "0": 2,
+        "1": 2,
+        "2": 3,
+        "3": 2
+      },
+      "passed": true
+    },
+    {
+      "name": "noninterval top two convolution entries",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "interval top two convolution entries",
+      "actual": 7,
+      "expected": 7,
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 0",
+      "actual": [
+        1,
+        0,
+        0
+      ],
+      "expected": [
+        1,
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 1",
+      "actual": [
+        2,
+        1,
+        1
+      ],
+      "expected": [
+        2,
+        1,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 2",
+      "actual": [
+        6,
+        5,
+        5
+      ],
+      "expected": [
+        6,
+        5,
+        5
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 3",
+      "actual": [
+        22,
+        21,
+        21
+      ],
+      "expected": [
+        22,
+        21,
+        21
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 4",
+      "actual": [
+        86,
+        85,
+        85
+      ],
+      "expected": [
+        86,
+        85,
+        85
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 5",
+      "actual": [
+        342,
+        341,
+        341
+      ],
+      "expected": [
+        342,
+        341,
+        341
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 6",
+      "actual": [
+        1366,
+        1365,
+        1365
+      ],
+      "expected": [
+        1366,
+        1365,
+        1365
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 7",
+      "actual": [
+        5462,
+        5461,
+        5461
+      ],
+      "expected": [
+        5462,
+        5461,
+        5461
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 8",
+      "actual": [
+        21846,
+        21845,
+        21845
+      ],
+      "expected": [
+        21846,
+        21845,
+        21845
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 9",
+      "actual": [
+        87382,
+        87381,
+        87381
+      ],
+      "expected": [
+        87382,
+        87381,
+        87381
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 10",
+      "actual": [
+        349526,
+        349525,
+        349525
+      ],
+      "expected": [
+        349526,
+        349525,
+        349525
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 11",
+      "actual": [
+        1398102,
+        1398101,
+        1398101
+      ],
+      "expected": [
+        1398102,
+        1398101,
+        1398101
+      ],
+      "passed": true
+    },
+    {
+      "name": "Z3 convolution power 12",
+      "actual": [
+        5592406,
+        5592405,
+        5592405
+      ],
+      "expected": [
+        5592406,
+        5592405,
+        5592405
+      ],
+      "passed": true
+    },
+    {
+      "name": "PGL2(F5) cardinality",
+      "actual": 120,
+      "expected": 120,
+      "passed": true
+    },
+    {
+      "name": "standard Klein subgroup cardinality",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "normalizer cardinality",
+      "actual": 24,
+      "expected": 24,
+      "passed": true
+    },
+    {
+      "name": "translation preserves six-point set but does not normalize V",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "name": "union of fixed points in characteristic five",
+      "actual": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

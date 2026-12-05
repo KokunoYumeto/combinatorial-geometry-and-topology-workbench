@@ -1,0 +1,594 @@
+[
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_radius_examples.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P01/expected/P01.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P01/expected/P01.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "code/VOL_IV_B_COMBINATORIAL_papers_radius_examples_clean_output.txt",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P01/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "29fc5e4c0f4894765e65eb0e77dcac79e232f2113ad693bab8f7a6ee2fbf6401",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "29fc5e4c0f4894765e65eb0e77dcac79e232f2113ad693bab8f7a6ee2fbf6401",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P01/inputs/VOL_IV_B_COMBINATORIAL_papers_radius_examples.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_radius_examples.py",
+        "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_radius_examples.py"
+      }
+    ],
+    "owner": "conformal_surgery",
+    "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P01/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:00.398387+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "29fc5e4c0f4894765e65eb0e77dcac79e232f2113ad693bab8f7a6ee2fbf6401",
+        "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_radius_examples.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P01",
+    "runtime": "Python3; sympy",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P02/expected/P02.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P02/expected/P02.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds_clean_output.txt",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P02/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "2b7ed08a43548b3a13649c519cf521295d86cb9174360f97f597dba3524e65c8",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "2b7ed08a43548b3a13649c519cf521295d86cb9174360f97f597dba3524e65c8",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P02/inputs/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py",
+        "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py"
+      }
+    ],
+    "owner": "conformal_surgery",
+    "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P02/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:01.228889+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "2b7ed08a43548b3a13649c519cf521295d86cb9174360f97f597dba3524e65c8",
+        "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P02",
+    "runtime": "Python3; sympy",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_finite_jets.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P05/expected/P05.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P05/expected/P05.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "code/VOL_IV_B_COMBINATORIAL_papers_finite_jets_output.txt",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P05/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "f64897efe80f07364789ed5b0ed297b630178267bce6daa581f4eedbb8918f40",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "f64897efe80f07364789ed5b0ed297b630178267bce6daa581f4eedbb8918f40",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P05/inputs/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_finite_jets.py",
+        "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py"
+      }
+    ],
+    "owner": "conformal_surgery",
+    "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P05/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:25.102001+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "f64897efe80f07364789ed5b0ed297b630178267bce6daa581f4eedbb8918f40",
+        "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P05",
+    "runtime": "Python3; sympy",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P06/expected/P06.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P06/expected/P06.stderr.txt"
+      },
+      {
+        "comparison": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+        "generated": "stdout",
+        "original_expected_locator": "code/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients_clean_output.txt",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P06/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "4bd8455d6628dd5c50602e6812699a527296133c1f5263e25ca7a9b0f1db740f",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "4bd8455d6628dd5c50602e6812699a527296133c1f5263e25ca7a9b0f1db740f",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P06/inputs/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py",
+        "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py"
+      }
+    ],
+    "owner": "conformal_surgery",
+    "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P06/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:01.499693+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "4bd8455d6628dd5c50602e6812699a527296133c1f5263e25ca7a9b0f1db740f",
+        "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P06",
+    "runtime": "Python3; sympy",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "rendering helper",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_render_review.py VOL_IV_B_COMBINATORIAL_papers_conformal_surgery.pdf out",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P07/expected/P07.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P07/expected/P07.stderr.txt"
+      },
+      {
+        "comparison": "no identical saved output; fresh result",
+        "generated": "out/VOL_IV_B_COMBINATORIAL_papers_render_manifest.json",
+        "original_expected_locator": null,
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P07/expected/files/out/VOL_IV_B_COMBINATORIAL_papers_render_manifest.json"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "99f2296088e2bbb5155dfd45473d3eb78422ca59d4645345c625b3d6bd7b78e6",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "99f2296088e2bbb5155dfd45473d3eb78422ca59d4645345c625b3d6bd7b78e6",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P07/inputs/VOL_IV_B_COMBINATORIAL_papers_render_review.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_render_review.py",
+        "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_render_review.py"
+      },
+      {
+        "exported_sha256": "44f63cf629391c201ad3bea241580a6c10ff6e12200e82f2f38ebbf44712e575",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "44f63cf629391c201ad3bea241580a6c10ff6e12200e82f2f38ebbf44712e575",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/paper/VOL_IV_B_COMBINATORIAL_papers_conformal_surgery.pdf",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_conformal_surgery.pdf",
+        "source_locator": "papers/conformal_surgery/VOL_IV_B_COMBINATORIAL_papers_conformal_surgery.pdf"
+      }
+    ],
+    "owner": "conformal_surgery",
+    "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P07/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:21:50.764121+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "99f2296088e2bbb5155dfd45473d3eb78422ca59d4645345c625b3d6bd7b78e6",
+        "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_render_review.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P07",
+    "runtime": "Python3; fitz, PIL",
+    "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_blind_numeric_certificate.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P22/expected/P22.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P22/expected/P22.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "audit/conformal_toric_collar/VOL_IV_B_COMBINATORIAL_papers_blind_numeric_output.json",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P22/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "e3e73aa835e1e222d3da1639c83fe5d2aacb23590d1f505c3276cf89abe4f041",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "e3e73aa835e1e222d3da1639c83fe5d2aacb23590d1f505c3276cf89abe4f041",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P22/inputs/VOL_IV_B_COMBINATORIAL_papers_blind_numeric_certificate.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_blind_numeric_certificate.py",
+        "source_locator": "audit/conformal_toric_collar/VOL_IV_B_COMBINATORIAL_papers_blind_numeric_certificate.py"
+      }
+    ],
+    "owner": "conformal_surgery",
+    "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P22/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:16.342474+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "e3e73aa835e1e222d3da1639c83fe5d2aacb23590d1f505c3276cf89abe4f041",
+        "source_locator": "audit/conformal_toric_collar/VOL_IV_B_COMBINATORIAL_papers_blind_numeric_certificate.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P22",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I referee_calculations.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P41/expected/P41.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P41/expected/P41.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "audit/conformal_referee/referee_calculations_output.json",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P41/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "17ecace4a36d63e775733cf03ea634099bfdbbff21ce505e16eb6960a6a9e1f0",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "17ecace4a36d63e775733cf03ea634099bfdbbff21ce505e16eb6960a6a9e1f0",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P41/inputs/referee_calculations.py",
+        "run_path": "referee_calculations.py",
+        "source_locator": "audit/conformal_referee/referee_calculations.py"
+      }
+    ],
+    "owner": "conformal_surgery",
+    "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P41/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:32.104927+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "17ecace4a36d63e775733cf03ea634099bfdbbff21ce505e16eb6960a6a9e1f0",
+        "source_locator": "audit/conformal_referee/referee_calculations.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P41",
+    "runtime": "Python3; sympy",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I symbolic_controls.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P47/expected/P47.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P47/expected/P47.stderr.txt"
+      },
+      {
+        "comparison": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+        "generated": "symbolic_controls_result.json",
+        "original_expected_locator": "audit/conformal_independent/symbolic_controls_result.json",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P47/expected/files/symbolic_controls_result.json"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "56af547cfeddcb16c84078ad9543afcab38420b5b9ce5db52a8404c0a968994d",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "56af547cfeddcb16c84078ad9543afcab38420b5b9ce5db52a8404c0a968994d",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P47/inputs/symbolic_controls.py",
+        "run_path": "symbolic_controls.py",
+        "source_locator": "audit/conformal_independent/symbolic_controls.py"
+      }
+    ],
+    "owner": "conformal_surgery",
+    "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P47/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:37.438302+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "56af547cfeddcb16c84078ad9543afcab38420b5b9ce5db52a8404c0a968994d",
+        "source_locator": "audit/conformal_independent/symbolic_controls.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P47",
+    "runtime": "Python3; sympy",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "metadata exporter or validator",
+    "command": "python -I add_table_rows.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P56/expected/P56.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P56/expected/P56.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "supplemental_rows.json",
+        "original_expected_locator": "audit/conformal_independent/notes_66_68/supplemental_rows.json",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P56/expected/files/supplemental_rows.json"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "d210e2d18f93a3c6aaaf5dbf4a6065ec86df8af9ee255c166959cd1fef3fdda7",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "d210e2d18f93a3c6aaaf5dbf4a6065ec86df8af9ee255c166959cd1fef3fdda7",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P56/inputs/add_table_rows.py",
+        "run_path": "add_table_rows.py",
+        "source_locator": "audit/conformal_independent/notes_66_68/add_table_rows.py"
+      },
+      {
+        "exported_sha256": "cd110c25dcfeae04d4b6587a6d530ce89facb0a9eb6c1586fafca42244cd2e67",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "cd110c25dcfeae04d4b6587a6d530ce89facb0a9eb6c1586fafca42244cd2e67",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P56/inputs/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json",
+        "source_locator": "audit/conformal_independent/notes_66_68/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json"
+      },
+      {
+        "exported_sha256": "e8397afdbf9e8a1639b0ba09bf5e72aa9923f612636e2f778e60cca273b946e7",
+        "metadata_redacted": true,
+        "recorded_input_sha256": "0c45a3b90280827a0999805f014395e71cc60d58b42f946652e90529a2958560",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P56/inputs/supplemental_rows.json",
+        "run_path": "supplemental_rows.json",
+        "source_locator": "audit/conformal_independent/notes_66_68/supplemental_rows.json"
+      }
+    ],
+    "owner": "conformal_surgery",
+    "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P56/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:21:39.632796+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "d210e2d18f93a3c6aaaf5dbf4a6065ec86df8af9ee255c166959cd1fef3fdda7",
+        "source_locator": "audit/conformal_independent/notes_66_68/add_table_rows.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P56",
+    "runtime": "Python3; standard library only",
+    "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+  },
+  {
+    "category": "metadata exporter or validator",
+    "command": "python -I build_inventory.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P57/expected/P57.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P57/expected/P57.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "original_inventory.json",
+        "original_expected_locator": "audit/conformal_independent/notes_66_68/original_inventory.json",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P57/expected/files/original_inventory.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "original_inventory.tsv",
+        "original_expected_locator": "audit/conformal_independent/notes_66_68/original_inventory.tsv",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P57/expected/files/original_inventory.tsv"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "28994adaa31e1606a53c9c51fbbf287a4d60ce9c55a9b61634326c21a2a2c956",
+        "metadata_redacted": true,
+        "recorded_input_sha256": "9609055dd26cf031b268dd7bbc6b2c63ac7ede658b4d508485346f5c7ce006c1",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P57/inputs/build_inventory.py",
+        "run_path": "build_inventory.py",
+        "source_locator": "audit/conformal_independent/notes_66_68/build_inventory.py"
+      },
+      {
+        "exported_sha256": "cd110c25dcfeae04d4b6587a6d530ce89facb0a9eb6c1586fafca42244cd2e67",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "cd110c25dcfeae04d4b6587a6d530ce89facb0a9eb6c1586fafca42244cd2e67",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P56/inputs/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json",
+        "source_locator": "audit/conformal_independent/notes_66_68/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json"
+      },
+      {
+        "exported_sha256": "8cc956434aa9a4cea3876bc3f13d01416c5f1fbf868d5975dbcb59ae01e2bcb6",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "8cc956434aa9a4cea3876bc3f13d01416c5f1fbf868d5975dbcb59ae01e2bcb6",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P57/inputs/reading_manifest.json",
+        "run_path": "reading_manifest.json",
+        "source_locator": "audit/conformal_independent/notes_66_68/reading_manifest.json"
+      },
+      {
+        "exported_sha256": "e8397afdbf9e8a1639b0ba09bf5e72aa9923f612636e2f778e60cca273b946e7",
+        "metadata_redacted": true,
+        "recorded_input_sha256": "0c45a3b90280827a0999805f014395e71cc60d58b42f946652e90529a2958560",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P56/inputs/supplemental_rows.json",
+        "run_path": "supplemental_rows.json",
+        "source_locator": "audit/conformal_independent/notes_66_68/supplemental_rows.json"
+      },
+      {
+        "exported_sha256": "4cb90a1c22f345b63ed9851159eae038cc24a39898a50bd3bc575f202110346d",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "4cb90a1c22f345b63ed9851159eae038cc24a39898a50bd3bc575f202110346d",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P57/inputs/inventory_N01.txt",
+        "run_path": "inventory_N01.txt",
+        "source_locator": "audit/conformal_independent/notes_66_68/inventory_N01.txt"
+      },
+      {
+        "exported_sha256": "48ff6353163f03004c60824488b3cf5bfa8bf24452572c4178225148bfb0c884",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "48ff6353163f03004c60824488b3cf5bfa8bf24452572c4178225148bfb0c884",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P57/inputs/inventory_N02.txt",
+        "run_path": "inventory_N02.txt",
+        "source_locator": "audit/conformal_independent/notes_66_68/inventory_N02.txt"
+      },
+      {
+        "exported_sha256": "99430158ccb153d012582eb060f2f569011deb3b4a565332c70bc3845fce739f",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "99430158ccb153d012582eb060f2f569011deb3b4a565332c70bc3845fce739f",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P57/inputs/inventory_N03.txt",
+        "run_path": "inventory_N03.txt",
+        "source_locator": "audit/conformal_independent/notes_66_68/inventory_N03.txt"
+      },
+      {
+        "exported_sha256": "a4b2ec8a3fabba13b21ef58b557d9a78a3c3150c9a6382c31bd392c7190d6364",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "a4b2ec8a3fabba13b21ef58b557d9a78a3c3150c9a6382c31bd392c7190d6364",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P57/inputs/inventory_N04.txt",
+        "run_path": "inventory_N04.txt",
+        "source_locator": "audit/conformal_independent/notes_66_68/inventory_N04.txt"
+      }
+    ],
+    "owner": "conformal_surgery",
+    "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P57/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:21:39.678521+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "9609055dd26cf031b268dd7bbc6b2c63ac7ede658b4d508485346f5c7ce006c1",
+        "source_locator": "audit/conformal_independent/notes_66_68/build_inventory.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P57",
+    "runtime": "Python3; standard library only",
+    "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I original_finite_controls.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P58/expected/P58.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P58/expected/P58.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "original_finite_controls_result.json",
+        "original_expected_locator": "audit/conformal_independent/notes_66_68/original_finite_controls_result.json",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P58/expected/files/original_finite_controls_result.json"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "6453a834cf7e50eab116a1086e824454bb5590890a6ab386c0161997d7baf5f1",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "6453a834cf7e50eab116a1086e824454bb5590890a6ab386c0161997d7baf5f1",
+        "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P58/inputs/original_finite_controls.py",
+        "run_path": "original_finite_controls.py",
+        "source_locator": "audit/conformal_independent/notes_66_68/original_finite_controls.py"
+      }
+    ],
+    "owner": "conformal_surgery",
+    "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P58/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:39.299145+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "6453a834cf7e50eab116a1086e824454bb5590890a6ab386c0161997d7baf5f1",
+        "source_locator": "audit/conformal_independent/notes_66_68/original_finite_controls.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P58",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  }
+]

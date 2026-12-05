@@ -1,0 +1,31 @@
+{
+  "id": "P02",
+  "representative": "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py",
+  "duplicates": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py"
+  ],
+  "program_sha256": "2b7ed08a43548b3a13649c519cf521295d86cb9174360f97f597dba3524e65c8",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py",
+  "inputs": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 1.489,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P02",
+  "run_utc": "2026-12-03T16:19:01.228889+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds_clean_output.txt",
+      "sha256": "4792367a756fa8c1c64f89857a8893e055a1bca82e551a5b77e808377039b96f"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py": "2b7ed08a43548b3a13649c519cf521295d86cb9174360f97f597dba3524e65c8"
+  }
+}

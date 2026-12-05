@@ -1,0 +1,46 @@
+{
+  "category": "finite mathematical checker",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py",
+  "expected_outputs": [
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stdout",
+      "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P02/expected/P02.stdout.txt"
+    },
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stderr",
+      "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P02/expected/P02.stderr.txt"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "stdout",
+      "original_expected_locator": "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds_clean_output.txt",
+      "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P02/expected/files/stdout"
+    }
+  ],
+  "inputs": [
+    {
+      "exported_sha256": "2b7ed08a43548b3a13649c519cf521295d86cb9174360f97f597dba3524e65c8",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "2b7ed08a43548b3a13649c519cf521295d86cb9174360f97f597dba3524e65c8",
+      "repository_path": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P02/inputs/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py",
+      "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py"
+    }
+  ],
+  "owner": "conformal_surgery",
+  "prior_run": "predeposit/LOCAL-conformal_surgery/v0-predeposit/checks/programs/P02/PRIOR_RUN.json",
+  "prior_run_date": "2026-12-03T16:19:01.228889+00:00",
+  "prior_status": "PASS",
+  "program_aliases": [
+    {
+      "sha256": "2b7ed08a43548b3a13649c519cf521295d86cb9174360f97f597dba3524e65c8",
+      "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py"
+    }
+  ],
+  "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+  "run_id": "P02",
+  "runtime": "Python3; sympy",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+}

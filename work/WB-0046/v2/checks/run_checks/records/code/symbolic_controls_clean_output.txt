@@ -1,0 +1,21 @@
+{
+  "checks_passed": 20,
+  "output": "runtime/tmp/vol_ivb_conformal_clean_ah3psghx/symbolic_controls_result.json",
+  "local_jet_controls": [
+    {
+      "N": 3,
+      "first_power": -3,
+      "coefficient": "-99"
+    },
+    {
+      "N": 4,
+      "first_power": -2,
+      "coefficient": "-342"
+    },
+    {
+      "N": 7,
+      "first_power": 1,
+      "coefficient": "-4641"
+    }
+  ]
+}

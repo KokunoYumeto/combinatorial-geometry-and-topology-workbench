@@ -1,0 +1,31 @@
+{
+  "id": "P01",
+  "representative": "code/VOL_IV_B_COMBINATORIAL_papers_radius_examples.py",
+  "duplicates": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_radius_examples.py"
+  ],
+  "program_sha256": "29fc5e4c0f4894765e65eb0e77dcac79e232f2113ad693bab8f7a6ee2fbf6401",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_radius_examples.py",
+  "inputs": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_radius_examples.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.662,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P01",
+  "run_utc": "2026-12-03T16:19:00.398387+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "code/VOL_IV_B_COMBINATORIAL_papers_radius_examples_clean_output.txt",
+      "sha256": "03cdf80ea5d9344121b64e9456a1b6a19e0c657aca2c36ed8b4ca70a6b38a6c4"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "code/VOL_IV_B_COMBINATORIAL_papers_radius_examples.py": "29fc5e4c0f4894765e65eb0e77dcac79e232f2113ad693bab8f7a6ee2fbf6401"
+  }
+}

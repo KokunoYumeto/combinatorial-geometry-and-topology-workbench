@@ -1,0 +1,5 @@
+# Continuation literature check, 3 December 2026
+
+The primary works in PRIMARY_SOURCE_CHECKS.tsv were reopened at the recorded locators. The inherited 2 December broad comparison remains separately recorded in audit/conformal_referee/novelty_search_record.tsv. On 3 December the web queries `"canonical" "conformal radius" "grafting" 2026`, `"hyperbolic string vertices" "finite" "jet" 2026`, and `"toric sewing" "conformal surgery"` were run with a 90-day recency setting. They returned the posted radius/cap/toric papers, Costello–Zwiebach's published hyperbolic-string-vertices article and Fırat's work; no independently new item requiring another change was identified in this bounded pass. Search results do not prove absence, novelty or priority. The manuscript expressly makes no priority claim. Mondello's known differential limit, Fırat's radius, the action variation, the classical Strebel extremum, and classical welding/plumbing inputs are credited separately.
+
+The date in the introduction was advanced to 3 December to include this limited continuation check, not to assert an exhaustive search of everything published that day.

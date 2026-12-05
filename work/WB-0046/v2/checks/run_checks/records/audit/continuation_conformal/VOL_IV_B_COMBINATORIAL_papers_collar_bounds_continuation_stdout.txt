@@ -1,0 +1,21 @@
+{
+  "n": 10000,
+  "epsilon": "1/100000000000000",
+  "lhs_boundary_error_upper": "100000003/10000000000",
+  "rhs_boundary_error_upper": "10000000750000027/80000000000000000000000000000",
+  "boundary_margin_lower": "79199999975989999999249999973/80000000000000000000000000000",
+  "cutoff_first_derivative_bound": "375/4",
+  "cutoff_second_derivative_bound": "37500",
+  "q_L_bound": "45002/25",
+  "wave_cutoff_residual_bound": "less than 10^-49, hence less than1",
+  "supersolution_linear_residual_upper_over_epsilon": "-9971/25",
+  "proved_point_upper_over_epsilon": "-2999",
+  "requested_point_upper_over_epsilon": "-9991/20",
+  "mode_ODE_symbolic": "passed",
+  "cutoff_identities_symbolic": "passed",
+  "scope": "Exact rational and symbolic checks; full nonlinear comparison is proved in the paper.",
+  "negative_controls": [
+    "wrong collar mode rejected",
+    "omitted oscillation does not prove a negative value"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "attribution": "GPT-6 Astra Pro; separate reasoning-effort setting not exposed; no human check",
+  "classification": "targeted calculations after proof reading",
+  "results": [
+    {
+      "check": "cap connection through the constant term",
+      "result": "PASS"
+    },
+    {
+      "check": "sextic covariance under arbitrary coordinate change",
+      "result": "PASS"
+    },
+    {
+      "check": "seven-jet linear recovery on the three-marked sphere",
+      "result": "PASS",
+      "rank": 4,
+      "solution": "{(1, 5/2, 1, 1)}",
+      "jet": {
+        "2": "5/4",
+        "3": "51/32",
+        "4": "257/128",
+        "5": "43363/17408",
+        "6": "212043/69632",
+        "7": "18925501/5152768"
+      }
+    },
+    {
+      "check": "negative control: a universal two-jet rigidity claim fails",
+      "result": "EXPECTED FAILURE",
+      "different_A0": [
+        1,
+        2
+      ],
+      "common_z2_coefficient": "1/2"
+    },
+    {
+      "check": "cubic coefficient from generated plumbing matching",
+      "result": "PASS"
+    },
+    {
+      "check": "quartic input coefficients cancel from the cubic cross-ratio",
+      "result": "PASS"
+    },
+    {
+      "check": "exact Mobius-germ plumbing control",
+      "result": "PASS"
+    },
+    {
+      "check": "negative control: tensor alone does not fix the cubic",
+      "result": "EXPECTED FAILURE"
+    },
+    {
+      "check": "exact nonlinear collar budgets",
+      "result": "PASS",
+      "left_error": "100000003/10000000000",
+      "right_error": "10000000750000027/80000000000000000000000000000",
+      "bulk_margin": "-9971/25"
+    }
+  ]
+}

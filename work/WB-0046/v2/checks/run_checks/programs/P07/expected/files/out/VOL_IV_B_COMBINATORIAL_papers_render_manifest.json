@@ -1,0 +1,602 @@
+{
+  "pdf": "VOL_IV_B_COMBINATORIAL_papers_conformal_surgery.pdf",
+  "pdf_sha256": "44f63cf629391c201ad3bea241580a6c10ff6e12200e82f2f38ebbf44712e575",
+  "pages": 66,
+  "render_scale": 1.5,
+  "items": [
+    {
+      "page": 1,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_001.png",
+      "sha256": "429ef1d1ce94010979177cc5d38214a70c0c486ff00f70415cf9ae0b76cdc8bd",
+      "text_sha256": "15e8c1147fb219d4e219733005f816a69798408f28f99719968a1a9a3c50db7f",
+      "words": 314,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 2,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_002.png",
+      "sha256": "873d53361bc4d77a4469293d765d0f8dcee19e445004de4df96e43bef9377208",
+      "text_sha256": "1e48645e5a2b16f7725073f11d6c6b68212a148a6a8c3769a2470c00ed68e06d",
+      "words": 238,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 3,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_003.png",
+      "sha256": "aa93a1858d0d1c02f19d07f2a0c7a59bfd70d2432a81c497d353d3d0996915f1",
+      "text_sha256": "c147b883559537106ea2af8ac7aabe26ffbc39fb96c7bc5a21448235ec95292e",
+      "words": 512,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 4,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_004.png",
+      "sha256": "3f73c41887f2b88d8d5b74923bd32c71f233ce30c197166bed9fa47046c891c0",
+      "text_sha256": "67386a025a9414781d7632027fbff5ad7ac465c947ed41df0e210b4b64896dd4",
+      "words": 640,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 5,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_005.png",
+      "sha256": "761c84b53c3e9beed8c9ca97ba4a66ccc631c4515e390c64015daf6173fa81e5",
+      "text_sha256": "19cd75a1d62a9a64693993825ae24b14ad94c3bac9a98e6ea4935ca3ab33b627",
+      "words": 487,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 6,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_006.png",
+      "sha256": "c4fa0d025b34a0c33502c14ec8235c16c849c85ee00b4aa3227481732186e76e",
+      "text_sha256": "0824d0a7d1296edbf61883def9fdac84b3784475fb23327d47e0123adec920fa",
+      "words": 544,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 7,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_007.png",
+      "sha256": "a66238776d35eec11047655e8b0f811226ab209e0a122f565671ccc883b1f33c",
+      "text_sha256": "60a33bab80a6f58f3e61c02ec770b3c90e8b17cc179b113f8357af26c693c31d",
+      "words": 614,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 8,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_008.png",
+      "sha256": "14f2e09571ad260c4e00bb62c20e5b352413a34a128f28f1e375bc93514400ef",
+      "text_sha256": "dc1526a53841b59d6564119bc944a0f09a0231838d514e3a06e82fec203518a7",
+      "words": 543,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 9,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_009.png",
+      "sha256": "cae35c9195ef9f6ac8b5a84401d4c425c5534a698594c8b5e08f3a3fb40e475c",
+      "text_sha256": "3e315613d143bcb4bff3c07ed8b8ef3f1521450496aac64587be814497bffae8",
+      "words": 435,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 10,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_010.png",
+      "sha256": "313915158908760d7a1b2fdd8697d12dca90b7bb6775eeab2fe78ca5e15b3f84",
+      "text_sha256": "5fcf77938fd45ea7de3e15ee13f5b7d5578e59f0560190c753e886b4541014f2",
+      "words": 593,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 11,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_011.png",
+      "sha256": "e4ddea2cdb70995450989a8425a02cfea9448f76152b5653253cef72a90b2452",
+      "text_sha256": "cf7b08c7b7ba91404eb3aca2bd7ac8ce04f4e02e0cbee1a0d585b2dce575893e",
+      "words": 440,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 12,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_012.png",
+      "sha256": "e8746bc8f829060f731476120ed01f69d218f78b7fa2057aeb7a0eaedf275ba0",
+      "text_sha256": "d2565e079d212f7d574712283417142789503cd26fca14a7038b12402db1c8e0",
+      "words": 384,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 13,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_013.png",
+      "sha256": "f4d06a5e3a4cb6a02fdc8206951f23807af7af50e68429ec52904eb89abc9112",
+      "text_sha256": "21fa450f06053ceff04fe9cfb5711552e09f50ccaa8ab244a2d2518f70f9aceb",
+      "words": 576,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 14,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_014.png",
+      "sha256": "1b81b85da509ec00f0e88dddd1bcd06f996377a2a3ae04a91d0b64b24494b532",
+      "text_sha256": "a222da1232475498930df8c3c9e19d7f8c7572c0f12eb58493ad73aa8cccec8e",
+      "words": 474,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 15,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_015.png",
+      "sha256": "619934bb132ead179a019684fd927327d75ff1cd47bfc36d6215ba2b58a4dfd5",
+      "text_sha256": "295e7db7dd9ef7d633804c5a38fce2cf0074bae9918d88606044d61b803d963d",
+      "words": 520,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 16,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_016.png",
+      "sha256": "2adbebc001f68ecef0da8d52a75a29504bd74a6318582dd782d6bf798bd14bbb",
+      "text_sha256": "ba11cb129bf227fd668adf8ab6eb2a34e30020c941b0bf15ae1ba1e6c3f695d9",
+      "words": 576,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 17,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_017.png",
+      "sha256": "fc87ffff64efade9cd28a3ecb64eb6d54b74dd87ed133d2133d8d8bd482f274c",
+      "text_sha256": "6f7016bfb419ef5b2d3cc929e00d3aeeb507c4614ab2fa149319f9b4ba2755c0",
+      "words": 485,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 18,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_018.png",
+      "sha256": "feccfcfa736c8671a30e62431177c5a092e0db5134b0c537ab4369925b4e2029",
+      "text_sha256": "35cf01298e7655a3345773ee8b7d83fd45f682af09e2472a0f1336b62eef3265",
+      "words": 648,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 19,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_019.png",
+      "sha256": "272c6f5685c113d5d557f80a09a4ef9f22eeb1010f435c47203f4a75c5b30075",
+      "text_sha256": "f1293b610b127763b5c90f7da7234c40d534e44ecfe48a27daf61684107073cf",
+      "words": 560,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 20,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_020.png",
+      "sha256": "e9b46ab56759e9a027e5b22ee42f55e0a3a06bfb65f01cc9e447f120d13c3d6d",
+      "text_sha256": "f8a8ff35fdcdbe82fadf7519aa13bd265a3f7ca23ffb8638b162e617e9907393",
+      "words": 445,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 21,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_021.png",
+      "sha256": "82f95cd9f911c601fbbf5e3f0bcedb3da6703ad48bc83ae401856aa53238f90e",
+      "text_sha256": "f770d4f67e625c16293f3b8db7f409da3281f9ecb00b6b0fa8dc5c73551ed2d7",
+      "words": 533,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 22,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_022.png",
+      "sha256": "0d359ee78d6bf1f7f2421ae912da023693e249a37d34b76944aaf2809f6dc8a0",
+      "text_sha256": "e62b5a72d22c9cbbdb2c735e514b41b0d35039cbed11237f8281035c8272167b",
+      "words": 512,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 23,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_023.png",
+      "sha256": "fcfcec65cf95c0bbcbefc1fde6803317b6a1e6332a265329e83ae60208ac2c73",
+      "text_sha256": "28d2ec3d97b9d4832396b1d5433e5668f6c006c2ffdb8a0feb60cacc3e80bf30",
+      "words": 490,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 24,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_024.png",
+      "sha256": "fb4d40b2fb319447e16c8acb849e9894a4e46873a52be925cdfd14678f0e4d73",
+      "text_sha256": "d44b7f5a8d870eb899b57ca04c7c81642dc261960ed0ddc8f2c92b967db86ddd",
+      "words": 515,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 25,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_025.png",
+      "sha256": "686afc99c89c3a819c924f995ba81ce9d2e8d737f91bde03bd885e7da2b658ce",
+      "text_sha256": "6be4d143ff8b8a044bbc1fa8de44120e19649b5a2f03a34adabc91d4c0422f25",
+      "words": 623,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 26,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_026.png",
+      "sha256": "7c026f560d97dc38bcdf73ea071c1f98e45c213573e5569584d3dc29f6932686",
+      "text_sha256": "6918db54cee83437172526737f5cafe190fb42c09a026608011460142560ccf7",
+      "words": 519,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 27,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_027.png",
+      "sha256": "b50bf2b50745bd8c5f4cf486b10ccec6a72b06bbf0a41094dc93c825c5d37e91",
+      "text_sha256": "acd064bb29aed128d9dcf718b9cd0f409c326b098237130269b85217cfe52b94",
+      "words": 510,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 28,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_028.png",
+      "sha256": "5c009b58ae96a03d7a5fb312a3d9569f9b608ac40e787295cb54a178396b8002",
+      "text_sha256": "160139eb9d4d0ec9bfadebf2542efffceba64d579fe782d1133cad3cdf881ff9",
+      "words": 512,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 29,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_029.png",
+      "sha256": "094e75d4f42cd463de10d3cc2b4bf88fef9b7745fad41d5b2c7661a0a8db9540",
+      "text_sha256": "0d3d9cd33d55e41aef1ba1232ec61a27f51416e4a44ef8af825d8e528273c748",
+      "words": 437,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 30,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_030.png",
+      "sha256": "9f804f01dcc2a6c3160daaf15d22c102ea501e3eddd103f0215e97bea692dcdf",
+      "text_sha256": "4eadb23eb4b8d9aa4a5f3036bd3a058a2c60da84942c676dfc304b2b03573b73",
+      "words": 439,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 31,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_031.png",
+      "sha256": "b5a9ea574da44d41c5ebbe71d76d75071dd8b006b98e694ae7ef51ea06040f15",
+      "text_sha256": "2f7c88df951239d262feeae9fce24b192834b56d909a8c06e5e4f83711f7243b",
+      "words": 455,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 32,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_032.png",
+      "sha256": "54327af9a31907a288f928fa612624cbbf214102b117a0acefa3e80ac96f02bd",
+      "text_sha256": "19e3afd93227e41e23c4fa53724783598a059e67d89fab31201c15105fcf0e95",
+      "words": 620,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 33,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_033.png",
+      "sha256": "e579900e18185b8c25a7b21e12172a473234841403258235fab3c75fe981689e",
+      "text_sha256": "f7b960e68bfa47387a2b460e0d9c59c1c44cdb3f4692eb5a48d5654be1e610f5",
+      "words": 561,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 34,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_034.png",
+      "sha256": "61d91264d5d862c80069820b789632381c5520efa2c4ee907903b3a37339a1a4",
+      "text_sha256": "636dc90ec622c3874153d1496837ddb640153d2c46339b4e469e981408b73f05",
+      "words": 488,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 35,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_035.png",
+      "sha256": "292b9c1bc51afa93102803166a998cbe650123379c7dacbfb0ce148d20d94891",
+      "text_sha256": "517cc44565d75ec85940211d38b61741937ebe47c9bc439030c5117cb2d6b9cb",
+      "words": 435,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 36,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_036.png",
+      "sha256": "34e628e2f96ed525d085c51c9268bfcd12cd445c58c70664c74183b5e8f530df",
+      "text_sha256": "db10a0f62526290b184466245a2e18e27313fbc1105a4893e35596ac7ebefb38",
+      "words": 468,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 37,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_037.png",
+      "sha256": "546f6bfc172a6030a7689e48dd07e619cf64adc8d1535ff76e329ddb11c9ec10",
+      "text_sha256": "9574290137d6fb6ed46f207e368359c84b52e830d9bcf4277a26db14d5ce3cdf",
+      "words": 500,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 38,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_038.png",
+      "sha256": "85e734e8273d9c5a64efb9a9c683b86a182093b413a5fc753d285ceb9bf61876",
+      "text_sha256": "070cff33343a742e9a222ad99b0ca02739e7f908c46bebaba5c178467be95ee4",
+      "words": 525,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 39,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_039.png",
+      "sha256": "585058d4d11fc9cb9580715febe6d8bfe0756d6e8c6ac2289316154efff49296",
+      "text_sha256": "4d254adac5fbbe44f8f53a1f5d964e5dd4e8e83b4416c7bd2ba16e13cac4af85",
+      "words": 345,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 40,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_040.png",
+      "sha256": "92140a7c57834118ee4292af74b95398a17fdab7807b4b31ab72be8de211127a",
+      "text_sha256": "1fa7456416528208b337c59a3ce35a2a3fd329843d87ba55007210b6e63d13eb",
+      "words": 423,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 41,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_041.png",
+      "sha256": "1c1fcda12502a794735f7b153012729c31eccbe7cf634686531057301cebd174",
+      "text_sha256": "3c8bd55d632efa1eb61b8b4ce8db8d4100ce9003d44c2d6e2098f41f2701fa21",
+      "words": 482,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 42,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_042.png",
+      "sha256": "27905de2e0c71fd1f55c340476f362f44ea0dd6f5d004d2739775175a00da4ca",
+      "text_sha256": "d2b23533cd000ebe4e3b2210b9b6254eba5ef59befca14637a41ac45e16a3477",
+      "words": 457,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 43,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_043.png",
+      "sha256": "302ca9ed97dd0f82c3ff4b92a586298370bfed5ec95613380f040d916f3b8cff",
+      "text_sha256": "1282eaf6bd07bfad5784958086cf754ed59de246f51a0dc578c5f1f510872a31",
+      "words": 415,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 44,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_044.png",
+      "sha256": "602c89b0274de669391be631d8a5c10d8aebae23c5025cb2daf78dbb2787f893",
+      "text_sha256": "e90219d205376a004ab3a4135441ffd194be8d2f268e9793cbfacbbdc75bb3f1",
+      "words": 483,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 45,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_045.png",
+      "sha256": "b7bbb10be213f36e48d936822443235e70be14c8f789c3fd976cbe035b10ccb9",
+      "text_sha256": "cb8a40f630f39af6e92952b687e2439aaad842d5408399ccc24f761f7e987184",
+      "words": 563,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 46,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_046.png",
+      "sha256": "174f463d0312d01b9721bc9cb8b39c47b3840b790048312768fc421ca655e668",
+      "text_sha256": "bdfaf3637d08e4d1685132581b1dc0195c2e6a06ad734da971ef69f3b40287e5",
+      "words": 520,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 47,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_047.png",
+      "sha256": "43238cc41e7549e74e9642f66481fdabd4ba83b60c1bf5f15a73622c9f3c9bdf",
+      "text_sha256": "b0eafcb382b2220d5aebd690529143732c71586f2da227d58b6d29b3371f5272",
+      "words": 473,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 48,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_048.png",
+      "sha256": "13436635e0874b2088887c0e5f4893435ecdf42dc2cdee08ff8a8baf9fde5ddb",
+      "text_sha256": "03ac045efb226204490f313c7cb19a48ebe72cdda89cda64fad33c5dfef57433",
+      "words": 417,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 49,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_049.png",
+      "sha256": "e718343e058eca1e89880231c667a739be512b3b28cf8de3631fd3212e8d5ceb",
+      "text_sha256": "c399cfece663de410bd3024870d95b5ff96d8f925f33c679e9a9e468db195b72",
+      "words": 524,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 50,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_050.png",
+      "sha256": "44a1e6d7be1c4881056081cb3a549d4fd64f40cbfa29846dd7b7de95add61c88",
+      "text_sha256": "b3e70eb971a267bc22f4a59b0862f522e889b208346e5462f82029d8cb4f152f",
+      "words": 528,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 51,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_051.png",
+      "sha256": "be758d6dd8b91c18931f15a25191fb1faddd6fb6f54fdfadbcb2b63fc2290b21",
+      "text_sha256": "b0cdcf50700c4b8f3a6e1e3aca15f9a9c935ee6eeb5844ea07c028915d4c5f58",
+      "words": 577,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 52,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_052.png",
+      "sha256": "13f2b9cf717882c6d594bb4434d683942cd9aa3680e672ccbffb868bffc52781",
+      "text_sha256": "46a8e85d8564c62230943a920bd26292ffbd211736f85567b37a951859174d19",
+      "words": 543,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 53,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_053.png",
+      "sha256": "e5dfb5046efa1b507226b8a21ae2a22dc7aed1506df55751a5b47e93967e2649",
+      "text_sha256": "16d0872eb43edb1ef49c7fdeaeac0ac57fbf6953b8079dd1592b15214f0e89a9",
+      "words": 439,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 54,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_054.png",
+      "sha256": "434aced3c8298d0dbd752b544d1d98e09f851e801e342a7fd7278f3f56386ab1",
+      "text_sha256": "c3625190ff9c086a1f36099f05c942ff798cea9b8ab376d0eca5e295916d90aa",
+      "words": 393,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 55,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_055.png",
+      "sha256": "8a5be48736365dbf5a0a5918dfa276f7b4f4613ce564a1f3d1ff697fe4166663",
+      "text_sha256": "0e5b2a31a4f6b9da44683fb579a0c1b34b9ef0065ecea6364a9243074470b058",
+      "words": 445,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 56,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_056.png",
+      "sha256": "c283a2629c717651795218b15b4b3f904707c19115c3382177cfdd5aa7c4ff48",
+      "text_sha256": "db68784ec3d890dec5db8b82c59b1960f742450615a54fcc79e0e214a59024aa",
+      "words": 452,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 57,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_057.png",
+      "sha256": "a0917ad911ecee788175d1e341e76636862c4ef06ab248f8a675d05ed2fd0559",
+      "text_sha256": "f0f68f0a1b754d224111524d78cb61d6ea1f4a1044d87b87febe9a1ac4715f28",
+      "words": 395,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 58,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_058.png",
+      "sha256": "a5bd7efb2f23ba4573ed279da16ab8a6f1a7004eb6bb0644c2d11b2c8710fb6a",
+      "text_sha256": "0a4841e6a73264ed7a74868521aac0386d3adf35ceebfe450c370101fdc0146f",
+      "words": 399,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 59,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_059.png",
+      "sha256": "a47bf1b06651596ad8983aa7e71f0fa9de607ff4f317a878cad4d6b4738d9731",
+      "text_sha256": "234f219f43657ffd01eeb8d20e43c8c1731aeed055f624d44b974bab7a435964",
+      "words": 358,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 60,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_060.png",
+      "sha256": "254def76ed55a3807e56ec600e786911ebefe8d9c302b60e2b21969abeac3363",
+      "text_sha256": "da40ec88465dd005aabfc3cea221f319bc074a24811bab3495e29f33f9a4b8f9",
+      "words": 366,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 61,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_061.png",
+      "sha256": "e955b53623fba447992f552e0d561bbfa0d4e1e06cc494aaeaa27f9d32caae0f",
+      "text_sha256": "f1103c2a4fc8bfa4290f3ac4b652d2fbd74a63b23d06691490713a3ed36c3240",
+      "words": 369,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 62,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_062.png",
+      "sha256": "3dc345af38ec8851f06c51d4e87e1ab5826dad44d0a454a8bbc93d9a36a5a48c",
+      "text_sha256": "f33aca67423f8df8a74a83d27cca31e1b32788ff47f3181a7d955c607d94a4d6",
+      "words": 481,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 63,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_063.png",
+      "sha256": "28a640dc332d665c088dfc437916804c75165a9e44379377b552d7d2467efbd9",
+      "text_sha256": "cf36a834366d93ee0892979ee5b10cead4dc667703274d3fcd5ba678cb478c4f",
+      "words": 522,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 64,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_064.png",
+      "sha256": "5aa8ad666088638f1a2bec42f7840e3bad35caaa11c2487eaf7d6894e3616919",
+      "text_sha256": "99eb525e3fe58582bb4a09e3f57dd3f6f68317fa7fac8b91162d5202c8a61d84",
+      "words": 320,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 65,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_065.png",
+      "sha256": "1f96bbb45f29edf548297bd09a179c873834a3d88079229927afec2bece1983b",
+      "text_sha256": "79abcf33f8511bd899ace4251a097aa4b9274a68770ce7b4aa74a016948e09ec",
+      "words": 310,
+      "width": 893,
+      "height": 1263
+    },
+    {
+      "page": 66,
+      "image": "VOL_IV_B_COMBINATORIAL_papers_page_066.png",
+      "sha256": "b889106f6ebd5ae60512fc62a609417d32b54654db5e7cac9acd737db4164968",
+      "text_sha256": "b5aaf2c8ee2dca487f914f3841dc56c55e2ad8058ab968cf728431c20caf0b5b",
+      "words": 149,
+      "width": 893,
+      "height": 1263
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "date_utc": "2026-12-03T15:57:22.993458+00:00",
+  "runs": [
+    {
+      "program": "code/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py",
+      "source_sha256": "f64897efe80f07364789ed5b0ed297b630178267bce6daa581f4eedbb8918f40",
+      "isolated_directory": "runtime/tmp/ivb_conformal_replay_sx7i2tri",
+      "returncode": 0,
+      "stdout": "audit/continuation_conformal/VOL_IV_B_COMBINATORIAL_papers_finite_jets_continuation_stdout.txt",
+      "stdout_sha256": "4cf7f681899bbdb04c28ce183dbc6421f319edbbb48d2d0553a6551ceceb891c",
+      "generated_files": []
+    },
+    {
+      "program": "code/VOL_IV_B_COMBINATORIAL_papers_radius_examples.py",
+      "source_sha256": "29fc5e4c0f4894765e65eb0e77dcac79e232f2113ad693bab8f7a6ee2fbf6401",
+      "isolated_directory": "runtime/tmp/ivb_conformal_replay_c7tj8gse",
+      "returncode": 0,
+      "stdout": "audit/continuation_conformal/VOL_IV_B_COMBINATORIAL_papers_radius_examples_continuation_stdout.txt",
+      "stdout_sha256": "03cdf80ea5d9344121b64e9456a1b6a19e0c657aca2c36ed8b4ca70a6b38a6c4",
+      "generated_files": []
+    },
+    {
+      "program": "code/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py",
+      "source_sha256": "4bd8455d6628dd5c50602e6812699a527296133c1f5263e25ca7a9b0f1db740f",
+      "isolated_directory": "runtime/tmp/ivb_conformal_replay_tq880cqx",
+      "returncode": 0,
+      "stdout": "audit/continuation_conformal/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients_continuation_stdout.txt",
+      "stdout_sha256": "5c1a8ec8a1a550381c5923d770e75e78b823a1f0f8867f219dec828dca02dc59",
+      "generated_files": []
+    },
+    {
+      "program": "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py",
+      "source_sha256": "2b7ed08a43548b3a13649c519cf521295d86cb9174360f97f597dba3524e65c8",
+      "isolated_directory": "runtime/tmp/ivb_conformal_replay_7ujguqst",
+      "returncode": 0,
+      "stdout": "audit/continuation_conformal/VOL_IV_B_COMBINATORIAL_papers_collar_bounds_continuation_stdout.txt",
+      "stdout_sha256": "4792367a756fa8c1c64f89857a8893e055a1bca82e551a5b77e808377039b96f",
+      "generated_files": []
+    },
+    {
+      "program": "audit/rings/BLIND_CAPPING_CHECKS.py",
+      "source_sha256": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0",
+      "isolated_directory": "runtime/tmp/ivb_conformal_replay_ysfc3y_s",
+      "returncode": 0,
+      "stdout": "audit/continuation_conformal/BLIND_CAPPING_CHECKS_continuation_stdout.txt",
+      "stdout_sha256": "0a5d1ea2bac3b26f0c7db7557a7ea7092f9ee25df40ecd3d1707a7511a69c702",
+      "generated_files": []
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "date_utc": "2026-12-03",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; separate conformal reviewer",
+  "scope": "Continuation review of four supplement letters, targeted proof/citation/metadata checks; inherited checkpoint11 proofs are not relabelled as fresh re-proofs",
+  "source_sha256": "b4a463c9df9097758fb4c141a360b5dead07700875db2c3e0ebecd271f146717",
+  "included_source_sha256": "da9d59f2da732e316d18c8503a58ec09541e717b65d8b3bb9c45e7489ec9b316",
+  "pdf_sha256": "44f63cf629391c201ad3bea241580a6c10ff6e12200e82f2f38ebbf44712e575",
+  "pages": 66,
+  "build_passes": 3,
+  "warnings": 0,
+  "overfull_boxes": 0,
+  "undefined_references_or_citations": 0,
+  "all_pages_visually_inspected": true,
+  "final_metadata_changed_pages": [
+    4,
+    63,
+    64
+  ],
+  "changed_pages_freshly_inspected": true,
+  "primary_citation_locators_reopened": 31,
+  "math_program_replays": 5,
+  "root_independent_check": "audit/continuation/VOL_IV_B_COMBINATORIAL_papers_ROOT_LETTER_CHECKS.md",
+  "review_directories": [
+    "REVIEWS/E_IVB_CAP",
+    "REVIEWS/E_IVB_COLLAR",
+    "REVIEWS/E_IVB_RADIUS",
+    "REVIEWS/E_IVB_TORIC"
+  ],
+  "status": "all four letters resolved in complete merged manuscript"
+}

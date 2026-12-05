@@ -1,0 +1,31 @@
+{
+  "id": "P41",
+  "representative": "audit/conformal_referee/referee_calculations.py",
+  "duplicates": [
+    "audit/conformal_referee/referee_calculations.py"
+  ],
+  "program_sha256": "17ecace4a36d63e775733cf03ea634099bfdbbff21ce505e16eb6960a6a9e1f0",
+  "command": "python -I referee_calculations.py",
+  "inputs": [
+    "audit/conformal_referee/referee_calculations.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 3.549,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P41",
+  "run_utc": "2026-12-03T16:19:32.104927+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/conformal_referee/referee_calculations_output.json",
+      "sha256": "021cbcb008692b97cbd56b3e784035ebf0e13c08eb373cb5139c7c2c47c3ffd5"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/conformal_referee/referee_calculations.py": "17ecace4a36d63e775733cf03ea634099bfdbbff21ce505e16eb6960a6a9e1f0"
+  }
+}

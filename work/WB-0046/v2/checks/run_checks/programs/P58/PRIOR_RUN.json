@@ -1,0 +1,39 @@
+{
+  "id": "P58",
+  "representative": "audit/conformal_independent/notes_66_68/original_finite_controls.py",
+  "duplicates": [
+    "audit/conformal_independent/notes_66_68/original_finite_controls.py"
+  ],
+  "program_sha256": "6453a834cf7e50eab116a1086e824454bb5590890a6ab386c0161997d7baf5f1",
+  "command": "python -I original_finite_controls.py",
+  "inputs": [
+    "audit/conformal_independent/notes_66_68/original_finite_controls.py"
+  ],
+  "outputs": [
+    {
+      "path": "original_finite_controls_result.json",
+      "bytes": 4659,
+      "sha256": "2bdc752d16a9da040d28464585e375e115c7b06b7e33d529633f2af94de21d12"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.034,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P58",
+  "run_utc": "2026-12-03T16:19:39.299145+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "original_finite_controls_result.json",
+      "saved_as": "audit/continuation_code/results/P58/original_finite_controls_result.json",
+      "sha256": "2bdc752d16a9da040d28464585e375e115c7b06b7e33d529633f2af94de21d12",
+      "comparison": "byte-identical",
+      "expected": "audit/conformal_independent/notes_66_68/original_finite_controls_result.json",
+      "candidate_count": 1
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/conformal_independent/notes_66_68/original_finite_controls.py": "6453a834cf7e50eab116a1086e824454bb5590890a6ab386c0161997d7baf5f1"
+  }
+}

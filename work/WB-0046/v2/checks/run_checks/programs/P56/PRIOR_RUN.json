@@ -1,0 +1,44 @@
+{
+  "id": "P56",
+  "representative": "audit/conformal_independent/notes_66_68/add_table_rows.py",
+  "duplicates": [
+    "audit/conformal_independent/notes_66_68/add_table_rows.py"
+  ],
+  "program_sha256": "d210e2d18f93a3c6aaaf5dbf4a6065ec86df8af9ee255c166959cd1fef3fdda7",
+  "command": "python -I add_table_rows.py",
+  "inputs": [
+    "audit/conformal_independent/notes_66_68/add_table_rows.py",
+    "audit/conformal_independent/notes_66_68/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json",
+    "audit/conformal_independent/notes_66_68/supplemental_rows.json"
+  ],
+  "input_hashes": {
+    "audit/conformal_independent/notes_66_68/add_table_rows.py": "d210e2d18f93a3c6aaaf5dbf4a6065ec86df8af9ee255c166959cd1fef3fdda7",
+    "audit/conformal_independent/notes_66_68/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json": "cd110c25dcfeae04d4b6587a6d530ce89facb0a9eb6c1586fafca42244cd2e67",
+    "audit/conformal_independent/notes_66_68/supplemental_rows.json": "0c45a3b90280827a0999805f014395e71cc60d58b42f946652e90529a2958560"
+  },
+  "outputs": [
+    {
+      "path": "supplemental_rows.json",
+      "bytes": 67915,
+      "sha256": "0c45a3b90280827a0999805f014395e71cc60d58b42f946652e90529a2958560",
+      "idempotent_rewrite_of_input": true
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.043,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P56_closed",
+  "run_utc": "2026-12-03T16:21:39.632796+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "supplemental_rows.json",
+      "saved_as": "audit/continuation_code/results/P56/supplemental_rows.json",
+      "sha256": "0c45a3b90280827a0999805f014395e71cc60d58b42f946652e90529a2958560",
+      "comparison": "byte-identical",
+      "expected": "audit/conformal_independent/notes_66_68/supplemental_rows.json",
+      "candidate_count": 1
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

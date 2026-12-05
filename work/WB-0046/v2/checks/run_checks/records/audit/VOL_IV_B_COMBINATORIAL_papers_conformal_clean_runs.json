@@ -1,0 +1,57 @@
+[
+  {
+    "program": "code/VOL_IV_B_COMBINATORIAL_papers_radius_examples.py",
+    "program_sha256": "5aef75385ebc8ebadf79540b344c03f91ad6be00d270b42a966dba9307265b9a",
+    "exit_code": 0,
+    "seconds": 0.8438482519995887,
+    "initial_files": [
+      "VOL_IV_B_COMBINATORIAL_papers_radius_examples.py"
+    ],
+    "output": "code/VOL_IV_B_COMBINATORIAL_papers_radius_examples_clean_output.txt",
+    "output_sha256": "cd09cdd0bbfc57525756c71c1773e29a6852fe5c434bdee2a8360924ce4481fb"
+  },
+  {
+    "program": "code/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py",
+    "program_sha256": "4bd8455d6628dd5c50602e6812699a527296133c1f5263e25ca7a9b0f1db740f",
+    "exit_code": 0,
+    "seconds": 1.3225249049974082,
+    "initial_files": [
+      "VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients.py"
+    ],
+    "output": "code/VOL_IV_B_COMBINATORIAL_papers_plumbing_coefficients_clean_output.txt",
+    "output_sha256": "1425a873a44aed80fae52fe696c741c85fad9d23b0ab261ade9931ad308375cb"
+  },
+  {
+    "program": "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py",
+    "program_sha256": "2b7ed08a43548b3a13649c519cf521295d86cb9174360f97f597dba3524e65c8",
+    "exit_code": 0,
+    "seconds": 0.9569751400013047,
+    "initial_files": [
+      "VOL_IV_B_COMBINATORIAL_papers_collar_bounds.py"
+    ],
+    "output": "code/VOL_IV_B_COMBINATORIAL_papers_collar_bounds_clean_output.txt",
+    "output_sha256": "4792367a756fa8c1c64f89857a8893e055a1bca82e551a5b77e808377039b96f"
+  },
+  {
+    "program": "audit/rings/BLIND_CAPPING_CHECKS.py",
+    "program_sha256": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0",
+    "exit_code": 0,
+    "seconds": 21.618862491999607,
+    "initial_files": [
+      "BLIND_CAPPING_CHECKS.py"
+    ],
+    "output": "code/BLIND_CAPPING_CHECKS_clean_output.txt",
+    "output_sha256": "ce898d0278d68a3292fd742bc5f9d02ae1736c76bc4d5b65f14c49f7806df0eb"
+  },
+  {
+    "program": "audit/conformal_independent/symbolic_controls.py",
+    "program_sha256": "56af547cfeddcb16c84078ad9543afcab38420b5b9ce5db52a8404c0a968994d",
+    "exit_code": 0,
+    "seconds": 4.411321090999991,
+    "initial_files": [
+      "symbolic_controls.py"
+    ],
+    "output": "code/symbolic_controls_clean_output.txt",
+    "output_sha256": "80560581a0ea9a49ae81c95f9dcdc4d9dcbaaeb161d41451aff6a48e24e8b541"
+  }
+]

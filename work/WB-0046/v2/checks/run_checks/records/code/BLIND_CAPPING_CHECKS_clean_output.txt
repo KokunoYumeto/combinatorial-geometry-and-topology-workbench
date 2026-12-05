@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "provenance": "GPT-6 Astra Pro; separate reasoning setting not exposed",
+  "purpose": "Numerical consistency checks, not proofs or certified bounds",
+  "python": "3.12.16",
+  "mpmath": "1.3.0",
+  "decimal_precision": 85,
+  "counts": {
+    "connection_vs_radius": 7,
+    "duplication_phase": 7,
+    "parabolic_matrix_determinant": 7,
+    "second_parabolic_trace": 7,
+    "cusp_digamma_imaginary": 7,
+    "hypergeometric_ode": 35,
+    "argument_derivative": 35,
+    "logarithmic_cusp_connection": 7,
+    "positive_integral": 7,
+    "small_length_remainder_divided_by_ell6": 3
+  },
+  "worst_absolute_residuals": {
+    "connection_vs_radius": "1.28688939737e-85",
+    "duplication_phase": "2.57377879473e-85",
+    "parabolic_matrix_determinant": "1.00296942407e-83",
+    "second_parabolic_trace": "5.4486894688e-61",
+    "cusp_digamma_imaginary": "3.21722349342e-86",
+    "hypergeometric_ode": "1.86714270833e-86",
+    "argument_derivative": "2.28643527494e-86",
+    "logarithmic_cusp_connection": "1.0254952173e-38",
+    "positive_integral": "2.3744545605e-52",
+    "small_length_remainder_divided_by_ell6": "4.60918454811e-6"
+  },
+  "negative_controls": {
+    "principal_connection_argument_detected": true,
+    "principal_argument_log_radius_error": "1.79519580205131",
+    "wrong_length_normalization_detected": true,
+    "wrong_normalization_log_radius_error": "0.4254237608392383"
+  },
+  "samples": [
+    {
+      "ell": "0.1256637061435917",
+      "r": "1.243388236574323e-33",
+      "dlogr_dell": "624.9961757135596"
+    },
+    {
+      "ell": "0.6283185307179586",
+      "r": "2.396871465950294e-6",
+      "dlogr_dell": "24.98111353825555"
+    },
+    {
+      "ell": "3.141592653589793",
+      "r": "0.6073382120446563",
+      "dlogr_dell": "0.9285797286559024"
+    },
+    {
+      "ell": "6.283185307179586",
+      "r": "2.290659668105186",
+      "dlogr_dell": "0.1745413308954192"
+    },
+    {
+      "ell": "18.84955592153876",
+      "r": "3.779164952874548",
+      "dlogr_dell": "0.006181583718298679"
+    },
+    {
+      "ell": "43.98229715025711",
+      "r": "3.959250189681251",
+      "dlogr_dell": "0.0004672925192999426"
+    },
+    {
+      "ell": "125.6637061435917",
+      "r": "3.995001036677821",
+      "dlogr_dell": "1.991102189895713e-5"
+    }
+  ],
+  "seconds": 21.556
+}

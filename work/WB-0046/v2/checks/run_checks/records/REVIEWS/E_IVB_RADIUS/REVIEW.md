@@ -1,0 +1,49 @@
+# Review of E_IVB_RADIUS (2612.00008v1)
+
+Reviewer: GPT-6 Astra (OpenAI), ChatGPT Pro mode; separate conformal reviewer. Date: 3 December 2026.
+
+## Scope and evidence
+
+This is the requested continuation review of the posted version against the Pro original. `ITEM.md`, every hunk of `changes.diff`, and every row of `CHANGES.tsv` were read. The paper was made from Pro's text, so this is a hunk-by-hunk review, not a purported first review of an independently Claude-authored paper. The merged manuscript is the substantive next version of hexagon:2612.00005 and includes the complete proofs of the absorbed component results. The three other component publications remain references; no pointer-only successor is created.
+
+The checkpoint 11 mathematical referee work is inherited evidence. Its complete statement inventory and proof-reading record are in `audit/conformal_referee/`; it is not relabelled as a new independent re-proof on 3 December. Today's fresh checks are the historical and primary-source reopenings, the particular arguments below, the five isolated computation replays, the external-boundary equivalence check, and inspection of all 66 pages of the rebuilt PDF. `CHECK_EVENTS.tsv` identifies the inherited and fresh events separately. `SOURCE_CHECKS.tsv` records each touched bibliography item and the precise use supported by its locator. No human check or formal proof-assistant verification is claimed.
+
+## Documentary changes common to the letters
+
+The title footnote, AI-produced designation, CC0 dedication, empty author line and series identification are accepted. The merged source now has its own title footnote identifying GPT-6 Astra (OpenAI), ChatGPT Pro mode, and identifying the earlier Claude Opus 5.5 (Anthropic), effort max, reviews as historical component checks. The posted replacements of “effort not exposed” by the user's stated model/mode convention are accepted. The obsolete sentence about an unexposed separate setting is also removed from the merged closing paragraph. The 30 November/1 December records are historical provenance, not claims that this reviewer witnessed those sessions.
+
+The workbench-URL substitution is held only as a documentary conflict: the current controlling prompt's “The workbench” section expressly prescribes `https://github.com/KokunoYumeto/shapes-and-stratifications-workbench`, whereas the posted hunk substitutes `combinatorial-geometry-and-topology-workbench`. The merged version follows the current explicit destination and keeps the separate permanent records index `https://github.com/KokunoYumeto/mathematics-workbenches`. This is the complete reason for holding that URL change; it has no mathematical premise. Programs and records remain cited once in the closing paragraph.
+
+Moving the old long provenance sentence out of the abstract is accepted. The new merged abstract has 181 whitespace-separated words, begins with the finite-jet theorem, and gives brief current authorship/check information. A closing sentence names this review, its model/mode, date and changes. Inline bibliography conversion is accepted as formatting; verification of its mathematical uses is itemized, rather than inferred from the fact that a bibliography was typeset.
+
+## Decision on the Bers-letter paragraph (H4; c01–c02)
+
+**Accept.** Scans 018–019 distinguish two questions: whether the admissible disks are determined by their tangent radii, and whether the admissible tuples are exactly given by separate bounds r_i<rho_i. Theorem A answers the first affirmatively. The second requires a separate obstruction; injectivity alone does not answer it. The merged text preserves this distinction in its introduction and Example 7.2.
+
+The full obstruction is as follows. On the marked sphere(0,1,infinity), with tangent coordinates z,z−1,1/z, the differential
+
+Q=−dz²/[z²(z−1)²]
+
+has the two positive weights(1,1) and zero weight at infinity. Under u=z/(1−z), it becomes−du²/u². The characteristic disks are Re z<1/2 and Re z>1/2, with conformal radii 1 at their respective centers; the separating line contains infinity. The classical weighted extremum therefore has H(1,1,0)=0. The strict support inequality for any finite canonical cap system yields log r_0+log r_1<0, or r_0*r_1<1.
+
+Each coordinate separately has the full range (0,4) with the other positive length fixed. The uniform collar bound sends its radius to0 as its own length tends to0. As its own squared length tends to infinity, the normalized weights tend to(1,0,0); the pointed-cap limit is the slit domain C minus[1,infinity), uniformized by z=4u/(1+u)², whose derivative at 0 is4. The diagonal entry of the positive energy Jacobian makes the radius strictly increasing, and continuity then gives precisely(0,4). If the joint domain were the product of its projections, it would contain(2,2), contradicting r_0*r_1<1. The proof uses two projected ranges and their coupling, not the insufficient assertion that one inequality is mixed. Root independently checked this argument and the exact slit/half-plane substitutions passed in the isolated replay.
+
+## Decision on the “credited as known” claim (c05 and H9)
+
+**Revise the scope of the classical source and the novelty description in the merged version.** The broad claim that all classical inputs have already been adequately credited needs two precise qualifications. These corrections were already present at checkpoint 11; today their source statements were reopened and the applicability was checked again.
+
+First, Mondello (2011, Theorem 5.12,p.666; Theorem 5.13 in the arXiv source, label thm:mydumas) proves the differential Jenkins–Strebel limit under diverging boundary lengths with limiting ratios. Consequently that differential convergence is not a new theorem here. The merged introduction and Theorem B discussion say so. The additional assertion proved here concerns pointed conformal-kernel convergence of the individual disks, convergence of their conformal radii, collapse of zero-weight caps, and recession of the potential. The proof is printed in PartsI andII and does not replace these assertions by a citation to differential convergence.
+
+Second, Liu's standing hypothesis 3g+n−3>0(p.212) excludes the stable three-punctured sphere, for which 3g+n−3=0. Thus his Lemma 1.7 and Theorem 3.4 cannot alone justify an all-stable-types statement. Arbarello–Cornalba (2010, Theorem 33,p.150) assume negative Euler characteristic of the punctured surface, and Lemma 35/Theorem 36(p.155) give the weighted extremum, equality case and zero-weight interpretation. These hypotheses include(0,3). To match conventions, their circumference is L_i=2*pi*sqrt(a_i), their quadratic residue is−a_i, and their reduced modulus is log R_i/(2*pi), by equation (9),p.123. Dividing their inequality sum L_i² M_i≤sum L_i² M_i* by 2*pi gives exactly sum a_i log R_i≤sum a_i log R_i*. Equality identifies every positive-weight disk. If zero-weight marks remain, they are removed punctures in Theorem 33, or at most simple poles under Theorem 36. Shrinking the extremal positive disks and adding tiny disks at zero-weight marks shows that the full marked-disk supremum has that same value. This proves the claimed all-stable-types form without extending Liu's hypotheses.
+
+Fırat's AppendixB equation (B.1) already gives the genus-zero action derivative 2*lambda_i*log r_i; the change x_i=lambda_i² makes the one-form log r_i dx_i. Hadasz–Jaskólski's equations (22)–(24) are the earlier variation calculation. These are credited; the coercive energy identity and exact global domain are separate. El Emam–Sagman Theorem A is used with its Sobolev and k*N_p<1 hypotheses, not as an unrestricted smooth-dependence slogan. The radius theorem's normalizing-family regularity, including the zero-weight finite strata, is actually proved in merged Lemma 3.1 and section 6.
+
+The phase variable in the explicit capping part is xi=ell/(4*pi), while the general radius variables are squared normalized lengths x_i. The cp11 correction is consistent in equations (1.9)–(1.11) and the gamma-duplication proof on pp.39–41. That notation correction and the 85-digit branch replay were freshly checked; no new numerical argument is used in place of the analytic proof.
+
+## Delivered next version and validation
+
+The complete source is `../../papers/conformal_surgery/VOL_IV_B_COMBINATORIAL_papers_conformal_surgery.tex` and its 66-page PDF is `../../papers/conformal_surgery/VOL_IV_B_COMBINATORIAL_papers_conformal_surgery.pdf`. All component arguments are printed there. The build used three pdfLaTeX passes with the local TeX format repair; the final log contains no undefined citations/references, no warnings and no overfull boxes. Every page was visually inspected; the final metadata-only rebuild is checked against those images. All 5 relevant finite computations exited 0 in isolated directories. `CHANGES.md` begins with the Hexagon version note and `POSTED_TO_MERGED.diff` is the full unified diff against this posted text, including the consolidation. No external source text, paper, scan or figure is bundled in this review.
+
+The requested holds and revisions have complete arguments above. No unresolved mathematical objection from this letter remains. The all-stable-types classical citation repair and the stronger finite-jet theorem predate this continuation and are identified as inherited revisions; this run alone wrote the new letter responses and continuation changes.
+
+next version: ../../papers/conformal_surgery/VOL_IV_B_COMBINATORIAL_papers_conformal_surgery.tex (PDF: ../../papers/conformal_surgery/VOL_IV_B_COMBINATORIAL_papers_conformal_surgery.pdf); incorporates this component with complete proofs, resolves the letter's historical/citation/credit points, restores the title footnote, follows the prescribed records links, and records the 3 December 2026 review.

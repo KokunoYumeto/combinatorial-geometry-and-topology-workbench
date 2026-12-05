@@ -1,0 +1,177 @@
+{
+  "description": "Independent definitions and full printed orbit-certificate check",
+  "distance_example": {
+    "antipodal_distance": 7,
+    "certificate_orbit_sizes": [
+      1,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      1
+    ],
+    "certificate_rows_checked": 24,
+    "distance_distribution": [
+      1,
+      7,
+      21,
+      49,
+      49,
+      21,
+      7,
+      1
+    ],
+    "edges": 546,
+    "faces": 364,
+    "false_controls_rejected": [
+      "distance_five",
+      "last_level_six",
+      "corrupted_neighbor_row",
+      "identity_twist_triangle_free"
+    ],
+    "genus": 14,
+    "group_order": 1092,
+    "twisted_triangles": 0,
+    "vertices": 156
+  },
+  "excluded_moduli": [
+    {
+      "directed_edges_in_generator_orbit": 576,
+      "false_full_vertex_surface_claim_rejected": true,
+      "m": 2,
+      "prescribed_vertices": 192,
+      "valence_distribution": {
+        "0": 144,
+        "12": 48
+      },
+      "vertices_in_edge_orbit": 48
+    },
+    {
+      "directed_edges_in_generator_orbit": 1728,
+      "false_full_vertex_surface_claim_rejected": true,
+      "m": 3,
+      "prescribed_vertices": 432,
+      "valence_distribution": {
+        "0": 288,
+        "12": 144
+      },
+      "vertices_in_edge_orbit": 144
+    }
+  ],
+  "family": [
+    {
+      "all_conjugation_formulas": true,
+      "all_links_twelve_cycles": true,
+      "directed_edges_in_generator_orbit": 576,
+      "disjoint_endpoint_twist": true,
+      "edges": 288,
+      "faces": 192,
+      "fixed_points_of_r": 2,
+      "lambda_distance": 3,
+      "m": 1,
+      "prescribed_vertices": 48,
+      "valence_distribution": {
+        "12": 48
+      },
+      "vertices_in_edge_orbit": 48
+    },
+    {
+      "all_conjugation_formulas": true,
+      "all_links_twelve_cycles": true,
+      "directed_edges_in_generator_orbit": 14400,
+      "disjoint_endpoint_twist": true,
+      "edges": 7200,
+      "faces": 4800,
+      "fixed_points_of_r": 2,
+      "lambda_distance": 3,
+      "m": 5,
+      "prescribed_vertices": 1200,
+      "valence_distribution": {
+        "12": 1200
+      },
+      "vertices_in_edge_orbit": 1200
+    },
+    {
+      "all_conjugation_formulas": true,
+      "all_links_twelve_cycles": true,
+      "directed_edges_in_generator_orbit": 28224,
+      "disjoint_endpoint_twist": true,
+      "edges": 14112,
+      "faces": 9408,
+      "fixed_points_of_r": 2,
+      "lambda_distance": 3,
+      "m": 7,
+      "prescribed_vertices": 2352,
+      "valence_distribution": {
+        "12": 2352
+      },
+      "vertices_in_edge_orbit": 2352
+    },
+    {
+      "all_conjugation_formulas": true,
+      "all_links_twelve_cycles": true,
+      "directed_edges_in_generator_orbit": 705600,
+      "disjoint_endpoint_twist": true,
+      "edges": 352800,
+      "faces": 235200,
+      "fixed_points_of_r": 2,
+      "lambda_distance": 3,
+      "m": 35,
+      "prescribed_vertices": 58800,
+      "valence_distribution": {
+        "12": 58800
+      },
+      "vertices_in_edge_orbit": 58800
+    }
+  ],
+  "pinned_control": {
+    "B_intersect_N_order": 2,
+    "B_intersect_U1_order": 2,
+    "U_intersect_U1_order": 1,
+    "false_inference_from_pinned_intersection_rejected": true,
+    "group_order": 8,
+    "triple_domain_size": 8,
+    "triple_image_size": 4
+  },
+  "torus": [
+    {
+      "clique_equality": false,
+      "faces": 18,
+      "false_m3_control_rejected": true,
+      "graph_triangles": 27,
+      "m": 3
+    },
+    {
+      "clique_equality": true,
+      "faces": 32,
+      "false_m3_control_rejected": true,
+      "graph_triangles": 32,
+      "m": 4
+    },
+    {
+      "clique_equality": true,
+      "faces": 50,
+      "false_m3_control_rejected": true,
+      "graph_triangles": 50,
+      "m": 5
+    }
+  ]
+}

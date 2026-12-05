@@ -1,0 +1,67 @@
+{
+  "id": "P46",
+  "representative": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py",
+  "duplicates": [
+    "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py"
+  ],
+  "program_sha256": "c45f38e6d045d0b6050804f2e82d8ac4998ecc3b6937ad6ac01ce6eb35523908",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py --output-dir out",
+  "inputs": [
+    "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py",
+    "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTES_INVENTORY_DATA.json"
+  ],
+  "input_hashes": {
+    "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py": "c45f38e6d045d0b6050804f2e82d8ac4998ecc3b6937ad6ac01ce6eb35523908",
+    "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTES_INVENTORY_DATA.json": "65e37b7281d6d2264a5d0077899a01d9787fbfc5625a667a22c5ad97f815c179"
+  },
+  "outputs": [
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_SOURCE_RECONCILIATION.tsv",
+      "bytes": 7618,
+      "sha256": "38091d73d6af8bc1febd47c66684a2ac64c04ae83e4348e6782aee3108e0f73d"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv",
+      "bytes": 27786,
+      "sha256": "d41574813e0a9eac702bce155cfda36ac437764ec01a3b253e19c6f5a4e8e8bc"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ITEMS.tsv",
+      "bytes": 664247,
+      "sha256": "13791204cb606855bfd0bb38076327250adf01935637ce4591129052f7972c39"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.064,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P46_closed",
+  "run_utc": "2026-12-03T16:21:37.450262+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_SOURCE_RECONCILIATION.tsv",
+      "saved_as": "audit/continuation_code/results/P46/out/VOL_IV_B_COMBINATORIAL_papers_TRI_SOURCE_RECONCILIATION.tsv",
+      "sha256": "38091d73d6af8bc1febd47c66684a2ac64c04ae83e4348e6782aee3108e0f73d",
+      "comparison": "byte-identical",
+      "expected": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_SOURCE_RECONCILIATION.tsv",
+      "candidate_count": 1
+    },
+    {
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv",
+      "saved_as": "audit/continuation_code/results/P46/out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv",
+      "sha256": "d41574813e0a9eac702bce155cfda36ac437764ec01a3b253e19c6f5a4e8e8bc",
+      "comparison": "byte-identical",
+      "expected": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv",
+      "candidate_count": 1
+    },
+    {
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ITEMS.tsv",
+      "saved_as": "audit/continuation_code/results/P46/out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ITEMS.tsv",
+      "sha256": "13791204cb606855bfd0bb38076327250adf01935637ce4591129052f7972c39",
+      "comparison": "byte-identical",
+      "expected": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ITEMS.tsv",
+      "candidate_count": 1
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

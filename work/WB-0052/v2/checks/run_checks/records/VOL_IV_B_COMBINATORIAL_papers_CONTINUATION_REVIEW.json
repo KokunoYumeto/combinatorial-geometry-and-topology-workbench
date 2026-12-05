@@ -1,0 +1,30 @@
+{
+  "date_utc": "2026-12-03T16:09:15.904156+00:00",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "scope": "supplement-letter continuation; no new body mathematics",
+  "historical_final_review": "VOL_IV_B_COMBINATORIAL_papers_FINAL_REVIEW.json",
+  "build": {
+    "paper": "triangulated_surfaces",
+    "pages": 22,
+    "pdf_sha256": "ab8d639abf1e5475e1d24a91eb6f671596b18a5ec9ff0d3c8a910878404c3da8",
+    "warnings": [],
+    "build_passes": 3,
+    "returncodes": [
+      0,
+      0,
+      0
+    ]
+  },
+  "source_hashes": {
+    "VOL_IV_B_COMBINATORIAL_papers_tri_arithmetic.tex": "400c0404a5d0e85488c0e8730c944f38586cf01485e452c48c2bb04ab4efe245",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_auxiliary.tex": "ea7c0e3a02ea1915a4dbf51e9dc0d204ee3a05b1a2bf3142d0128cb602978594",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_closing.tex": "4834d6a5bf02fa9a4d67fbb5eee0458c602d5ad261737540b86ab3a15250cd57",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_distance.tex": "73f8bf47198b0c1b2e2201c236b2f6b8f23a12ddba5d0ae64ca9c563e56c0236",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_geometry.tex": "cf3cddbcbe04037ef86ff58cfadcf76c9759e9ac232762339dfed57fb7e28748",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_groups.tex": "f214b3564819482bfc6d4d7882c4f8ff39e60905c5c336f46ad36077ef80929a",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_references.tex": "63386085278e7c432ac420fd13ec4ed595fa67b4a76739f5b4df9d12881d85ed",
+    "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.tex": "4aea88691a4e47af157b1a4be5d092d3c31970cd87d6744b70607fbdeed74765"
+  },
+  "fresh_evidence": "../../audit/continuation_operations_tri/",
+  "all_pages_visually_inspected": true
+}

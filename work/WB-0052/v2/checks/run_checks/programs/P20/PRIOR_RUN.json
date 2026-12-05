@@ -1,0 +1,31 @@
+{
+  "id": "P20",
+  "representative": "audit/triangulations_referee/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py",
+  "duplicates": [
+    "audit/triangulations_referee/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py"
+  ],
+  "program_sha256": "a576133fde374cc9a344fd7f596889a48c05166ab18e450b88b8aa593f6ecb7f",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_referee_checks.py",
+  "inputs": [
+    "audit/triangulations_referee/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 6.613,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P20",
+  "run_utc": "2026-12-03T16:19:16.441125+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/triangulations_referee/VOL_IV_B_COMBINATORIAL_papers_referee_checks_output.json",
+      "sha256": "45c761ee1772c7a82b1e999a2ad2e9c4c4bb8acc010516a865971c9e6790eda0"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/triangulations_referee/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py": "a576133fde374cc9a344fd7f596889a48c05166ab18e450b88b8aa593f6ecb7f"
+  }
+}

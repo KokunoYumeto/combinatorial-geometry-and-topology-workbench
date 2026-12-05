@@ -1,0 +1,1079 @@
+{
+  "prepared_by": "GPT-6 Astra Pro",
+  "reasoning_setting": "not exposed",
+  "date": "2026-12-02",
+  "scope": "Original reading/access audit; hashes identify source bytes but do not imply their contents were fully read. Full status is reserved for explicitly read material. No conformal manuscript or proof was opened.",
+  "items": [
+    {
+      "path": "upload/PROMPT(20261202-113156).md",
+      "bytes": 57585,
+      "sha256": "6ec27d8b19b9aa7abf08c4b806eaed447248c3b27d917476279203282609e363",
+      "status": "read_full",
+      "read_scope": "Full task prompt at task start."
+    },
+    {
+      "path": "source/OUR_PAPERS/public/2612.00006v2/grothendiecks_elementary_operations_profinite_automorphisms.tex",
+      "bytes": 35959,
+      "sha256": "cdfd1f3bfddb1295026e3ab8e30d706d0d85a281a2455a1c7843ade0c7e32336",
+      "status": "read_full",
+      "read_scope": "All definitions, statements, proofs, printed computation and bibliography."
+    },
+    {
+      "path": "source/held_back/E_IVB_TRI_v2/paper.tex",
+      "bytes": 38650,
+      "sha256": "d2669707513e1d2b5504da4a71e581cba1818f3b867b478eca49fa27aed772df",
+      "status": "read_full",
+      "read_scope": "All definitions, statements, proofs and references; not a public version."
+    },
+    {
+      "path": "source/held_back/E_IVB_TRI_v2/LITERATURE_LOCAL.md",
+      "bytes": 6174,
+      "sha256": "12d12ecf28436ab2dea68b254bb24a97993a27ab56154356398019e6f8c16b81",
+      "status": "read_full",
+      "read_scope": "Supplied literature-comparison record; independent external verification is recorded separately."
+    },
+    {
+      "path": "source/OUR_PAPERS/public/2612.00009v1/a_noncongruence_pair_in_grothendiecks_triangulation_programme.tex",
+      "bytes": 38269,
+      "sha256": "1a720d52b7de0f0694d99f3902856b61695892c59aa4f54d131db572de83515f",
+      "status": "compared_to_read_full_version",
+      "read_scope": "Full diff to the held-back v2 inspected. Only date, Cohn locator and provenance sentence differ; mathematical statements and proofs are identical."
+    },
+    {
+      "path": "source/returns/RESEARCH_SA04/notes/A2_margin.md",
+      "bytes": 5738,
+      "sha256": "0f916ce5b45f1021d023e40367cde914f60e26e6d1f513923ee88a1de39f6d01",
+      "status": "read_full",
+      "read_scope": "Earlier interpretation of the nontrivial scalar-quotient qualification and construction."
+    },
+    {
+      "path": "source/returns/RESEARCH_SA04/notes/B.md",
+      "bytes": 8137,
+      "sha256": "bf2685827fb32160ee0db9e4c279a2864e914c01d4138c0490c7a55306c0de42",
+      "status": "read_full",
+      "read_scope": "Earlier operations results and checks."
+    },
+    {
+      "path": "source/returns/RESEARCH_SA04/sections/A234.tex",
+      "bytes": 39572,
+      "sha256": "a6bdccaa314ec95b90df63ae55c47b297ad0c4131254058b866bfaef02daa7d8",
+      "status": "read_partial",
+      "read_scope": "Lines1–333, the A2 material, including distance-counterexample proof. Later A3/A4 sections not read for this task."
+    },
+    {
+      "path": "source/returns/RESEARCH_SA04/sections/B.tex",
+      "bytes": 76098,
+      "sha256": "846168a3bb3878111f9d3db4bf8cfece9c0b7487a21332caf4449544976e4e80",
+      "status": "read_partial",
+      "read_scope": "Lines344–549 and682–768; source versions of selected operations proofs and additional-result discussion. Main later public version read completely."
+    },
+    {
+      "path": "source/first_run/CROSSWALK.tsv",
+      "bytes": 87180,
+      "sha256": "de8c3f11901092c8acceeb8d548bb7f91e311887ee92a6691059860f45775ee5",
+      "status": "queried",
+      "read_scope": "Operations rows55–63 and triangulation rows84–96; relevant identifiers compared with source records."
+    },
+    {
+      "path": "source/VOLUME_ITEMS.tsv",
+      "bytes": 481350,
+      "sha256": "931be0c35bcaa1e73876194451bc04a0cd0e5fcd9bc5152c77f6596027b34dc4",
+      "status": "queried",
+      "read_scope": "Relevant A2/B3 and triangulation identifiers searched; no claim to a full-row audit."
+    },
+    {
+      "path": "source/RESULTS_LEDGER_20261201/tables/ENTRIES.tsv",
+      "bytes": 46601527,
+      "sha256": "4af932b2987ec93fb79ba2e183e0c50c411278e5c82b45aaf9b795d4a5490434",
+      "status": "queried",
+      "read_scope": "Relevant A2/B3 and TRI-faithful-typing entries and metadata; not all volume entries."
+    },
+    {
+      "path": "source/notes/reading_passes/NOTES_INDEX.tsv",
+      "bytes": 301461,
+      "sha256": "b535cef6965dde4b050ae07bf8ad7e9fd113411cb696fb4ab7b4e21f6ebc329d",
+      "status": "queried",
+      "read_scope": "Index/header inventory of cote79/cote85 note packets, not full content coverage."
+    },
+    {
+      "path": "source/his_text/79/79_scan130.tex",
+      "bytes": 1389,
+      "sha256": "908772c4a3185dc737b958e7bb39f51366b495774c09a720e052070a0c3265a5",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan131.tex",
+      "bytes": 1854,
+      "sha256": "71fdcbec7c8147fdaa02f1f3abb0f55042c5b0f9f8f4733f019208eb4f8dc4ac",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan132.tex",
+      "bytes": 3170,
+      "sha256": "53d6518788e240cd4dddc221e03d9c60ead054eeb4c9d505d32c56f08b9f6484",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan133.tex",
+      "bytes": 2935,
+      "sha256": "28628a6a8e700134ba6423de2fd74827ffb4275f26873176d19409f82126ed7a",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan134.tex",
+      "bytes": 1315,
+      "sha256": "c87936a8ef9f29c1177694feae6fee819ad73b21f3ca61334fbfcff256bdca31",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan135.tex",
+      "bytes": 1298,
+      "sha256": "7c45c8680528207e0e29e26f1d2bd2f55b0559115f3165c208657a8482ad8411",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan136.tex",
+      "bytes": 1922,
+      "sha256": "b9815110f89ae316ae9894a2a7084fb33f28054a8e2eeb74831997b6fe753cc9",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan137.tex",
+      "bytes": 1557,
+      "sha256": "5720b9d3a83b0ada2f1e7c26749fc6154d319702309c1e47d5c483248cee9278",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan138.tex",
+      "bytes": 1804,
+      "sha256": "502c7f78ae0f74e544dbe1aed82f02e91cdab990ac1b5413450ac1d12992cb12",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan139.tex",
+      "bytes": 1725,
+      "sha256": "6ee4b2a8a06714137ca2500a34766217222cb5f6dd5476b5098ab0be4c63f29e",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan140.tex",
+      "bytes": 1801,
+      "sha256": "109c0f5690c8a73dbed5dec8d1da1001a9ac8251d198843c5701745d3e7fafbd",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan141.tex",
+      "bytes": 1816,
+      "sha256": "425b56ea4f9f5dd02ac0a27355ff7ce00efab2fc3d46b4a5784bc8b1ea88ac97",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan142.tex",
+      "bytes": 1303,
+      "sha256": "560b025161bb0a6949cd4efd11f9b69ec45c949b9dcab8e2e639e6c57ba901b1",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan143.tex",
+      "bytes": 2271,
+      "sha256": "ada5463c57635567475822fa74aa34d01076599e82f1213198719ad550680c59",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan144.tex",
+      "bytes": 2012,
+      "sha256": "cbc9c9dd26e9622a91ae493f572899f17499d2867da45ab3f01a76c3842fa3c9",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan160.tex",
+      "bytes": 3130,
+      "sha256": "e65574a349f6c11a8ed832061d456b26783585d3ef42fbfce126bc165528f9b9",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan161.tex",
+      "bytes": 1840,
+      "sha256": "d4838048792f27564b61523629c84d9978e445e935ce3721d858bf6cdac3e6b7",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan162.tex",
+      "bytes": 4058,
+      "sha256": "1d0de63dc70d07376c0584a51b0bb77ab8d55aeb510b8d7da95f6d9a7b4a6f6d",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan163.tex",
+      "bytes": 2340,
+      "sha256": "1581933807a1e5fb6186e48a8253ec7cfb28dc9b2628be6cff9d5225436c7c25",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan164.tex",
+      "bytes": 1832,
+      "sha256": "49269bacfaed5ffce025f5ca77d8b4b5b63796e87999f37cabb92992c420ede5",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan248.tex",
+      "bytes": 2403,
+      "sha256": "2e3e58c7eab56fad3a95f3411d72b6b150eb538916126df10b91a9e776b498e8",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan249.tex",
+      "bytes": 1960,
+      "sha256": "df9fa5ac86b081b835e596595a808688571eb61670cae7fff0eb672b4b670d61",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/79/79_scan270.tex",
+      "bytes": 2965,
+      "sha256": "924069b62db85bae1f31d7bb97f39f7878092b81faf070289cfa58c19bfb860e",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan083.tex",
+      "bytes": 2733,
+      "sha256": "5a2857575f00c61aeaa0d6dbb3adbbdf0479eedcda65124d5a416594dc326b13",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan084.tex",
+      "bytes": 3048,
+      "sha256": "58421e5616d61cad9e0c8d78bc5065667228577415e08ad30b58182373df2e1f",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan085.tex",
+      "bytes": 2688,
+      "sha256": "440f5ecacc7f655afb679cb0e1b6dee2a7e68590674c083573425f3ec3b232f1",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan086.tex",
+      "bytes": 1297,
+      "sha256": "9eb6c203a22c1508473563d5141373f8f9d4c0d1ec57156696bf9aa9f1f27926",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan087.tex",
+      "bytes": 2312,
+      "sha256": "effea0825fc885d1bfb467dddad7fce2bfbec95dd47cc04a9b025d9a3c7fcd86",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan088.tex",
+      "bytes": 1991,
+      "sha256": "326b378fd80d3bd51d585e254d5840caed3d98ed226419e5d47b01308ea1bb7d",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan089.tex",
+      "bytes": 1434,
+      "sha256": "14cc26773b6c86c2bfb8f8c3e960648e4bc3dc0403422fc7ea6150bb0d95066b",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan090.tex",
+      "bytes": 1723,
+      "sha256": "027dd65444c0ba8db6ad4ce938fe5fc815c250d440a6d8b4ed793c39d9a1e174",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan091.tex",
+      "bytes": 1207,
+      "sha256": "6eaba24cebbbc98c67083557aacfc1e6f945d4b4658e045ee136e81201ae0d41",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan092.tex",
+      "bytes": 2695,
+      "sha256": "6b03c833d08f576a3d3fe58579996321e427558edcc10ca9c690c4635b4d8e47",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan093.tex",
+      "bytes": 3819,
+      "sha256": "6dc5f8912acd8a0469d2478ed5c94145d87dbe01ed6b01302d7d556246b04a97",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/his_text/85/85_scan094.tex",
+      "bytes": 2751,
+      "sha256": "a8ea188504c4b105c7d667d7c9f58b10b562aeb62cd6d3648671a9f3eed3d329",
+      "status": "read_full",
+      "read_scope": "Frozen transcription only; no new inspection of original ink scan."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-01/K79-01_audit.md",
+      "bytes": 42006,
+      "sha256": "83b378cb58f340a4f4ec7f84ecef610fdda2c83ffae642292a57a9fa263b0414",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-01/K79-01_doubts.md",
+      "bytes": 56897,
+      "sha256": "2ce6dfbe5b83fd288a969eff79e28a3a6b154a7ebf91d4f0b0048860d637e911",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-01/K79-01_mathnotes.md",
+      "bytes": 12097,
+      "sha256": "e3ab7aa8228d05b7cf7d02617525512c51e322d212ccee7832bccc055ef56b70",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-01/K79-01_notes.md",
+      "bytes": 2248,
+      "sha256": "11845f780ec821151fc8a58a0ff7be423f7b560ff36eecd0d3a665ec614bd63e",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-02/K79-02_audit.md",
+      "bytes": 53115,
+      "sha256": "91106415240acd3842a0bc6358748c2a21f247b4eefaf91bfe012f9131c5ab64",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-02/K79-02_doubts.md",
+      "bytes": 56613,
+      "sha256": "56e46b86bcc1c062f9dce2168cd84b62d6e82c175478bf8cff94226105e1d1d8",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-02/K79-02_mathnotes.md",
+      "bytes": 9822,
+      "sha256": "9a8a829418ae617ed67d1f391bdf0fdd05adfc7adc50514de2f378a7a54118ab",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-02/K79-02_notes.md",
+      "bytes": 2359,
+      "sha256": "5334be0d9409a0d1dcf266d06312007554cd0c17283b233551535c4430f7146d",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-03/K79-03_audit.md",
+      "bytes": 62920,
+      "sha256": "cd1db8db749518a9a1162d5b6a94a6914e8600e5bd0b1e179e341bd1fa567365",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-03/K79-03_doubts.md",
+      "bytes": 72463,
+      "sha256": "8458d2adfa46dca06304db5d1cc5123ee890825986b41ce97551794c63e0eb16",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-03/K79-03_mathnotes.md",
+      "bytes": 11010,
+      "sha256": "7c34e5f1a526b9acd8c7e5a428194522a59e7a081570a5838b70312acd66faad",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-03/K79-03_notes.md",
+      "bytes": 2751,
+      "sha256": "f78551ed36bbf1034aca8bfc82ffe2a6f1fab24939e927830f7f88cd60ad70e1",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-04/K79-04_audit.md",
+      "bytes": 78264,
+      "sha256": "0ca80d36030dfc1e470982f2e7ef714a919e590b26b358dfce446309dccbc867",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-04/K79-04_doubts.md",
+      "bytes": 106258,
+      "sha256": "bbe2a9bd16b83efc8cc408cb649da1895a2cf85278d770a80ca0e7170f46a345",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-04/K79-04_mathnotes.md",
+      "bytes": 17732,
+      "sha256": "352ea35c8a6b7dc6f31fa09547fe62213fbfdf7b81c9b90e58554dd50e1afdd5",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-04/K79-04_notes.md",
+      "bytes": 3516,
+      "sha256": "82dfba072c492cca6bcb3905af25660ac970839a96b1229df4278958723f3cd4",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-05/K79-05_audit.md",
+      "bytes": 54989,
+      "sha256": "8568fb3e414b5287b7371e9aa2606b1095752c184b80e9a2a68be288539d8c00",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-05/K79-05_doubts.md",
+      "bytes": 107461,
+      "sha256": "2bb31c7cbacd36c5c7b10f03634049f32228837b2a36693cee59740d16e1c8be",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-05/K79-05_mathnotes.md",
+      "bytes": 17326,
+      "sha256": "0ad07fb7fb32c39e0202ebc6b593efe703a1214b780cf3528420750a5ae6ec0b",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-05/K79-05_notes.md",
+      "bytes": 2671,
+      "sha256": "4206f6ad3e14c3793ac2c9e217b79ac0ed8055520f4a30843b6b183200d637c7",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-06/K79-06_audit.md",
+      "bytes": 75789,
+      "sha256": "7939b70842cb4989393db8aab40b3a85c2e3a954270e94ea1f4bf6262410134d",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-06/K79-06_doubts.md",
+      "bytes": 50990,
+      "sha256": "58078c04e9625381450a1fd8dbec50281f69c44b4d1e948ba21ba5c5188a98e9",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-06/K79-06_mathnotes.md",
+      "bytes": 9063,
+      "sha256": "43cad52eac0b5746ac5e590ebeaf1873fd4ca302c9022e42cb861800093c1e07",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-06/K79-06_notes.md",
+      "bytes": 1934,
+      "sha256": "9e5914394789e80b3a4d5a111e8195dba3171c43e052182a859586543addb6f5",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-07/K79-07_audit.md",
+      "bytes": 70661,
+      "sha256": "1a33127d9fd7c09a0b9089383e88570c36dec6a4767b02644ea2c5e238c5427e",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-07/K79-07_doubts.md",
+      "bytes": 70992,
+      "sha256": "237f8d940c64705f5b88c625872750dc32034ac2763c19267c1a80f79293a079",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-07/K79-07_mathnotes.md",
+      "bytes": 13183,
+      "sha256": "7f68957065f742ce1face6236c37c6df754da3f96e743c0cd0e5a073f9bc54e8",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-07/K79-07_notes.md",
+      "bytes": 1674,
+      "sha256": "8237aa2657f97e8737b93cef0fd093bd4644a3255503acd147d491061b85443b",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-08/K79-08_audit.md",
+      "bytes": 56001,
+      "sha256": "0586075d4f60cae576c35cc1f0ddfa8a37c260d6e61aa4397cb79677c052c68a",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-08/K79-08_doubts.md",
+      "bytes": 87973,
+      "sha256": "1ae0ab82d6e04375e7ea73f1621439d6c9cdde1e06925f9c3af9d2762cca1afb",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-08/K79-08_mathnotes.md",
+      "bytes": 10536,
+      "sha256": "094186c7067439d72f282bbceb7a17029f2cf58d94c4dd65a3d82487017c18fd",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-08/K79-08_notes.md",
+      "bytes": 2954,
+      "sha256": "7900504a325bce1e7206d63db7c7e620fd53fd9a14f192d49d32841b119e35b9",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-09/K79-09_audit.md",
+      "bytes": 64760,
+      "sha256": "e39749ec5d1cbce36e382122778e35c007c9bd29fbb99e76f9dd7f69455f398e",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-09/K79-09_doubts.md",
+      "bytes": 90179,
+      "sha256": "97c7a2b6576361f0e328c2ff863bd4a53f800ee0179a0d4ead5568f9cecbe12c",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-09/K79-09_mathnotes.md",
+      "bytes": 12852,
+      "sha256": "c33d0b14f859ec2552cd43977be41c24e5ee850641dfec62e5a9c08864a203f5",
+      "status": "read_full",
+      "read_scope": "Full mathematical notes read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-09/K79-09_notes.md",
+      "bytes": 3266,
+      "sha256": "504b9eebced68b7b9a0a30ca4861c1e630a0c46a36b6dd5205c225bf526e6238",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-10/K79-10_audit.md",
+      "bytes": 68297,
+      "sha256": "22e6baee737f0bdb3e0b5b6f6b91b0e2db00e78aa911e874c7d9a37a318ee16d",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-10/K79-10_doubts.md",
+      "bytes": 69516,
+      "sha256": "16c566173c608b38c551fd5abbaa9bb32e83df998375a3bd4d4f8aa0731a9e0d",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-10/K79-10_mathnotes.md",
+      "bytes": 11625,
+      "sha256": "eb3737e8c2a36df9302f3a86cb3375301c5b6526c4268db28ab609cd1bbdb0cc",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-10/K79-10_notes.md",
+      "bytes": 2850,
+      "sha256": "af44f858216215c95363516116268a7ef3e6c0ae2f8f3e6c7a9706ca415da579",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-11/K79-11_audit.md",
+      "bytes": 73707,
+      "sha256": "16df4008be1f8b1b9347a8d7b71b024f8de5cf8c80a71a4b544db9ec5c0f25cb",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-11/K79-11_doubts.md",
+      "bytes": 84195,
+      "sha256": "71b34d2693a88203f4705f2cef4cf366e271ec081bee07ea8cbd8e748a30dfc2",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-11/K79-11_mathnotes.md",
+      "bytes": 12120,
+      "sha256": "b815e7205869e6540b8fb158915c2bfc746ee45c748aade913d4d3f770504e33",
+      "status": "read_full",
+      "read_scope": "Full mathematical notes read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-11/K79-11_notes.md",
+      "bytes": 3121,
+      "sha256": "bd48241f15ada3c2d12ce7824def1d3991b1be122a0d388c3493c3a4a0a1e180",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-12/K79-12_audit.md",
+      "bytes": 65717,
+      "sha256": "67d29af9a667fe6fec1c683db0b63b9a4f7e30d08db761780c4ae20add914956",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-12/K79-12_doubts.md",
+      "bytes": 58081,
+      "sha256": "44cd1d57a0a5560339ec81edc17db4431b0305542248caa6028592d3cfbecfd8",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-12/K79-12_mathnotes.md",
+      "bytes": 10238,
+      "sha256": "8f3c14aaa61b536f0b4404e4f5336c4f9d5dd883681773060e794d22bed1e834",
+      "status": "read_full",
+      "read_scope": "Full mathematical notes read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-12/K79-12_notes.md",
+      "bytes": 2251,
+      "sha256": "92cb0c12baecd340d6de61b826304a5797a67c07f586f5088cb6ce0d74a7e0a0",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-13/K79-13_audit.md",
+      "bytes": 65953,
+      "sha256": "3edb53cb6946e69dec055609e2b1f6edc5252675f37221aa19d4a436c0dbadee",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-13/K79-13_doubts.md",
+      "bytes": 62181,
+      "sha256": "605b4ced1854a48aa917492dc1e57e40c437206c29c1a0f3733c90d37276c252",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-13/K79-13_mathnotes.md",
+      "bytes": 12424,
+      "sha256": "c391026a16a4cd6f3aa243643baea48bd7d862bc5946407e6299dd1d599a5ef3",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-13/K79-13_notes.md",
+      "bytes": 2294,
+      "sha256": "2aa1432ab0260c7d3fec216f07672eaa5437a43394c1e7fbc3985c533a5df53d",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-14/K79-14_audit.md",
+      "bytes": 100447,
+      "sha256": "c8bb83075b03218f75019c16fb129bcab3c7ac3a1affd8b1be2f1bcfb5c1f64a",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-14/K79-14_doubts.md",
+      "bytes": 95895,
+      "sha256": "fc845c8b975512c0140174ae7cc200d88d9128d657f444f18c5647a0220571b1",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-14/K79-14_mathnotes.md",
+      "bytes": 12433,
+      "sha256": "3c474dcd71b9aa6ff1ca6b92f6f2d00f4edda82f118424cd96ae6ee7fc82985d",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-14/K79-14_notes.md",
+      "bytes": 3244,
+      "sha256": "7157173f267a4a7c92f4b27636c44e5f8897e4ef33bd54fd38e90db478a8dbef",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-15/K79-15_audit.md",
+      "bytes": 81345,
+      "sha256": "0a882f03e0dca351db0ef879104b78a14a692e6f1819295b8fbe100b158b06e2",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-15/K79-15_doubts.md",
+      "bytes": 88879,
+      "sha256": "fbb2c7b52ddcc36b4d5bf3ff7a21d7e489771d147de903305c3361d9e96effd1",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-15/K79-15_mathnotes.md",
+      "bytes": 12044,
+      "sha256": "e8a8f39e6bb1398b8753bc5dd9fcbe7d113251bec486cf3b6b4f991e0c5707f6",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-15/K79-15_notes.md",
+      "bytes": 2800,
+      "sha256": "f4990cc7232ee12d08f417674fa06168f76555325dfbc3df3ec14830fe770b41",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-16/K79-16_audit.md",
+      "bytes": 82961,
+      "sha256": "ae243acf5dcff032d6fc20891b32a5d59d8fdecc5204923c8b6fd6ce50ded888",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-16/K79-16_doubts.md",
+      "bytes": 90345,
+      "sha256": "c192884946275b2a666ca497e77bcdd676de5977b62e0ef48bd2ef6117083a36",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-16/K79-16_mathnotes.md",
+      "bytes": 15239,
+      "sha256": "655bbd0f819eeca3aa6787ced57d0faf8567b5803500b87d7e5a6b858f2e476c",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-16/K79-16_notes.md",
+      "bytes": 2892,
+      "sha256": "ef9cce49329e7b4d147e0a7b7e2d4852230eb872106c854d1d2405c7732bb7db",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-17/K79-17_audit.md",
+      "bytes": 67243,
+      "sha256": "7f05d45787b572079de41bb76b4d5814de2ead94d3660dde224639af70ddf9b1",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-17/K79-17_doubts.md",
+      "bytes": 96948,
+      "sha256": "6677d1807f6639dad626731e69a237fa90331526fbe4ab1ab5081f11d5fb2483",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-17/K79-17_mathnotes.md",
+      "bytes": 10261,
+      "sha256": "db03d736d9121c67d738180992e2d4cebb4d37195176fce5d2aa52557acbff86",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-17/K79-17_notes.md",
+      "bytes": 2058,
+      "sha256": "70603a27d47d3f9581b7459aaefff7bc498f1df2ed8e30beeaa10e49e7685455",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-18/K79-18_audit.md",
+      "bytes": 63193,
+      "sha256": "2c3a4fe505544456ff8d36f41d06b065bcbd3f617a168c494eb82aadd0571e8a",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-18/K79-18_doubts.md",
+      "bytes": 85344,
+      "sha256": "d23c8441d76cdb12f116d988c247ea2ac110c6e8505d1482c794ebb7f409ffc6",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-18/K79-18_mathnotes.md",
+      "bytes": 12351,
+      "sha256": "93ac131541d6fd12ef0de9617fe676910bd1f32071378cd9ba0fe9cb871f39ef",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-18/K79-18_notes.md",
+      "bytes": 3037,
+      "sha256": "b708edf635b05ad9ccec031fdf18dc9b78c138f9bcfd18c96ac4422cf5c6f713",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-19/K79-19_audit.md",
+      "bytes": 43167,
+      "sha256": "da72e3fbcb8399095635a9b0c6d725ba1f7323753f3c58558ca3cf5efaa63110",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-19/K79-19_doubts.md",
+      "bytes": 51547,
+      "sha256": "31a0f208ad20f36ce56ee49c370e9ded953382e42e9cb6a1514ed3f82ed32b57",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-19/K79-19_mathnotes.md",
+      "bytes": 10544,
+      "sha256": "1debc1caadb4663d75ca46da7b4272bc0892b65a2fb35af4bc19e909b34ef5b7",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K79-19/K79-19_notes.md",
+      "bytes": 2454,
+      "sha256": "88f19689cdb5c4d3352b23378ece1d5bec95b48d13bfc571c89d40ee4448ab79",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-01/K85-01_audit.md",
+      "bytes": 88843,
+      "sha256": "a83f42a57c15a763777983d24377656846721e7b424728390905ac0d255e999a",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-01/K85-01_doubts.md",
+      "bytes": 85885,
+      "sha256": "b4a585951657d3bee6b3997f5f8802d7c19868a0998f4f8dfdbd318c1a2ef4bd",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-01/K85-01_mathnotes.md",
+      "bytes": 10944,
+      "sha256": "7afdc98ae5961727b0d8fd07aef96b96fd0770045b8bdebc60d63e19b1eb3b0b",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-01/K85-01_notes.md",
+      "bytes": 2655,
+      "sha256": "be0f7a9a49d48896d2ec6121e9bd059c9f02ce4251607a26700e281d9475cd19",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-02/K85-02_audit.md",
+      "bytes": 100250,
+      "sha256": "b8403bf07414352ef8f5444d1dfa0a577a667f4cd34b13445f048d50ad8054ae",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-02/K85-02_doubts.md",
+      "bytes": 95039,
+      "sha256": "f8e9cd5a4562cf4338379ce956e02637c9e06ae84159e53b0f0a67d612bad8ee",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-02/K85-02_mathnotes.md",
+      "bytes": 11373,
+      "sha256": "b1257bfff74424fa35f56943b19e888e51430b4fa2db580cfb7d163600265f5e",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-02/K85-02_notes.md",
+      "bytes": 2957,
+      "sha256": "c152d8a879c9e30d80e5b75377c3a02abb4075e2056383f91971a8259c9d53cd",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-03/K85-03_audit.md",
+      "bytes": 92236,
+      "sha256": "c134f8e037d2d290419adbea0aedd613820fc2709f0abf581f30d58c8a0132b7",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-03/K85-03_doubts.md",
+      "bytes": 64125,
+      "sha256": "e86f11a4609dd596ccf03e33e724ed1d5ebd186d67cb5bc616ccecf825a8c249",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-03/K85-03_mathnotes.md",
+      "bytes": 12572,
+      "sha256": "c647ccb55738771645f1e54459572deb0422ab1b1959b51131438dbdce59981a",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-03/K85-03_notes.md",
+      "bytes": 2603,
+      "sha256": "4538f043896127bcaa289d70e943b622b19358810727c4ed2a6e5c4b8a4e2b4c",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-04/K85-04_audit.md",
+      "bytes": 78324,
+      "sha256": "383e751073bd1a453f9d8babee3e2302a8896ae081ab5118c4e19a7903f689db",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-04/K85-04_doubts.md",
+      "bytes": 79855,
+      "sha256": "bbd4c9f77b93e4781b3d05b915d10cab7a1e6ac6864600d3316daf057eb78543",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-04/K85-04_mathnotes.md",
+      "bytes": 11297,
+      "sha256": "cc83c5b34fcf6a6cab45308959d6629d62fa1fc11e61ab60e272fdd0ff393967",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-04/K85-04_notes.md",
+      "bytes": 1707,
+      "sha256": "c8e00885e670793f12212101d0ae160151e06895b89b450662b589745e6c2fbf",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-05/K85-05_audit.md",
+      "bytes": 47385,
+      "sha256": "99ec01d2db012c0553071e4fb5f6a9fbfda2af9d714410cb8e842ca9401091ca",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-05/K85-05_doubts.md",
+      "bytes": 69979,
+      "sha256": "5b00e3e3b46690328139375b06515c32a37f80916a1bb6ad9804e072f3b30988",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-05/K85-05_mathnotes.md",
+      "bytes": 10055,
+      "sha256": "0471381f6904ea35d366ffca4564e6cc98527e59c5032b155fa5194e7cdeb1a0",
+      "status": "header_inventory_only_or_partial",
+      "read_scope": "Headers inventoried; some excerpt output was truncated. Full mathematical contents are not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-05/K85-05_notes.md",
+      "bytes": 2005,
+      "sha256": "0f0df52604244205858b4836c5907ad00f65e6d6ee03ce3dd2bb172e3646a851",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-06/K85-06_audit.md",
+      "bytes": 67755,
+      "sha256": "d0461888f1d14cff3fa41693bf727f766a43e405d78a77a1063b2afef24d00e0",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-06/K85-06_doubts.md",
+      "bytes": 83683,
+      "sha256": "c81714cee80b364ee6ea66c38d1536a59c557a93c17bffc633a0436a4e498431",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-06/K85-06_mathnotes.md",
+      "bytes": 13893,
+      "sha256": "f923845fa09dc8d363423ef390e318f5898928f40cc89639143396a4a2e4d15a",
+      "status": "read_full",
+      "read_scope": "Full mathematical notes read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-06/K85-06_notes.md",
+      "bytes": 2429,
+      "sha256": "da1e6d5d01b23e4dea7e920c26a18ace7f52b4783047cbcbbf52561fc1f17cb1",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-07/K85-07_audit.md",
+      "bytes": 41709,
+      "sha256": "97df4657a9c8663dd50bda903be5083e84cfc8c244f52f0f0dfa2c49647ae976",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-07/K85-07_doubts.md",
+      "bytes": 79470,
+      "sha256": "e76bbf3049a6a8ab4218bb20221161d4c59437baa9bffcd501b557b468f2277e",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-07/K85-07_mathnotes.md",
+      "bytes": 8878,
+      "sha256": "1f31b9cd63846b1dbc273ae3832f3e77fb4d4a3642ed74651f3e80c13cd582f4",
+      "status": "read_full",
+      "read_scope": "Full mathematical notes read."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K85-07/K85-07_notes.md",
+      "bytes": 2025,
+      "sha256": "3641bfde121e3fc9d8da4e852bba0843f49773c9cdfc69e2f2bee2192c5f1ddd",
+      "status": "inventory_only",
+      "read_scope": "File located in relevant cote packet; full contents not certified as read."
+    }
+  ],
+  "outstanding": [
+    "Full 52-file cote79/cote85 note coverage",
+    "Primary Hua scope check",
+    "Fresh opening of Jones1985 and Jones–Streit–Wolfart2010 background sources",
+    "Independent PSL2(F13) distance-counterexample computation if included",
+    "Root statements-only independent re-proof of proposed T1–T4"
+  ]
+}

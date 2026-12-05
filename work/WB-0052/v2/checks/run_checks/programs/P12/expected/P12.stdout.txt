@@ -1,0 +1,239 @@
+{
+  "tests": [
+    {
+      "m": 1,
+      "coprime_to_6": true,
+      "group_generated": 576,
+      "vertices_in_orbit": 48,
+      "ambient_vertices": 48,
+      "stabilizer": 12,
+      "edges": 288,
+      "x_square": true,
+      "xr_cube": true,
+      "r_order": 12,
+      "faces": 192,
+      "new_edges": 288,
+      "new_faces": 192,
+      "euler_characteristic": -48,
+      "old_link_signatures": "Counter({(12, 12, ((2, 12),), 12): 48})",
+      "new_link_signatures": "Counter({(12, 12, ((2, 12),), 12): 48})",
+      "edge_disjoint": true,
+      "face_disjoint": true,
+      "no_twisted_loops": true,
+      "theta_preserves_edges": true,
+      "f_exchanges_edges": true,
+      "lambda_preserves_edges": true,
+      "f_x_f_lambda_x": true,
+      "f_r_f_r5": true,
+      "fixed_r_count": 2,
+      "fixed_r_expected_two": true,
+      "common_neighbours_everywhere": true,
+      "old_link_steps": [
+        1,
+        11
+      ],
+      "new_link_steps": [
+        5,
+        7
+      ],
+      "subgroup_orders": [
+        12,
+        12,
+        2,
+        4,
+        24
+      ],
+      "intersections": [
+        1,
+        2,
+        1
+      ],
+      "ordered_products_distinct": 288,
+      "identity_twist_disjoint_control": false,
+      "false_same_centres_neighbours_control": false
+    },
+    {
+      "m": 5,
+      "coprime_to_6": true,
+      "group_generated": 14400,
+      "vertices_in_orbit": 1200,
+      "ambient_vertices": 1200,
+      "stabilizer": 12,
+      "edges": 7200,
+      "x_square": true,
+      "xr_cube": true,
+      "r_order": 12,
+      "faces": 4800,
+      "new_edges": 7200,
+      "new_faces": 4800,
+      "euler_characteristic": -1200,
+      "old_link_signatures": "Counter({(12, 12, ((2, 12),), 12): 1200})",
+      "new_link_signatures": "Counter({(12, 12, ((2, 12),), 12): 1200})",
+      "edge_disjoint": true,
+      "face_disjoint": true,
+      "no_twisted_loops": true,
+      "theta_preserves_edges": true,
+      "f_exchanges_edges": true,
+      "lambda_preserves_edges": true,
+      "f_x_f_lambda_x": true,
+      "f_r_f_r5": true,
+      "fixed_r_count": 2,
+      "fixed_r_expected_two": true,
+      "common_neighbours_everywhere": true,
+      "old_link_steps": [
+        1,
+        11
+      ],
+      "new_link_steps": [
+        5,
+        7
+      ],
+      "subgroup_orders": [
+        12,
+        12,
+        2,
+        4,
+        24
+      ],
+      "intersections": [
+        1,
+        2,
+        1
+      ],
+      "ordered_products_distinct": 288,
+      "identity_twist_disjoint_control": false,
+      "false_same_centres_neighbours_control": false
+    },
+    {
+      "m": 7,
+      "coprime_to_6": true,
+      "group_generated": 28224,
+      "vertices_in_orbit": 2352,
+      "ambient_vertices": 2352,
+      "stabilizer": 12,
+      "edges": 14112,
+      "x_square": true,
+      "xr_cube": true,
+      "r_order": 12,
+      "faces": 9408,
+      "new_edges": 14112,
+      "new_faces": 9408,
+      "euler_characteristic": -2352,
+      "old_link_signatures": "Counter({(12, 12, ((2, 12),), 12): 2352})",
+      "new_link_signatures": "Counter({(12, 12, ((2, 12),), 12): 2352})",
+      "edge_disjoint": true,
+      "face_disjoint": true,
+      "no_twisted_loops": true,
+      "theta_preserves_edges": true,
+      "f_exchanges_edges": true,
+      "lambda_preserves_edges": true,
+      "f_x_f_lambda_x": true,
+      "f_r_f_r5": true,
+      "fixed_r_count": 2,
+      "fixed_r_expected_two": true,
+      "common_neighbours_everywhere": true,
+      "old_link_steps": [
+        1,
+        11
+      ],
+      "new_link_steps": [
+        5,
+        7
+      ],
+      "subgroup_orders": [
+        12,
+        12,
+        2,
+        4,
+        24
+      ],
+      "intersections": [
+        1,
+        2,
+        1
+      ],
+      "ordered_products_distinct": 288,
+      "identity_twist_disjoint_control": false,
+      "false_same_centres_neighbours_control": false
+    },
+    {
+      "m": 25,
+      "coprime_to_6": true,
+      "group_generated": 360000,
+      "vertices_in_orbit": 30000,
+      "ambient_vertices": 30000,
+      "stabilizer": 12,
+      "edges": 180000,
+      "x_square": true,
+      "xr_cube": true,
+      "r_order": 12,
+      "faces": 120000,
+      "new_edges": 180000,
+      "new_faces": 120000,
+      "euler_characteristic": -30000,
+      "old_link_signatures": "Counter({(12, 12, ((2, 12),), 12): 30000})",
+      "new_link_signatures": "Counter({(12, 12, ((2, 12),), 12): 30000})",
+      "edge_disjoint": true,
+      "face_disjoint": true,
+      "no_twisted_loops": true,
+      "theta_preserves_edges": true,
+      "f_exchanges_edges": true,
+      "lambda_preserves_edges": true,
+      "f_x_f_lambda_x": true,
+      "f_r_f_r5": true,
+      "fixed_r_count": 2,
+      "fixed_r_expected_two": true,
+      "common_neighbours_everywhere": true,
+      "old_link_steps": [
+        1,
+        11
+      ],
+      "new_link_steps": [
+        5,
+        7
+      ],
+      "subgroup_orders": [
+        12,
+        12,
+        2,
+        4,
+        24
+      ],
+      "intersections": [
+        1,
+        2,
+        1
+      ],
+      "ordered_products_distinct": 288,
+      "identity_twist_disjoint_control": false,
+      "false_same_centres_neighbours_control": false
+    }
+  ],
+  "removed_coprimality_negative_controls": [
+    {
+      "m": 2,
+      "coprime_to_6": false,
+      "group_generated": 576,
+      "vertices_in_orbit": 48,
+      "ambient_vertices": 192,
+      "stabilizer": 12,
+      "edges": 288,
+      "x_square": true,
+      "xr_cube": true,
+      "r_order": 12
+    },
+    {
+      "m": 3,
+      "coprime_to_6": false,
+      "group_generated": 1728,
+      "vertices_in_orbit": 144,
+      "ambient_vertices": 432,
+      "stabilizer": 12,
+      "edges": 864,
+      "x_square": true,
+      "xr_cube": true,
+      "r_order": 12
+    }
+  ],
+  "status": "PASS"
+}

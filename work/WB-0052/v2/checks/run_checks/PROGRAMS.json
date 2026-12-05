@@ -1,0 +1,312 @@
+[
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P10/expected/P10.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P10/expected/P10.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_output.json",
+        "original_expected_locator": "papers/triangulated_surfaces/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_output.json",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P10/expected/files/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_output.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "papers/triangulated_surfaces/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_output.json",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P10/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "ca84182269e2187eb20fa2b84d9e3a20d8e5834fe4bb0243d46c5574a4997eeb",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "ca84182269e2187eb20fa2b84d9e3a20d8e5834fe4bb0243d46c5574a4997eeb",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P10/inputs/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py",
+        "source_locator": "papers/triangulated_surfaces/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py"
+      }
+    ],
+    "owner": "triangulated_surfaces",
+    "prior_run": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P10/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:00.525750+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "ca84182269e2187eb20fa2b84d9e3a20d8e5834fe4bb0243d46c5574a4997eeb",
+        "source_locator": "REVIEWS/E_IVB_TRI/next_version/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py"
+      },
+      {
+        "sha256": "ca84182269e2187eb20fa2b84d9e3a20d8e5834fe4bb0243d46c5574a4997eeb",
+        "source_locator": "papers/triangulated_surfaces/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P10",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_triangulation_family_check.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P12/expected/P12.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P12/expected/P12.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "audit/triangulations/VOL_IV_B_COMBINATORIAL_papers_triangulation_family_output.json",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P12/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "cce4bd07443de5dd36cb12591ac10f11732a3526eced345cdbbfeabbace5c55c",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "cce4bd07443de5dd36cb12591ac10f11732a3526eced345cdbbfeabbace5c55c",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P12/inputs/VOL_IV_B_COMBINATORIAL_papers_triangulation_family_check.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_triangulation_family_check.py",
+        "source_locator": "audit/triangulations/VOL_IV_B_COMBINATORIAL_papers_triangulation_family_check.py"
+      }
+    ],
+    "owner": "triangulated_surfaces",
+    "prior_run": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P12/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:16.233186+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "cce4bd07443de5dd36cb12591ac10f11732a3526eced345cdbbfeabbace5c55c",
+        "source_locator": "REVIEWS/E_IVB_TRI/next_version/code/VOL_IV_B_COMBINATORIAL_papers_triangulation_family_check.py"
+      },
+      {
+        "sha256": "cce4bd07443de5dd36cb12591ac10f11732a3526eced345cdbbfeabbace5c55c",
+        "source_locator": "audit/triangulations/VOL_IV_B_COMBINATORIAL_papers_triangulation_family_check.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P12",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_referee_checks.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P20/expected/P20.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P20/expected/P20.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "audit/triangulations_referee/VOL_IV_B_COMBINATORIAL_papers_referee_checks_output.json",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P20/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "a576133fde374cc9a344fd7f596889a48c05166ab18e450b88b8aa593f6ecb7f",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "a576133fde374cc9a344fd7f596889a48c05166ab18e450b88b8aa593f6ecb7f",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P20/inputs/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_referee_checks.py",
+        "source_locator": "audit/triangulations_referee/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py"
+      }
+    ],
+    "owner": "triangulated_surfaces",
+    "prior_run": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P20/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:16.441125+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "a576133fde374cc9a344fd7f596889a48c05166ab18e450b88b8aa593f6ecb7f",
+        "source_locator": "audit/triangulations_referee/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P20",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_tri_definition_checks.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P32/expected/P32.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P32/expected/P32.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "audit/triangulations_root/VOL_IV_B_COMBINATORIAL_papers_tri_definition_checks_output.json",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P32/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "acc7382fdb74c427a19f634b1a10a4e9a27e4ee1107d777a340954cf597c592e",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "acc7382fdb74c427a19f634b1a10a4e9a27e4ee1107d777a340954cf597c592e",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P32/inputs/VOL_IV_B_COMBINATORIAL_papers_tri_definition_checks.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_tri_definition_checks.py",
+        "source_locator": "audit/triangulations_root/VOL_IV_B_COMBINATORIAL_papers_tri_definition_checks.py"
+      }
+    ],
+    "owner": "triangulated_surfaces",
+    "prior_run": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P32/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:25.437787+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "acc7382fdb74c427a19f634b1a10a4e9a27e4ee1107d777a340954cf597c592e",
+        "source_locator": "audit/triangulations_root/VOL_IV_B_COMBINATORIAL_papers_tri_definition_checks.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P32",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_elementary_operations_check.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P36/expected/P36.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P36/expected/P36.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "audit/triangulations/VOL_IV_B_COMBINATORIAL_papers_elementary_operations_output.json",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P36/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "5f023c92568c6fd4fb56b4d37007df9ba4801d86b16d8810e2df751cd140bc60",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "5f023c92568c6fd4fb56b4d37007df9ba4801d86b16d8810e2df751cd140bc60",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P36/inputs/VOL_IV_B_COMBINATORIAL_papers_elementary_operations_check.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_elementary_operations_check.py",
+        "source_locator": "audit/triangulations/VOL_IV_B_COMBINATORIAL_papers_elementary_operations_check.py"
+      }
+    ],
+    "owner": "triangulated_surfaces",
+    "prior_run": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P36/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:28.555038+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "5f023c92568c6fd4fb56b4d37007df9ba4801d86b16d8810e2df751cd140bc60",
+        "source_locator": "audit/triangulations/VOL_IV_B_COMBINATORIAL_papers_elementary_operations_check.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P36",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "metadata exporter or validator",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py --output-dir out",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/expected/P46.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/expected/P46.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_SOURCE_RECONCILIATION.tsv",
+        "original_expected_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_SOURCE_RECONCILIATION.tsv",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/expected/files/out/VOL_IV_B_COMBINATORIAL_papers_TRI_SOURCE_RECONCILIATION.tsv"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv",
+        "original_expected_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/expected/files/out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ITEMS.tsv",
+        "original_expected_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ITEMS.tsv",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/expected/files/out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ITEMS.tsv"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "c45f38e6d045d0b6050804f2e82d8ac4998ecc3b6937ad6ac01ce6eb35523908",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "c45f38e6d045d0b6050804f2e82d8ac4998ecc3b6937ad6ac01ce6eb35523908",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/inputs/VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py",
+        "source_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py"
+      },
+      {
+        "exported_sha256": "65e37b7281d6d2264a5d0077899a01d9787fbfc5625a667a22c5ad97f815c179",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "65e37b7281d6d2264a5d0077899a01d9787fbfc5625a667a22c5ad97f815c179",
+        "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/inputs/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTES_INVENTORY_DATA.json",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_TRI_NOTES_INVENTORY_DATA.json",
+        "source_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTES_INVENTORY_DATA.json"
+      }
+    ],
+    "owner": "triangulated_surfaces",
+    "prior_run": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:21:37.450262+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "c45f38e6d045d0b6050804f2e82d8ac4998ecc3b6937ad6ac01ce6eb35523908",
+        "source_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P46",
+    "runtime": "Python3; standard library only",
+    "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "binary_matrices": {
+    "all_pairs_generation_matches_determinant": true,
+    "coarse_invariant_negative_control": [
+      1,
+      1
+    ],
+    "commutator_conjugacy_classes": [
+      4,
+      4
+    ],
+    "elementary_orbits": [
+      12288,
+      12288
+    ],
+    "exponent": 8,
+    "fourth_power_set_size": 2,
+    "fourth_powers_central": true,
+    "generating_pairs": 24576,
+    "group_order": 256,
+    "one_pair_all_conjugates_checked": true,
+    "orbit_invariants": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "unit_power_all_bases_checks": 1179648,
+    "witness_invariants": [
+      0,
+      1
+    ]
+  },
+  "status": "PASS",
+  "tetrahedral": {
+    "automorphism_classes": 4,
+    "automorphism_image_order": 24,
+    "base_indices": [
+      0,
+      1,
+      2,
+      18
+    ],
+    "construction": "even permutations of four letters",
+    "false_identification_with_inner_image_control": false,
+    "generating_pairs": 96,
+    "group_order": 12,
+    "inner_classes": 8,
+    "inner_image_order": 48,
+    "operation_image_order": 110592,
+    "ordered_type_counts": {
+      "(2, 3, 3)": 24,
+      "(3, 2, 3)": 24,
+      "(3, 3, 2)": 24,
+      "(3, 3, 3)": 24
+    },
+    "stabilizer_factors": [
+      96,
+      72,
+      4,
+      4
+    ]
+  }
+}

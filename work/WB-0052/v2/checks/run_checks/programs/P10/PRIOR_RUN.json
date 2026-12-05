@@ -1,0 +1,46 @@
+{
+  "id": "P10",
+  "representative": "papers/triangulated_surfaces/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py",
+  "duplicates": [
+    "papers/triangulated_surfaces/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py",
+    "REVIEWS/E_IVB_TRI/next_version/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py"
+  ],
+  "program_sha256": "ca84182269e2187eb20fa2b84d9e3a20d8e5834fe4bb0243d46c5574a4997eeb",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py",
+  "inputs": [
+    "papers/triangulated_surfaces/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py"
+  ],
+  "outputs": [
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_output.json",
+      "bytes": 10730,
+      "sha256": "53751c94c516abd94e4dfef5b60b7e9bf1a3f61500b8b42406b633f1cae10c1b"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.126,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P10",
+  "run_utc": "2026-12-03T16:19:00.525750+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_output.json",
+      "saved_as": "audit/continuation_code/results/P10/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_output.json",
+      "sha256": "53751c94c516abd94e4dfef5b60b7e9bf1a3f61500b8b42406b633f1cae10c1b",
+      "comparison": "byte-identical",
+      "expected": "papers/triangulated_surfaces/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_output.json",
+      "candidate_count": 2
+    },
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "papers/triangulated_surfaces/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_output.json",
+      "sha256": "53751c94c516abd94e4dfef5b60b7e9bf1a3f61500b8b42406b633f1cae10c1b"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "papers/triangulated_surfaces/code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py": "ca84182269e2187eb20fa2b84d9e3a20d8e5834fe4bb0243d46c5574a4997eeb"
+  }
+}

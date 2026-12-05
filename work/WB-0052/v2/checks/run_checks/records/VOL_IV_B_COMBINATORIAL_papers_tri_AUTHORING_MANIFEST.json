@@ -1,0 +1,91 @@
+{
+  "attribution": "GPT-6 Astra Pro; separate reasoning setting not exposed",
+  "state": "referee-ready first integrated draft",
+  "files": [
+    {
+      "path": "BUILD.md",
+      "bytes": 3235,
+      "sha256": "c6c5cf2195718d445f36cbfacb57b89402649ca1055506fcc637cb4e1d438935"
+    },
+    {
+      "path": "DRAFT_STATUS.md",
+      "bytes": 1423,
+      "sha256": "ac2f6978777a4e51a6bc05b93609da7d02c231f6aa95650422ae3d9c4772c65c"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_tri_arithmetic.tex",
+      "bytes": 7172,
+      "sha256": "400c0404a5d0e85488c0e8730c944f38586cf01485e452c48c2bb04ab4efe245"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_tri_authoring_audit.md",
+      "bytes": 9114,
+      "sha256": "f2678168d50b2ec615fc3dcfdf22fe973900fd45df711f8ec550b7891286a2da"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_tri_auxiliary.tex",
+      "bytes": 10006,
+      "sha256": "ea7c0e3a02ea1915a4dbf51e9dc0d204ee3a05b1a2bf3142d0128cb602978594"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_tri_closing.tex",
+      "bytes": 2374,
+      "sha256": "f26742b4b1cbbebea4334aad86ba04c742983b79a3b2318b7d35042db4dc38f6"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_tri_distance.tex",
+      "bytes": 15299,
+      "sha256": "73f8bf47198b0c1b2e2201c236b2f6b8f23a12ddba5d0ae64ca9c563e56c0236"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_tri_geometry.tex",
+      "bytes": 10659,
+      "sha256": "cf3cddbcbe04037ef86ff58cfadcf76c9759e9ac232762339dfed57fb7e28748"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_tri_groups.tex",
+      "bytes": 9231,
+      "sha256": "889bb399123fcad709455045dfa18ca511eba05854a3f8d638330820493fc55a"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_tri_references.tex",
+      "bytes": 2429,
+      "sha256": "13067f5026ba5f87b7ca314158b43079076dedbc74ea767f461398afb4873806"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_tri_statement_inventory.json",
+      "bytes": 4039,
+      "sha256": "e3c2733619823b47642130c910e6bf8bf9d82e8162081382a43b3c238842b1b7"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.pdf",
+      "bytes": 427207,
+      "sha256": "ee551881078c5e779156fcbaace1fd228b7347988fd33a81d90649ff270978b5"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.tex",
+      "bytes": 17058,
+      "sha256": "687c3c40c51a5dee7d2fb01ec19635705d632334374ca7cd9af921f0e0eba32b"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces_DEPOSIT.md",
+      "bytes": 3470,
+      "sha256": "e318eaa162067278d959f3e32dba07cd2237408a41a8a2160c52f6640f278a53"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces_refs.bib",
+      "bytes": 2889,
+      "sha256": "c98f8a4e5f379457edbca5072259b3cfb4dea3ea323e74cac1d0803d531d36ed"
+    },
+    {
+      "path": "code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_checks.py",
+      "bytes": 7812,
+      "sha256": "ca84182269e2187eb20fa2b84d9e3a20d8e5834fe4bb0243d46c5574a4997eeb"
+    },
+    {
+      "path": "code/VOL_IV_B_COMBINATORIAL_papers_triangulations_auxiliary_output.json",
+      "bytes": 10730,
+      "sha256": "53751c94c516abd94e4dfef5b60b7e9bf1a3f61500b8b42406b633f1cae10c1b"
+    }
+  ]
+}

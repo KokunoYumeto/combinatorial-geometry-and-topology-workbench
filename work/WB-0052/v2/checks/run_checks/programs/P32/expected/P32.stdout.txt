@@ -1,0 +1,82 @@
+{
+  "allowed": [
+    {
+      "disjoint_edges_and_faces": true,
+      "edges_each": 288,
+      "f_exchanges_graphs": true,
+      "faces_each": 192,
+      "genus": 25,
+      "group_order": 576,
+      "identity_twist_false_control_pass": true,
+      "link_steps": [
+        1,
+        5
+      ],
+      "links_verified_each": [
+        48,
+        48
+      ],
+      "m": 1,
+      "vertices": 48
+    },
+    {
+      "disjoint_edges_and_faces": true,
+      "edges_each": 7200,
+      "f_exchanges_graphs": true,
+      "faces_each": 4800,
+      "genus": 601,
+      "group_order": 14400,
+      "identity_twist_false_control_pass": true,
+      "link_steps": [
+        1,
+        5
+      ],
+      "links_verified_each": [
+        1200,
+        1200
+      ],
+      "m": 5,
+      "vertices": 1200
+    },
+    {
+      "disjoint_edges_and_faces": true,
+      "edges_each": 14112,
+      "f_exchanges_graphs": true,
+      "faces_each": 9408,
+      "genus": 1177,
+      "group_order": 28224,
+      "identity_twist_false_control_pass": true,
+      "link_steps": [
+        1,
+        5
+      ],
+      "links_verified_each": [
+        2352,
+        2352
+      ],
+      "m": 7,
+      "vertices": 2352
+    }
+  ],
+  "definition": "matrix closure and affine edge orbits; clique and link enumeration",
+  "excluded": [
+    {
+      "false_control_pass": true,
+      "false_full_order": 2304,
+      "group_order": 576,
+      "m": 2
+    },
+    {
+      "false_control_pass": true,
+      "false_full_order": 5184,
+      "group_order": 1728,
+      "m": 3
+    }
+  ],
+  "known_answer_level12": {
+    "edges": 288,
+    "faces": 192,
+    "genus": 25,
+    "vertices": 48
+  }
+}

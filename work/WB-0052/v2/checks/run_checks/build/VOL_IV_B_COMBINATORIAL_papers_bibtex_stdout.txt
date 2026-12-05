@@ -1,0 +1,4 @@
+This is BibTeX, Version 0.99d (TeX Live 2025/dev/Debian)
+The top-level auxiliary file: VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.aux
+The style file: apalike.bst
+Database file #1: VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces_refs.bib

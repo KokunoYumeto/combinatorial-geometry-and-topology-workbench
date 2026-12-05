@@ -1,0 +1,17 @@
+{
+  "VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ITEMS.tsv": {
+    "bytes": 664247,
+    "rows": 861,
+    "sha256": "13791204cb606855bfd0bb38076327250adf01935637ce4591129052f7972c39"
+  },
+  "VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv": {
+    "bytes": 27786,
+    "rows": 90,
+    "sha256": "d41574813e0a9eac702bce155cfda36ac437764ec01a3b253e19c6f5a4e8e8bc"
+  },
+  "VOL_IV_B_COMBINATORIAL_papers_TRI_SOURCE_RECONCILIATION.tsv": {
+    "bytes": 7618,
+    "rows": 22,
+    "sha256": "38091d73d6af8bc1febd47c66684a2ac64c04ae83e4348e6782aee3108e0f73d"
+  }
+}

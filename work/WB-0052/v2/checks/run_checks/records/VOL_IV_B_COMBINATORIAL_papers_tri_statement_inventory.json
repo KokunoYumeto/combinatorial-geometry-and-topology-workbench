@@ -1,0 +1,147 @@
+[
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-congruence",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_arithmetic.tex"
+  },
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-pinned",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_arithmetic.tex"
+  },
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-covers",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_arithmetic.tex"
+  },
+  {
+    "type": "example",
+    "label": "ex-tri-family-base",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_arithmetic.tex"
+  },
+  {
+    "type": "remark",
+    "label": "rem-tri-family-conventions",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_arithmetic.tex"
+  },
+  {
+    "type": "lemma",
+    "label": "lem-tri-family-pinned-general",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_auxiliary.tex"
+  },
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-congruence-test",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_auxiliary.tex"
+  },
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-torus",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_auxiliary.tex"
+  },
+  {
+    "type": "theorem",
+    "label": "thm-tri-family-envelope",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_auxiliary.tex"
+  },
+  {
+    "type": "definition",
+    "label": "def-tri-family-twist",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_distance.tex"
+  },
+  {
+    "type": "theorem",
+    "label": "thm-tri-family-distance",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_distance.tex"
+  },
+  {
+    "type": "corollary",
+    "label": "cor-tri-family-distance",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_distance.tex"
+  },
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-distance-counterexample",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_distance.tex"
+  },
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-first-surface",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_geometry.tex"
+  },
+  {
+    "type": "lemma",
+    "label": "lem-tri-family-flag-bound",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_geometry.tex"
+  },
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-full-group",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_geometry.tex"
+  },
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-centralizer",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_geometry.tex"
+  },
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-exchange",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_geometry.tex"
+  },
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-displaced-links",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_geometry.tex"
+  },
+  {
+    "type": "lemma",
+    "label": "lem-tri-family-level12",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_groups.tex"
+  },
+  {
+    "type": "lemma",
+    "label": "lem-tri-family-affine-kernel",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_groups.tex"
+  },
+  {
+    "type": "proposition",
+    "label": "prop-tri-family-generated",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_groups.tex"
+  },
+  {
+    "type": "remark",
+    "label": "rem-tri-family-coprimality",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_tri_groups.tex"
+  },
+  {
+    "type": "definition",
+    "label": "def-tri-family-surfaces",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.tex"
+  },
+  {
+    "type": "definition",
+    "label": "def-tri-family-modular",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.tex"
+  },
+  {
+    "type": "maintheorem",
+    "label": "thm-tri-family-surfaces",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.tex"
+  },
+  {
+    "type": "maintheorem",
+    "label": "thm-tri-family-arithmetic",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.tex"
+  },
+  {
+    "type": "maintheorem",
+    "label": "thm-tri-family-covers",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.tex"
+  },
+  {
+    "type": "maintheorem",
+    "label": "thm-tri-family-kernel",
+    "file": "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.tex"
+  }
+]

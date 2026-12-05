@@ -1,0 +1,109 @@
+{
+  "date_utc": "2026-12-02T16:21:15.571857+00:00",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort": "Separate reasoning-effort setting not exposed",
+  "final_pdf_sha256": "5ce663c7affe5337230af9f7b933c304179ede12b4c01cfaabbf5171d475a680",
+  "pages": 22,
+  "whole_text_root_read": {
+    "words_before_final_attribution_edit": 9740,
+    "lines": 881,
+    "coverage": "All main and local-input lines, all statements, proofs and references; final changed attribution sentences reread.",
+    "finding": "No remaining mathematical or expository objection."
+  },
+  "referee_report": "audit/triangulations_referee/VOL_IV_B_COMBINATORIAL_papers_TRI_FINAL_ACCEPTANCE.md",
+  "referee_accepted_pdf_sha256": "f5874f3d9b81977f76f2e82f702b936da597e4c9060ec1223c20b8a58fbae166",
+  "post_referee_change": "After the referee accepted the mathematical source and all22pages, root added the explicit production date, organization, and unavailable-effort disclosure to the abstract and method paragraph. No mathematical statement, proof, formula, or citation changed in this editorial update.",
+  "root_visual": {
+    "method": "Rendered at fitz scale1.3 and displayed every four-page sheet; all pages actually viewed.",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "finding": "No clipping, collisions, unresolved references, broken equations, unreadable tables or misplaced content."
+  },
+  "independent_record": "audit/triangulations_root/VOL_IV_B_COMBINATORIAL_papers_root_tri_reproof.md",
+  "scope": "Main A\u2013D were independently reconstructed by root before candidate proof access. The fresh referee read all29formalstatements and19proofs, checked primary literature and the distance-seven certificate, and resolved R1\u2013R5. Root read the entire assembled source as the second reader with both mathematical and expository attention.",
+  "sources": {
+    "papers/triangulated_surfaces/VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.tex": "148d16e75b16d742b8166b03fba99f052072d57abf556778890c93e5199326fc",
+    "papers/triangulated_surfaces/VOL_IV_B_COMBINATORIAL_papers_tri_groups.tex": "f214b3564819482bfc6d4d7882c4f8ff39e60905c5c336f46ad36077ef80929a",
+    "papers/triangulated_surfaces/VOL_IV_B_COMBINATORIAL_papers_tri_geometry.tex": "cf3cddbcbe04037ef86ff58cfadcf76c9759e9ac232762339dfed57fb7e28748",
+    "papers/triangulated_surfaces/VOL_IV_B_COMBINATORIAL_papers_tri_arithmetic.tex": "400c0404a5d0e85488c0e8730c944f38586cf01485e452c48c2bb04ab4efe245",
+    "papers/triangulated_surfaces/VOL_IV_B_COMBINATORIAL_papers_tri_auxiliary.tex": "ea7c0e3a02ea1915a4dbf51e9dc0d204ee3a05b1a2bf3142d0128cb602978594",
+    "papers/triangulated_surfaces/VOL_IV_B_COMBINATORIAL_papers_tri_distance.tex": "73f8bf47198b0c1b2e2201c236b2f6b8f23a12ddba5d0ae64ca9c563e56c0236",
+    "papers/triangulated_surfaces/VOL_IV_B_COMBINATORIAL_papers_tri_closing.tex": "7a5ce534a481f41ef7277c505ae74e0acf8d3c8a1d63171f63be931ddd444112",
+    "papers/triangulated_surfaces/VOL_IV_B_COMBINATORIAL_papers_tri_references.tex": "0b778de01906f98a161d0fc78a076b15754f963130b106d0ef1fa4dacfb042fe",
+    "papers/triangulated_surfaces/VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.pdf": "59feb4bdc5cf55d3041bc988321bcd6a5ad30cfde26fdbd11ead5a8581fc7521"
+  },
+  "historical_manifests": "Preserved without recharacterizing their older16/21page or pending-referee scope. This is a clearly dated successor.",
+  "human_checked": false,
+  "previous_final_pdf_sha256": "59feb4bdc5cf55d3041bc988321bcd6a5ad30cfde26fdbd11ead5a8581fc7521",
+  "latest_editorial_review_utc": "2026-12-02T18:44:28.554468+00:00",
+  "current_tex_sha256": {
+    "VOL_IV_B_COMBINATORIAL_papers_tri_arithmetic.tex": "400c0404a5d0e85488c0e8730c944f38586cf01485e452c48c2bb04ab4efe245",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_auxiliary.tex": "ea7c0e3a02ea1915a4dbf51e9dc0d204ee3a05b1a2bf3142d0128cb602978594",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_closing.tex": "5430243ceaf92876d22e3ad41a9e0c0276a616c099b407b0c66193cbb6e5882d",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_distance.tex": "73f8bf47198b0c1b2e2201c236b2f6b8f23a12ddba5d0ae64ca9c563e56c0236",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_geometry.tex": "cf3cddbcbe04037ef86ff58cfadcf76c9759e9ac232762339dfed57fb7e28748",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_groups.tex": "f214b3564819482bfc6d4d7882c4f8ff39e60905c5c336f46ad36077ef80929a",
+    "VOL_IV_B_COMBINATORIAL_papers_tri_references.tex": "63386085278e7c432ac420fd13ec4ed595fa67b4a76739f5b4df9d12881d85ed",
+    "VOL_IV_B_COMBINATORIAL_papers_triangulated_surfaces.tex": "0e6fdcea8a2a85e4a352c92b957b1f86be47a575fb4d05074645e58dcf132042"
+  },
+  "final_editorial_verification": {
+    "reason": "Normalize the requested model/mode attribution; give every formal OPS remark a unique label; record the now-completed general unit-generated ring theorem in TRI further questions. No previously proved statement or proof is changed.",
+    "changed_pages_visually_inspected": [
+      1,
+      21,
+      22
+    ],
+    "remaining_pages_pixel_identical_to_previously_inspected_version": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "all_final_pages_covered": true,
+    "diagnostics": {
+      "LaTeX Warning": 0,
+      "Overfull": 0,
+      "Underfull": 0,
+      "undefined": 0,
+      "Missing character": 0
+    },
+    "outcome": "All ten changed pages actually displayed and read; no visible defect. No mathematical statement or proof was modified. TRI adds the verified companion Theorem A to the further-questions discussion; OPS assigns labels to two existing remarks."
+  }
+}

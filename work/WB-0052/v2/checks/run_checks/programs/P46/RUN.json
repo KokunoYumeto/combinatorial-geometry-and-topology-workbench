@@ -1,0 +1,66 @@
+{
+  "category": "metadata exporter or validator",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py --output-dir out",
+  "expected_outputs": [
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stdout",
+      "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/expected/P46.stdout.txt"
+    },
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stderr",
+      "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/expected/P46.stderr.txt"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_SOURCE_RECONCILIATION.tsv",
+      "original_expected_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_SOURCE_RECONCILIATION.tsv",
+      "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/expected/files/out/VOL_IV_B_COMBINATORIAL_papers_TRI_SOURCE_RECONCILIATION.tsv"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv",
+      "original_expected_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv",
+      "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/expected/files/out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ITEMS.tsv",
+      "original_expected_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ITEMS.tsv",
+      "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/expected/files/out/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ITEMS.tsv"
+    }
+  ],
+  "inputs": [
+    {
+      "exported_sha256": "c45f38e6d045d0b6050804f2e82d8ac4998ecc3b6937ad6ac01ce6eb35523908",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "c45f38e6d045d0b6050804f2e82d8ac4998ecc3b6937ad6ac01ce6eb35523908",
+      "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/inputs/VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py",
+      "source_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py"
+    },
+    {
+      "exported_sha256": "65e37b7281d6d2264a5d0077899a01d9787fbfc5625a667a22c5ad97f815c179",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "65e37b7281d6d2264a5d0077899a01d9787fbfc5625a667a22c5ad97f815c179",
+      "repository_path": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/inputs/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTES_INVENTORY_DATA.json",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_TRI_NOTES_INVENTORY_DATA.json",
+      "source_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTES_INVENTORY_DATA.json"
+    }
+  ],
+  "owner": "triangulated_surfaces",
+  "prior_run": "predeposit/LOCAL-triangulated_surfaces/v0-predeposit/checks/programs/P46/PRIOR_RUN.json",
+  "prior_run_date": "2026-12-03T16:21:37.450262+00:00",
+  "prior_status": "PASS",
+  "program_aliases": [
+    {
+      "sha256": "c45f38e6d045d0b6050804f2e82d8ac4998ecc3b6937ad6ac01ce6eb35523908",
+      "source_locator": "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_export_triangulation_notes.py"
+    }
+  ],
+  "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+  "run_id": "P46",
+  "runtime": "Python3; standard library only",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+}

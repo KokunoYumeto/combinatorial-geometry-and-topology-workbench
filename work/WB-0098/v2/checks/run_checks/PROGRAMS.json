@@ -1,0 +1,820 @@
+[
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I finite_controls.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P13/expected/P13.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P13/expected/P13.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "finite_controls.json",
+        "original_expected_locator": "audit/ring_notes/finite_controls.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P13/expected/files/finite_controls.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "audit/ring_notes/finite_controls.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P13/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "9a5966b63228078e1e3d02b53acdcaeb17071a505301c33276c74bb97eb636c1",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "9a5966b63228078e1e3d02b53acdcaeb17071a505301c33276c74bb97eb636c1",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P13/inputs/finite_controls.py",
+        "run_path": "finite_controls.py",
+        "source_locator": "audit/ring_notes/finite_controls.py"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P13/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:01.534723+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "9a5966b63228078e1e3d02b53acdcaeb17071a505301c33276c74bb97eb636c1",
+        "source_locator": "audit/ring_notes/finite_controls.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P13",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "metadata exporter or validator",
+    "command": "python -I build_inventory.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/P14.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/P14.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "inventory_summary.json",
+        "original_expected_locator": "audit/ring_notes/inventory_summary.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/files/inventory_summary.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "claim_inventory.json",
+        "original_expected_locator": "audit/ring_notes/claim_inventory.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/files/claim_inventory.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "claim_inventory.tsv",
+        "original_expected_locator": "audit/ring_notes/claim_inventory.tsv",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/files/claim_inventory.tsv"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "ledger_topic_candidates.json",
+        "original_expected_locator": "audit/ring_notes/ledger_topic_candidates.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/files/ledger_topic_candidates.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "audit/ring_notes/inventory_summary.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "6d7a6677a309a0dc667a3148ab580426a6aeb8a3567fe6d66603916b4311e37f",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "6d7a6677a309a0dc667a3148ab580426a6aeb8a3567fe6d66603916b4311e37f",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/inputs/build_inventory.py",
+        "run_path": "build_inventory.py",
+        "source_locator": "audit/ring_notes/build_inventory.py"
+      },
+      {
+        "exported_sha256": "9b6eb8f30ba1cd6577a26029e1b2dde97131c20af052e2125fb26c722de4087f",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "9b6eb8f30ba1cd6577a26029e1b2dde97131c20af052e2125fb26c722de4087f",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/inputs/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json",
+        "source_locator": "audit/ring_notes/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json"
+      },
+      {
+        "exported_sha256": "45cb075e55a7dc5c1552b194bfe8a830ce27f134535e65e2de853d3b8dea1272",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "45cb075e55a7dc5c1552b194bfe8a830ce27f134535e65e2de853d3b8dea1272",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/inputs/reading_manifest.json",
+        "run_path": "reading_manifest.json",
+        "source_locator": "audit/ring_notes/reading_manifest.json"
+      },
+      {
+        "exported_sha256": "98bce4155db6f330fc2bf1a62e6dfbec541e1ea8e938bfd1b7b39c09f09dc00e",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "98bce4155db6f330fc2bf1a62e6dfbec541e1ea8e938bfd1b7b39c09f09dc00e",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/inputs/cote83_manifest.json",
+        "run_path": "cote83_manifest.json",
+        "source_locator": "audit/ring_notes/cote83_manifest.json"
+      },
+      {
+        "exported_sha256": "f39ff05d9017b5771b34102d3e6ab22b7b0fc56a5e9eb933c50f1d00821df482",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "f39ff05d9017b5771b34102d3e6ab22b7b0fc56a5e9eb933c50f1d00821df482",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/records/audit/ring_notes/working_cote70.md",
+        "run_path": "working_cote70.md",
+        "source_locator": "audit/ring_notes/working_cote70.md"
+      },
+      {
+        "exported_sha256": "41c10f27e445ea2be835e0d825fee545bc46f669996e8b2fd3a26e06b580c3ec",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "41c10f27e445ea2be835e0d825fee545bc46f669996e8b2fd3a26e06b580c3ec",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/records/audit/ring_notes/working_cote72.md",
+        "run_path": "working_cote72.md",
+        "source_locator": "audit/ring_notes/working_cote72.md"
+      },
+      {
+        "exported_sha256": "5c2b69a31b6f2e0009e7d153c86aefb92a393b55d0618e5fec2fada54f0b25c7",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "5c2b69a31b6f2e0009e7d153c86aefb92a393b55d0618e5fec2fada54f0b25c7",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/records/audit/ring_notes/working_cote78.md",
+        "run_path": "working_cote78.md",
+        "source_locator": "audit/ring_notes/working_cote78.md"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:21:37.331738+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "6d7a6677a309a0dc667a3148ab580426a6aeb8a3567fe6d66603916b4311e37f",
+        "source_locator": "audit/ring_notes/build_inventory.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P14",
+    "runtime": "Python3; standard library only",
+    "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I BLIND_CAPPING_CHECKS.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P23/expected/P23.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P23/expected/P23.stderr.txt"
+      },
+      {
+        "comparison": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+        "generated": "stdout",
+        "original_expected_locator": "audit/rings/BLIND_CAPPING_CHECKS.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P23/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P23/inputs/BLIND_CAPPING_CHECKS.py",
+        "run_path": "BLIND_CAPPING_CHECKS.py",
+        "source_locator": "audit/rings/BLIND_CAPPING_CHECKS.py"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P23/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:38.171356+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0",
+        "source_locator": "audit/rings/BLIND_CAPPING_CHECKS.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P23",
+    "runtime": "Python3; mpmath",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "mathematical replay wrapper",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/expected/P24.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/expected/P24.stderr.txt"
+      },
+      {
+        "comparison": "no identical saved output; fresh result",
+        "generated": "CLEAN_ROOM_TESTS.json",
+        "original_expected_locator": null,
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/expected/files/CLEAN_ROOM_TESTS.json"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "3b2dd15e30ded1e561fd88832b9b6e808dd3ac69d39df75878d77ef93bb3bb8d",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "3b2dd15e30ded1e561fd88832b9b6e808dd3ac69d39df75878d77ef93bb3bb8d",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py",
+        "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py"
+      },
+      {
+        "exported_sha256": "6c0ceeef64673d9b386073595c73a8f5111a71a8ce84cd5f8f613ddc2cb9f89f",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "6c0ceeef64673d9b386073595c73a8f5111a71a8ce84cd5f8f613ddc2cb9f89f",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py",
+        "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py"
+      },
+      {
+        "exported_sha256": "312926589faf74e2e793ed1008816f0a2aa504ba025a2b05f0fecdd3b5b97091",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "312926589faf74e2e793ed1008816f0a2aa504ba025a2b05f0fecdd3b5b97091",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_integral_models.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_integral_models.py",
+        "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_integral_models.py"
+      },
+      {
+        "exported_sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+        "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py"
+      },
+      {
+        "exported_sha256": "3883ec8aed7a55537ed0d08bb01da7921d6b6fce50301d5f3ef54bd722e57f63",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "3883ec8aed7a55537ed0d08bb01da7921d6b6fce50301d5f3ef54bd722e57f63",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/ADJOINT_SUPPORT_TESTS.json",
+        "run_path": "ADJOINT_SUPPORT_TESTS.json",
+        "source_locator": "audit/rings/ADJOINT_SUPPORT_TESTS.json"
+      },
+      {
+        "exported_sha256": "8beb60cd5027fc1ff626bfd35c3808e86d0e293e8e3fd6a7c9c4b1bcbbb1259c",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "8beb60cd5027fc1ff626bfd35c3808e86d0e293e8e3fd6a7c9c4b1bcbbb1259c",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/INTEGRAL_MODEL_TESTS.json",
+        "run_path": "INTEGRAL_MODEL_TESTS.json",
+        "source_locator": "audit/rings/INTEGRAL_MODEL_TESTS.json"
+      },
+      {
+        "exported_sha256": "5f72802811ff457176665b6a49977924f90a1e0e2a63a90a8fbb2d47374dc19f",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "5f72802811ff457176665b6a49977924f90a1e0e2a63a90a8fbb2d47374dc19f",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/POLYGON_FUNCTOR_TESTS.json",
+        "run_path": "POLYGON_FUNCTOR_TESTS.json",
+        "source_locator": "audit/rings/POLYGON_FUNCTOR_TESTS.json"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:21:57.527756+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "3b2dd15e30ded1e561fd88832b9b6e808dd3ac69d39df75878d77ef93bb3bb8d",
+        "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P24",
+    "runtime": "Python3; standard library only",
+    "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P25/expected/P25.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P25/expected/P25.stderr.txt"
+      },
+      {
+        "comparison": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+        "generated": "stdout",
+        "original_expected_locator": "audit/rings/ADJOINT_SUPPORT_TESTS.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P25/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "6c0ceeef64673d9b386073595c73a8f5111a71a8ce84cd5f8f613ddc2cb9f89f",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "6c0ceeef64673d9b386073595c73a8f5111a71a8ce84cd5f8f613ddc2cb9f89f",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py",
+        "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P25/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:28.375553+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "6c0ceeef64673d9b386073595c73a8f5111a71a8ce84cd5f8f613ddc2cb9f89f",
+        "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P25",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P26/expected/P26.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P26/expected/P26.stderr.txt"
+      },
+      {
+        "comparison": "JSON-identical (formatting only)",
+        "generated": "stdout",
+        "original_expected_locator": "audit/rings/POLYGON_FUNCTOR_TESTS.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P26/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+        "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P26/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:19.203597+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+        "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P26",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_integral_models.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P27/expected/P27.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P27/expected/P27.stderr.txt"
+      },
+      {
+        "comparison": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+        "generated": "stdout",
+        "original_expected_locator": "audit/rings/INTEGRAL_MODEL_TESTS.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P27/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "312926589faf74e2e793ed1008816f0a2aa504ba025a2b05f0fecdd3b5b97091",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "312926589faf74e2e793ed1008816f0a2aa504ba025a2b05f0fecdd3b5b97091",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_integral_models.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_integral_models.py",
+        "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_integral_models.py"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P27/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:21.303228+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "312926589faf74e2e793ed1008816f0a2aa504ba025a2b05f0fecdd3b5b97091",
+        "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_integral_models.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P27",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_referee_checks.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P30/expected/P30.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P30/expected/P30.stderr.txt"
+      },
+      {
+        "comparison": "JSON-identical (formatting only)",
+        "generated": "stdout",
+        "original_expected_locator": "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_referee_checks_output.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P30/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "082ae3f84f4a09f3a21fda3a3310aa790a67ccdc3dcfa013a34388678d10cc64",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "082ae3f84f4a09f3a21fda3a3310aa790a67ccdc3dcfa013a34388678d10cc64",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P30/inputs/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_referee_checks.py",
+        "source_locator": "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P30/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:23.865844+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "082ae3f84f4a09f3a21fda3a3310aa790a67ccdc3dcfa013a34388678d10cc64",
+        "source_locator": "audit/continuation_polyhedra/referee_replay/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py"
+      },
+      {
+        "sha256": "082ae3f84f4a09f3a21fda3a3310aa790a67ccdc3dcfa013a34388678d10cc64",
+        "source_locator": "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_empty_replay/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py"
+      },
+      {
+        "sha256": "082ae3f84f4a09f3a21fda3a3310aa790a67ccdc3dcfa013a34388678d10cc64",
+        "source_locator": "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_referee_checks.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P30",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P31/expected/P31.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P31/expected/P31.stderr.txt"
+      },
+      {
+        "comparison": "JSON-identical (formatting only)",
+        "generated": "stdout",
+        "original_expected_locator": "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_quadric_checks_output.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P31/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "ed001fc9d53c1d6b07c5c6bdeb4439669327c2bca9fc0db614d8b5bf68c2e04a",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "ed001fc9d53c1d6b07c5c6bdeb4439669327c2bca9fc0db614d8b5bf68c2e04a",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P31/inputs/VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py",
+        "run_path": "VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py",
+        "source_locator": "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P31/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:24.160531+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "ed001fc9d53c1d6b07c5c6bdeb4439669327c2bca9fc0db614d8b5bf68c2e04a",
+        "source_locator": "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_empty_replay/VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py"
+      },
+      {
+        "sha256": "ed001fc9d53c1d6b07c5c6bdeb4439669327c2bca9fc0db614d8b5bf68c2e04a",
+        "source_locator": "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P31",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  },
+  {
+    "category": "metadata exporter or validator",
+    "command": "python -I write_review.py --output-dir out",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/P35.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/P35.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "out/CHECK_EVENTS.tsv",
+        "original_expected_locator": "REVIEWS/E_IVB_POLYHEDRA/CHECK_EVENTS.tsv",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/files/out/CHECK_EVENTS.tsv"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "out/REVIEW.md",
+        "original_expected_locator": "REVIEWS/E_IVB_POLYHEDRA/REVIEW.md",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/files/out/REVIEW.md"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "out/SOURCE_FILE_HASHES.tsv",
+        "original_expected_locator": "REVIEWS/E_IVB_POLYHEDRA/SOURCE_FILE_HASHES.tsv",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/files/out/SOURCE_FILE_HASHES.tsv"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "out/SOURCE_CHECKS.tsv",
+        "original_expected_locator": "REVIEWS/E_IVB_POLYHEDRA/SOURCE_CHECKS.tsv",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/files/out/SOURCE_CHECKS.tsv"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "out/VERDICTS.tsv",
+        "original_expected_locator": "REVIEWS/E_IVB_POLYHEDRA/VERDICTS.tsv",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/files/out/VERDICTS.tsv"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "72f0e6aa34c849eff9127f861bda56587f7fafea55d423cc5a1d6a7f746c3243",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "72f0e6aa34c849eff9127f861bda56587f7fafea55d423cc5a1d6a7f746c3243",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/inputs/write_review.py",
+        "run_path": "write_review.py",
+        "source_locator": "audit/continuation_polyhedra/write_review.py"
+      },
+      {
+        "exported_sha256": "c818cbe9b0f69c363eefbd030ac2f382a0fc6cf7c6cd2ddf42ab9e57f3d58ab7",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "c818cbe9b0f69c363eefbd030ac2f382a0fc6cf7c6cd2ddf42ab9e57f3d58ab7",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/inputs/write_review_inputs.json",
+        "run_path": "write_review_inputs.json",
+        "source_locator": "audit/continuation_polyhedra/write_review_inputs.json"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:21:37.316515+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "72f0e6aa34c849eff9127f861bda56587f7fafea55d423cc5a1d6a7f746c3243",
+        "source_locator": "audit/continuation_polyhedra/write_review.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P35",
+    "runtime": "Python3; standard library only",
+    "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+  },
+  {
+    "category": "mathematical replay wrapper",
+    "command": "python -I replay_from_empty.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/expected/P49.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/expected/P49.stderr.txt"
+      },
+      {
+        "comparison": "no identical saved output; fresh result",
+        "generated": "REPLAY_AND_EXPOSURE.json",
+        "original_expected_locator": null,
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/expected/files/REPLAY_AND_EXPOSURE.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "empty_folder_rerun/stderr.txt",
+        "original_expected_locator": "audit/continuation_polyhedra/clean_replay/stderr.txt",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/expected/files/empty_folder_rerun/stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "empty_folder_rerun/stdout.json",
+        "original_expected_locator": "audit/continuation_polyhedra/clean_replay/stdout.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/expected/files/empty_folder_rerun/stdout.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "empty_folder_rerun/ring_reproof_results.json",
+        "original_expected_locator": "audit/rings_independent/ring_reproof_results.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/expected/files/empty_folder_rerun/ring_reproof_results.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "empty_folder_rerun/ring_finite_witnesses.json",
+        "original_expected_locator": "audit/rings_independent/ring_finite_witnesses.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/expected/files/empty_folder_rerun/ring_finite_witnesses.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "empty_folder_rerun/ring_incidence_certificates.json",
+        "original_expected_locator": "audit/rings_independent/ring_incidence_certificates.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/expected/files/empty_folder_rerun/ring_incidence_certificates.json"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "8268370c080c43c2ba4eaddad638c82def98aae90b67657a9244d12890cb8002",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "8268370c080c43c2ba4eaddad638c82def98aae90b67657a9244d12890cb8002",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/inputs/replay_from_empty.py",
+        "run_path": "replay_from_empty.py",
+        "source_locator": "audit/rings_independent/replay_from_empty.py"
+      },
+      {
+        "exported_sha256": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/inputs/ring_reproof.py",
+        "run_path": "ring_reproof.py",
+        "source_locator": "audit/rings_independent/ring_reproof.py"
+      },
+      {
+        "exported_sha256": "033cb3191ccdc23c760c4f47503012306818b399a8b06154b44734700f235be0",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "033cb3191ccdc23c760c4f47503012306818b399a8b06154b44734700f235be0",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/inputs/ring_incidence_certificates.json",
+        "run_path": "ring_incidence_certificates.json",
+        "source_locator": "audit/rings_independent/ring_incidence_certificates.json"
+      },
+      {
+        "exported_sha256": "0e792b7e5a9499e2d092c0481160cc2bb445678210598c043781574cb5adcdc8",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "0e792b7e5a9499e2d092c0481160cc2bb445678210598c043781574cb5adcdc8",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/inputs/ring_finite_witnesses.json",
+        "run_path": "ring_finite_witnesses.json",
+        "source_locator": "audit/rings_independent/ring_finite_witnesses.json"
+      },
+      {
+        "exported_sha256": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/inputs/ring_reproof_results.json",
+        "run_path": "ring_reproof_results.json",
+        "source_locator": "audit/rings_independent/ring_reproof_results.json"
+      },
+      {
+        "exported_sha256": "9dbce585367129b76b3bb6a6327f26519931186eab1e3d0ec71ebf27fb2069d1",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "9dbce585367129b76b3bb6a6327f26519931186eab1e3d0ec71ebf27fb2069d1",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/records/audit/rings_independent/STATEMENT_INPUT.md",
+        "run_path": "STATEMENT_INPUT.md",
+        "source_locator": "audit/rings_independent/STATEMENT_INPUT.md"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:21:39.110846+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "8268370c080c43c2ba4eaddad638c82def98aae90b67657a9244d12890cb8002",
+        "source_locator": "audit/rings_independent/replay_from_empty.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P49",
+    "runtime": "Python3; standard library only",
+    "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+  },
+  {
+    "category": "finite mathematical checker",
+    "command": "python -I ring_reproof.py",
+    "expected_outputs": [
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stdout",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P50/expected/P50.stdout.txt"
+      },
+      {
+        "comparison": "Recorded output; comparisons retain the original run scope.",
+        "generated": "stderr",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P50/expected/P50.stderr.txt"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "ring_reproof_results.json",
+        "original_expected_locator": "audit/rings_independent/ring_reproof_results.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P50/expected/files/ring_reproof_results.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "ring_finite_witnesses.json",
+        "original_expected_locator": "audit/rings_independent/ring_finite_witnesses.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P50/expected/files/ring_finite_witnesses.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "ring_incidence_certificates.json",
+        "original_expected_locator": "audit/rings_independent/ring_incidence_certificates.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P50/expected/files/ring_incidence_certificates.json"
+      },
+      {
+        "comparison": "byte-identical",
+        "generated": "stdout",
+        "original_expected_locator": "audit/rings_independent/ring_reproof_results.json",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P50/expected/files/stdout"
+      }
+    ],
+    "inputs": [
+      {
+        "exported_sha256": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd",
+        "metadata_redacted": false,
+        "recorded_input_sha256": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd",
+        "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P49/inputs/ring_reproof.py",
+        "run_path": "ring_reproof.py",
+        "source_locator": "audit/rings_independent/ring_reproof.py"
+      }
+    ],
+    "owner": "regular_figures",
+    "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P50/PRIOR_RUN.json",
+    "prior_run_date": "2026-12-03T16:19:38.887408+00:00",
+    "prior_status": "PASS",
+    "program_aliases": [
+      {
+        "sha256": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd",
+        "source_locator": "audit/continuation_polyhedra/clean_replay/ring_reproof.py"
+      },
+      {
+        "sha256": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd",
+        "source_locator": "audit/rings_independent/empty_folder_rerun/ring_reproof.py"
+      },
+      {
+        "sha256": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd",
+        "source_locator": "audit/rings_independent/ring_reproof.py"
+      }
+    ],
+    "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+    "run_id": "P50",
+    "runtime": "Python3; standard library only",
+    "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "id": "P25",
+  "representative": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py",
+  "duplicates": [
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py"
+  ],
+  "program_sha256": "6c0ceeef64673d9b386073595c73a8f5111a71a8ce84cd5f8f613ddc2cb9f89f",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py",
+  "inputs": [
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 11.934,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P25",
+  "run_utc": "2026-12-03T16:19:28.375553+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+      "expected": "audit/rings/ADJOINT_SUPPORT_TESTS.json",
+      "sha256": "59a99bc34e0f7217d5625455dbdf1f665eb935ce509ad6f6d763f2701471a3c2"
+    }
+  ],
+  "comparison_summary": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+  "input_hashes": {
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py": "6c0ceeef64673d9b386073595c73a8f5111a71a8ce84cd5f8f613ddc2cb9f89f"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "category": "metadata exporter or validator",
+  "command": "python -I write_review.py --output-dir out",
+  "expected_outputs": [
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stdout",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/P35.stdout.txt"
+    },
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stderr",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/P35.stderr.txt"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "out/CHECK_EVENTS.tsv",
+      "original_expected_locator": "REVIEWS/E_IVB_POLYHEDRA/CHECK_EVENTS.tsv",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/files/out/CHECK_EVENTS.tsv"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "out/REVIEW.md",
+      "original_expected_locator": "REVIEWS/E_IVB_POLYHEDRA/REVIEW.md",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/files/out/REVIEW.md"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "out/SOURCE_FILE_HASHES.tsv",
+      "original_expected_locator": "REVIEWS/E_IVB_POLYHEDRA/SOURCE_FILE_HASHES.tsv",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/files/out/SOURCE_FILE_HASHES.tsv"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "out/SOURCE_CHECKS.tsv",
+      "original_expected_locator": "REVIEWS/E_IVB_POLYHEDRA/SOURCE_CHECKS.tsv",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/files/out/SOURCE_CHECKS.tsv"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "out/VERDICTS.tsv",
+      "original_expected_locator": "REVIEWS/E_IVB_POLYHEDRA/VERDICTS.tsv",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/expected/files/out/VERDICTS.tsv"
+    }
+  ],
+  "inputs": [
+    {
+      "exported_sha256": "72f0e6aa34c849eff9127f861bda56587f7fafea55d423cc5a1d6a7f746c3243",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "72f0e6aa34c849eff9127f861bda56587f7fafea55d423cc5a1d6a7f746c3243",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/inputs/write_review.py",
+      "run_path": "write_review.py",
+      "source_locator": "audit/continuation_polyhedra/write_review.py"
+    },
+    {
+      "exported_sha256": "c818cbe9b0f69c363eefbd030ac2f382a0fc6cf7c6cd2ddf42ab9e57f3d58ab7",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "c818cbe9b0f69c363eefbd030ac2f382a0fc6cf7c6cd2ddf42ab9e57f3d58ab7",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/inputs/write_review_inputs.json",
+      "run_path": "write_review_inputs.json",
+      "source_locator": "audit/continuation_polyhedra/write_review_inputs.json"
+    }
+  ],
+  "owner": "regular_figures",
+  "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P35/PRIOR_RUN.json",
+  "prior_run_date": "2026-12-03T16:21:37.316515+00:00",
+  "prior_status": "PASS",
+  "program_aliases": [
+    {
+      "sha256": "72f0e6aa34c849eff9127f861bda56587f7fafea55d423cc5a1d6a7f746c3243",
+      "source_locator": "audit/continuation_polyhedra/write_review.py"
+    }
+  ],
+  "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+  "run_id": "P35",
+  "runtime": "Python3; standard library only",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+}

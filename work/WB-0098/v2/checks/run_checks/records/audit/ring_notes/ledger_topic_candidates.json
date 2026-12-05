@@ -1,0 +1,666 @@
+[
+  {
+    "eid": "E:hua-findings:70-icosahedron-integral-faithful",
+    "kind": "claim",
+    "statement_at": "reports_20261126/hua_findings/HUA_FINDINGS.tsv:412",
+    "also_at": "grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan075.tex:1-102 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan076.tex:1-43 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan083.tex:1-78 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan084.tex:1-54 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan085.tex:1-55 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan086.tex:1-22 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan087.tex:1-3 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan088.tex:1-16 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan089.tex:1-7 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan090.tex:1-23 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan091.tex:1-44 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan092.tex:1-18 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan093.tex:1-15 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan094.tex:1-32 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan095.tex:1-19 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan102.tex:1-55 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan103.tex:1-53 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan107.tex:1-4",
+    "proof_at": "",
+    "date": "2026-11-27"
+  },
+  {
+    "eid": "E:hua-findings:70-icosahedron-char5-conic",
+    "kind": "claim",
+    "statement_at": "reports_20261126/hua_findings/HUA_FINDINGS.tsv:413",
+    "also_at": "grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan077.tex:1-80 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan078.tex:1-39 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan079.tex:1-42 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan102.tex:1-55 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan103.tex:1-53",
+    "proof_at": "",
+    "date": "2026-11-27"
+  },
+  {
+    "eid": "E:hua-findings:70-universal-formulae-double-cosines",
+    "kind": "claim",
+    "statement_at": "reports_20261126/hua_findings/HUA_FINDINGS.tsv:414",
+    "also_at": "grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan010.tex:1-76 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan011.tex:1-44 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan012.tex:1-69 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan013.tex:1-58 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan014.tex:1-69 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan015.tex:1-24 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan016.tex:1-64 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan017.tex:1-42 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan018.tex:1-61 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan019.tex:1-45 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan020.tex:1-45 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan021.tex:1-35 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan022.tex:1-11 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan065.tex:1-140 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan066.tex:1-66 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan067.tex:1-65 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan068.tex:1-37 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan069.tex:1-61 ; grothendieck_archive_transcription_20261110/text_of_record/pages/70/70_scan070.tex:1-134",
+    "proof_at": "",
+    "date": "2026-11-27"
+  },
+  {
+    "eid": "E:hua-findings:72-invariant-subspaces-string",
+    "kind": "claim",
+    "statement_at": "reports_20261126/hua_findings/HUA_FINDINGS.tsv:415",
+    "also_at": "grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan080.tex:1-60 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan081.tex:1-49 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan082.tex:1-62 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan083.tex:1-27",
+    "proof_at": "",
+    "date": "2026-11-27"
+  },
+  {
+    "eid": "E:hua-findings:72-pinned-realisations-over-base",
+    "kind": "claim",
+    "statement_at": "reports_20261126/hua_findings/HUA_FINDINGS.tsv:416",
+    "also_at": "grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan092.tex:1-84 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan093.tex:1-55 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan094.tex:1-100 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan095.tex:1-27 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan096.tex:1-6 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan097.tex:1-81 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan098.tex:1-53 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan099.tex:1-29 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan100.tex:1-23 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan101.tex:1-31 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan102.tex:1-25 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan103.tex:1-29 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan104.tex:1-33",
+    "proof_at": "",
+    "date": "2026-11-27"
+  },
+  {
+    "eid": "E:hua-findings:72-automorphisms-deform-gm-to-ga",
+    "kind": "claim",
+    "statement_at": "reports_20261126/hua_findings/HUA_FINDINGS.tsv:417",
+    "also_at": "grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan038.tex:1-31 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan039.tex:1-44 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan088.tex:1-91 ; grothendieck_archive_transcription_20261110/text_of_record/pages/72/72_scan089.tex:1-33",
+    "proof_at": "",
+    "date": "2026-11-27"
+  },
+  {
+    "eid": "E:hua-findings:78-strip-2p-gon",
+    "kind": "claim",
+    "statement_at": "reports_20261126/hua_findings/HUA_FINDINGS.tsv:418",
+    "also_at": "grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan004.tex:1-48 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan085.tex:1-26 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan086.tex:1-27 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan095.tex:1-39 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan096.tex:1-58 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan099.tex:1-29 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan100.tex:1-21 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan116.tex:1-50 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan117.tex:1-29",
+    "proof_at": "",
+    "date": "2026-11-27"
+  },
+  {
+    "eid": "E:hua-findings:78-parabola-p-gon",
+    "kind": "claim",
+    "statement_at": "reports_20261126/hua_findings/HUA_FINDINGS.tsv:419",
+    "also_at": "grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan088.tex:1-31 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan089.tex:1-14 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan096.tex:1-58 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan101.tex:1-34 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan119.tex:1-43 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan120.tex:1-12 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan124.tex:1-68 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan125.tex:1-42",
+    "proof_at": "",
+    "date": "2026-11-27"
+  },
+  {
+    "eid": "E:hua-findings:78-closure-criterion-over-rings",
+    "kind": "claim",
+    "statement_at": "reports_20261126/hua_findings/HUA_FINDINGS.tsv:420",
+    "also_at": "grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan110.tex:1-87 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan111.tex:1-41 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan112.tex:1-46 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan113.tex:1-49 ; grothendieck_archive_transcription_20261110/text_of_record/pages/78/78_scan114.tex:1-9",
+    "proof_at": "",
+    "date": "2026-11-27"
+  },
+  {
+    "eid": "E:hua-findings:83-two-generator-azumaya-criterion",
+    "kind": "claim",
+    "statement_at": "reports_20261126/hua_findings/HUA_FINDINGS.tsv:464",
+    "also_at": "grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan084.tex:1-31 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan085.tex:1-19 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan086.tex:1-23 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan087.tex:1-16 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan088.tex:1-36 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan089.tex:1-27 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan090.tex:1-29 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan091.tex:1-34 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan092.tex:1-24 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan093.tex:1-40 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan094.tex:1-20 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan095.tex:1-28 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan096.tex:1-19 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan105.tex:1-32 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan106.tex:1-36 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan107.tex:1-31 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan108.tex:1-9 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan109.tex:1-38 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan110.tex:1-44",
+    "proof_at": "",
+    "date": "2026-11-27"
+  },
+  {
+    "eid": "E:hua-findings:83-twist-line-degenerate-locus-is-product",
+    "kind": "claim",
+    "statement_at": "reports_20261126/hua_findings/HUA_FINDINGS.tsv:465",
+    "also_at": "grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan127.tex:1-25 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan128.tex:1-30 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan129.tex:1-58 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan130.tex:1-50 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan131.tex:1-57 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan132.tex:1-69 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan133.tex:1-48 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan134.tex:1-32 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan135.tex:1-53 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan136.tex:1-42 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan137.tex:1-43 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan138.tex:1-53 ; grothendieck_archive_transcription_20261110/text_of_record/pages/83/83_scan139.tex:1-76",
+    "proof_at": "",
+    "date": "2026-11-27"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-pinned",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:47-69",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:71-119",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-notfinite",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:121-128",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:130-165",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-faithfullocus",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:167-188",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:189-207",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-notfinite-unpinned",
+    "kind": "corollary",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:235-242",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:243-265",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-quadric",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:282-300",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:302-334",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-loci",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:341-364",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:366-391",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-faces",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:409-432",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:434-496",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-residues",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:498-506",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:507-516",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-golden",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:541-574",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:576-625",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-f4",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:634-651",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:652-669",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-f5",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:671-697",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:698-728",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-tests",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:741-771",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:772-815",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-polygon-primes",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:817-831",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1.tex:832-846",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-highdim-incidence",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1_review.tex:1-9",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1_review.tex:11-100",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-subspaces",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1e.tex:3-22",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1e.tex:23-51",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-sw3",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1e.tex:86-118",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1e.tex:119-171",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-swgeneric",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1e.tex:173-214",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1e.tex:215-240",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-SW-global",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1_SWglobal.tex:37-55",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1_SWglobal.tex:78-206",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A1-SW-higher-global",
+    "kind": "corollary",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1_SWglobal.tex:208-224",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A1_SWglobal.tex:226-237",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A2-noncongruence",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:15-30",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:32-84",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A2-pinned",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:95-101",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:103-119",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A2-congruence-test",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:121-136",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:138-149",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A2-envelope",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:153-164",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:166-201",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A2-distance-conditional",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:222-237",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:239-279",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A2-distance-counterexample",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:281-285",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:287-333",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A3-obstruction",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:347-352",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:354-391",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A3-examples",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:399-414",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:416-435",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A3-finite-flat",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:437-449",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:451-462",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A4-two-flags",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:480-485",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:487-503",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A4-manifold-test",
+    "kind": "lemma",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:548-558",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:560-579",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A4-essential-image",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:581-602",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:604-709",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A4-algorithms",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:723-730",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A234.tex:732-776",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:A2-nontrivial",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A2_nontrivial.tex:1-10",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/A2_nontrivial.tex:12-164",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B1-phi",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:23-33",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:34-63",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B1-allgraphs",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:65-75",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:76-99",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B1-covers",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:101-110",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:111-184",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B2-groupnets",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:200-215",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:216-241",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B2-closure",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:243-257",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:258-295",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B2-notbol",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:297-306",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:307-336",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B3-actions",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:356-390",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:391-423",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B3-presentation",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:425-446",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:447-493",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B3-exponents",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:503-521",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:522-534",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B3-profinite",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:536-543",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:544-623",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B3-A4",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:625-646",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:647-679",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B3-formulas",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:681-703",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:704-729",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B3-L8",
+    "kind": "corollary",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:731-738",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:739-766",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B5-tree",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:780-789",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:790-852",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B5-noncrossing",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:874-890",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:891-934",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B5-rives",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:936-956",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:957-984",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B5-transport",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:995-1048",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:1049-1089",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B5-obstructions",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:1101-1124",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:1125-1208",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B5-eightfour",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:1210-1220",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B.tex:1221-1230",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B4-1",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B4.tex:25-41",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B4.tex:42-125",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B4-2",
+    "kind": "lemma",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B4.tex:149-165",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B4.tex:166-195",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B4-3",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B4.tex:197-210",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B4.tex:211-288",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:B4-4",
+    "kind": "proposition",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B4.tex:301-313",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/B4.tex:314-349",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:C1-1",
+    "kind": "lemma",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:22-29",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:30-61",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:C1-2",
+    "kind": "lemma",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:63-74",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:75-100",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:C1-3",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:102-132",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:133-188",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:C1-4",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:201-206",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:207-246",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-1",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:271-294",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:295-311",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-2",
+    "kind": "lemma",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:313-342",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:343-402",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-3",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:404-431",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:432-502",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-4",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:504-514",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:515-580",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-5",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:582-609",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:610-664",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-6",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:666-690",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:691-739",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-7",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:741-765",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:766-858",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-8",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:860-884",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:885-929",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-9",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:931-954",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:955-1002",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-10",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:1004-1016",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:1017-1079",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-11",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:1081-1102",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:1103-1215",
+    "date": "2026-11-25"
+  },
+  {
+    "eid": "E:RESEARCH_SA04:D1-12",
+    "kind": "theorem",
+    "statement_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:1217-1225",
+    "also_at": "",
+    "proof_at": "grothendieck_archive_transcription_20261110/research_returns/RESEARCH_SA04_final_20261120T0157Z_unzipped/sections/CD.tex:1226-1295",
+    "date": "2026-11-25"
+  }
+]

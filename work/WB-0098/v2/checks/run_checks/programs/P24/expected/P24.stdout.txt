@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "environment": "otherwise empty temporary working directory containing only delivered programs and their newly generated output",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "cases": [
+    {
+      "program": "VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py",
+      "program_sha256": "6c0ceeef64673d9b386073595c73a8f5111a71a8ce84cd5f8f613ddc2cb9f89f",
+      "status": "PASS",
+      "exit_code": 0,
+      "output_equal_except_timings": true,
+      "output_sha256": "47da31b3a346376c4ad5cb0a6972b0346a4ef921cd6208901a2862473851652e",
+      "seconds": 17.125
+    },
+    {
+      "program": "VOL_IV_B_COMBINATORIAL_papers_integral_models.py",
+      "program_sha256": "312926589faf74e2e793ed1008816f0a2aa504ba025a2b05f0fecdd3b5b97091",
+      "status": "PASS",
+      "exit_code": 0,
+      "output_equal_except_timings": true,
+      "output_sha256": "cbed5f74183629e0310d9f227403b81b673325b8f7a07caf7e62581e6ee49d04",
+      "seconds": 1.575
+    },
+    {
+      "program": "VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+      "program_sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+      "status": "PASS",
+      "exit_code": 0,
+      "output_equal_except_timings": true,
+      "output_sha256": "5f72802811ff457176665b6a49977924f90a1e0e2a63a90a8fbb2d47374dc19f",
+      "seconds": 1.543
+    }
+  ]
+}

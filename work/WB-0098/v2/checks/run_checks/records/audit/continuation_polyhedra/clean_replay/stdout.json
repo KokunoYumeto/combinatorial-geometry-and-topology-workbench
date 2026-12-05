@@ -1,0 +1,420 @@
+{
+  "F5_weak_configuration": {
+    "E": 75,
+    "F": 25,
+    "G": 300,
+    "L": 17,
+    "V": 25,
+    "complementary_vertex_group": 6,
+    "face_residue_components": [
+      12
+    ],
+    "flags": 300,
+    "name": "F5_weak",
+    "unit_ideal_certificates": 0,
+    "vertex_residue_components": [
+      6,
+      6
+    ],
+    "vertex_stabilizer": 12
+  },
+  "certificate_count": 6457,
+  "certificate_sha256": "033cb3191ccdc23c760c4f47503012306818b399a8b06154b44734700f235be0",
+  "controls": {
+    "F5_weak_residue_must_be_connected": "false assertion correctly rejected",
+    "O_ideal_2_t_minus_2": "unit",
+    "O_ideal_5_t_minus_2": "correctly rejected",
+    "PSL2_F3_order": 12,
+    "PSL2_F5_order": 60,
+    "Z_ideal_2_3": "unit",
+    "Z_ideal_2_4": "correctly rejected",
+    "cube": "Boolean cube vertices, Hamming-distance-one edges",
+    "folded_78_link_must_be_connected": "false assertion correctly rejected",
+    "golden_rows_distinct_after_t_equals_2": "false assertion correctly rejected",
+    "tetrahedron": "all 6 pairs and all 4 triples"
+  },
+  "finite_witnesses_sha256": "0e792b7e5a9499e2d092c0481160cc2bb445678210598c043781574cb5adcdc8",
+  "folded_78_configuration": {
+    "E": 546,
+    "F": 364,
+    "G": 2184,
+    "V": 78,
+    "complementary_vertex_group": 14,
+    "determinant_of_outer_matrix_mod_13": 8,
+    "flags": 2184,
+    "ordinary_link_components": [
+      7,
+      7
+    ],
+    "original_vertices": 156,
+    "outer_matrix": [
+      1,
+      11,
+      11,
+      12
+    ],
+    "vertex_map_fibre": 2,
+    "vertex_residue_components": [
+      14,
+      14
+    ],
+    "vertex_stabilizer": 28
+  },
+  "golden_face_turns": [
+    {
+      "face_turn_trace": [
+        0,
+        1
+      ],
+      "face_winding": 1,
+      "name": "great_dodecahedron"
+    },
+    {
+      "face_turn_trace": [
+        -1,
+        -1
+      ],
+      "face_winding": 2,
+      "name": "small_stellated_dodecahedron"
+    }
+  ],
+  "golden_ring_fibres": [
+    {
+      "nonunit_count": 1,
+      "prime": 2,
+      "ring_size": 4
+    },
+    {
+      "nonunit_count": 1,
+      "prime": 3,
+      "ring_size": 9
+    },
+    {
+      "nonunit_count": 5,
+      "nonzero_epsilon_square_zero": true,
+      "prime": 5,
+      "ring_size": 25
+    }
+  ],
+  "human_check": false,
+  "integral_models": [
+    {
+      "E": 6,
+      "F": 4,
+      "G": 24,
+      "L": 6,
+      "V": 4,
+      "complementary_vertex_group": 6,
+      "face_residue_components": [
+        6
+      ],
+      "flags": 24,
+      "name": "tetrahedron",
+      "small_characteristic_reductions": [
+        {
+          "distinct_matrices": 24,
+          "distinct_points": 4,
+          "prime": 2
+        },
+        {
+          "distinct_matrices": 24,
+          "distinct_points": 4,
+          "prime": 3
+        },
+        {
+          "distinct_matrices": 24,
+          "distinct_points": 4,
+          "prime": 5
+        }
+      ],
+      "unit_ideal_certificates": 34,
+      "vertex_residue_components": [
+        6
+      ],
+      "vertex_stabilizer": 6
+    },
+    {
+      "E": 12,
+      "F": 6,
+      "G": 48,
+      "L": 9,
+      "V": 8,
+      "complementary_vertex_group": 6,
+      "face_residue_components": [
+        8
+      ],
+      "flags": 48,
+      "name": "cube",
+      "small_characteristic_reductions": [
+        {
+          "distinct_matrices": 48,
+          "distinct_points": 8,
+          "prime": 2
+        },
+        {
+          "distinct_matrices": 48,
+          "distinct_points": 8,
+          "prime": 3
+        },
+        {
+          "distinct_matrices": 48,
+          "distinct_points": 8,
+          "prime": 5
+        }
+      ],
+      "unit_ideal_certificates": 172,
+      "vertex_residue_components": [
+        6
+      ],
+      "vertex_stabilizer": 6
+    },
+    {
+      "E": 12,
+      "F": 8,
+      "G": 48,
+      "L": 9,
+      "V": 6,
+      "complementary_vertex_group": 8,
+      "face_residue_components": [
+        6
+      ],
+      "flags": 48,
+      "name": "octahedron",
+      "small_characteristic_reductions": [
+        {
+          "distinct_matrices": 48,
+          "distinct_points": 6,
+          "prime": 2
+        },
+        {
+          "distinct_matrices": 48,
+          "distinct_points": 6,
+          "prime": 3
+        },
+        {
+          "distinct_matrices": 48,
+          "distinct_points": 6,
+          "prime": 5
+        }
+      ],
+      "unit_ideal_certificates": 159,
+      "vertex_residue_components": [
+        8
+      ],
+      "vertex_stabilizer": 8
+    },
+    {
+      "E": 30,
+      "F": 20,
+      "G": 120,
+      "L": 15,
+      "V": 12,
+      "complementary_vertex_group": 10,
+      "face_residue_components": [
+        6
+      ],
+      "flags": 120,
+      "name": "icosahedron",
+      "small_characteristic_reductions": [
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 2
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 3
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 5
+        }
+      ],
+      "unit_ideal_certificates": 1086,
+      "vertex_residue_components": [
+        10
+      ],
+      "vertex_stabilizer": 10
+    },
+    {
+      "E": 30,
+      "F": 12,
+      "G": 120,
+      "L": 15,
+      "V": 20,
+      "complementary_vertex_group": 6,
+      "face_residue_components": [
+        10
+      ],
+      "flags": 120,
+      "name": "dodecahedron",
+      "small_characteristic_reductions": [
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 20,
+          "prime": 2
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 20,
+          "prime": 3
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 20,
+          "prime": 5
+        }
+      ],
+      "unit_ideal_certificates": 1210,
+      "vertex_residue_components": [
+        6
+      ],
+      "vertex_stabilizer": 6
+    },
+    {
+      "E": 30,
+      "F": 20,
+      "G": 120,
+      "L": 15,
+      "V": 12,
+      "complementary_vertex_group": 10,
+      "face_residue_components": [
+        6
+      ],
+      "flags": 120,
+      "name": "great_icosahedron",
+      "small_characteristic_reductions": [
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 2
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 3
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 5
+        }
+      ],
+      "unit_ideal_certificates": 1086,
+      "vertex_residue_components": [
+        10
+      ],
+      "vertex_stabilizer": 10
+    },
+    {
+      "E": 30,
+      "F": 12,
+      "G": 120,
+      "L": 15,
+      "V": 20,
+      "complementary_vertex_group": 6,
+      "face_residue_components": [
+        10
+      ],
+      "flags": 120,
+      "name": "great_stellated_dodecahedron",
+      "small_characteristic_reductions": [
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 20,
+          "prime": 2
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 20,
+          "prime": 3
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 20,
+          "prime": 5
+        }
+      ],
+      "unit_ideal_certificates": 1210,
+      "vertex_residue_components": [
+        6
+      ],
+      "vertex_stabilizer": 6
+    },
+    {
+      "E": 30,
+      "F": 12,
+      "G": 120,
+      "L": 9,
+      "V": 12,
+      "complementary_vertex_group": 10,
+      "face_residue_components": [
+        10
+      ],
+      "flags": 120,
+      "name": "great_dodecahedron",
+      "small_characteristic_reductions": [
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 2
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 3
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 5
+        }
+      ],
+      "unit_ideal_certificates": 750,
+      "vertex_residue_components": [
+        10
+      ],
+      "vertex_stabilizer": 10
+    },
+    {
+      "E": 30,
+      "F": 12,
+      "G": 120,
+      "L": 9,
+      "V": 12,
+      "complementary_vertex_group": 10,
+      "face_residue_components": [
+        10
+      ],
+      "flags": 120,
+      "name": "small_stellated_dodecahedron",
+      "small_characteristic_reductions": [
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 2
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 3
+        },
+        {
+          "distinct_matrices": 120,
+          "distinct_points": 12,
+          "prime": 5
+        }
+      ],
+      "unit_ideal_certificates": 750,
+      "vertex_residue_components": [
+        10
+      ],
+      "vertex_stabilizer": 10
+    }
+  ],
+  "model": "GPT-6 Astra Pro",
+  "provenance": "Independent reconstruction from definitions and statement-only targets; no prior proofs or scripts.",
+  "reasoning_effort": "not separately exposed"
+}

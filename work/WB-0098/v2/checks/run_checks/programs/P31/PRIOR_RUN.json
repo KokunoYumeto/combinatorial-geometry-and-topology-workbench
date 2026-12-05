@@ -1,0 +1,32 @@
+{
+  "id": "P31",
+  "representative": "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py",
+  "duplicates": [
+    "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py",
+    "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_empty_replay/VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py"
+  ],
+  "program_sha256": "ed001fc9d53c1d6b07c5c6bdeb4439669327c2bca9fc0db614d8b5bf68c2e04a",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py",
+  "inputs": [
+    "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.294,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P31",
+  "run_utc": "2026-12-03T16:19:24.160531+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "JSON-identical (formatting only)",
+      "expected": "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_quadric_checks_output.json",
+      "sha256": "bb335767861007ff4b9e84968719a7e51fb12606011c3254a6ea2ccb0a86acb9"
+    }
+  ],
+  "comparison_summary": "JSON-identical (formatting only)",
+  "input_hashes": {
+    "audit/rings_referee/VOL_IV_B_COMBINATORIAL_papers_quadric_checks.py": "ed001fc9d53c1d6b07c5c6bdeb4439669327c2bca9fc0db614d8b5bf68c2e04a"
+  }
+}

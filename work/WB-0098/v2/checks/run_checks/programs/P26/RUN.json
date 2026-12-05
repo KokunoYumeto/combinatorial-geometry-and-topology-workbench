@@ -1,0 +1,46 @@
+{
+  "category": "finite mathematical checker",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+  "expected_outputs": [
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stdout",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P26/expected/P26.stdout.txt"
+    },
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stderr",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P26/expected/P26.stderr.txt"
+    },
+    {
+      "comparison": "JSON-identical (formatting only)",
+      "generated": "stdout",
+      "original_expected_locator": "audit/rings/POLYGON_FUNCTOR_TESTS.json",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P26/expected/files/stdout"
+    }
+  ],
+  "inputs": [
+    {
+      "exported_sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+      "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py"
+    }
+  ],
+  "owner": "regular_figures",
+  "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P26/PRIOR_RUN.json",
+  "prior_run_date": "2026-12-03T16:19:19.203597+00:00",
+  "prior_status": "PASS",
+  "program_aliases": [
+    {
+      "sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+      "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py"
+    }
+  ],
+  "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+  "run_id": "P26",
+  "runtime": "Python3; standard library only",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone."
+}

@@ -1,0 +1,1870 @@
+{
+  "version": 1,
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "completed_utc": "2026-12-03T17:42:23.683380+00:00",
+  "event_type": "independent_metadata_and_export_scope_review",
+  "status": "PASS_AFTER_TWO_REPORTING_CORRECTIONS",
+  "scope": "Independent full read of the root global-records exporter and all 40 own-prior rows; current-TeX extraction, ID/label/scope joins, canonical question IDs, 131 overrides, 80 FLAGS notes and documentary/proof-event boundaries. This does not repeat the mathematical proofs or claim a new independent mathematical reproof. Root owns the declared-input isolated replay.",
+  "checks": [
+    {
+      "check": "current_label_snapshot",
+      "passed": true,
+      "detail": "Declared build labels exactly equal labels in the eight current TeX manuscript trees.",
+      "counts": {
+        "papers": 8
+      }
+    },
+    {
+      "check": "printed_statement_extraction",
+      "passed": true,
+      "detail": "Every complete registered statement is a literal substring of current TeX and every source-line locator points to its labelled environment.",
+      "counts": {
+        "statements": 301,
+        "locator_issues": 0,
+        "body_issues": 0
+      }
+    },
+    {
+      "check": "all_40_main_and_own_prior_rows",
+      "passed": true,
+      "detail": "All 40 main results have one explicit own-earlier-work comparison; all forty rows were read, and export equals adjudicated input without losing relation, scope or evidence.",
+      "counts": {
+        "main_results": 40,
+        "own_prior_rows": 40
+      }
+    },
+    {
+      "check": "main_judgment_export",
+      "passed": true,
+      "detail": "All 23 original and 17 continuation main-judgment rows survive unchanged in the TSV export."
+    },
+    {
+      "check": "ring_scope_corrections_preserved",
+      "passed": true,
+      "detail": "The period functor is separate from faithful incidence; no-generator descent classifies degrees/existence, not all isomorphism classes. Both precision corrections propagate to the own-prior table."
+    },
+    {
+      "check": "proof_locator_exists:thm-radius-domain:audit/conformal_independent/ABC_independent_reconstruction.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-radius-domain:audit/conformal_independent/strict_support_subadditivity.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-radius-domain:audit/conformal_independent/targeted_regularities_and_strebel_check.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-radius-limit:audit/conformal_independent/ABC_independent_reconstruction.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-radius-limit:audit/conformal_independent/targeted_regularities_and_strebel_check.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-radius-graph:audit/conformal_independent/ABC_independent_reconstruction.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-cap-finite-jets:audit/conformal_independent/cap_germ_and_finite_jet_reconstruction.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-cap-finite-jets:audit/VOL_IV_B_COMBINATORIAL_papers_finite_jet_root.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-cap-exact:audit/rings/BLIND_CAPPING_REPROOF.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-cap-exact:audit/rings/BLIND_CAPPING_CHECKS.json",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-cap-nonholomorphic:audit/rings/BLIND_CAPPING_REPROOF.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-toric-fibers:audit/conformal_toric_collar/VOL_IV_B_COMBINATORIAL_papers_BLIND_TORIC_CUBIC_ISOTOPY.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-toric-cubic:audit/conformal_toric_collar/VOL_IV_B_COMBINATORIAL_papers_BLIND_TORIC_CUBIC_ISOTOPY.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-toric-isotopy:audit/conformal_toric_collar/VOL_IV_B_COMBINATORIAL_papers_BLIND_TORIC_CUBIC_ISOTOPY.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-collar-nonorder:audit/conformal_toric_collar/VOL_IV_B_COMBINATORIAL_papers_BLIND_COLLAR_PROOF.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-collar-explicit:audit/conformal_toric_collar/VOL_IV_B_COMBINATORIAL_papers_BLIND_COLLAR_PROOF.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-period-rings:audit/rings/VOL_IV_B_COMBINATORIAL_papers_root_polygon_reproof.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-poly-adjoint-supports:audit/rings/VOL_IV_B_COMBINATORIAL_papers_root_adjoint_reproof.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-poly-adjoint-supports:audit/rings/ADJOINT_ALL_ODD_PROOF_AUDIT.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-poly-five:audit/rings_independent/INDEPENDENT_REPROOF.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-poly-seventyeight:audit/rings_independent/INDEPENDENT_REPROOF.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-poly-integral:audit/rings_independent/INDEPENDENT_REPROOF.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-ring-integral-descent:audit/rings_descent_independent/VOL_IV_B_COMBINATORIAL_papers_MAIN_F_INDEPENDENT_REPROOF.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-ring-integral-descent:audit/rings_descent_independent/VOL_IV_B_COMBINATORIAL_papers_MAIN_F_STATEMENT_PRECISION_ADDENDUM.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-tri-family-surfaces:audit/triangulations_root/VOL_IV_B_COMBINATORIAL_papers_root_tri_reproof.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-tri-family-arithmetic:audit/triangulations_root/VOL_IV_B_COMBINATORIAL_papers_root_tri_reproof.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-tri-family-covers:audit/triangulations_root/VOL_IV_B_COMBINATORIAL_papers_root_tri_reproof.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-tri-family-kernel:audit/triangulations_root/VOL_IV_B_COMBINATORIAL_papers_root_tri_reproof.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-index:audit/operations_referee/VOL_IV_B_COMBINATORIAL_papers_operations_referee_blind_reconstruction.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-A4:audit/operations_referee/VOL_IV_B_COMBINATORIAL_papers_operations_referee_blind_reconstruction.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-basis-envelope:audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_independent_proof.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-basis-envelope:audit/basis_root/VOL_IV_B_COMBINATORIAL_papers_BASIS_ROOT_FREEZE.json",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-basis-symmetries:audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_independent_proof.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-basis-functions:audit/basis_independent/VOL_IV_B_COMBINATORIAL_papers_basis_independent_proof.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-convolution-cosets:audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_independent_reconstruction.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-convolution-cosets:audit/convolution_root/VOL_IV_B_COMBINATORIAL_papers_CONVOLUTION_REPROOF_FREEZE.json",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-convolution-two-point:audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_independent_reconstruction.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-convolution-chain-boundary:audit/convolution_independent/VOL_IV_B_COMBINATORIAL_papers_independent_reconstruction.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-convolution-chain-boundary:audit/convolution_root/VOL_IV_B_COMBINATORIAL_papers_CONVOLUTION_REPROOF_FREEZE.json",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-relpos-contact:audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_ROOT_RELPOS_INDEPENDENT_REPROOF.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-relpos-boolean:audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_ROOT_RELPOS_INDEPENDENT_REPROOF.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-relpos-saturated:audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_ROOT_RELPOS_INDEPENDENT_REPROOF.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-relpos-boundary:audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_RELPOS_INDEPENDENT_D_F_RECONSTRUCTION.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-relpos-surface:audit/relative_position_marked_independent/VOL_IV_B_COMBINATORIAL_papers_RELPOS_E_INDEPENDENT.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-relpos-surface:audit/relative_position_marked_independent/VOL_IV_B_COMBINATORIAL_papers_RELPOS_E_F_COMPARISON.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-relpos-comparison:audit/relative_position_marked_independent/VOL_IV_B_COMBINATORIAL_papers_RELPOS_F_MARKED_INDEPENDENT.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-relpos-comparison:audit/relative_position_marked_independent/VOL_IV_B_COMBINATORIAL_papers_RELPOS_F_REMAINDER_INDEPENDENT.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-relpos-comparison:audit/relative_position_marked_independent/VOL_IV_B_COMBINATORIAL_papers_RELPOS_E_F_COMPARISON.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-flags-recognition:audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_DERIVATION.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-flags-recognition:audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_FREEZE.json",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-flags-algorithms:audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_DERIVATION.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-flags-maps:audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_DERIVATION.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-flags-obstructions:audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_DERIVATION.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-flags-obstructions:audit/flags_root/VOL_IV_B_COMBINATORIAL_papers_FLAGS_D3_STATEMENT_ADDENDUM.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-flags-cascade-maps:audit/flags_referee/VOL_IV_B_COMBINATORIAL_papers_FLAGS_INDEPENDENT_DERIVATION.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "proof_locator_exists:thm-flags-cascade-maps:papers/cartographic_flags/VOL_IV_B_COMBINATORIAL_papers_REFEREE_FLAGS.md",
+      "passed": true,
+      "detail": "The cited reconstruction evidence file exists; this check does not repeat its mathematics."
+    },
+    {
+      "check": "questions_lossless_export",
+      "passed": true,
+      "detail": "Every adjudicated question field is unchanged; the output adds only explicit status_scope.",
+      "counts": {
+        "questions": 126,
+        "status_counts": {
+          "proved": 50,
+          "refuted": 37,
+          "partially_answered": 3,
+          "open": 26,
+          "definition_dependent": 8,
+          "known": 2
+        }
+      }
+    },
+    {
+      "check": "questions_id_and_label_validity",
+      "passed": true,
+      "detail": "All canonical Q/E identifiers were checked against the actual supplied 5548-question and 72114-entry tables; all nonempty current paper labels resolve under the declared paper.",
+      "counts": {
+        "canonical_source_questions": 64,
+        "canonical_ledger_ids": 97
+      }
+    },
+    {
+      "check": "open_and_known_scope_explicit",
+      "passed": true,
+      "detail": "The 26 open rows now explicitly mean not settled in this collection, and the two known rows credit prior proof rather than new priority."
+    },
+    {
+      "check": "all_main_question_coverage",
+      "passed": true,
+      "detail": "All 40 main results have explicit solved or refuted question formulations at their exact labels."
+    },
+    {
+      "check": "audit_only_question_destinations",
+      "passed": true,
+      "detail": "The six retained NET/LIFT outcomes and four cartographic source-audit outcomes have explicit audit-only destinations and are not represented as theorems of a current paper.",
+      "counts": {
+        "audit_only_rows": 10
+      }
+    },
+    {
+      "check": "registry_matches_actual_ledger",
+      "passed": true,
+      "detail": "The 3142 selected canonical identifiers are registered in the actual supplied ledger; the registry source hash matches.",
+      "counts": {
+        "registered_selected_ids": 3142
+      }
+    },
+    {
+      "check": "inventory_unique_and_counts",
+      "passed": true,
+      "detail": "The final inventory has unique item IDs, all 3011 core plus 131 extra canonical entries, and all current/prior/note categories.",
+      "counts": {
+        "inventory_rows": 5558,
+        "groups": {
+          "A": 1283,
+          "B": 941,
+          "C": 718,
+          "SA04": 69,
+          "PRIOR": 223,
+          "EXTRA_LEDGER": 131,
+          "CF": 363,
+          "RG": 649,
+          "NB": 313,
+          "TRI": 90,
+          "RP": 374,
+          "CONV": 23,
+          "FLAGS": 80,
+          "CURRENT": 301
+        }
+      }
+    },
+    {
+      "check": "extra_inventory_scope_preserved",
+      "passed": true,
+      "detail": "All 131 scoped comparisons preserve their own paraphrase, verdict, reason, destination and exact source-body hash in INVENTORY."
+    },
+    {
+      "check": "131_override_exactness",
+      "passed": true,
+      "detail": "For each extra ID, CROSSWALK contains exactly the freshly adjudicated formal-statement targets. Older associations do not leak back in, and section/equation destinations are not expanded to all statements.",
+      "counts": {
+        "extra_ids": 131,
+        "extra_ids_with_formal_targets": 99,
+        "formal_target_pairs": 199
+      }
+    },
+    {
+      "check": "extra_relationship_visible",
+      "passed": true,
+      "detail": "Every extra formal join visibly carries the exact item-specific reason, including partial/background/model-dependent limits."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:single-cap:thm-cap-rigidity",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:single-cap-all-lengths:thm-cap-rigidity",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:single-cap-with-cusps:thm-cap-rigidity",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:cor:forget:cor-cap-forgetting",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-bordered-landing:cor-cap-forgetting",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:MDB-forgetting-admissibility:cor-cap-forgetting",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:jets:prop-cap-coefficients",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2-independence:ex-cap-counterexample",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A4-orange-jets:cor-cap-concentric",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:radius-map:thm-radius-domain",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2b-image:thm-radius-domain",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:A2b-image:thm-radius-domain",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:radius-limit:thm-radius-limit",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:A2b-strebel-limit:thm-radius-limit",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-graph-range:thm-radius-graph",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-bordered-shadow-range:thm-radius-graph",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:graph-radius-domain:thm-radius-graph",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:graph-pi-one:thm-radius-graph",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:bordered-radius-algorithm:thm-radius-graph",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:lem:radius-regularity:lem-radius-regularity",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2b-regularity:lem-radius-regularity",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:radius-energy:prop-radius-energy",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2b-energy:prop-radius-energy",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:A2b-energy:prop-radius-energy",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:A2b-injectivity:cor-radius-potential",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:lem:disc-normality:lem-radius-cover",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:A2b-normal-families:lem-radius-cover",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:lem:radius-support:lem-radius-support-continuity",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:lem:support-gap:lem-radius-collar",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:A2b-collar:lem-radius-collar",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:A2b-gap:prop-radius-defect",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:lem:support-gap:prop-radius-defect",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:cor:radius-recession:cor-radius-recession",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2b-recession:cor-radius-recession",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:strebel-support:prop-radius-strebel-extremum",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:bordered-radius-algorithm:cor-radius-external-domains",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:A2b-pants-extremes:ex-radius-slit",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:lem:radius-range:ex-radius-slit",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:A2b-pants-extremes:ex-radius-halfplanes",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:lem:two-domain:ex-radius-halfplanes",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:orange-limit:ex-radius-orange",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A4-orange-extremal:prop-radius-orange-obstruction",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:orange:prop-radius-orange-obstruction",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:small-ranges:cor-radius-small-graphs",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:04-exact-image:cor-radius-small-graphs",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2-collar-shape:thm-collar-nonorder",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:A2e-nonmonotonicity:thm-collar-nonorder",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:collar-shape:thm-collar-nonorder",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2-collar-explicit:thm-collar-explicit",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:collar-shape:thm-collar-explicit",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2-collar-general:prop-collar-equation",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:collar:prop-collar-equation",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:collar-shape:prop-collar-equation",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2-collar:prop-collar-positive",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2-collar-general:prop-collar-positive",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:collar:prop-collar-positive",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:collar-shape:prop-collar-positive",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2-collar-shape:lem-collar-graph",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:collar-shape:lem-collar-graph",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A2-collar-shape:prop-collar-variation",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:A2e-nonmonotonicity:prop-collar-variation",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:collar-shape:prop-collar-variation",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-tensor:def-toric-pairing",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:tensor:def-toric-pairing",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:shadowdef:def-toric-pairing",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-toric-domain:thm-toric-fibers",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:plumbing-jet:thm-toric-cubic",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-four-point-plumbing-jet:thm-toric-cubic",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-pant-third-jet:thm-toric-cubic",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-toric-nondescent:thm-toric-isotopy",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-toric-domain:lem-toric-common-image",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-toric-domain:prop-toric-difference-slice",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-toric-full-discs:cor-toric-dimensions-disks",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:plumbing:prop-toric-exact-plumbing",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-tensor:prop-toric-exact-plumbing",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-welding-plumbing:prop-toric-exact-plumbing",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:tensor:prop-toric-exact-plumbing",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:cap-plumbing-equation:prop-toric-exact-plumbing",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:plumbing-jet:lem-toric-analytic-coordinate",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-four-point-plumbing-jet:lem-toric-analytic-coordinate",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:plumbing-jet:lem-toric-pole-orders",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-four-point-plumbing-jet:lem-toric-pole-orders",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-toric-nondescent:lem-toric-different-surfaces",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-toric-noninjective:ex-toric-same-product",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:ex:toric:ex-toric-same-product",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-nontoric-cut:prop-toric-nontoric-cut",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:ex:nontoric:prop-toric-nontoric-cut",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:arbitrarycuts:prop-toric-nontoric-cut",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-retained-discs:prop-toric-full-cap-equivalence",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:fullcaps:prop-toric-full-cap-equivalence",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:A1-cut-not-algebraic:prop-toric-cut-class-moduli",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:A:fold:ex-toric-power-fold",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:MP-SA22-203:prop-toric-rectifiable-inputs",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:B3-profinite:thm-index",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:B3-profinite:lem-invariant",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:B3-profinite:lem-seeds",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:B3-profinite:lem-invariant",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:B3-actions:prop-discrete",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:B3-presentation:prop-discrete",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:B3-presentation:prop-relation",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:B3-formulas:prop-six",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:B3-exponents:prop-exponent",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:B3-L8:prop-exponent",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:B3-A4:thm-A4",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:thm-tri-family-surfaces",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:thm-tri-family-arithmetic",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:lem-tri-family-level12",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:prop-tri-family-generated",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:prop-tri-family-first-surface",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:prop-tri-family-full-group",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:prop-tri-family-centralizer",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:prop-tri-family-exchange",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:prop-tri-family-displaced-links",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:thm-tri-family-surfaces",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:prop-tri-family-exchange",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:prop-tri-family-displaced-links",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:ex-tri-family-base",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:prop-tri-family-pinned",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:lem-tri-family-pinned-general",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-pinned:prop-tri-family-pinned",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-pinned:lem-tri-family-pinned-general",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:prop-tri-family-congruence",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-congruence-test:prop-tri-family-congruence",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-nontrivial:rem-tri-family-conventions",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-envelope:def-basis-envelope",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-envelope:cor-basis-arithmetic",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A2-envelope:cor-basis-arithmetic",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-faces:def-poly-weak",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-highdim-incidence:def-poly-weak",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-faces:thm-poly-five",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-highdim-incidence:thm-poly-seventyeight",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-tests:thm-poly-integral",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-golden:thm-poly-integral",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-residues:lem-poly-rigidity",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-residues:prop-poly-residue",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-faces:lem-poly-five-group",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-faces:lem-poly-five-incidence",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-faces:prop-poly-five-flags",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-faces:lem-poly-field-basechange",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-highdim-incidence:lem-poly-matrix-map",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-highdim-incidence:lem-poly-pair-distance",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-highdim-incidence:lem-poly-fold-incidence",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-highdim-incidence:prop-poly-fold-group",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-highdim-incidence:lem-poly-simplex",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-tests:lem-poly-unit-obstruction",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-golden:lem-poly-unit-obstruction",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-tests:lem-poly-flat-tests",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-golden:lem-poly-flat-tests",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-tests:prop-poly-finite-calculation",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-golden:prop-poly-finite-calculation",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A1-tests:ex-poly-tetrahedron",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-119:thm-relpos-surface",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-519:thm-relpos-surface",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:MP-D14-57:thm-relpos-surface",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:main@papers_05_relative_positions_main:thm-relpos-surface",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-528:ex-relpos-small",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-528:ex-relpos-six",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-751:ex-relpos-small",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-751:ex-relpos-six",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-753:ex-relpos-small",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-753:ex-relpos-six",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:examples:ex-relpos-small",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:examples:ex-relpos-six",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:identities:thm-relpos-boundary",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:comparison:thm-relpos-comparison",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-523:prop-relpos-word-image",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-523:prop-relpos-weighted-recovery",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:polygon-image:prop-relpos-word-image",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:thm:polygon-image:prop-relpos-weighted-recovery",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-336:prop-relpos-contraction",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-539:prop-relpos-contraction",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:extension-quotient:prop-relpos-contraction",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-221:prop-relpos-regular-complex",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-221:cor-relpos-subdivision",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-224:prop-relpos-regular-complex",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-224:cor-relpos-subdivision",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-517:prop-relpos-regular-complex",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-517:cor-relpos-subdivision",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:cubical-count:prop-relpos-regular-complex",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:cubical-count:cor-relpos-subdivision",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:derivative-count:prop-relpos-local-boundary",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:lens:lem-relpos-lens",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-532:prop-relpos-ordinary-corners",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:MP-D14-53:prop-relpos-ordinary-corners",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:ordinary-links:prop-relpos-ordinary-corners",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:surface-counts:prop-relpos-exceptional",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:surface-counts:thm-relpos-surface",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:matching:thm-relpos-saturated",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:matching:cor-relpos-six-locality",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-188:lem-relpos-meridian-order",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-188:prop-relpos-marked-punctures",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:marked-punctures:lem-relpos-meridian-order",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:marked-punctures:prop-relpos-marked-punctures",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:selected-squares:thm-relpos-comparison",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:disk-criterion:lem-relpos-disk-arcs",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:polygon-injective:prop-relpos-word-injective",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:packet-order:prop-relpos-word-packets",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:polygon-image:prop-relpos-word-image",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:polygon-obstruction:prop-relpos-word-obstruction",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:polygon-reconstruction:prop-relpos-weighted-recovery",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-337:prop-relpos-straight-parameter",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-337:rem-relpos-straight",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-518:prop-relpos-straight-parameter",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-518:rem-relpos-straight",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-524:prop-relpos-straight-parameter",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-524:rem-relpos-straight",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-540:prop-relpos-straight-parameter",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:D14-540:rem-relpos-straight",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:MP-D14-58:prop-relpos-straight-parameter",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:MP-D14-58:rem-relpos-straight",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:straight-blowup:prop-relpos-straight-parameter",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:straight-blowup:rem-relpos-straight",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:POLISH_TOPOLOGY_PERIODS:prop:tether:rem-relpos-tethers",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:MP-D14-54:ex-relpos-support",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-rearrangement:def-convolution-pairs",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-chain-true:def-convolution-system",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-K-counter:thm-convolution-chain-boundary",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-K-replacement:thm-convolution-chain-boundary",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:K-counterexample:thm-convolution-chain-boundary",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:classification-scope:thm-convolution-c3",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:C3-coverage-obstruction:thm-convolution-c3",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-symmetry:thm-convolution-symmetry",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-packed-asymmetry:thm-convolution-symmetry",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:symmetry:thm-convolution-symmetry",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-rearrangement:lem-convolution-rearrangement",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:majorization:lem-convolution-rearrangement",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:majorization:lem-convolution-convex",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-rearrangement:prop-convolution-pair-tests",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:pretasse-cones:lem-convolution-chain-levels",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-chain-true:prop-convolution-core",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:pretasse-cones:prop-convolution-core",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:K-repair:lem-convolution-common-order",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:K-repair:prop-convolution-generator",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-K-replacement:prop-convolution-many-factors",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:SA22-035:prop-convolution-level-closure",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:DOSSIER_STRATIFIED_FORMS_TEACHING:SA22-035:ex-convolution-no-coverage",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-literal-class:prop-convolution-sparse",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:group-classification:prop-convolution-sparse",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-extension:ex-convolution-extensions",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:classification-scope:ex-convolution-proper-kernel",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22:C-literal-class:prop-convolution-saturation",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:symmetry:ex-convolution-wrong-translation",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:integer-system:def-convolution-intervals",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA22_run2:C:integer-system:prop-convolution-interval-system",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A4-essential-image:def-flags-filtration",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A4-essential-image:def-flags-chambers",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A4-essential-image:thm-flags-recognition",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A4-algorithms:thm-flags-algorithms",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A4-essential-image:lem-flags-coordinate",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A4-essential-image:lem-flags-sheet",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A4-essential-image:lem-flags-residues",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A4-essential-image:prop-flags-cascade",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A4-two-flags:prop-flags-two-darts",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A4-algorithms:prop-flags-lowtests",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "supplemental_scope:E:RESEARCH_SA04:A4-algorithms:lem-flags-suspension",
+      "passed": true,
+      "detail": "Supplemental old-manuscript links retain the complete canonical source-item reason and deny automatic whole-statement identity."
+    },
+    {
+      "check": "all_80_flags_notes",
+      "passed": true,
+      "detail": "All 80 FLAGS note records retain their individual placement and check-scope fields. The four added questions were compared with the full FLAGS_NOTE_REVIEW and the relevant note rows.",
+      "counts": {
+        "flags_note_records": 80
+      }
+    },
+    {
+      "check": "crosswalk_keys_and_event_refs",
+      "passed": true,
+      "detail": "All current statements have valid event references, all event IDs are unique, and every canonical ledger link resolves.",
+      "counts": {
+        "crosswalk_rows": 301,
+        "event_rows": 3852
+      }
+    },
+    {
+      "check": "documentary_not_proof",
+      "passed": true,
+      "detail": "Every core/extra source-placement event is explicitly documentary carry-forward, not a new whole-proof certificate.",
+      "counts": {
+        "documentary_events": 3142,
+        "fresh_documentary_events": 1094
+      }
+    },
+    {
+      "check": "no_new_blind_reproof_count",
+      "passed": true,
+      "detail": "The 55 independent-reproof events are historical records; no fresh 3 December blind-reproof count is inferred from this continuation."
+    },
+    {
+      "check": "flags_serialization_scope",
+      "passed": true,
+      "detail": "The FLAGS exporter computation event explicitly identifies serialization and does not promote an 80-row round trip into mathematical verification."
+    },
+    {
+      "check": "declared_input_hashes",
+      "passed": true,
+      "detail": "Every declared exporter input hash and byte count matches the delivered file snapshot.",
+      "counts": {
+        "declared_inputs": 30
+      }
+    },
+    {
+      "check": "global_summary_complete",
+      "passed": true,
+      "detail": "Global COMPLETE status and all principal counts agree with the independently parsed records. The 237 figure counts extracted proof blocks, not all printed statements as independent theorems."
+    },
+    {
+      "check": "stable_snapshot",
+      "passed": true,
+      "detail": "No monitored exporter input, program or generated output changed during this validation pass."
+    }
+  ],
+  "counts": {
+    "status": "COMPLETE",
+    "pending": [],
+    "core_ledger_items": 3011,
+    "additional_ledger_items": 131,
+    "prior_manuscript_statements": 223,
+    "all_inventory_rows": 5558,
+    "printed_statements": 301,
+    "main_theorems": 40,
+    "proof_blocks": 237,
+    "manuscripts": 8,
+    "pdf_pages": 241,
+    "crosswalk_rows": 301,
+    "statements_with_exact_ledger_links": 213,
+    "check_events": 3852,
+    "revision_rows": 14,
+    "earlier_work_rows": 40,
+    "earlier_work_catalogue_rows": 23,
+    "questions": 126,
+    "unresolved_destination_labels": [],
+    "scope": "Exporter validates exact joins and counts; mathematical judgments are human-readable own inputs, not machine-generated proof verdicts."
+  },
+  "question_status_counts": {
+    "proved": 50,
+    "refuted": 37,
+    "partially_answered": 3,
+    "open": 26,
+    "definition_dependent": 8,
+    "known": 2
+  },
+  "event_type_counts": {
+    "targeted proof check": 334,
+    "independent re-proof": 55,
+    "computation or formal certificate": 15,
+    "used and rechecked in this run": 306,
+    "carried as background without fault found": 3142
+  },
+  "fresh_event_type_counts": {
+    "used and rechecked in this run": 302,
+    "carried as background without fault found": 1094,
+    "targeted proof check": 1,
+    "computation or formal certificate": 1
+  },
+  "resolved_findings": [
+    {
+      "id": "GR-01",
+      "finding": "The first export omitted the question input metadata defining open-in-this-collection, leaving status=open without an explicit exported scope field.",
+      "resolution": "Root added status_scope to every question. All 26 open rows expressly deny a claim of universal literary openness; known rows explicitly credit earlier proofs.",
+      "verified": true
+    },
+    {
+      "id": "GR-02",
+      "finding": "Old-manuscript supplemental associations could add 113 label links beyond core item destinations while dropping the canonical source-item scope reason from CROSSWALK credit.",
+      "resolution": "Root now identifies them as supplemental associations, denies whole-statement identity and includes the exact canonical source disposition and complete reason. All supplemental core links were checked.",
+      "verified": true
+    }
+  ],
+  "unresolved_findings": [],
+  "statement_extraction_errors": [],
+  "canonical_id_errors": [],
+  "label_errors": [],
+  "extra_override_errors": [],
+  "canonical_reference_tables": {
+    "entries_rows": 72114,
+    "questions_rows": 5548,
+    "entries_sha256": "4af932b2987ec93fb79ba2e183e0c50c411278e5c82b45aaf9b795d4a5490434",
+    "questions_sha256": "85698d635a34518c9c3e8e5f045fa3ae8e1a22da26df596407c82ac34aff9cc6"
+  },
+  "reviewed_snapshot_sha256": {
+    "CHECK_EVENTS.tsv": "b412ef3b7de73693eeb1c27e5161e727ff82a98eb612543130b5788d580ebdc1",
+    "CROSSWALK.tsv": "83c280c6f0da5b6219d6fcbfb1ccfe29398d9ae586e7af2abd75560054dc3af7",
+    "DECISIVE_STEPS.md": "786d92c6d2bce7e57781c9ff3933f46493c3845ec429e8f219bd7bd38a3f6616",
+    "EARLIER_WORK_CATALOGUE.tsv": "c49f5f344c411b911621b85627344b416fbfd2077823a90e60da5f37e3a7251d",
+    "INVENTORY.tsv": "7dc575302b0b22057b5b4d9793de1e3bbbd2e23fc8a2032c481474c61f7ae2eb",
+    "LITERATURE.tsv": "bb9b49687ecc7fcdc03c3848df0f6c4be858e0e6d416103937ce03a9fc1e3d5d",
+    "OUR_EARLIER_WORK.tsv": "9c82385d57eb862cc670e2e85d1a2231d30c16412fde61929b0cfddfd29f2826",
+    "PLAN.md": "937dca68a4e4df1f559b6b01b5f70fd2d68fd6ceb1eb6d8dcef89a9399fea4e8",
+    "QUESTIONS.tsv": "8421789f65b32b63eff33525028a20fb2e767f896578239b086c24ae87091454",
+    "REVISIONS.tsv": "178f9acdd28fd304a9929286f6fdf95b06a2b21081db08d01a29ccd037a1848e",
+    "VOL_IV_B_COMBINATORIAL_papers_GLOBAL_INPUTS.json": "0feb593453d6547807a6a89d4a0034486f83fe08f1ab99963df57cc8a05d242d",
+    "VOL_IV_B_COMBINATORIAL_papers_GLOBAL_RECORDS_CHECK.json": "e129e31cd9be957c6cc8fb1cfc1ce6250eb819959242e7dd10a09c876eca1047",
+    "VOL_IV_B_COMBINATORIAL_papers_MAIN_THEOREM_JUDGMENTS.tsv": "6dbbd09230ada0045304be2e837115f49cd8ed2d674beedf5934e07ea72d4683",
+    "VOL_IV_B_COMBINATORIAL_papers_PROOF_BLOCKS.tsv": "54680ba5125e28b3af9cd71b5a35383c52b505d220e64196d636217033a3b72a",
+    "VOL_IV_B_COMBINATORIAL_papers_STATEMENTS.tsv": "141ae071f779cb390db70253462262d963c42f2aad2e88d442cb8b0873e96144",
+    "audit/conformal_independent/notes_66_68/original_inventory.tsv": "1ddca6128270657c9e0429977bc3317567499303fb05169aec8d58f837ea08bb",
+    "audit/continuation_flags_notes/CHECK_EVENTS.tsv": "031cb07f93a6a00fc57e21431026cb46641e393ccca71192b16dd2e4d04e9a9b",
+    "audit/continuation_flags_notes/VOL_IV_B_COMBINATORIAL_papers_FLAGS_NOTE_INVENTORY.tsv": "bcf1cde3bc87d4a88d86defbcbd7bb95b484ca37fb50df4de8f3e0a54eb33e04",
+    "audit/continuation_prior_links/VOL_IV_B_COMBINATORIAL_papers_PRIOR_LINK_CHECK.json": "d59b52abc118f8a2a873018be37994c4a9571b2835376bc580cc7bcb5c2c19d6",
+    "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_note_inventory.md": "7f9fcaf69c99c5e8552d1a1dab10f26ac470a60f65ce2bf901d231bb078ab6d7",
+    "audit/convolution_final_referee/VOL_IV_B_COMBINATORIAL_papers_REFEREE_CHECK_EVENTS.tsv": "96778def92c4ccbf732a137b0e636da9d1c9926f06e8abfa7793378e5d23dcf7",
+    "audit/inventory_combinatorial/VOL_IV_B_COMBINATORIAL_papers_GROUP_A_INVENTORY.tsv": "0b1c0a2d7ff1e584ce23a8c349520a8fc385f00e1ad946e6e417fb648748be04",
+    "audit/inventory_conformal_research/VOL_IV_B_COMBINATORIAL_papers_GROUP_C_INVENTORY.tsv": "345a60af3b90397cb8cb66a0b276f6d8dc9bf263fff39d6b0268ef7ac8b38cdd",
+    "audit/inventory_sa04/VOL_IV_B_COMBINATORIAL_papers_SA04_INVENTORY.tsv": "2d5c5688fef442b9be232f37d7eb4e71e57cc49ed47ef13befa574ff8c20d2ed",
+    "audit/inventory_stratified_teaching/VOL_IV_B_COMBINATORIAL_papers_GROUP_B_INVENTORY.tsv": "369f718b754df77fbf6a62a5fd0b1cf00ef0c728e4def83e31106bce2cee98d0",
+    "audit/nets_bases/VOL_IV_B_COMBINATORIAL_papers_note_item_inventory.tsv": "b9115f83e9a96bff590f8853dce256f12786ec213aa3f35a637dcf05480dedc8",
+    "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_RELPOS_NOTES_INVENTORY.md": "035e62e9762777d1bc79fb19165140675392a566cc14d5def79b3db35e0dd5f1",
+    "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_note_item_index.json": "c0e16aae7ae331848846eb54bb667ab176137c65a564a9c62965882b6f46350d",
+    "audit/ring_notes/claim_inventory.tsv": "ece87ba2d074a0a991cdd420f516545670c52d9fcb24eb12ba455ea99472af79",
+    "audit/triangulation_notes/VOL_IV_B_COMBINATORIAL_papers_TRI_NOTE_ONLY_INVENTORY.tsv": "d41574813e0a9eac702bce155cfda36ac437764ec01a3b253e19c6f5a4e8e8bc",
+    "code/VOL_IV_B_COMBINATORIAL_papers_global_records.py": "02824261cb38d2d4b63bed30922bb1bb8375683bbff9b3f8661024fc7e810e99",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_EARLIER_WORK_JUDGMENTS.json": "c4fb70d61b31f6e08cc1d6506d6b70a67f57a79d9a8cb8d5a7f80f26356e41ac",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_HISTORICAL_CHECK_EVENTS.json": "287dab844ed1c9d66ea7d0c08bf5b1f7293647c9631ca57c9f503343b9797c98",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_MAIN_EARLIER_WORK_JUDGMENTS.json": "33c700af332aef58fbe2d93b5cd0df8de7688b4634060248dbe900b739a489c9",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_MAIN_THEOREM_JUDGMENTS.json": "40d70fd480dba2ccf2f9b3e20a139f8f37331aefc022f8e2b42b04355a2284f1",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_MAIN_THEOREM_JUDGMENTS_CONTINUATION.json": "b0bace7ed92324b055f109359b01ab03465a1002fc5f298af32b4e9d44289c73",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_PAPER_PROFILES.json": "b1aa56d3bb5bef0f885facced8ed0c785aca67ad04cdee514f3e6cce19b071a5",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_PLAN_NOTES.json": "1ace28203eeddb2790596be3ee9bfd966d9b51c5830068e3209d6693a17612e5",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_PRIOR_STATEMENT_JUDGMENTS.json": "b42aefb900a2256de2c16a6fa906fae5c3d7d1ec41fc6bef801b41d1eef73625",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_QUESTIONS_JUDGMENTS.json": "bbbdc83d2b249ec22bb4d5548112a486bd9b0407f7cc3a39e4943a87e156aada",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_REVISIONS_JUDGMENTS.json": "552f46a75b1f7fb2184fd0d9953f130ea4f8196619a67044d8d279b3213bf5d9",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_VALIDATED_LEDGER_IDS.json": "2ef09729d1bc52c0f593bde799d081ecfcbb89b6471b703d739f1dd49db818dc",
+    "code/inputs/VOL_IV_B_COMBINATORIAL_papers_build_labels.json": "b2128a97d26513b42722d151bcd7db34e1ea4b7e99c338868456bc2acdf0a2d1"
+  },
+  "limitations": [
+    "The program was read and outputs were independently checked; this reviewer did not rerun or modify the root exporter.",
+    "The root agent performs and records declared-input isolated replay.",
+    "The 102 non-SA11 extra source bodies retain the separate reviewer reading provenance. This final quality review validates their metadata and exact scoped joins, without claiming a second full reading of those bodies.",
+    "No fresh external-source, literature, facsimile or theorem-proof review is claimed here."
+  ]
+}

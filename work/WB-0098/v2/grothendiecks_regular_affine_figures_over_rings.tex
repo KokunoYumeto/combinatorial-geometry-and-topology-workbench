@@ -1,0 +1,1335 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,array,longtable,microtype}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{bookmark,xurl}
+\usepackage[authoryear,round]{natbib}
+\setlength{\emergencystretch}{2em}
+\numberwithin{equation}{section}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/combinatorial-geometry-and-topology-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\A}{\mathbb A}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\PSL}{\operatorname{PSL}}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Stab}{\operatorname{Stab}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\id}{\operatorname{id}}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Gm}{\mathbb G_m}
+\newcommand{\Spec}{\operatorname{Spec}}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\SL}{\operatorname{SL}}
+\newcommand{\PGL}{\operatorname{PGL}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\eps}{\varepsilon}
+\title{Grothendieck's regular affine figures over rings:\\ faithful parameters and supporting subspaces\thanks{AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November--December 2026. The earlier version was checked by Claude Opus~5.5 (Anthropic) at effort max on 30 November 2026; see the closing note for the present checks. No human has checked this text. It is dedicated to the public domain under CC0~1.0.}}
+\author{}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We determine the scheme of parameters $\alpha$ for which Grothendieck's affine rotation $(x,y)\mapsto(1-y+\alpha x,x)$ has exact order $n$; it has exceptional fibres at $p$ for $n=p,2p$, nonreduced for $p\ge5$, and at $2$ for $n=4$. For the generalized Farey polyhedra of type $\{3,N\}$, $N$ odd, in the signed adjoint representation, vertices are always recovered from their points, edges from their lines exactly for prime powers $N$, and faces from their planes exactly for $N\in\{3,5,7\}$. Two configurations, with $25$ and $78$ vertices, show that flag connectivity does not recover a cell from its parabolic quotient. The five Platonic and four regular star polyhedra have integral models whose selected incidences and symmetry groups persist over every nonzero algebra over their coefficient rings. Regular cyclic vertex systems exist over $\Z$ exactly in degrees $3$ and $4$. The proofs start from Hua's normal forms and closure equations. GPT-6 Astra (OpenAI), ChatGPT Pro mode, produced and checked this AI-produced work through separate same-model reconstructions and targeted reviews on 2--3 December 2026; Claude Fable~5.2 (Anthropic) at effort max rewrote this abstract; no human has checked it.
+\end{abstract}
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\section{Regular figures, faithful parameters, and affine supports}
+Grothendieck proposed regular polyhedra over general coefficient rings in his Montpellier notes and in Section~4 of the \emph{Esquisse d'un programme} \citep[pp.~252--255]{GrothendieckEsquisse}. His construction starts with transformations that change one member of a flag. The resulting matrices can satisfy all the intended finite-order relations while their orbits lose geometric information: two abstract cells may acquire the same affine span, or a single geometric vertex may combine two components of a flag residue. Conversely, an integral realization may preserve every incidence in a characteristic where its invariant quadric becomes singular. These are different questions, and the theorems below distinguish them explicitly.
+
+Six theorems are stated in this section. Theorem~\ref{thm-period-rings}, on the parameter scheme of a polygon, is proved in Sections~\ref{sec-period-closure} to~\ref{sec-period-rings}. Theorem~\ref{thm-poly-adjoint-supports}, on the supporting points, lines and planes of the generalized Farey polyhedra, is proved in Section~\ref{sec-poly-adjoint}. Theorems~\ref{thm-poly-five} and~\ref{thm-poly-seventyeight}, the two counterexamples, are proved in Sections~\ref{sec-poly-five} and~\ref{sec-poly-fold}, and Theorem~\ref{thm-poly-integral}, on the nine integral models, in Section~\ref{sec-poly-integral}. Theorem~\ref{thm-ring-integral-descent}, on polygons without a chosen frame over $\Z$ and $\Z_p$, is proved in Section~\ref{sec-ring-descent}.
+
+All rings are commutative with identity. A nonzero algebra has $1\ne0$. Selected points are sections; selected lines and planes are split relative affine subspaces. An automorphism of a selected finite configuration induces one global permutation of its specified members. Over a disconnected ring this convention is stronger than preserving only their union as a subscheme: different permutations on different connected components do not give one global permutation. Our finite group orders use this convention throughout.
+
+\subsection{The parameter scheme of a faithful polygon}
+Fix the ordered affine frame $(0,0),(1,0),(0,1)$ and the rotation
+\begin{equation}\label{eq-period-rotation}
+ u_\alpha(x,y)=(1-y+\alpha x,x).
+\end{equation}
+This is the proper one-parameter branch of Grothendieck's pinned polygon problem. It is not a classification of its other determinant branch or of polygons without a frame.
+\begin{definition}\label{def-period-functor}
+For $n\ge3$, let $\PP_n(A)$ consist of parameters $\alpha\in A$ for which $u_\alpha^n=\id$ over $A$ and the induced affine transformation has exact order $n$ after every homomorphism from $A$ to an algebraically closed field. Thus global closure and exact geometric order are both required. Over the zero ring the set has its unique element.
+\end{definition}
+Put $S_{-1}=0$, $S_0=1$, and
+\begin{equation}\label{eq-period-recurrence}
+ S_{j+1}(U)=US_j(U)-S_{j-1}(U),\qquad
+ F_{2j}=S_{j-1},\quad F_{2j+1}=S_j+S_{j-1}.
+\end{equation}
+Here $F_1=F_2=1$. The monic integral trace-cyclotomic polynomial $\Psi_n$ is characterized by
+\begin{equation}\label{eq-period-trace}
+ \Phi_n(T)=T^{\varphi(n)/2}\Psi_n(T+T^{-1})\qquad(n\ge3).
+\end{equation}
+The classical integral identity is recalled in \citet[\S1, equation~(1)]{Tangsupphathawat2018}.
+\begin{mainthm}\label{thm-period-rings}\label{thm-period-wild}
+For every $n\geq3$, the functor $\PP_n$ is represented by
+\begin{equation}\label{eq-period-open}
+ D(g_n)\ \subset\ \Spec\bigl(\Z[U]/(F_n)\bigr),
+ \qquad g_n=\prod_{\substack{d\mid n\\d<n}}F_d(U).
+\end{equation}
+Here $D(g_n)$ is the open subset where $g_n$ is invertible, with its induced scheme structure. It is affine, and its coordinate ring, with the universal parameter given by the image of $U$, is
+\begin{equation}\label{eq-period-rings}
+ B_n=
+ \begin{cases}
+ \Z[U]/(\Psi_p),&n=p\text{ an odd prime},\\[2pt]
+ \Z[1/2,U]/(\Psi_{2p}),&n=2p,\ p\text{ an odd prime},\\[2pt]
+ \Z,&n=4,\quad U=0,\\[2pt]
+ \Z[1/n,U]/(\Psi_n),&\text{all other }n\geq3.
+ \end{cases}
+\end{equation}
+These identifications are natural for all commutative rings, including nonreduced rings.
+
+For every odd prime $p$, the characteristic-$p$ fibres of the two exceptional rings are
+\begin{align}
+ B_p\otimes_\Z\F_p&\simeq
+ \F_p[U]/\bigl((U-2)^{(p-1)/2}\bigr),\label{eq-period-prime-fibre}\\
+ B_{2p}\otimes_\Z\F_p&\simeq
+ \F_p[U]/\bigl((U+2)^{(p-1)/2}\bigr).\label{eq-period-twice-fibre}
+\end{align}
+They have their displayed nonreduced structure when $p\geq5$. For $n=4$, the characteristic-two fibre is $\Spec\F_2$, and its affine rotation has exact order four. These are all nonempty fibres of $\PP_n$ at primes dividing $n$; every other such fibre is empty.
+
+\end{mainthm}
+The formulas are Grothendieck's \citep[cote~78, scans~115--117]{Grothendieck78}. The theorem proves them for the specified functor and its full scheme structure. In particular $B_5\otimes\F_5=\F_5[\eps]/(\eps^2)$, whereas the square remains faithful in characteristic two. The square is already explicit on scan~117 and in Hua's discussion \citep[p.~212]{Hua2026}; it must be preserved when interpreting the later order summary on scan~120. The distinction between this pinned parameter problem and the unpinned descent question on scans~47--49 will return in Section~\ref{sec-ring-descent}.
+
+\subsection{All odd levels of an affine-support map}
+Let $N\ge3$ be odd, $A_N=\Z/N\Z$, and
+\[
+ s(N)=2^{\omega(N)},\qquad J_2(N)=N^2\prod_{p\mid N}(1-p^{-2}),
+ \qquad C(N)=\#\{(a,b)\in A_N^2:a^2+3b^2=1\}.
+\]
+Here $\omega(N)$ is the number of distinct prime divisors. Identify $A_N^3$ with trace-zero matrices by $(x,y,z)\leftrightarrow\left(\begin{smallmatrix}x&y\\z&-x\end{smallmatrix}\right)$, and put $q=x^2+yz$. Define
+\begin{equation}\label{eq-poly-adjoint-generators}
+ R_0=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+ R_1=\begin{pmatrix}-1&1\\0&1\end{pmatrix},\quad
+ R_2=\begin{pmatrix}-1&0\\0&1\end{pmatrix},\qquad T_i=-\Ad(R_i),
+\end{equation}
+where $\Ad(g)(M)=gMg^{-1}$. Let
+\[
+ H_N=\{\det(g)\Ad(g):g\in\GL_2(A_N),\ \det(g)\in\{1,-1\}\}.
+\]
+The two allowed determinant values are global signs. Write
+\[
+ v_0=(0,-1,0),\quad L=\{(0,u-1,u):u\in A_N\},
+ \quad\Pi=\{z-x-y=1\},
+\]
+and $P_i=\langle T_j:j\ne i\rangle$. The abstract vertices, edges and faces are $H_N/P_0,H_N/P_1,H_N/P_2$, with coset incidence. Their support maps send $gP_i$ to $gv_0,gL,g\Pi$, respectively.
+
+\begin{mainthm}\label{thm-poly-adjoint-supports}
+For every odd $N\ge3$, the three $T_i$ generate $H_N$ and form a string C-group of type $\{3,N\}$. Thus their coset geometry is a regular abstract polyhedron. Its order and cell counts are
+\[
+ |H_N|=\frac{2NJ_2(N)}{s(N)},\qquad
+ (|V|,|E|,|F|)=\left(\frac{J_2(N)}{s(N)},\frac{NJ_2(N)}{2s(N)},\frac{NJ_2(N)}{3s(N)}\right).
+\]
+The support stabilizers $K_0,K_1,K_2$ have orders
+\[
+ |K_0|=2N,\qquad |K_1|=2s(N),\qquad |K_2|=\frac{2C(N)}{s(N)},
+\]
+and their pairwise intersections are
+\[
+ K_0\cap K_1=\langle T_2\rangle,\quad
+ K_0\cap K_2=\langle T_1\rangle,\quad
+ K_1\cap K_2=\langle T_0\rangle.
+\]
+In particular the orbit of the genuine affine flag $(v_0,L,\Pi)$ is free. The point-support map is bijective, while every edge-support and face-support fibre has size
+\begin{equation}\label{eq-ring-support-fibres}
+ \frac{s(N)}2\quad\hbox{and}\quad \frac{C(N)}{3s(N)},
+\end{equation}
+respectively. There are $NJ_2(N)/s(N)^2$ supporting lines and $NJ_2(N)/C(N)$ supporting planes.
+
+The point orbit is the set of
+\[
+ M(a,c)=(ac,-a^2,c^2),\qquad (a,c)\text{ primitive in }A_N^2,
+\]
+with two primitive columns identified exactly by multiplication by a scalar $u$ with $u^2=1$. Its points on $L$ are exactly $(0,e-1,e)$ for idempotents $e$. Its points on $\Pi$ are exactly the images of $a^2-ac+c^2=1$. They number $s(N)$ and $C(N)/s(N)$, respectively. On each support they are partitioned by the abstract edges into pairs, or by the abstract faces into triples.
+
+The function $C$ is multiplicative, with
+\begin{equation}\label{eq-ring-norm-count}
+ C(3^k)=2\cdot3^k,\qquad
+ C(p^k)=p^{k-1}\left(p-\left(\frac{-3}{p}\right)\right)\quad(p\ne3).
+\end{equation}
+The line-support map is injective exactly when $N$ is a prime power. The plane-support map, and hence both maps together, is injective exactly when $N\in\{3,5,7\}$.
+\end{mainthm}
+
+The underlying generalized Farey maps are established constructions; the theorem determines their additional affine-support information. In particular level nine has trivial extra scalar kernel but three abstract triangles per plane, while level fifteen has two edges per line and three triangles per plane. A free geometric flag orbit therefore does not imply injectivity of the individual support maps. Nor does the theorem assert that support injectivity alone prevents every other extra incidence in an arbitrary realization.
+
+\subsection{The weak geometric axioms and two counterexamples}
+\begin{definition}\label{def-poly-weak}
+A \emph{weak regular affine configuration} consists of finite selected sets $V,E,F$ of points, lines and planes in $\A_R^d$ with the following properties.
+\begin{enumerate}
+\item The points affinely span $\A_R^d$. Each selected line contains exactly two selected points and belongs to exactly two selected planes. For each incident selected point and plane, precisely two selected lines lie between them. Every incident partial flag extends to a full flag $v\subset e\subset f$.
+\item The graph of full flags, joined when one member changes, is connected. The affine automorphisms preserving the selected sets act transitively on its full flags.
+\item Distinct selected members remain distinct, and all the preceding incidences and properties persist after every further nonzero base change.
+\end{enumerate}
+An automorphism must induce one global permutation of each finite selected set. We denote this group by $G$.
+\end{definition}
+Thinness makes the three rank changes of a full flag unique. Global flag connectivity implies that an automorphism fixing one full flag is the identity. Fix a base flag $\phi$, let $s_i$ be its rank-$i$ changes, and for a set $H$ of ranks put
+\begin{equation}\label{eq-poly-parabolic}
+ P_H=\langle s_i:i\notin H\rangle,\qquad K_H=\Stab_G(\phi|_H).
+\end{equation}
+Grothendieck asks whether $G/P_H\to G/K_H$ is bijective: these are the maps~(26) on cote~70, scan~118, whose bijectivity is asked at the top of scan~119 \citep{Grothendieck70}. The margin on scan~118 considers adding this condition; scan~119 explains that a negative answer would require a stronger definition. We treat this as his question. Scan~22 asks the related single-member stabilizer question over a field for a regular map faithfully represented on maximal affine flags. That formulation and the weak geometric axioms above have different hypotheses. Theorems~\ref{thm-poly-five} and~\ref{thm-poly-seventyeight} answer the latter question; Theorem~\ref{thm-poly-adjoint-supports} describes the separate support-map defect in its specified faithful flag orbit. The exact classical repair for the weak axioms is connectedness of every flag residue, as made explicit in Proposition~\ref{prop-poly-residue}.
+\begin{mainthm}\label{thm-poly-five}
+Over $\F_5$ define
+\begin{equation}\label{eq-poly-five-generators}
+\begin{split}
+s_0(x,y,z)&=(1-x+y+z,y,z),\\
+s_1(x,y,z)&=(y,x,z),\qquad s_2(x,y,z)=(x,z,y).
+\end{split}
+\end{equation}
+Take the orbits of the origin, the $x$-axis and the plane $z=0$ under their generated group. Over every nonzero $\F_5$-algebra these give a weak regular affine configuration with
+\[
+ |V|=25,\qquad |E|=75,\qquad |F|=25,\qquad |G|=300.
+\]
+The group is regular on its 300 full flags. At the origin,
+\[
+ |K_{\{0\}}|=12,\qquad |P_{\{0\}}|=6,
+\]
+so the formal-to-geometric vertex map has two-element fibres. Every vertex residue, viewed as the bipartite incidence graph of its lines and planes, is the disjoint union of two six-cycles.
+\end{mainthm}
+The first example uses rank-one affine involutions in dimension three. The wording on scan~116 also includes an ambient-dimension condition greater than three. The next example meets that condition and uses affine coordinate permutations; it does not assert that these higher-dimensional involutions are rank-one reflections.
+\begin{mainthm}\label{thm-poly-seventyeight}
+There is a single finite incidence structure with 78 vertices, 546 edges and 364 triangular faces which has the following realization over every nonzero ring $R$. Its vertices are the coordinate sections of
+\[
+ X_R=\{(t_v)\in R^{78}:\textstyle\sum_vt_v=1\}\simeq\A_R^{77};
+\]
+its selected lines and planes are the affine spans of its edge pairs and face triples. This is a weak regular affine configuration. Its full affine automorphism group has order $2184$ and is regular on its $2184$ full flags. The vertex stabilizer has order $28$, whereas its complementary rank-change subgroup has order $14$. The formal-to-geometric vertex map has two-element fibres. Each ordinary vertex link is two seven-cycles, and its bipartite line--plane residue is two fourteen-cycles.
+\end{mainthm}\subsection{Integral models with no lost incidences}
+There is a complementary positive result. Set
+\[
+ \OO=\Z[t]/(t^2+t-1),\qquad t'=-1-t.
+\]
+For parameters $a,b$ in a coefficient ring $A$ let
+\begin{equation}\label{eq-poly-universal}
+\begin{split}
+ s_0(x,y,z)&=(1-x+ay+az,y,z),\\
+ s_1(x,y,z)&=(y-(1+b)z,x+(1+b)z,z),\\
+ s_2(x,y,z)&=(x,z,y).
+\end{split}
+\end{equation}
+Let $G_A$ be the generated affine matrix group, and select its orbits of the origin, the $x$-axis and $z=0$.
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{llrrrrr}
+\toprule
+Configuration & $A;(a,b)$ & $|V|$&$|E|$&$|F|$&$|G_A|$&$L$\\
+\midrule
+Tetrahedron & $\Z;(-1,-1)$ &4&6&4&24&6\\
+Cube & $\Z;(0,-1)$ &8&12&6&48&9\\
+Octahedron & $\Z;(-1,0)$ &6&12&8&48&9\\
+Icosahedron & $\OO;(-1,t)$ &12&30&20&120&15\\
+Dodecahedron & $\OO;(t,-1)$ &20&30&12&120&15\\
+Great icosahedron & $\OO;(-1,t')$ &12&30&20&120&15\\
+Great stellated dodecahedron & $\OO;(t',-1)$ &20&30&12&120&15\\
+Great dodecahedron & $\OO;(t,t')$ &12&30&12&120&9\\
+Small stellated dodecahedron & $\OO;(t',t)$ &12&30&12&120&9\\
+\bottomrule
+\end{tabular}
+\caption{Parameters and finite counts. The number of full flags is $|G_A|$. The last column is the largest shortest-word length in the three generators.}\label{tab-poly-models}
+\end{table}
+
+\begin{mainthm}\label{thm-poly-integral}
+For each row of Table~\ref{tab-poly-models} and every nonzero $A$-algebra $R$, the selected configuration defined by \eqref{eq-poly-universal} is a weak regular affine configuration with exactly the displayed counts. Every face and vertex residue is connected. The map $G_A\to\Aut_R(V,E,F)$ is an isomorphism under the global-permutation convention of Definition~\ref{def-poly-weak}. All selected incidences and nonincidences persist under every further nonzero base change.
+
+No prime is inverted. In particular the six golden-ring models exist over
+\[
+ \OO/2\simeq\F_4,\qquad \OO/3\simeq\F_9,\qquad
+ \OO/5\simeq\F_5[\epsilon]/(\epsilon^2),\quad t=2+\epsilon.
+\]
+The statement includes this nonreduced characteristic-five ring.
+\end{mainthm}
+The last two rows are identified by their face-rotation traces: $(t,t')$ has Schläfli symbol $\{5,5/2\}$, while $(t',t)$ has $\{5/2,5\}$. Their counts are equal, so counts alone cannot distinguish these names. Different rows can coincide after specialization, for example when $t=t'$ in characteristic five; the theorem concerns the incidences within each row.
+
+\subsection{Nonsplit vertices and integral descent}
+The parameter rings in Theorem~\ref{thm-period-rings} concern pinned transformations. Grothendieck separately asks for nonsplit integral vertex systems on cote~78, scans~47--49. The cyclic-group and torsor formulation is explicit on scans~41--43 and in Proposition~7 on scan~46 \citep{Grothendieck78}. His tame example is $\mu_n$ on the conic $xy=1$, and its descent allows every automorphism of the cyclic rotation group. We use that convention.
+\begin{definition}\label{def-ring-etale-polygon}
+A \emph{regular cyclic vertex system of degree $n$} over a base consists of a finite \'etale group scheme $C$ whose geometric fibres are cyclic of order $n$, a finite \'etale $C$-torsor $S$, and a closed immersion of $S$ into an affine plane bundle. Each geometric fibre of $S$ affinely spans the plane. The $C$-action extends to an action by affine automorphisms, and, after an \'etale base change choosing a vertex and identifying $S$ with $C$, inversion also extends affinely. These extensions are unique by spanning. Neither $C$ nor $S$ is required to split, and their descent may use any automorphism of the cyclic group; a chosen rotation generator or cycle graph is not part of the data.
+\end{definition}
+\begin{mainthm}\label{thm-ring-integral-descent}
+Let $n\ge3$.
+\begin{enumerate}
+\item[\textup{(a)}] For a prime $p$, a regular cyclic vertex system of degree $n$ over $\Z_p$ exists if and only if $p\nmid n$ or
+\[
+ (p,n)\in\{(2,4),(3,3),(3,6)\}.
+\]
+\item[\textup{(b)}] For a positive integer $M$, such a system over $\Z[1/M]$ exists if and only if at least one of the following holds: $n=3$ or $4$; $n=6$ and $2\mid M$; or every prime divisor of $n$ divides $M$.
+Thus over $\Z$ the possible degrees are exactly $3,4$; over $\Z[1/2]$ they are exactly $3,6$ and $2^a$ for $a\ge2$. Over $\Q$ every $n\ge3$ occurs.
+\item[\textup{(c)}] There is an integral example for every $n\ge3$ under the following alternative conditions: $C$ is a commutative finite flat group scheme of rank $n$, $S$ is a finite flat $C$-torsor of rank $n$, its embedding affinely spans the plane scheme-theoretically, and the action and the inversion after a faithfully flat base change choosing a vertex extend affinely. In this alternative notion, geometric fibres need not consist of $n$ distinct points, and the abstract cyclic-geometric-fibre condition of Definition~\ref{def-ring-etale-polygon} is not imposed.
+\end{enumerate}
+These are existence classifications by degree, with no assertion that the isomorphism classes of forms at a permitted degree have been classified.
+\end{mainthm}
+Part~\textup{(b)} answers the integral existence questions on scan~48 for this precise notion: the proposed odd-prime models over $\Z$ exist only at the triangle, and the twice-odd-prime models over $\Z[1/2]$ only at the hexagon; the square also exists integrally. The tame construction is Grothendieck's. The proof supplies the local obstruction and the complete existence criterion, while part~\textup{(c)} explains the role of distinct geometric vertices.
+
+\subsection{Sources, scope, and what is added}
+The passage from thin incidence to residues is classical. \citet[\S3, pp.~5--8, Theorems~3.1--3.3]{Vince1983} distinguishes residual connectivity and gives a disconnected-residue example. The regular-polytope intersection property is recalled in \citet[\S2]{MonsonSchulte2008}. Our counterexamples realize that defect by the specified affine geometries, including universal base change in the higher-dimensional example.
+
+Hua's modernized treatment already proves the all-ring polygon closure criterion \citep[Theorem~42.1, pp.~209--210]{Hua2026}, and universal reflection formulas and pinned normal forms \citep[Theorems~66.3--66.4, pp.~340--342, and 68.4--68.7, pp.~348--349]{Hua2026}. We use those as known results. Its integral icosahedral point/face faithfulness and order-$120$ action occur on pp.~336--339. The nine-row theorem extends the explicit incidence calculation to every listed model and all point--line--plane relations. The invariant-subspace results of Theorems~68.1--68.3 are also antecedents, rather than new claims here. Both the crossed-out formulation on cote~72, scan~81, and the final proposition on scan~83 include the determinant and neighbouring-coefficient conditions; these conditions are already Grothendieck's.
+
+The determinant-$\pm1$ matrix construction is already explicit in Monson's report of joint work with Ivi\'c Weiss, extending McMullen's construction \citep[p.~11]{Monson1991}. \citet[\S3.7, Lemma~3.7.1 and Theorem~3.7.7, pp.~49--55]{StanierThesis2022} gives the generalized Farey maps and their central covers; Example~3.7.4 already has the level-fifteen counts $48,360,240$. Grothendieck's nilpotent-cone map from primitive columns over $\Z/n\Z$ is already described in \citet[\S VI, manuscript pp.~59--60]{Hua83}, including the fact that multiplying a column by $u$ multiplies its image by $u^2$. The full scalar-root kernel is essential at composite moduli. Theorem~\ref{thm-poly-adjoint-supports} supplies the point, line and plane stabilizers in the signed adjoint representation and the resulting exact classification of support collapse. The corrected general Farey-covering degree in Proposition~\ref{prop-ring-farey-degree} also locates an error in the count in \citet[Lemma~2.1, p.~6]{Stanier2022}; the coprime double-cover argument of its Theorem~1.2(ii), for both factors greater than two, remains separate and valid.
+
+Modular reflection representations and finite-field models are studied by \citet[\S5, Proposition~5.1]{MonsonSchulte2008} and \citet[\S\S2, 3.1 and 3.3]{Ji2023}. A September 2026 announcement by Ji describes a classification with Voight through triangular modular curves \citep{JiVoight2026}. Those announcements concern a broader classification problem; we do not infer an uninspected precise theorem from them. In particular we make no blanket assertion that the finite-field classification remains open. The subject here is the stated parameter functor and literal affine incidence over its coefficient algebras. The genus-fourteen Hurwitz-map setting underlying our folded example is also present in recent spatial realizations \citep[Table~1 and \S\S5.15--5.19]{BokowskiKevin2025}; identifying the chosen pairs is a different operation and produces disconnected vertex residues.
+
+The trace polynomials are classical. Chebyshev $\Lambda$-periodic loci \citep[\S10]{BorgerDeSmit2018} and affinely regular polygons in subsets of the real plane \citep[\S3]{Huck2009} use related cyclotomic data for different functors. Our exact-order open keeps the global equation as well as the geometric order condition.
+
+This paper is the next version of \emph{Counterexamples and integral models for Grothendieck's regular-polyhedron axioms}, hexagon:2612.00011 \citep{EarlierPolyhedra2026}. It incorporates the integral polygon-parameter theorem into the same affine-incidence framework and replaces the two previously calculated adjoint levels by the all-odd-level theorem. The formulas and questions of Grothendieck and the theorems of the cited authors retain their stated credit; no priority claim is made for those ingredients.
+
+\section{Proof overview}
+The polygon scheme is obtained by first imposing closure and then removing all lower-order loci. The known all-ring closure equation gives a monic polynomial. Its trace-cyclotomic factorization leaves the primitive factor after localization. A field calculation determines exactly which positive-characteristic fibres remain. Because two open subsets of the same scheme carry the same restricted structure sheaf, this calculation identifies the entire parameter scheme, including nilpotents. The exceptional order-four rotation in characteristic two comes from a length-three affine unipotent block.
+
+For the support theorem the group action is faithful only after quotienting by every scalar square root of one. Primitive columns describe the point orbit. Idempotents then give every point on a supporting line. A supporting plane is the level-one hyperplane of a perfect bilinear form, so its stabilizer is a signed centralizer of a matrix squaring to minus three. This turns the remaining calculation into a quadratic norm-one equation. Its elementary local counts give all support fibres and show that three, five and seven are the only levels with injective face supports. Pairwise stabilizer intersections recover the abstract polyhedron and partition each support into its constituent cells.
+
+The two negative examples address a different failure. Over $\F_5$ the vertices form the graph of an anisotropic quadratic form, and the flag residue is the bipartite double cover of a hexagon. In the universal higher-dimensional example, a normalizer involution pairs vertices of a triangular map at distance five. The distance and a second edge-orbit check prevent every unwanted edge or triangle collision. A coordinate simplex then makes the combinatorial construction valid over every nonzero ring.
+
+The positive integral models require more than checking residue fields. Every forbidden equality or containment has a finite list of obstruction coefficients; it persists over all nonzero algebras exactly when those coefficients generate the unit ideal. Exact integer arithmetic gives these certificates for all nine rows. The invariant quadratic polynomial and its continuants separately determine smoothness and the existence of a centre. Finally, the finite-\'etale descent obstruction compares the unramified Galois action on a cyclic rotation group with the ramified cyclotomic character; this explains why faithful pinned families and unpinned integral polygons have different existence questions.
+\section{Flags and residual connectivity}\label{sec-poly-residues}
+This section identifies the exact additional condition that makes the parabolic maps injective.
+
+\begin{lemma}\label{lem-poly-rigidity}
+In a thin incidence structure whose flag graph is connected and whose partial flags extend, a rank-preserving automorphism fixing one full flag is the identity. Consequently a subgroup regular on full flags is the whole rank-preserving incidence automorphism group.
+\end{lemma}
+\begin{proof}
+The other flag with any two specified members is unique. An automorphism fixing a flag therefore fixes its three neighbours. Induction along paths fixes every flag, and extension of partial flags fixes every object. The action of the entire automorphism group on flags is thus free. A regular subgroup already reaches every flag, so no further automorphism is possible.
+\end{proof}
+
+\begin{proposition}[Classical residue criterion]\label{prop-poly-residue}
+Suppose a group $G$ is regular on the full flags of a thin, flag-connected incidence structure and every partial flag extends. Use \eqref{eq-poly-parabolic}. The fibre of $G/P_H\to G/K_H$ over a partial flag is naturally the set of connected components of its flag residue. In particular the map is bijective if and only if that residue is connected.
+\end{proposition}
+\begin{proof}
+Identify $g\phi$ with $g\in G$. Geometric automorphisms act on the left, while changing rank $i$ sends $g$ to $gs_i$. Each $s_i$ is an involution, by thinness and freeness. Connectivity implies that they generate $G$.
+
+The elements extending $g(\phi|_H)$ are $gk\phi$ with $k\in K_H$. The allowed moves in this residue multiply on the right by the generators of $P_H$. Its components are therefore the sets $gkP_H$, exactly the elements of the fibre over $gK_H$. This also proves $P_H\subseteq K_H$ and identifies the geometric partial flags with $G/K_H$ without assuming injectivity. Requiring the conclusion for all nonempty $H$ is precisely strong flag connectivity.
+\end{proof}
+
+
+\section{Pinned representations and the faithful-incidence locus}\label{sec-ring-pinned}
+This section specifies the parameter problem on which the later quadratic and incidence calculations depend. The normal form is known; requiring faithful geometric faces adds a separate condition.
+
+Let $m\ge2$ and let $W_\tau$ have involutory generators $s_0,\ldots,s_{m-1}$, commuting for $|i-j|>1$, with adjacent relations $(s_is_{i+1})^{p_{i+1}}=1$ whenever $p_{i+1}<\infty$, where $3\le p_i\le\infty$. A pinned affine reflection realization consists of an affine bundle of dimension $m$, a full affine flag $F_0\subset\cdots\subset F_{m-1}$, and such an action, with $s_i$ preserving $F_j$ for $i\ne j$. The orbit of $F_0$ must span every geometric fibre. On the homogenized bundle each $s_i-1$ factors as a unimodular vector times a unimodular functional. This is a rank-one condition over the ring, stronger than imposing rank only on reduced fibres. Isomorphisms preserve the flag and the ordered generators.
+
+\begin{proposition}[The pinned normal form and its order equations]\label{prop-ring-pinned}
+The pinned realizations have a unique flag frame $e_0,\ldots,e_m$. In $\widehat V=R^{m+1}$, with affine hyperplane $E=\{\sum x_j=1\}$, put
+\begin{equation}\label{eq-ring-normal-form}
+ a_i=e_{i+1}-e_i,\qquad
+ h_i=e_i^*-e_{i+1}^*+(1+\alpha_i)\sum_{j=i+2}^{m}e_j^*,
+ \qquad s_i=1+a_i h_i.
+\end{equation}
+The sum is empty at $i=m-1$ and has no parameter there. The flag is the sequence of affine spans of $e_0,\ldots,e_i$. The representation functor is
+\[
+ X_\tau=\Spec\Z[\alpha_0,\ldots,\alpha_{m-2}]/
+       (F_{p_{i+1}}(\alpha_i):p_{i+1}<\infty).
+\]
+It is flat and of finite presentation over $\Z$, and finite free if all $p_i$ are finite. Its pinned objects have no nonidentity automorphisms. Requiring each finite adjacent rotation to have its stated exact order on every geometric fibre replaces its corresponding closure factor by the faithful parameter scheme of Theorem~\ref{thm-period-rings}; this condition by itself does not impose faithful face incidence.
+\end{proposition}
+\begin{proof}
+We first derive the frame from the hypotheses, since the known normal-form theorems assume the relevant basis or split independent family. Define $e_0=F_0$ and $e_{i+1}=s_i e_i$. These are global sections and $e_j\in F_i$ for $j\le i$, because $s_j$ preserves $F_i$ whenever $j<i$.
+
+Work first in a geometric fibre. If $s_i$ preserved $F_i$, every generator would preserve $F_i$, contradicting the assumption that the orbit of $F_0$ spans the ambient affine space. Write its rank-one displacement as $a\ell$. Nonpreservation means that $a$ lies outside the direction space of $F_i$ and that $\ell$ does not vanish identically on $F_i$. Since $s_i$ preserves $F_{i-1}$, the functional $\ell$ vanishes there. Inductively $e_0,\ldots,e_i$ form a frame of $F_i$, so $\ell(e_i)\ne0$ and $s_i e_i$ lies outside $F_i$. This proves that $e_0,\ldots,e_m$ form an affine frame in every geometric fibre. The argument for $i=0$ simply uses that $s_0$ moves $F_0$.
+
+The morphism from the free homogenized module defined by these $m+1$ sections is therefore invertible in every geometric fibre. Locally its determinant belongs to no maximal ideal and is a unit. Thus it is an isomorphism over the whole base, including nonreduced bases; the same argument identifies each flag member with its corresponding coordinate span. This constructs the required global frame. Its recursive definition also proves its uniqueness and that any pinned automorphism is the identity.
+
+Now apply the all-ring coefficient classification of \citet[Theorems~68.4--68.5, p.~348; compare Theorems~66.3 and 68.6]{Hua2026} to this frame. Its normalization gives exactly \eqref{eq-ring-normal-form}. The basis argument above is the additional implication from the geometric spanning hypotheses; it is not being attributed to a theorem whose assumptions already include that basis.
+
+We spell out the passage from this normal form to arbitrary adjacent orders. The relations $h_i(a_i)=-2$ and $h_i(a_j)=0$ for $|i-j|>1$ give involutivity and distant commutation without division. On the direction plane spanned by $a_i,a_{i+1}$ the adjacent product $T=s_is_{i+1}$ has determinant one and trace $\alpha_i$. The recurrence \eqref{eq-period-recurrence} gives the matrix identities
+\[
+ \sum_{j=0}^{N-1}T^j=
+ \begin{cases}
+ T^kF_N(\alpha_i),&N=2k+1,\\
+ T^{k-1}(1+T)F_N(\alpha_i),&N=2k.
+ \end{cases}
+\]
+They are polynomial identities in $T$, using $T^2-\alpha_iT+1=0$. Since the image of $T-1$ is in that direction plane, $F_N(\alpha_i)=0$ implies $T^N=1$ on the whole homogenized module. Conversely, on the affine plane of three successive frame vertices the same product is \eqref{eq-period-rotation}. Hua's all-ring closure criterion, stated as Lemma~\ref{lem-period-closure} below, gives $F_N(\alpha_i)=0$ whenever $T^N=1$. Thus the displayed independent equations impose exactly the required relations. Each $F_N$ is monic, so its quotient is free over $\Z$; tensoring these independent factors and the unrestricted polynomial variables proves the flatness and finiteness assertions. The final statement follows by applying Definition~\ref{def-period-functor} to each adjacent parameter.
+\end{proof}
+
+\begin{proposition}\label{prop-ring-faithful-open}
+Fix a finite abstract regular polytope $\Phi$, its flag generators and its prescribed automorphism quotient $G$ of $W_\tau$. Impose on \eqref{eq-ring-normal-form} the finite matrix relations making the action factor through $G$, and call the resulting closed subscheme of $X_\tau$ $Z_\Phi$. For a face $A=gF_i$ let $M_A$ be the matrix with columns $ge_0,\ldots,ge_i$, and set $r_A=i+1$. For $A\not\le B$ with $r_A\le r_B$, let $J_{A,B}$ be the ideal of $(r_B+1)$-minors of $[M_B\ M_A]$. The locus of faithful face incidence on every geometric fibre is precisely the open subscheme
+\[
+ U_\Phi=\bigcap_{\substack{A\not\le B\\r_A\le r_B}}
+              \bigl(Z_\Phi\setminus V(J_{A,B})\bigr).
+\]
+It is of finite presentation over $\Z$. For an infinite face poset the same formula specifies an intersection of open subfunctors, which need not be of finite type.
+\end{proposition}
+\begin{proof}
+The standard face stabilizer preserves its coordinate submodule. Factoring through $G$ therefore makes its translate independent of the chosen word representing the face. Each $M_A$ is the image of a coordinate direct summand under an invertible matrix and has constant rank $r_A$. Prescribed containment holds because each comparable pair belongs to a flag. On a field, an additional containment is exactly the condition $\rk[M_B\ M_A]=r_B$, namely the simultaneous vanishing of the indicated minors. Larger-rank subspaces cannot lie in smaller-rank ones, and the equal-rank tests include unwanted equalities. This proves the formula on all geometric fibres. Finiteness of $G$ allows finitely many matrix relations, for example those from its multiplication table, and finiteness of the face poset gives finitely many ideals. Each is finitely generated. Standard affine localization and finite unions of standard opens give finite presentation; these are the usual scheme constructions \citep[Tags~01HS and 01I3]{Stacks}. No finite reduction is asserted for infinitely many face comparisons.
+\end{proof}
+
+\begin{proposition}\label{prop-ring-infinite-notfinite}
+The pinned faithful realization functor for the infinite polygon is not represented by a scheme of finite type over $\Z$. More generally a faithful finite-rank geometric realization of an infinite regular face poset, with every flag generator extending to a projective transformation in a fixed finite dimension, has no object over any $\overline{\F}_p$.
+\end{proposition}
+\begin{proof}
+Over $\C$, for $t\in\Gm\setminus\{1,-1\}$ consider
+\[
+ v_j=(t^j,t^{-j}),\qquad
+ r(x,y)=(y,x),\qquad s(x,y)=(ty,t^{-1}x).
+\]
+The vertices lie on $xy=1$, and the two involutions generate its dihedral action. The vertices are distinct exactly when $t$ is not a root of unity. A line meets this conic in at most two points, so three successive vertices form a frame and the consecutive-edge construction has exactly the infinite-polygon incidences in that case. Normalizing the frame gives the pinned parameter $\alpha=t+t^{-1}$. Thus the inverse image of the faithful functor in this parameter curve has exactly the non-roots of unity as its complex points.
+
+If it were represented by a finite-type scheme, its natural parameter morphism and its base change to this curve would be of finite type. Chevalley's theorem \citep[Tag~054K]{Stacks} would make its image constructible. A constructible subset of an irreducible algebraic curve over $\C$ is finite or cofinite, whereas the roots of unity and their complement are both infinite. This is impossible.
+
+For the second assertion, choose extensions of the finitely many flag generators over $\overline{\F}_p$. All their matrix coefficients belong to one finite field. The generated projective matrix group is therefore finite. Its permutation action on the faithfully realized face poset would contain the flag changes, which are transitive on its infinitely many flags. A finite group cannot act transitively on an infinite set. This proves the obstruction independently of a pinning or of a rank-one reflection condition.
+\end{proof}
+
+\begin{remark}\label{rem-ring-moduli-groupoid}
+An unpinned configuration generally has nonidentity symmetries; its natural classification is therefore a groupoid with descent data. Forgetting those symmetries and taking isomorphism classes changes the functor. The normal-form scheme in Proposition~\ref{prop-ring-pinned} classifies the pinned representations just defined, and Proposition~\ref{prop-ring-faithful-open} additionally fixes a combinatorial quotient. Neither asserts representability of every unpinned configuration problem raised in the notes \citep[cote~72, scans~12--13; cote~78, scans~47--49]{Grothendieck72,Grothendieck78}.
+\end{remark}
+
+\section{Closure and integral trace factors}\label{sec-period-closure}
+This section fixes the known closure input and derives the integral polynomial factorization used in the localization.
+
+\begin{lemma}[Known closure criterion]\label{lem-period-closure}
+For every commutative ring $A$, every $\alpha\in A$ and every positive integer $d$,
+\[
+ u_\alpha^d=\id\quad\Longleftrightarrow\quad F_d(\alpha)=0.
+\]
+\end{lemma}
+
+This is \cite[Theorem 42.1, pp.~209--210]{Hua2026}, with the affine rotation and recurrence normalized as in~\eqref{eq-period-rotation} and~\eqref{eq-period-recurrence}. In particular it is a ring-theoretic criterion; no reducedness or field hypothesis is required.
+
+\begin{lemma}\label{lem-period-trace}
+The subring of $\Z[T,T^{-1}]$ fixed by $T\mapsto T^{-1}$ is $\Z[T+T^{-1}]$. For every $n\geq3$, equation~\eqref{eq-period-trace} defines a unique monic polynomial $\Psi_n\in\Z[U]$ of degree $\varphi(n)/2$.
+\end{lemma}
+\begin{proof}
+An invariant Laurent polynomial is a sum of a constant and integral multiples of $T^j+T^{-j}$, $j\geq1$. These expressions are polynomials in $U=T+T^{-1}$: start with $C_0=2$, $C_1=U$ and use $C_{j+1}=UC_j-C_{j-1}$. Conversely every polynomial in $U$ is invariant. The substitution $\Z[U]\to\Z[T,T^{-1}]$ is injective, since a polynomial with leading term $aU^e$ has nonzero coefficient $a$ at $T^e$ after substitution.
+
+For $n\geq3$, the primitive $n$th roots occur in distinct inverse pairs. Thus $\varphi(n)$ is even, $\Phi_n$ is reciprocal, and $T^{-\varphi(n)/2}\Phi_n(T)$ is invariant. The preceding description gives $\Psi_n$. The coefficient of its highest Laurent power is one, so its degree is $\varphi(n)/2$ and it is monic. This is the integral form of the classical identity cited in~\cite[\S1, equation (1)]{Tangsupphathawat2018}.
+\end{proof}
+
+\begin{proposition}\label{prop-period-factorization}
+For every $n\geq3$ there is an identity in $\Z[U]$
+\begin{equation}\label{eq-period-factorization}
+ F_n(U)=\prod_{\substack{d\mid n\\d\geq3}}\Psi_d(U).
+\end{equation}
+\end{proposition}
+\begin{proof}
+The recurrence~\eqref{eq-period-recurrence} gives
+\[
+ S_j(T+T^{-1})=T^j+T^{j-2}+\cdots+T^{-j}\qquad(j\geq0).
+\]
+For odd and even indices, respectively, this yields the polynomial identities
+\begin{align}
+ T^m F_{2m+1}(T+T^{-1})&=\frac{T^{2m+1}-1}{T-1},\label{eq-period-odd-factor}\\
+ T^{m-1} F_{2m}(T+T^{-1})&=\frac{T^{2m}-1}{T^2-1}.\label{eq-period-even-factor}
+\end{align}
+The fractions denote finite geometric sums in $\Z[T]$; they require no inversion after a base change. Factoring $T^n-1$ into cyclotomic polynomials removes $\Phi_1$ in~\eqref{eq-period-odd-factor} and $\Phi_1\Phi_2$ in~\eqref{eq-period-even-factor}. Substitute~\eqref{eq-period-trace} for every remaining factor. The powers of $T$ agree: $\sum_{d\mid n}\varphi(d)=n$, and the omitted degrees are one for odd $n$ and two for even $n$. Injectivity of the substitution in Lemma~\ref{lem-period-trace} proves~\eqref{eq-period-factorization} over $\Z$.
+\end{proof}
+
+\section{The exact-order open subscheme}
+We now express both conditions of Definition~\ref{def-period-functor} by equations and units over the coefficient ring.
+
+\begin{lemma}\label{lem-period-open}
+With $g_n$ as in~\eqref{eq-period-open}, the functor $\PP_n$ is represented by
+\[
+ \bigl(\Z[U]/(F_n)\bigr)[1/g_n].
+\]
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem-period-closure}, global closure is exactly $F_n(\alpha)=0$. After any map to an algebraically closed field, the order therefore divides $n$. It is exactly $n$ if and only if $F_d(\alpha)$ is nonzero for every proper positive divisor $d$ of $n$.
+
+An element of a commutative ring is nonzero at every geometric point if and only if it is a unit. Indeed a nonunit belongs to a maximal ideal, and the residue field embeds in an algebraic closure. Hence the geometric condition is equivalent to invertibility of every $F_d(\alpha)$ in the finite product $g_n(\alpha)$, or equivalently to invertibility of that product. The universal property of localization proves the assertion. The interpretation as the standard open $D(g_n)$ uses~\cite[Tags 01HS and 01I3]{Stacks}.
+\end{proof}
+
+\begin{lemma}\label{lem-period-primitive}
+Let $R_n=\Z[U]/(\Psi_n)$. The canonical maps preserving $U$ give an isomorphism
+\[
+ \bigl(\Z[U]/(F_n)\bigr)[1/g_n]\simeq R_n[1/g_n].
+\]
+\end{lemma}
+\begin{proof}
+Write $F_n=\Psi_n H_n$ using Proposition~\ref{prop-period-factorization}. Every factor $\Psi_d$ of $H_n$ has $3\leq d<n$ and $d\mid n$, and it divides $F_d$. Since $F_d$ is a factor of the unit $g_n$ after localization, both $F_d$ and $\Psi_d$ are units there. Thus $H_n$ is a unit, and the relation $F_n=0$ is equivalent to $\Psi_n=0$. In the other direction, the relation $\Psi_n=0$ implies $F_n=0$. The two induced homomorphisms are inverse and fix $U$. No factor is cancelled before it has become a unit.
+\end{proof}
+
+\section{Affine orders at every prime}
+The remaining task is to decide which points of $\Spec R_n$ lie in $D(g_n)$, including points over primes dividing $n$.
+
+\begin{lemma}\label{lem-period-cyclotomic-reduction}
+Let $p$ be a prime and $n=p^r m$, where $r\geq1$ and $p\nmid m$. In $\F_p[T]$,
+\begin{equation}\label{eq-period-reduction}
+ \overline{\Phi_n}(T)=\overline{\Phi_m}(T)^{p^{r-1}(p-1)}.
+\end{equation}
+Consequently its roots in an algebraic closure have exact multiplicative order $m$.
+\end{lemma}
+\begin{proof}
+The roots of $\Phi_m(T^{p^r})$ in characteristic zero have orders among $m,mp,\ldots,mp^r$, and each is simple. Comparing roots and leading coefficients gives
+\[
+ \Phi_{mp^r}(T)\Phi_m(T^{p^{r-1}})=\Phi_m(T^{p^r}).
+\]
+Reduction modulo $p$ and the Frobenius identity turn this into
+\[
+ \overline{\Phi_{mp^r}}\,\overline{\Phi_m}^{p^{r-1}}
+ =\overline{\Phi_m}^{p^r}.
+\]
+The polynomial $\overline{\Phi_m}$ is monic and nonzero, so cancellation in the domain $\F_p[T]$ proves~\eqref{eq-period-reduction}.
+
+Since $p\nmid m$, the polynomial $T^m-1$ is separable. Its cyclotomic factors modulo $p$ are therefore pairwise coprime. A root of $\overline{\Phi_m}$ has order dividing $m$; if its order were a proper divisor $d$, it would also be a root of $T^d-1$, a product of other factors of $T^m-1$. This is impossible. Formula~\eqref{eq-period-reduction} now gives the assertion for $\overline{\Phi_n}$.
+\end{proof}
+
+\begin{proposition}\label{prop-period-affine-orders}
+Let $k$ be an algebraically closed field and let $\alpha\in k$ satisfy $\Psi_n(\alpha)=0$, with $n\geq3$.
+In characteristic zero, or in characteristic $p\nmid n$, the affine transformation $u_\alpha$ has exact order $n$.
+In characteristic $p\mid n$, write $n=p^r m$ with $p\nmid m$. Its exact order is as follows:
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Condition & Parameter information & $\ord(u_\alpha)$\\
+\midrule
+$m>2$ & two distinct eigenvalues & $m$\\
+$m=1$, $p$ odd & $\alpha=2$ & $p$\\
+$m=2$, $p$ odd & $\alpha=-2$ & $2p$\\
+$m=1$, $p=2$ & $\alpha=0$ & $4$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The last line has $n=2^r\geq4$. These cases exhaust all possibilities.
+\end{proposition}
+\begin{proof}
+Choose a root $\zeta$ of $T^2-\alpha T+1$ in $k$. It is nonzero and $\alpha=\zeta+\zeta^{-1}$. Equation~\eqref{eq-period-trace} gives $\Phi_n(\zeta)=0$. In characteristic zero, $\zeta$ has exact order $n$. The same is true in characteristic $p\nmid n$, by separability of $T^n-1$ and its cyclotomic factorization. In characteristic $p\mid n$, Lemma~\ref{lem-period-cyclotomic-reduction} gives exact order $m$.
+
+The linear and homogeneous matrices of~\eqref{eq-period-rotation} are
+\begin{equation}\label{eq-period-matrices}
+ L_\alpha=\begin{pmatrix}\alpha&-1\\1&0\end{pmatrix},\qquad
+ M_\alpha=\begin{pmatrix}\alpha&-1&1\\1&0&0\\0&0&1\end{pmatrix}.
+\end{equation}
+When $\zeta$ has order greater than two, it is distinct from $\zeta^{-1}$ and $\alpha\ne2$. The point $(c,c)$ with $c=(2-\alpha)^{-1}$ is fixed by $u_\alpha$. Translating this point to the origin conjugates $u_\alpha$ to $L_\alpha$. Its distinct eigenvalues are $\zeta$ and $\zeta^{-1}$, so its order is exactly the order of $\zeta$. This proves the characteristic-zero assertion, the assertion for $p\nmid n$, and the first line of the table.
+
+If $m=1$, then $\zeta=1$ and $\alpha=2$. Set $N=M_2-I$. Direct multiplication gives
+\begin{equation}\label{eq-period-nilpotent}
+ N^2=\begin{pmatrix}0&0&1\\0&0&1\\0&0&0\end{pmatrix},\qquad N^3=0.
+\end{equation}
+For odd $p$, the binomial formula gives $(I+N)^p=I$; this includes $p=3$. Since $N\ne0$, the order is $p$. In characteristic two, $(I+N)^2=I+N^2\ne I$ and $(I+N)^4=I$, so the order is four.
+
+If $m=2$, coprimality forces $p$ odd, $\zeta=-1$ and $\alpha=-2$. The fixed point $(1/4,1/4)$ again removes the translation. Now
+\[
+ L_{-2}=-I+J,\qquad J=\begin{pmatrix}-1&-1\\1&1\end{pmatrix},\qquad J^2=0,\quad J\ne0.
+\]
+Its square is $I-2J$, which has order $p$. Also $L_{-2}^p=-I$, so its order is $2p$. Finally, if $p=2$ and $m\leq2$, coprimality gives $m=1$. This proves exhaustion and every claimed order.
+\end{proof}
+
+\section{The integral rings and their exceptional fibres}\label{sec-period-rings}
+We apply the complete order calculation to the open subscheme without changing its scheme structure.
+
+\begin{proof}[Proof of the parameter-ring assertion in Theorem~\ref{thm-period-rings}]
+Lemmas~\ref{lem-period-open} and~\ref{lem-period-primitive} identify the representing scheme with $D(g_n)\subset\Spec R_n$. Define a positive integer
+\[
+ N_n=\begin{cases}
+ 1,&n\text{ an odd prime, or }n=4,\\
+ 2,&n=2p\text{ with }p\text{ an odd prime},\\
+ n,&\text{otherwise}.
+ \end{cases}
+\]
+We show that $D(g_n)=D(N_n)$ inside $\Spec R_n$.
+
+At every prime ideal of $R_n$, extend its residue field to an algebraic closure and apply Proposition~\ref{prop-period-affine-orders}. A point in characteristic zero or in characteristic not dividing $n$ always has affine order $n$, so lies in $D(g_n)$. Suppose its characteristic $p$ divides $n$, and write $n=p^r m$ as in that proposition. If $m>2$, the order $m$ is smaller than $n$. If $m=1$ and $p$ is odd, the order is $p$, so equality with $n$ holds exactly when $n=p$. If $m=2$, the order is $2p$, so equality holds exactly when $n=2p$. If $p=2$ and $m=1$, the order is four, so equality holds exactly when $n=4$. Thus the points in $D(g_n)$ are precisely those whose characteristic does not divide $N_n$.
+
+These are exactly the points of $D(N_n)$. Both are open subschemes of the same scheme with its inherited structure sheaf. Their equality as open subsets is therefore equality as schemes, including nilpotents. Standard-open localization gives
+\[
+ R_n[1/g_n]\simeq R_n[1/N_n]=\Z[1/N_n,U]/(\Psi_n),
+\]
+with the same universal parameter. Finally $\Psi_4=U$, so the case $n=4$ is $\Z$ with $U=0$. This proves every case of~\eqref{eq-period-rings}.
+\end{proof}
+
+\begin{proof}[Proof of the exceptional-fibre assertion in Theorem~\ref{thm-period-rings}]
+For an odd prime $p$, the reductions of $\Phi_p$ and $\Phi_{2p}$ are $(T-1)^{p-1}$ and $(T+1)^{p-1}$ by Lemma~\ref{lem-period-cyclotomic-reduction}. Put $e=(p-1)/2$. The identities
+\[
+ T^e(T+T^{-1}-2)^e=(T-1)^{p-1},\qquad
+ T^e(T+T^{-1}+2)^e=(T+1)^{p-1}
+\]
+and~\eqref{eq-period-trace} imply
+\[
+ \overline{\Psi_p}(U)=(U-2)^e,\qquad
+ \overline{\Psi_{2p}}(U)=(U+2)^e.
+\]
+The substitution into $\F_p[T,T^{-1}]$ is injective by the same leading-term argument as in Lemma~\ref{lem-period-trace}. These are equalities of polynomials, so they give the full quotient rings in~\eqref{eq-period-prime-fibre} and~\eqref{eq-period-twice-fibre}, not only their sets of points. For $p\geq5$, $e\geq2$, which gives the stated nilpotents.
+
+For $n=4$, Theorem~\ref{thm-period-rings} gives $B_4=\Z$ and $\alpha=0$. In characteristic two,
+\[
+ u_0(x,y)=(1+y,x),\qquad u_0^2(x,y)=(x+1,y+1),\qquad u_0^4=\id.
+\]
+The square is not the identity, so the order is four. Proposition~\ref{prop-period-affine-orders} and the localization proved in Theorem~\ref{thm-period-rings} exclude every other prime divisor of $n$. This proves the final assertion as well.
+\end{proof}
+
+\begin{example}\label{ex-period-small-rings}
+The first parameter rings are
+\[
+ \begin{aligned}
+ B_3&=\Z\ (U=-1),& B_4&=\Z\ (U=0),\\
+ B_5&=\Z[U]/(U^2+U-1),& B_6&=\Z[1/2]\ (U=1).
+ \end{aligned}
+\]
+In particular $B_5\otimes\F_5\simeq\F_5[\epsilon]/(\epsilon^2)$ with $U=2+\epsilon$.
+\end{example}
+\begin{proof}
+The values of $F_3,F_4,F_5,F_6$ in~\eqref{eq-period-recurrence} and Proposition~\ref{prop-period-factorization} give
+$\Psi_3=U+1$, $\Psi_4=U$, $\Psi_5=U^2+U-1$ and $\Psi_6=U-1$.
+Apply Theorem~\ref{thm-period-rings}. Modulo five, $U^2+U-1=(U-2)^2$, which gives the last assertion. This smallest nonreduced example is a family of rotations over a length-two coefficient ring, not two distinct geometric parameters.
+\end{proof}
+
+\section{Why both order conditions are necessary}\label{sec-period-scope}
+The following examples locate the exact boundary of the functor in Definition~\ref{def-period-functor}.
+
+\begin{example}\label{ex-period-nilpotent-scope}
+Geometric exactness alone does not imply global closure. For
+$A=\Q[\epsilon]/(\epsilon^2)$ and $\alpha=-1+\epsilon$, every geometric fibre of $u_\alpha$ has exact order three, but $u_\alpha^3\ne\id$ over $A$.
+\end{example}
+\begin{proof}
+Every map from $A$ to a field kills $\epsilon$. The specialized parameter is $-1$, where $F_3(-1)=0$, so Lemma~\ref{lem-period-closure} gives an order dividing three. The map is not the identity because it sends $(0,0)$ to $(1,0)$. Its order is therefore three. Over $A$, however, $F_3(\alpha)=\alpha+1=\epsilon\ne0$, so Lemma~\ref{lem-period-closure} gives $u_\alpha^3\ne\id$.
+\end{proof}
+
+\begin{example}\label{ex-period-disconnected-scope}
+Exact order over a ring does not imply exact order on every geometric fibre. For $A=\Q\times\Q$ and $\alpha=(-1,1)$, the affine transformation $u_\alpha$ has exact order six over $A$, while its two components have orders three and six. Thus $\alpha\notin\PP_6(A)$, although $u_\alpha^6=\id$.
+\end{example}
+\begin{proof}
+The parameter $-1$ has order three by Example~\ref{ex-period-nilpotent-scope}. At $\alpha=1$, the polynomial $F_6=U^2-1$ vanishes, whereas $F_1=F_2=1$ and $F_3(1)=2$ do not. Lemma~\ref{lem-period-closure} gives exact order six. The order over a product ring is the least common multiple of the component orders, so it is six. The first component violates the geometric condition in Definition~\ref{def-period-functor}.
+\end{proof}
+
+
+\section{Invariant quadrics and their distinct degeneration loci}\label{sec-ring-quadrics}
+The normal form has a canonical invariant polynomial. Its discriminants describe quadratic geometry, whereas Proposition~\ref{prop-ring-faithful-open} describes face incidence; the two loci need not agree.
+
+Use the direction basis $a_0,\ldots,a_{m-1}$ of \eqref{eq-ring-normal-form}, with origin $e_0$, and coordinates $z_0,\ldots,z_{m-1}$. Set
+\[
+ b_i=\alpha_i+2,\qquad c_0=1,\qquad c_j=\prod_{i=0}^{j-1}b_i,
+ \qquad B=\prod_{j=0}^{m-1}c_j.
+\]
+For a list of length $k-1$ let its continuant be
+\begin{equation}\label{eq-ring-continuant}
+ D_0=1,\quad D_1=2,\quad
+ D_k(b_0,\ldots,b_{k-2})=2D_{k-1}-b_{k-2}D_{k-2},
+\end{equation}
+where the shorter terms use the corresponding initial sublists.
+
+\begin{proposition}\label{prop-ring-invariant-quadric}
+Over every commutative ring the invariant polynomials of degree at most two under \eqref{eq-ring-normal-form} are exactly $R\cdot1+R\cdot f$, where
+\begin{equation}\label{eq-ring-invariant-quadric}
+ q(z)=\sum_{i=0}^{m-1}c_i z_i^2-\sum_{i=0}^{m-2}c_{i+1}z_i z_{i+1},
+ \qquad f(z)=q(z)-z_0.
+\end{equation}
+Those vanishing on the vertex orbit are exactly $R\cdot f$. If $H$ is the polar matrix of $q$ and $K$ that of $F(t,z)=q(z)-tz_0$, then
+\begin{equation}\label{eq-ring-quadric-determinants}
+ \det H=B D_m(b_0,\ldots,b_{m-2}),\qquad
+ \det K=-B D_{m-1}(b_1,\ldots,b_{m-2}).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Write $\ell_i=h_i|_{\langle a_0,\ldots,a_{m-1}\rangle}$. Its only nonzero possible values on the basis are
+\[
+ \ell_i(a_{i-1})=1,\qquad \ell_i(a_i)=-2,
+ \qquad\ell_i(a_{i+1})=b_i,
+\]
+with indices outside the range omitted. The polar form of $q$ satisfies $H(v,a_i)=-c_i\ell_i(v)$. For $i>0$ the transformation is $v\mapsto v+\ell_i(v)a_i$, which preserves $q$ and $z_0$. For $i=0$ it is $v\mapsto v+(1+\ell_0(v))a_0$. The change in $q-z_0$ is
+\[
+ -(1+\ell_0)\ell_0+(1+\ell_0)^2-(1+\ell_0)=0.
+\]
+This proves invariance in the polynomial ring, including in characteristic two.
+
+For uniqueness write an invariant polynomial as $q'(v)+L(v)+d$, with $q'$ homogeneous quadratic and $L$ linear. For $i>0$ invariance gives
+\[
+ \ell_i(v)\bigl(H'(v,a_i)+q'(a_i)\ell_i(v)+L(a_i)\bigr)=0.
+\]
+Because $\ell_i$ has a unit coefficient, a linear coordinate change makes it a coordinate and proves it is a non-zero-divisor in the polynomial ring. For $i=0$ the corresponding factor is $1+\ell_0$; multiplication by this polynomial is injective by comparison of the least nonzero homogeneous term of a possible annihilator. Cancelling these factors and comparing homogeneous degrees gives
+\[
+ L(a_i)=0\ (i>0),\quad L(a_0)=-q'(a_0),\quad
+ H'(v,a_i)=-q'(a_i)\ell_i(v)\quad(0\le i<m).
+\]
+Symmetry at neighbouring basis vectors gives $q'(a_{i+1})=b_iq'(a_i)$, and all nonadjacent cross coefficients vanish. Thus every coefficient of $q'$ and $L$ is the corresponding coefficient of $q'(a_0)f$. Since $f(e_0)=0$ and $f$ is invariant, it vanishes on the whole vertex orbit; evaluating at $e_0$ proves the assertion about the constant term.
+
+The matrix $H$ is tridiagonal, with diagonal $2c_i$ and adjacent entries $-c_{i+1}$. Formally factoring $c_i$ from row $i$ leaves diagonal $2$, subdiagonal $-1$ and superdiagonal $-b_i$. Expansion at the last row gives \eqref{eq-ring-continuant} and the first determinant. The $t$ row of $K$ has only one nonzero entry, $-1$ in the $z_0$ column; two expansions give minus the trailing principal minor of $H$, proving the second formula. These calculations are identities in integral polynomial coefficients, so specialization is valid without inverting any $b_i$.
+\end{proof}
+
+\begin{proposition}\label{prop-ring-quadric-loci}
+The integral polynomials
+\[
+ \Delta_q=\frac{BD_m}{2^{[m\text{ odd}]}},\qquad
+ \Delta_F=\frac{-BD_{m-1}(b_1,\ldots,b_{m-2})}{2^{[m+1\text{ odd}]}}
+\]
+define the exact smoothness loci $D(\Delta_q)$ and $D(\Delta_F)$ of the projective quadrics of $q$ and $F$. A centre of the affine polynomial $f$ means a point $o$ with $f(o+v)=q(v)+f(o)$ for all $v$. Its equation is $Ho=e_0$. On $D(\det H)$ it exists uniquely, and if two is invertible,
+\[
+ f(o)=-\frac{D_{m-1}(b_1,\ldots,b_{m-2})}{2D_m}.
+\]
+Over a field where all $b_i$ are nonzero, a centre exists if and only if $\det H\ne0$.
+\end{proposition}
+\begin{proof}
+For a form in an even number of variables use its polar determinant, and for an odd number use the integral half-discriminant, the polar determinant divided by two. The latter is integral because an odd alternating matrix has zero determinant modulo two. The standard characteristic-two half-discriminant criterion is described by \citet[\S2.2, Proposition~2.2]{DolgachevDuncan2018}: if $u$ is the vector of maximal Pfaffians of the polar matrix, the half-discriminant is $q(u)$ in characteristic two. Nonvanishing is exactly nonsingularity of the projective quadric. Indeed a one-dimensional radical is generated by $u$, whereas a radical of dimension at least three has an isotropic nonzero vector over an algebraic closure and all the maximal Pfaffians vanish. In even rank a nonzero polar radical has dimension at least two and similarly contains an isotropic vector. Away from characteristic two the usual polar determinant criterion applies. These facts give the stated fibrewise conditions after inserting \eqref{eq-ring-quadric-determinants}.
+
+The coefficient of $z_0^2$ is one, so the homogeneous quotient ring is free over the polynomial ring in the other variables, with basis $1,z_0$. The projective hypersurface is therefore flat over the parameter base and of finite presentation. The fibrewise smoothness criterion \citep[Tag~01V8]{Stacks} shows that the displayed open subset is exactly the base locus over which the projective quadric is smooth, including after nonreduced base change.
+
+Expanding $f(o+v)$ gives linear term $H(o,v)-z_0(v)$, hence the centre equation. Invertibility gives uniqueness. Over a field with all $b_i\ne0$, a vector in $\ker H$ with first coordinate zero is zero: apply the tridiagonal rows successively, using the nonzero neighbouring coefficients. Thus if $H$ is singular, a nonzero radical vector has nonzero first coordinate and pairs nontrivially with $e_0$. Since $H$ is symmetric, $e_0$ cannot be in its image. This proves necessity as well. If two is invertible, $q(o)=o_0/2$, and the cofactor expression for $(H^{-1})_{00}$ from \eqref{eq-ring-quadric-determinants} gives the stated value of $f(o)$.
+\end{proof}
+
+\begin{example}\label{ex-ring-golden-quadrics}
+The icosahedral polynomial and its discriminant and characteristic-five degeneration below are already given in \citet[Example~66.2 and its proof, pp.~339--340]{Hua2026}. We include that case to compare it with the dodecahedral polynomial and the all-rank formulas above.
+
+In the original three affine coordinates of \eqref{eq-poly-universal}, the icosahedral and dodecahedral invariant polynomials are
+\begin{align*}
+ f_I&=x^2+y^2+z^2-t yz+xy+xz-x-y-z,\\
+ f_D&=x^2+y^2+z^2-t(xy+xz+yz)-x-y-z.
+\end{align*}
+Their direction and compactification discriminants are respectively
+\[
+ (\Delta_{q_I},\Delta_{F_I})=(1,-t-3),\qquad
+ (\Delta_{q_D},\Delta_{F_D})=(t+2,-3(t+2)^2).
+\]
+Thus their direction conics are smooth over the entire golden ring. The compactified icosahedral quadric has its singular fibre only over the prime above five, while the dodecahedral one has its singular fibre only over three. Both singular geometric fibres are cones over smooth conics. Nevertheless all selected incidences remain faithful there, by Theorem~\ref{thm-poly-integral}. In characteristic two these direction conics are smooth but the affine polynomials have no centre.
+\end{example}
+\begin{proof}
+In terms of the direction coordinates, $(x,y,z)=(z_0-z_1,z_1-z_2,z_2)$. Substitute $(b_0,b_1)=(1,t+2)$ or $(t+2,1)$ into Proposition~\ref{prop-ring-invariant-quadric}. Reduction by $t^2+t-1=0$ gives the displayed forms and discriminants. The element $t+2=(t+1)^2$ is a unit because $t(t+1)=1$, while the norm of $t+3$ is five. At the two indicated odd-characteristic fibres the direction polar form is nonsingular and the value at the centre is zero, by Proposition~\ref{prop-ring-quadric-loci}. Translating the centre therefore makes the projective compactification a cone over its smooth direction conic. In characteristic two the odd-rank polar matrix is singular, whereas both $b_i$ are units, so the same proposition excludes a centre.
+\end{proof}
+
+\begin{example}\label{ex-ring-tetrahedral-loci}
+For the tetrahedron, $(b_0,b_1)=(1,1)$ gives $\Delta_q=2$, $\Delta_F=-3$ and $\det H=4$. Thus the direction quadric, compactification, and centre already have different exceptional characteristics in the smallest integral model. Its four vertices and their subset incidences remain faithful over every nonzero ring.
+\end{example}
+\begin{proof}
+Insert $D_2(1)=3$ and $D_3(1,1)=4$ in the determinant formulas. The incidence assertion is also proved directly in Example~\ref{ex-poly-tetrahedron} below, independently of any quadric.
+\end{proof}
+
+
+\begin{remark}[Known descriptions in small characteristic]\label{rem-ring-known-specializations}
+Two descriptions of the icosahedral combinatorics in small characteristic already occur in Grothendieck's notes and Hua's modernization. If $\alpha^2+\alpha+1=0$ in $\F_4$, then
+\[
+ \{U\in M_2(\F_4):\operatorname{tr}U=1,\ \det U=\alpha\}
+\]
+has twelve elements. Conjugation by $\PSL_2(\F_4)=\PGL_2(\F_4)$ gives the rotation action, $U\mapsto U+I$ is antipodism, and the two trace-product values $\alpha$ and $\alpha+1$ describe the two complementary icosahedral graphs \citep[\S I, manuscript pp.~2--15]{Hua83}.
+
+Over $\F_5$, the primitive vectors modulo sign give twelve vertices. Determinants $\pm1$ and $\pm2$ define complementary edge sets, with antipodism induced by multiplication by two. The group preserving this unordered pair is $\GL_2(\F_5)/\{\pm I\}$, of order $240$; its quotient by antipodism is $\PGL_2(\F_5)$, of order $120$ \citep[\S VI, manuscript pp.~52--60]{Hua83}. These descriptions should not be confused with the separate conic-direction theorem for the centred integral icosahedron in \citet[Theorem~66.1, p.~338]{Hua2026}. The all-odd theorem concerns the stabilizers and affine supports of the stated adjoint family; it does not claim these two classical finite descriptions as new.
+\end{remark}
+
+\section{Universal incidence for the nine integral models}\label{sec-poly-integral}
+This section proves Theorem~\ref{thm-poly-integral} and makes the finite calculation's arithmetic content explicit.
+
+\begin{lemma}\label{lem-poly-unit-obstruction}
+Let $A$ be a ring and $f_1,\ldots,f_m\in A$. These coefficients do not vanish simultaneously under any homomorphism $A\to R$ to a nonzero ring if and only if $(f_1,\ldots,f_m)=A$. For $A=\OO$, write $f_i=u_i+v_it$. This ideal is the whole ring if and only if the integer vectors
+\begin{equation}\label{eq-poly-lattice-test}
+ (u_i,v_i),\qquad(v_i,u_i-v_i)\qquad(1\le i\le m)
+\end{equation}
+span $\Z^2$, equivalently the gcd of their $2\times2$ determinants is one.
+\end{lemma}
+\begin{proof}
+A unit-ideal expression for $1$ cannot become zero in a nonzero ring. Conversely, a proper ideal gives the nonzero quotient in which all coefficients vanish. In the golden ring, multiplication by $t$ sends $(u,v)$ to $(v,u-v)$. Since $1,t$ generate $\OO$ over $\Z$, the ideal is exactly the lattice spanned by \eqref{eq-poly-lattice-test}. Integer row and column operations reduce a rank-two integer matrix to Smith normal form; the product of its two invariant factors is the gcd of the maximal minors. The lattice has index one exactly when that gcd is one. In rank less than two the gcd is zero and the ideal is proper.
+\end{proof}
+
+\begin{lemma}\label{lem-poly-flat-tests}
+Work over $A=\Z$ or $\OO$. Represent a point by its homogeneous column $\widehat p=(p,1)$, a line by two columns $u,v$ of an invertible affine matrix, and a plane by a unimodular homogeneous covector $n$. The following coefficient lists test the indicated relations:
+\[
+\begin{array}{c|c}
+\text{relation}&\text{coefficients that must vanish}\\\hline
+ p\in\langle u,v\rangle&\widehat p\wedge u\wedge v\\
+ p\in\ker n&n(\widehat p)\\
+ \langle u,v\rangle\subset\ker n&n(u),n(v).
+\end{array}
+\]
+Distinct points are tested by coordinate differences. Equality of two lines, or of two planes, is tested by all pairwise cross-minors of their Pl\"ucker vectors, or of their covectors, respectively. If each forbidden relation's list generates the unit ideal, then all selected equality and containment relations are unchanged over every nonzero $A$-algebra.
+\end{lemma}
+\begin{proof}
+An invertible affine change takes the line columns to a standard rank-two direct summand. There the wedge equations say precisely that the other coordinates vanish. An invertible change similarly identifies a plane with the kernel of a coordinate covector. These arguments work over every algebra, including nonreduced ones.
+
+For equality tests, the Pl\"ucker vectors and covectors are unimodular. If two such vectors have zero cross-minors, localizing at a unit coordinate makes one a unit multiple of the other. The corresponding direct summands therefore agree locally and hence globally. Over the fraction field one may also normalize representatives: a proportionality factor and its inverse lie in $A$, by applying $A$-linear functionals taking each unimodular vector to one. Thus this normalization introduces no nonunit denominator. Lemma~\ref{lem-poly-unit-obstruction} proves the final assertion for every forbidden equality or containment.
+\end{proof}
+
+\begin{proposition}\label{prop-poly-finite-calculation}
+For the nine parameter pairs of Table~\ref{tab-poly-models}, the matrix orbits have the stated sizes. Their full flag orbits have size $|G_A|$ and contain every incident full flag. Each of their 9,907 forbidden equality or containment tests generates the unit ideal. The detailed numbers are in Table~\ref{tab-poly-unit-tests}.
+\end{proposition}
+\begin{proof}
+Here is the complete finite calculation procedure. It uses the matrices in \eqref{eq-poly-universal}, without a search over parameter values. Encode $u+vt\in\OO$ by $(u,v)$, with the exact multiplication rule
+\begin{equation}\label{eq-poly-pair-arithmetic}
+ (u,v)(r,s)=(ur+vs,us+vr-vs).
+\end{equation}
+For an integer row use pairs with second coordinate zero. Form the three homogeneous $4\times4$ matrices, start a list with the identity, and repeatedly left-multiply each as-yet-unprocessed matrix by the three generators. Append an image only if its sixteen coefficient pairs are new. For each row the queue closes, with the count and greatest shortest-word length $L$ in Table~\ref{tab-poly-models}. Equivalently, if $M_0=\{I\}$ and
+\[
+ M_{j+1}=M_j\cup s_0M_j\cup s_1M_j\cup s_2M_j,
+\]
+then $|M_L|$ is the displayed group order and $M_{L+1}=M_L$. Closure and the fact that all generators are involutions prove that the list is the entire group, not a truncated word ball.
+
+For every matrix take the image of $(0,0,0,1)$, the span of the images of $(1,0,0,0)$ and $(0,0,0,1)$, and the image of the kernel of $(0,0,1,0)$. Identify equal points, line Pl\"ucker vectors and plane covectors by the tests of Lemma~\ref{lem-poly-flat-tests}. This gives precisely the three object counts of Table~\ref{tab-poly-models}. For every point--line, point--plane and line--plane pair apply that lemma's coefficient test. For every distinct same-rank pair apply its equality test. Zero lists give the prescribed incidences; for every nonzero list calculate the gcd specified in Lemma~\ref{lem-poly-unit-obstruction}, or the ordinary coefficient gcd for $A=\Z$. Every gcd is one. Table~\ref{tab-poly-unit-tests} records every such test, including the same-rank comparisons.
+
+Finally list all triples $p\subset\ell\subset\pi$. There are exactly the displayed $|G_A|$ triples. Applying the matrix list to the base flag gives these triples once each. The incidence lists give two endpoints and two containing planes for every line, and two lines for every incident point--plane pair. The three generators change the indicated ranks of the base flag. These last tests are separate from the numerical equality between group and flag counts.
+
+For reproducibility, all loops have now been specified: nine input rows, matrix closure, all unordered same-rank pairs, all cross-rank pairs and all incident triples. All arithmetic is the integer formula \eqref{eq-poly-pair-arithmetic} followed by integer gcd. The exact arithmetic gives the tables and the flag bijections. All matrix words and coefficient lists can also be regenerated from these instructions. The universal conclusion uses the unit identities, not agreement at finitely many primes.
+\end{proof}
+
+\begin{table}[htbp]
+\centering\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Row of Table~\ref{tab-poly-models}&$VV$&$EE$&$FF$&$VE$&$VF$&$EF$&total\\
+\midrule
+Tetrahedron&6&15&6&12&4&12&55\\
+Cube&28&66&15&72&24&48&253\\
+Octahedron&15&66&28&48&24&72&253\\
+Icosahedron&66&435&190&300&180&540&1711\\
+Dodecahedron&190&435&66&540&180&300&1711\\
+Great icosahedron&66&435&190&300&180&540&1711\\
+Great stellated dodecahedron&190&435&66&540&180&300&1711\\
+Great dodecahedron&66&435&66&300&84&300&1251\\
+Small stellated dodecahedron&66&435&66&300&84&300&1251\\
+\bottomrule
+\end{tabular}
+\caption{Unit-ideal tests. The first three columns compare distinct members of the same rank; the next three exclude all nonincident cross-rank pairs. Every listed ideal is the unit ideal.}\label{tab-poly-unit-tests}
+\end{table}
+
+\begin{example}\label{ex-poly-tetrahedron}
+For $a=b=-1$, the points are $0,e_1,e_2,e_3$. The first generator interchanges $0,e_1$ and fixes the other two points; the last two interchange $e_1,e_2$ and $e_2,e_3$. They generate all 24 permutations. The six lines and four planes are the spans of the two- and three-element subsets of this affine frame. In barycentric coordinates a missing vertex has an excluded coordinate equal to one, so every forbidden containment is ruled out over every nonzero ring. This explains the first row directly and illustrates the role of the unit coefficients in the general calculation.
+\end{example}
+
+\begin{proof}[Proof of Theorem~\ref{thm-poly-integral}]
+Proposition~\ref{prop-poly-finite-calculation} gives all the objects, incidences and full flags over $A$. Lemma~\ref{lem-poly-flat-tests} and the unit ideals give the same relations after every nonzero base change. The points $0,e_1,e_2,e_3$ are always selected, since they are successively $0,s_0(0),s_1s_0(0),s_2s_1s_0(0)$. They form an affine frame. The image of $G_A$ is still faithful on the selected points: its permutation of this unchanged finite set is faithful over $A$, and distinct selected points remain distinct over $R$.
+
+The flag bijection gives regularity. The rank changes generate $G_A$, hence give flag connectivity. Lemma~\ref{lem-poly-rigidity} bounds the full incidence group by $|G_A|$. An affine automorphism globally permuting the selected objects injects into that group, since the selected points contain an affine frame. Thus its full group is exactly $G_A$.
+
+For completeness, residue connectivity also follows from the counts. The products $s_0s_1$ and $s_1s_2$ have orders $p$ and $q$, respectively, where the parameter $-1,0,t,t'$ has order $3,4,5,5$. These are exact matrix identities and orders over $A$; faithfulness just proved preserves them over $R$. Two distinct involutions whose product has order $q$ generate a dihedral group of order $2q$. In each table row $|G_A|/|V|=2q$, so this subgroup is the full vertex stabilizer. Likewise $|G_A|/|F|=2p$ gives the full face stabilizer, and the commuting distinct involutions $s_0,s_2$ give the four-element edge stabilizer. Proposition~\ref{prop-poly-residue} proves connectivity of all these residues. Two-rank residues have exactly two flags by thinness, and the full-rank residue has one.
+
+Finally the three displayed coefficient-ring quotients follow by factoring $T^2+T-1$ modulo $2,3,5$: it is irreducible modulo two and three, and is $(T-2)^2$ modulo five. No reduction or invertibility hypothesis has entered the proof.
+\end{proof}
+
+\section{The 25-vertex affine counterexample}\label{sec-poly-five}
+We prove Theorem~\ref{thm-poly-five} by describing all its geometric members.
+
+\begin{lemma}\label{lem-poly-five-group}
+Put $u=x-y$, $v=y-z$, $w=x+y+z$ and $N(u,v)=u^2+uv+v^2$. The orbit of the origin under \eqref{eq-poly-five-generators} is
+\[
+ \mathcal V=\{(u,v,N(u,v)):(u,v)\in\F_5^2\}.
+\]
+The generated group on the first two coordinates is the full affine isometry group $\F_5^2\rtimes O(N)$, of order $300$.
+\end{lemma}
+\begin{proof}
+The change of coordinates is invertible because its determinant is $3$. The three transformations become
+\[
+ (u,v,w)\mapsto(1-u-v,v,w+1-2u-v),
+ \quad(-u,u+v,w),\quad(u+v,-v,w).
+\]
+Each preserves $w=N(u,v)$. The form $N$ is anisotropic: if $v\ne0$, a zero would make $u/v$ a root of $T^2+T+1$, whose discriminant $-3=2$ is a nonsquare in $\F_5$; the case $v=0$ is immediate.
+
+Let $B$ be its polar form. Any affine isometry $p\mapsto Ap+c$ lifts to
+\begin{equation}\label{eq-poly-isometry-lift}
+ (p,w)\longmapsto(Ap+c,w+B(c,Ap)+N(c)).
+\end{equation}
+The six vectors of norm one are
+\begin{equation}\label{eq-poly-six-vectors}
+ D=\{(1,0),(0,1),(-1,1),(-1,0),(0,-1),(1,-1)\}.
+\end{equation}
+An isometry of $N$ is determined by the image of $(1,0)$ and then by one of the two possible images of $(0,1)$ with polar pairing one. Thus $|O(N)|\le12$. The last two displayed transformations generate the six coordinate permutations of $(x,y,z)$; their action on $(u,v)$ is faithful. Together with the first transformation's linear part they generate twelve distinct isometries: that linear part sends $(1,0)$ to $(-1,0)$, which is outside the three-element orbit of $(1,0)$ under the coordinate permutations. Hence they generate $O(N)$ and $|O(N)|=12$.
+
+On $(u,v)$ the product $s_0s_1s_2$ is $(u,v)\mapsto(1+v,u)$. Its square translates by $(1,1)$. Conjugating by $s_1$ gives translation by $(-1,2)$; these two vectors are independent. The group therefore contains all 25 translations and maps onto $O(N)$. Formula~\eqref{eq-poly-isometry-lift} bounds it by $25\cdot12$, proving equality and the asserted vertex orbit.
+\end{proof}
+
+\begin{lemma}\label{lem-poly-five-incidence}
+The selected lines join exactly the pairs of points of $\mathcal V$ whose projected difference has norm one. The selected planes are
+\begin{equation}\label{eq-poly-circle-planes}
+ \Pi_c:\quad w=B(c,p)+1-N(c),\qquad c\in\F_5^2.
+\end{equation}
+Their incidence counts are $25,75,25$, and they satisfy all the thinness and extension conditions of Definition~\ref{def-poly-weak}.
+\end{lemma}
+\begin{proof}
+The $x$-axis projects to $(u,v)=(r,0)$ with $w=r$. Its intersections with $\mathcal V$ have $r^2=r$, hence are precisely $0$ and $(1,0,1)$. The affine isometry group is transitive on unit-distance pairs, so these give all selected lines. A line with nonzero projected direction meets $\mathcal V$ in at most two points, since the quadratic coefficient is nonzero by anisotropy; a vertical line has at most one. Thus different unordered endpoint pairs define different selected lines. There are $25\cdot6/2=75$ of them.
+
+The plane $z=0$ becomes $w=u+2v$, which is $\Pi_{(0,1)}$. Its points on $\mathcal V$ are the unit circle $N(p-(0,1))=1$. Translations give every $\Pi_c$, and distinct centres give distinct planes because $B$ is nondegenerate. Each circle is $c+D$. In the cyclic order displayed in \eqref{eq-poly-six-vectors}, two members of $D$ have unit difference exactly when they are consecutive. This follows by comparing $(1,0)$ with the other five vectors and then using the transitive isometry action. Every plane consequently contains six selected vertices and six selected edges, forming a hexagon.
+
+For the edge with projected endpoints $0,(1,0)$, the circle centres must satisfy
+\[
+ N(c)=1,\qquad B(c,(1,0))=1.
+\]
+In \eqref{eq-poly-six-vectors} the two solutions are $(0,1)$ and $(1,-1)$. Thus every edge lies in exactly two selected planes. At an incident point and plane the hexagon has exactly two incident edges. These facts also show that every partial flag extends.
+\end{proof}
+
+\begin{proposition}\label{prop-poly-five-flags}
+The group of Lemma~\ref{lem-poly-five-group} acts regularly on the full flags, and every vertex residue is two six-cycles. Its origin stabilizer has order twelve and $\langle s_1,s_2\rangle$ has order six.
+\end{proposition}
+\begin{proof}
+At the origin, selected incident edges are indexed by $d\in D$ and selected planes by $c\in D$. They are incident precisely when $B(c,d)=1$, equivalently $N(c-d)=1$. This is the bipartite double cover of the six-cycle on $D$. An even cycle has two such components, each of length six.
+
+The orthogonal group is transitive on $D$; the stabilizer of $(1,0)$ has two elements and interchanges its two neighbouring circle centres. It therefore acts regularly on the twelve flags at the origin. Translations show that the full group acts regularly on all $25\cdot12=300$ flags. The generators change, respectively, the point, line and plane of the base flag. Their generation of the group proves flag connectivity. Lemma~\ref{lem-poly-rigidity} proves that this is the entire incidence automorphism group. The selected vertices include $0,e_1,e_2,e_3$ in the original coordinates, so affine automorphisms inject into it. Finally $\langle s_1,s_2\rangle$ is the six-element coordinate-permutation group, whereas the full point stabilizer is $O(N)$.
+\end{proof}
+
+\begin{lemma}\label{lem-poly-field-basechange}
+A finite affine configuration over a field $k$, with a selected affine frame, has unchanged selected equality and containment relations over every nonzero $k$-algebra. If an affine automorphism over that algebra permutes its selected vertices, it is defined over $k$.
+\end{lemma}
+\begin{proof}
+Every failed equality or containment is witnessed by a nonzero coefficient of a separating affine equation or minor over $k$. This coefficient becomes a unit under any homomorphism from $k$ to a nonzero algebra, so the failure persists. Images of coordinate subspaces under invertible matrices remain split subspaces. For the last assertion, solve for the affine matrix using the images of the selected affine frame. Its inverse frame matrix and its image coordinates have entries in $k$, so the resulting automorphism has entries in $k$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-poly-five}]
+Lemmas~\ref{lem-poly-five-group} and~\ref{lem-poly-five-incidence} and Proposition~\ref{prop-poly-five-flags} prove every assertion over $\F_5$. Lemma~\ref{lem-poly-field-basechange} applies to the frame $0,e_1,e_2,e_3$ and proves all nonzero base changes. Proposition~\ref{prop-poly-residue} gives the two-element vertex fibres.
+\end{proof}
+
+\section{A universal 78-vertex counterexample}\label{sec-poly-fold}
+We first construct a triangular map and then identify pairs of vertices without identifying any edges or triangles. All matrices in this section are projective classes over $\F_{13}$; products act from right to left on vectors.
+
+Put
+\begin{equation}\label{eq-poly-thirteen-matrices}
+ x=\begin{pmatrix}0&1\\12&0\end{pmatrix},\quad
+ y=\begin{pmatrix}1&2\\5&11\end{pmatrix},\quad
+ z=(xy)^{-1},\quad
+ a=\begin{pmatrix}1&10\\5&12\end{pmatrix},\quad
+ h=\begin{pmatrix}1&7\\7&12\end{pmatrix}.
+\end{equation}
+Let $G_0=\PSL_2(\F_{13})$, $U=\langle z\rangle$, and $S=G_0/U$. Define edge and triangle sets by the orbits
+\begin{equation}\label{eq-poly-old-map}
+ \mathcal E=\{\{gU,gxU\}:g\in G_0\},\qquad
+ \mathcal F=\{\{gU,gyU,gy^2U\}:g\in G_0\}.
+\end{equation}
+
+\begin{lemma}\label{lem-poly-matrix-map}
+The elements $x,y$ generate $G_0$; their orders are $2,3$, and $z$ has order seven. The incidence structure \eqref{eq-poly-old-map} has 156 vertices, 546 edges and 364 triangles. Every edge has two incident triangles, and every ordinary vertex link is a seven-cycle.
+\end{lemma}
+\begin{proof}
+Matrix multiplication gives the stated orders. It also gives the explicit projective identity
+\begin{equation}\label{eq-poly-unipotent-word}
+ xyxy^{-1}xyxy^{-1}xy^{-1}xy=
+ \begin{pmatrix}1&1\\0&1\end{pmatrix}.
+\end{equation}
+Powers of this upper unipotent give all upper elementary matrices over $\F_{13}$, and conjugation by $x$ gives all lower ones. Gaussian elimination shows that they generate $\PSL_2(\F_{13})$. Its order is $13(13^2-1)/2=1092$, so $|S|=156$.
+
+The cyclic groups $U$ and $xUx^{-1}$ are distinct groups of prime order seven: conjugating the displayed generator verifies that $xzx^{-1}\notin U$. Their intersection is therefore trivial. It follows that an edge has stabilizer exactly $\langle x\rangle$, giving 546 edges. Since $yU=xU$, all pairs of vertices in the base triangle are selected edges. Its stabilizer acts faithfully on its three vertices. An odd permutation in this stabilizer would fix one vertex and have even order; its point stabilizer is conjugate to $U$, of odd order. Thus the triangle stabilizer is precisely $\langle y\rangle$, giving 364 triangles.
+
+Edge transitivity and the count $3\cdot364=2\cdot546$ give two triangles at every edge. At a vertex there are seven edges and seven triangles. Their bipartite incidence graph is simple and two-regular. The group $U$ is transitive on its seven edge vertices, so it permutes its components transitively. Seven components would each contain only one edge vertex, incompatible with degree two in a simple bipartite graph. Hence this graph is a fourteen-cycle and the ordinary link is a seven-cycle.
+\end{proof}
+
+\begin{lemma}\label{lem-poly-pair-distance}
+The rule $\lambda(gU)=gaU$ is a well-defined fixed-point-free involution commuting with $G_0$. Every vertex has distance five from its image, and
+\[
+ \lambda(\mathcal E)\cap\mathcal E=\varnothing.
+\]
+\end{lemma}
+\begin{proof}
+The equalities $a^2=1$ and $aza^{-1}=z^{-1}$ are direct matrix identities. Since $a\notin U$, they prove the first assertion. By transitivity it suffices to compute at $U$.
+
+Here is a finite matrix verification of the distance, with the complete small quotient table in Table~\ref{tab-poly-cosets}. Normalize a nonzero matrix by making its first nonzero entry equal to one. For each left $U$-orbit on $S$, choose the lexicographically smallest normalized matrix in its double coset. Its neighbours are represented by
+\begin{equation}\label{eq-poly-neighbour-algorithm}
+ gz^j xU,\qquad 0\le j<7.
+\end{equation}
+To assign a representative to an orbit, take the least normalized matrix among $z^i g z^j$, $0\le i,j<7$. Multiplication modulo thirteen gives the table. The two singleton orbits and the 22 seven-element orbits have total size 156, and the displayed distinct double-coset representatives exhaust $S$. The neighbour column gives distances $0,1,2,3,4,5$ with sphere sizes $1,7,21,56,63,8$. The coset $aU$ is the singleton orbit 23, at distance five. One explicit path is the coset of
+\[
+ xz^3xz^3xz^4xz^4x\in aU.
+\]
+This also checks the upper bound independently of the distance column.
+
+Finally $axa^{-1}$ normalizes to $\left(\begin{smallmatrix}1&2\\0&12\end{smallmatrix}\right)$, whose coset belongs to orbit 16 at distance four. Hence $axa^{-1}\notin UxU$, the double coset describing neighbours of $U$. The image under $\lambda$ of the base edge is therefore not a selected edge. Both edge sets are single $G_0$-orbits, because $\lambda$ commutes with $G_0$, so they are disjoint.
+\end{proof}
+
+\begin{table}[p]
+\centering\small
+\begin{tabular}{rcrl}
+\toprule
+$i$&representative&$d$&neighbour orbits\\
+\midrule
+0&$(1,0,0,1)$&0&1\\
+1&$(0,1,1,12)$&1&0,1,2,3,4\\
+2&$(0,1,1,6)$&2&1,3,4,7,8,9,10\\
+3&$(0,1,3,3)$&2&1,2,4,5,6,10\\
+4&$(0,1,4,3)$&2&1,2,3,5,9,11,12\\
+5&$(0,1,1,2)$&3&3,4,6,12,13,16,19\\
+6&$(0,1,3,6)$&3&3,5,10,14,16\\
+7&$(0,1,3,7)$&3&2,8,10,12,15,19,20\\
+8&$(0,1,3,9)$&3&2,7,9,13,15,17,18\\
+9&$(0,1,3,12)$&3&2,4,8,11,13,19,21\\
+10&$(0,1,4,0)$&3&2,3,6,7,16,19,21\\
+11&$(0,1,4,2)$&3&4,9,12,15,17,18,21\\
+12&$(0,1,4,4)$&3&4,5,7,11,15,19,20\\
+13&$(0,1,1,0)$&4&5,8,9,16,17,19,21\\
+14&$(0,1,1,1)$&4&6,14,16,22\\
+15&$(0,1,1,3)$&4&7,8,11,12,18,20\\
+16&$(0,1,1,5)$&4&5,6,10,13,14,21\\
+17&$(0,1,1,7)$&4&8,11,13,18,21,22\\
+18&$(0,1,1,8)$&4&8,11,15,17,22\\
+19&$(0,1,1,9)$&4&5,7,9,10,12,13,21\\
+20&$(0,1,1,10)$&4&7,12,15,20,23\\
+21&$(0,1,9,4)$&4&9,10,11,13,16,17,19\\
+22&$(0,1,3,2)$&5&14,17,18,22\\
+23&$(1,0,10,12)$&5&20\\
+\bottomrule
+\end{tabular}
+\caption{The 24 $U$-orbits on $G_0/U$. A tuple lists the two rows of a matrix. Orbits 0 and 23 are singletons; all others have size seven. The integer $d$ is distance from orbit 0.}\label{tab-poly-cosets}
+\end{table}
+
+\begin{lemma}\label{lem-poly-fold-incidence}
+Let $\overline S=S/\langle\lambda\rangle$ and project each edge and triangle of \eqref{eq-poly-old-map} to subsets of $\overline S$. The edge and triangle projections are injective and have no collapsed vertices. The induced incidence structure has 78 vertices, 546 edges and 364 triangles. Its flag set is naturally the old flag set, and each new vertex link is two seven-cycles.
+\end{lemma}
+\begin{proof}
+Distance five prevents one edge or triangle from containing a paired pair. If two edges have the same image and only one endpoint changes, the changed pair is connected by a path of length two, impossible. If both endpoints change, the second edge is the $\lambda$-image of the first, excluded by Lemma~\ref{lem-poly-pair-distance}. Thus edge projection is injective.
+
+For two triangles with the same projected triple, if some but not all vertices change, an unchanged vertex connects a changed paired pair by a path of length two. If all three change, their edges contradict $\lambda(\mathcal E)\cap\mathcal E=\varnothing$. Triangle projection is therefore injective. If a projected edge is contained in a projected triangle, it equals the image of one of that triangle's old edges. Edge injectivity proves that this is an old edge--triangle incidence. Hence no new such incidence appears, and full flags project bijectively. At a paired vertex, the incident old edges and triangles separate into those at its two preimages; the same injectivity shows there is no cross-incidence. Lemma~\ref{lem-poly-matrix-map} gives two seven-cycles.
+\end{proof}
+
+\begin{proposition}\label{prop-poly-fold-group}
+The full rank-preserving automorphism group of the folded structure has order $2184$ and acts regularly on flags. It is generated by three involutions $r, rL_y, rL_x$, where $L_g$ is left multiplication on $S$ and
+\[
+ \theta(g)=hgh^{-1},\qquad r(gU)=\theta(g)xU.
+\]
+These descend to $\overline S$. The last two generate a dihedral group of order fourteen.
+\end{proposition}
+\begin{proof}
+Matrix multiplication verifies
+\[
+ h^2=1,\quad\theta(x)=x,\quad\theta(y)=y^{-1},\quad
+ \theta(U)=xUx^{-1},\quad
+ \theta(y^2)xU=y^2U,\quad \theta(a)xU=xaU.
+\]
+These identities make $r$ well defined and involutive, show that it preserves the base edge and triangle while exchanging the base edge's endpoints, and show that it commutes with $\lambda$. Since $rL_g r=L_{\theta(g)}$, it preserves all edge and triangle orbits. The triangle stabilizer in $G_0$ is cyclic of order three, so this transposition is not in $G_0$. Thus $\langle G_0,r\rangle$ has order $2184$.
+
+The group $G_0$ is regular on directed edges: a directed-edge stabilizer is $U\cap xUx^{-1}=1$, and there are $2\cdot546=1092$ directed edges. The element $rL_x$ fixes the endpoints of the base edge. It exchanges its two triangles: $r$ preserves the base triangle, whereas $x$ does not, since its triangle stabilizer is $\langle y\rangle$. Hence $\langle G_0,r\rangle$ is transitive, and therefore regular, on all $4\cdot546=2184$ flags. At the base flag $r$, $rL_y$ and $rL_x$ are its point, edge and face changes. They generate the group because they recover $r,L_x,L_y$; this proves flag connectivity.
+
+By Lemma~\ref{lem-poly-fold-incidence} the flag bijection is equivariant, so the same group acts faithfully and regularly after folding. Lemma~\ref{lem-poly-rigidity} makes it the full combinatorial group. The identities for $\theta$ give $(rL_y)^2=(rL_x)^2=1$ and $(rL_y)(rL_x)=L_{y^{-1}x}=L_z$, so they generate a dihedral group of order fourteen. The folded point stabilizer has order $2184/78=28$.
+\end{proof}
+
+\begin{lemma}\label{lem-poly-simplex}
+Let $T$ be a finite set and let $X_R\subset R^T$ be the affine hyperplane $\sum t_v=1$. For nonempty subsets $A,B\subseteq T$, the affine span $X_A$ of the corresponding coordinate sections is a relative affine subspace of dimension $|A|-1$, and
+\[
+ X_A\subseteq X_B\quad\Longleftrightarrow\quad A\subseteq B
+\]
+over every nonzero ring. Every permutation of $T$ extends uniquely to an affine automorphism of $X_R$.
+\end{lemma}
+\begin{proof}
+The subspace $X_A$ is defined by $t_v=0$ for $v\notin A$ and by $\sum_{v\in A}t_v=1$. Choosing one element of $A$ eliminates its coordinate, proving the dimension assertion. Inclusion of subsets gives inclusion of subspaces. Conversely, if $v\in A\setminus B$, its coordinate section lies in $X_A$ but not in $X_B$, since $1\ne0$. The coordinate sections form an affine frame for $X_R$; permuting them gives an affine automorphism and determines it uniquely.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-poly-seventyeight}]
+Apply Lemma~\ref{lem-poly-simplex} to $T=\overline S$ and to the projected edge pairs and triangle triples. Lemma~\ref{lem-poly-fold-incidence} gives all thinness, extension and residue assertions. Proposition~\ref{prop-poly-fold-group} gives the flag action and its two stabilizer orders. Every combinatorial automorphism extends by the simplex lemma, while an affine automorphism globally permuting the coordinate vertices is one of these permutations. This identifies the full geometric group over every nonzero ring. All arguments use literal subset containment, so they persist after any further nonzero base change. Proposition~\ref{prop-poly-residue} gives the two-element fibres.
+\end{proof}
+
+
+\section{Affine supports at every odd modulus}\label{sec-poly-adjoint}
+We prove Theorem~\ref{thm-poly-adjoint-supports} by computing the three geometric stabilizers, their intersections, and their vertex orbits. This also separates the familiar scalar quotient from the further loss of face supports.
+
+\begin{lemma}\label{lem-poly-adjoint-chart}
+Over every $\Z[1/2]$-algebra the trace-zero matrices $a_0=R_0$, $a_1=-R_1$, $a_2=2R_2$ form a basis. In that basis the three $T_i$ are
+\[
+ \begin{pmatrix}-1&1&0\\0&1&0\\0&0&1\end{pmatrix},\qquad
+ \begin{pmatrix}1&0&0\\1&-1&4\\0&0&1\end{pmatrix},\qquad
+ \begin{pmatrix}1&0&0\\0&1&0\\0&1&-1\end{pmatrix}.
+\]
+They are rank-one reflections preserving $q$, and $v_0=a_1+a_2/2$. For $g=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$,
+\begin{equation}\label{eq-poly-adjoint-formula}
+ \det(g)\Ad(g)=
+ \begin{pmatrix}ad+bc&-ac&bd\\-2ab&a^2&-b^2\\2cd&-c^2&d^2\end{pmatrix}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+The columns of $a_0,a_1,a_2$ in $(x,y,z)$ coordinates are $(0,1,1),(1,-1,0),(-2,0,0)$ and have determinant $-2$. Multiplying $gMg^{-1}$ and then multiplying by $\det(g)$ proves \eqref{eq-poly-adjoint-formula}. Substitution of the three $R_i$ gives the matrices. Each difference from the identity has a rank-one direct-summand image, since its nonzero row has a unit coefficient. Conjugation preserves $-\det(M)=q(M)$ and multiplication by $-1$ also preserves $q$. The formula for $v_0=-E_{12}$ follows immediately.
+\end{proof}
+
+\begin{lemma}\label{lem-ring-adjoint-group}
+For odd $N\ge3$, the kernel of $\psi:g\mapsto\det(g)\Ad(g)$ on the determinant-$\{1,-1\}$ subgroup is
+\[
+ \{uI:u^2=1\text{ in }A_N\}.
+\]
+It has $s(N)$ elements. The image has order $2NJ_2(N)/s(N)$ and is generated by $T_0,T_1,T_2$. These generators are involutions, $T_0T_2=T_2T_0$, and $T_0T_1$ has order three.
+\end{lemma}
+\begin{proof}
+Conjugation on all two-by-two matrices has determinant $(\det g)^2(\det g^{-1})^2=1$. Since two is invertible, that module is the direct sum of its scalar line and its trace-zero submodule. The scalar line is fixed, so $\det\Ad(g)=1$ on the latter. Consequently $\det\psi(g)=\det g$ for the two allowed signs. An element in the kernel first has determinant one and then commutes with $E_{12}$ and $E_{21}$. The first commutation makes its lower-left entry zero and its diagonal entries equal; the second makes its upper-right entry zero. Thus it is scalar, with square one, and the converse is immediate.
+
+At an odd prime power the only square roots of one are $1,-1$, because the two factors $u-1,u+1$ differ by the unit two. The Chinese remainder theorem gives $s(N)=2^{\omega(N)}$ roots. There are $J_2(N)$ primitive columns: modulo each prime power $p^k$ the count is $p^{2k}-p^{2k-2}$. Every primitive column admits a determinant-one completion, and its completions differ by adding a unique multiple of that column. There are $N$ of them. Therefore $|\SL_2(A_N)|=NJ_2(N)$. The determinant-minus-one coset has the same size, proving the order formula.
+
+Direct multiplication gives
+\begin{equation}\label{eq-poly-adjoint-rotations}
+ R_0R_1=X=\begin{pmatrix}0&1\\-1&1\end{pmatrix},\quad
+ R_1R_2=Y=\begin{pmatrix}1&1\\0&1\end{pmatrix},\quad
+ XY=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+\end{equation}
+Powers of $Y$ give all upper elementary matrices, and conjugation by $XY$ gives all lower ones. These generate $\SL_2(A_N)$. Indeed, over a prime-power local factor a primitive column has a unit entry, so elementary elimination reduces a determinant-one matrix to the identity; Chinese remainder idempotents perform such operations independently in the factors. Thus $T_0T_1$ and $T_1T_2$ generate the determinant-one image, and $T_2$ supplies the other coset. The $R_i$ square to the identity, $R_0R_2=-R_2R_0$, and $X^3=-I$. Neither $X$ nor $X^2$ is scalar, since each has a unit off-diagonal entry. These identities prove the remaining assertions.
+\end{proof}
+
+\begin{lemma}\label{lem-poly-adjoint-quotients}
+For a primitive column $v=(a,c)^t$ put
+\[
+ M(v)=vv^tJ=\begin{pmatrix}ac&-a^2\\c^2&-ac\end{pmatrix},
+ \qquad J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+Then $M(gv)=\det(g)gM(v)g^{-1}$. The orbit of $v_0$ consists of these $M(v)$, with $M(v)=M(w)$ exactly when $w=uv$ and $u^2=1$. Its stabilizer is $P_0$ of order $2N$, consisting of the distinct matrices
+\begin{equation}\label{eq-poly-adjoint-point-stab}
+ A(\delta,t)=\begin{pmatrix}\delta&0&\delta t\\-2t&1&-t^2\\0&0&1\end{pmatrix},
+ \qquad t\in A_N,\quad\delta\in\{1,-1\}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+The identity $g^tJg=(\det g)J$ proves covariance, and determinant-one matrices are transitive on primitive columns. For a primitive $v$, the row $v^tJ$ is surjective, so the image of $M(v)$ is the free summand $A_Nv$. Equality $M(v)=M(w)$ therefore gives $w=uv$ for a unit $u$. The entries of $M(v)$ generate the unit ideal: if $pa+qc=1$, then $p^2a^2+2pqac+q^2c^2=1$. Hence $M(w)=u^2M(v)=M(v)$ forces $u^2=1$. This proves both the equality criterion and the orbit size $J_2(N)/s(N)$.
+
+If $\psi(g)$ fixes $v_0=M(e_1)$, its first column is $(u,0)^t$ with $u^2=1$. Dividing by $uI$ gives a unique representative $\left(\begin{smallmatrix}1&t\\0&\delta\end{smallmatrix}\right)$. Formula~\eqref{eq-poly-adjoint-formula} gives \eqref{eq-poly-adjoint-point-stab}. Here $T_2=A(-1,0)$ and $T_1=A(-1,-1)$. Their product has order $N$ and the usual inversion relation with either reflection, so they generate all $2N$ matrices. Thus the stabilizer equals $P_0$.
+\end{proof}
+
+\begin{proposition}\label{prop-ring-lines}
+The point-orbit elements on $L$ are exactly $(0,e-1,e)$ for $e^2=e$. The stabilizer $K_1$ is transitive on these $s(N)$ points, and
+\[
+ |K_1|=2s(N),\qquad K_0\cap K_1=\langle T_2\rangle,\qquad |P_1|=4.
+\]
+\end{proposition}
+\begin{proof}
+All orbit points are isotropic. On $L$ their equation is $u(u-1)=0$. Conversely, for an idempotent $e$, the primitive column $(1-e,e)^t$ has image $(0,e-1,e)$. The matrix
+\[
+ g_e=\begin{pmatrix}1-e&-e\\e&1-e\end{pmatrix}
+\]
+has determinant one and carries $v_0$ to that point. On each prime-power factor it is the identity or $\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$; its adjoint action preserves $L$, acting on the line parameter by the identity or by $u\mapsto1-u$. Thus $K_1$ is transitive.
+
+A point-stabilizer matrix $A(\delta,t)$ preserves the direction of $L$ exactly when
+\[
+ A(\delta,t)(0,1,1)=(\delta t,1-t^2,1)
+\]
+is a multiple of $(0,1,1)$. Its last coordinate forces the multiple to be one, and its first forces $t=0$. Hence $K_0\cap K_1=\{1,T_2\}$. Orbit-stabilizer gives $|K_1|=2s(N)$. Finally $T_0,T_2$ are distinct commuting nonidentity involutions, and their product is nonidentity, so $P_1$ has order four.
+\end{proof}
+
+\begin{proposition}\label{prop-ring-planes}
+The plane stabilizer has order $2C(N)/s(N)$ and acts transitively on its $C(N)/s(N)$ point-orbit elements. Moreover
+\[
+ K_0\cap K_2=\langle T_1\rangle,\qquad
+ K_1\cap K_2=\langle T_0\rangle,\qquad |P_2|=6.
+\]
+\end{proposition}
+\begin{proof}
+The polar form is
+\[
+ B((x,y,z),(x',y',z'))=2xx'+yz'+zy'.
+\]
+It is perfect. For $w=(-1/2,1,-1)$ the plane is $\{B(w,-)=1\}$. A linear automorphism preserves the level-one hyperplane of a surjective covector precisely when it preserves the covector: evaluate at one point of value one and on a basis of its kernel. Therefore an isometry preserves $\Pi$ exactly when it fixes $w$.
+
+The matrix representing $-2w$ is
+\[
+ W=\begin{pmatrix}1&-2\\2&-1\end{pmatrix},\qquad W^2=-3I.
+\]
+For a lift $g$ of determinant $\delta$, fixing $w$ means $gW=\delta Wg$. Solving the commutation equations, using only the invertibility of two, gives
+\[
+ g=rI+sW=\begin{pmatrix}r+s&-2s\\2s&r-s\end{pmatrix}.
+\]
+Its determinant is $r^2+3s^2$. Multiplication by $R_0$, which anticommutes with $W$ and has determinant minus one, bijects the determinant-one centralizers with the determinant-minus-one anticommuting lifts. Dividing the combined $2C(N)$ lifts by the scalar kernel proves the stabilizer order.
+
+Substituting $M(a,c)$ into the equation of $\Pi$ gives $a^2-ac+c^2=1$. Such a column is primitive. The invertible change $r=a-c/2$, $s=c/2$ transforms its equation into $r^2+3s^2=1$, and the corresponding $rI+sW$ has first column $(a,c)^t$. This proves transitivity on plane vertices and the count after division by scalar roots.
+
+For $A(\delta,t)$ in the point stabilizer, fixing $w$ gives $\delta(1+2t)=1$ and $t+t^2=0$. The first equation forces $t=0$ for $\delta=1$ and $t=-1$ for $\delta=-1$; both satisfy the second. Thus $K_0\cap K_2=\{1,T_1\}$.
+
+For the remaining intersection, first work over a single odd prime-power factor. Proposition~\ref{prop-ring-lines} gives $K_1=\{1,T_0,T_2,T_0T_2\}$ there. Exactly $1,T_0$ preserve $\Pi$: $T_0$ does so directly, while $T_2(x,y,z)=(-x,y,z)$ does not, and multiplication by $T_0$ does not change this failure. At a general odd modulus each component of an element of $K_1\cap K_2$ must therefore be $1$ or $T_0$. Their three-dimensional determinants are respectively $1,-1$. Since an element of $H_N$ has one global determinant sign, all components must choose the same possibility. This gives $K_1\cap K_2=\{1,T_0\}$.
+
+The generators $T_0,T_1$ preserve $\Pi$, and their product has order three by Lemma~\ref{lem-ring-adjoint-group}. Thus they generate a dihedral group of order six, proving the final assertion.
+\end{proof}
+
+\begin{lemma}\label{lem-ring-norm-count}
+The function $C$ has the multiplicativity and prime-power values in \eqref{eq-ring-norm-count}. For an odd prime power, $C(p^k)/2\ge3$, with equality exactly at $p^k=3,5,7$.
+\end{lemma}
+\begin{proof}
+Multiplicativity follows from the Chinese remainder theorem. At $3^k$, every $s$ gives $1-3s^2\equiv1\pmod3$, with exactly two square roots: each simple root modulo three has a unique lift at each stage. This gives $2\cdot3^k$.
+
+For $p\ne3$, write $\chi$ for the quadratic character, including $\chi(0)=0$. For any nonzero $a$, counting $v^2=t^2-a$ by $(t-v)(t+v)=a$ gives $p-1$ pairs, and therefore $\sum_t\chi(t^2-a)=-1$. It follows that
+\[
+ C(p)=\sum_s(1+\chi(1-3s^2))=p-\chi(-3).
+\]
+At every solution at least one of $2r,6s$ is nonzero modulo $p$. One linear condition on the two next digits consequently gives exactly $p$ lifts at every stage, proving the formula at $p^k$. For $p=3,5,7$ the value $C(p)/2$ is three; at a higher power it increases by the factor $p^{k-1}$. For $p\ge11$, $(p-1)/2\ge5$, so equality is impossible.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-poly-adjoint-supports}]
+The preceding results prove generation, all stabilizer orders and their pairwise intersections. The two-generator parabolics have orders $2N,4,6$, and $P_0\cap P_2=\langle T_1\rangle$, since they lie in the corresponding $K_i$. Together with the commuting end generators this is the rank-three string intersection property. The classical string C-group correspondence \citep[\S2]{MonsonSchulte2008} gives the regular abstract polyhedron of type $\{3,N\}$. Its cell counts are the indices of its parabolics.
+
+The point stabilizer is $P_0$, so the point-support map is bijective. Each other support fibre is $K_i/P_i$, giving \eqref{eq-ring-support-fibres}; division by $|K_i|$ gives the support counts. Plane vertices identify with $K_2/(K_2\cap K_0)$, and $K_2\cap K_0=\langle T_1\rangle\subset P_2$. The intermediate quotient by $P_2$ partitions them into three-element vertex sets, one for each abstract triangular face with that support. The same argument with $K_1\cap K_0=\langle T_2\rangle\subset P_1$ partitions line vertices into pairs. These are assertions about the complete point-orbit intersections with the supports, by Propositions~\ref{prop-ring-lines} and~\ref{prop-ring-planes}.
+
+The triple stabilizer is trivial, because $K_0\cap K_1=\{1,T_2\}$ and $T_2\notin K_2$. The geometric flag orbit is therefore free. Line-support injectivity is equivalent to $s(N)=2$, or to $N$ being a prime power. The plane-support fibre equals
+\[
+ \frac13\prod_{p^k\parallel N}\frac{C(p^k)}2.
+\]
+Every factor is at least three. With two or more prime factors the product divided by three is at least three. With one factor it is one exactly at $N=3,5,7$, by Lemma~\ref{lem-ring-norm-count}. This proves all remaining assertions.
+\end{proof}
+
+\begin{example}\label{ex-ring-support-levels}
+The smallest levels illustrate distinct mechanisms:
+\[
+\begin{array}{c|r|rrr|rr|rr}
+ N&|H_N|&V&E&F&\text{lines}&\text{planes}&\text{edge fibre}&\text{face fibre}\\\hline
+ 3&24&4&6&4&6&4&1&1\\
+ 9&648&36&162&108&162&36&1&3\\
+ 11&1320&60&330&220&330&110&1&2\\
+ 15&1440&48&360&240&180&80&2&3
+\end{array}
+\]
+At level nine the kernel of $\SL_2(A_9)/\{I,-I\}\to\Ad(\SL_2(A_9))$ is trivial, but the plane-support map has fibre three. At level fifteen the points on $L$ have parameters $0,1,6,10$, and its two abstract edges partition these four points into pairs.
+\end{example}
+\begin{proof}
+Insert the values from \eqref{eq-ring-norm-count} into Theorem~\ref{thm-poly-adjoint-supports}. The scalar-kernel assertion follows from Lemma~\ref{lem-ring-adjoint-group}, and the four idempotents modulo fifteen are checked directly or by the two Chinese remainder factors.
+\end{proof}
+
+\begin{proposition}[The general Farey-covering degree]\label{prop-ring-farey-degree}
+If $m\mid n$ and $m,n>2$, the reduction of ordinary Farey maps from level $n$ to level $m$ has degree
+\[
+ [\Gamma(m):\Gamma(n)]=\left(\frac nm\right)^3
+ \prod_{\substack{p\mid n\\p\nmid m}}(1-p^{-2}).
+\]
+In particular the degrees at $15\to3$ and $8\to4$ are $120$ and $8$.
+\end{proposition}
+\begin{proof}
+Elementary matrices give surjectivity of $\SL_2(\Z/n)\to\SL_2(\Z/m)$, using local elimination and the Chinese remainder theorem as in Lemma~\ref{lem-ring-adjoint-group}. The primitive-column count, valid at even as well as odd moduli, gives order $n^3\prod_{p\mid n}(1-p^{-2})$. Since $m,n>2$, the global sign subgroup has order two on both sides and cancels in the ratio. This proves the formula and both numerical examples.
+\end{proof}
+
+\begin{remark}\label{rem-ring-stanier-degree}
+The general count in \citet[Lemma~2.1, p.~6]{Stanier2022} asserts degree $d^3$ for $n=dm$ except for degree four whenever $d=2$. Its displayed candidate kernel matrices have determinant $1-m^2(k^2+rs)$, so arbitrary triples of residues do not always give determinant one. At $n=15,m=3,k=1,r=s=0$ the determinant is seven modulo fifteen. Proposition~\ref{prop-ring-farey-degree} gives the required correction. The familiar odd-prime-power step has degree $p^3$, and the step $4\to2$ has degree four because the sign quotient changes size at level two. For coprime factors both greater than two, the central double-cover proof in the cited paper's Theorem~1.2(ii), p.~7, uses a separate scalar-sign calculation and does not rely on the faulty general count.
+\end{remark}
+
+\section{Integral descent and distinct geometric vertices}\label{sec-ring-descent}
+The faithful parameter rings do not by themselves produce unpinned integral systems of distinct vertices. Grothendieck's question on cote~78, scans~47--49, explicitly allows nonsplit vertex systems, so the obstruction must also allow them.
+
+\begin{lemma}[The rotation character]\label{lem-ring-rotation-character}
+Let a regular cyclic vertex system of degree $n\ge3$ be defined over a characteristic-zero field $K$. Write $b:G_K\to(\Z/n\Z)^\times$ for the Galois action on a geometric generator of its rotation group, and $\chi_n$ for the cyclotomic character. Then
+\[
+ b=\eps\chi_n
+\]
+for a character $\eps:G_K\to\{1,-1\}$. If the system extends over $\Z_p$, the image of $\chi_n$ on inertia is contained in $\{1,-1\}$.
+\end{lemma}
+\begin{proof}
+The barycentre of the $n$ geometric vertices is Galois invariant and fixed by every dihedral symmetry. Taking it as origin gives a faithful two-dimensional linear representation of the rotation group. Choose a generator $c$ over $\overline K$ and a primitive $n$th root $\zeta$. A reflection conjugates $c$ to $c^{-1}$, so its two eigencharacters are invariant as a multiset under inversion. They cannot both be self-inverse, since that would give order at most two. They are therefore $\zeta^r,\zeta^{-r}$, where $(r,n)=1$ by faithfulness.
+
+For $\tau\in G_K$, transport of the representation gives
+\[
+ \{\zeta^{rb(\tau)},\zeta^{-rb(\tau)}\}
+ =\{\zeta^{r\chi_n(\tau)},\zeta^{-r\chi_n(\tau)}\}.
+\]
+Thus $b(\tau)\chi_n(\tau)^{-1}\in\{1,-1\}$. Since $n>2$, this sign is unique, and the quotient of the two characters is the character $\eps$. There is no assumption that $b$ itself takes only two values.
+
+A finite \'etale group scheme over the henselian ring $\Z_p$ becomes constant after an unramified extension: this follows from the henselian equivalence for finite \'etale algebras \citep[Tag~04GK]{Stacks}. Hence $b$ is trivial on inertia, giving the last assertion.
+\end{proof}
+
+\begin{lemma}\label{lem-ring-wild-descent}
+If a regular cyclic vertex system of degree $n$ exists over $\Z_p$ and $p\mid n$, then $(p,n)$ is one of $(2,4),(3,3),(3,6)$.
+\end{lemma}
+\begin{proof}
+Write $n=p^a m$ with $a\ge1$ and $(m,p)=1$. Inertia acts trivially on the $m$th roots of unity and has full image $(\Z/p^a\Z)^\times$ on the $p$-primary roots. For the latter assertion, $\Phi_{p^a}(1+T)$ is monic, is congruent to $T^{p^{a-1}(p-1)}$ modulo $p$, and has constant term $p$. Eisenstein's criterion therefore gives a totally ramified cyclotomic extension of degree $\varphi(p^a)$.
+
+By Lemma~\ref{lem-ring-rotation-character}, this inertia image must be contained in the two global signs modulo $n$. For odd $p$, its order forces $p=3,a=1$. The element that is $-1$ modulo three and $1$ modulo $m$ is a global sign only if $m\mid2$. This gives $n=3,6$. For $p=2$, the cases $a\ge3$ are impossible. If $a=2$, the same argument forces $m=1$, giving $n=4$.
+
+It remains to exclude $p=2,a=1$, so $n=2m$ with odd $m\ge3$. After a finite unramified extension the finite \'etale rotation group and its vertex torsor split, and a chosen generator is an affine matrix over the resulting discrete valuation ring. On the generic fibre its homogenized eigenvalues are
+\[
+ 1,\quad \zeta_{2m}^r,\quad\zeta_{2m}^{-r},\qquad(r,2m)=1.
+\]
+After reduction in characteristic two, the last two are distinct primitive $m$th roots, neither equal to one. The reduced characteristic polynomial is consequently a squarefree divisor of $T^m-1$. Cayley--Hamilton makes the $m$th power of the reduced affine transformation the identity. But it must cyclically permute $2m$ distinct geometric vertices, a contradiction. This excludes every remaining case.
+\end{proof}
+
+\begin{proposition}\label{prop-ring-small-etale-polygons}
+Regular systems exist for $n=3,4$ over $\Z$ and for $n=6$ over $\Z[1/2]$. They may be taken to be the following unions of sections, with rotation $u$ and reflection $j$:
+\[
+\begin{array}{c|l|l|l}
+ n&S&u(x,y)&j(x,y)\\\hline
+ 3&\{(0,0),(1,0),(0,1)\}&(1-x-y,x)&(y,x)\\
+ 4&\{(0,0),(1,0),(1,1),(0,1)\}&(1-y,x)&(y,x)\\
+ 6&\{(1,0),(0,1),(-1,1),(-1,0),(0,-1),(1,-1)\}
+   &(-y,x+y)&(x+y,-y).
+\end{array}
+\]
+The square remains a four-cycle in characteristic two, and the hexagon remains a six-cycle in characteristic three.
+\end{proposition}
+\begin{proof}
+Substitution gives $u^n=j^2=1$ and $juj=u^{-1}$ in each row. Each listed set is one free orbit of the rotation. Three consecutive vertices have successive difference determinant $1$ or $-1$, so they form an affine frame in every fibre. Every dihedral permutation extends as a word in $u,j$, and its affine extension is unique because it is determined on that frame.
+
+For the triangle and square, each difference between distinct listed sections has a coordinate $1$ or $-1$, so the sections remain disjoint after every base change. For the hexagon this holds except for opposite pairs, whose difference coordinates generate $(2)$; those are also disjoint over $\Z[1/2]$. Their unions are therefore finite \'etale of the stated degrees. The same distinctness and the displayed cyclic action prove the two assertions at characteristics dividing $n$.
+\end{proof}
+
+\begin{proposition}\label{prop-ring-finite-flat-polygons}
+For every $n\ge3$ the finite flat group scheme $\mu_n$ has a simply transitive vertex system of length $n$ in the affine plane over $\Z$:
+\[
+ S=\Spec\Z[t]/(t^n-1)\longrightarrow\A^2_{\Z},\qquad t\longmapsto(t,t^{-1}).
+\]
+Its rotation action and inversion extend affinely, and it spans the plane universally. Over every base where $n$ is invertible, this is a regular cyclic vertex system in the sense of Definition~\ref{def-ring-etale-polygon}. In characteristic $p$ at $n=p$, it has only one geometric point. The tame construction is already explicit in Grothendieck's cote~78, scan~48 \citep{Grothendieck78}.
+\end{proposition}
+\begin{proof}
+The immersion has equations $xy=1$, $x^n=1$, and its algebra is free of rank $n$. The transformations $(x,y)\mapsto(ax,a^{-1}y)$ for $a\in\mu_n$ give its simply transitive rotation action; coordinate interchange realizes inversion. The functions $1,t,t^{-1}$ are universally linearly independent: multiply a proposed relation by $t$ and use the basis $1,t,\ldots,t^{n-1}$ of the quotient algebra, with $n\ge3$. Thus the scheme spans its affine plane and the displayed affine extensions are unique. If $n$ is invertible, the derivative $nt^{n-1}$ is a unit on $S$, so $S=\mu_n$ is finite \'etale; all its geometric vertices are distinct, and the group-scheme action gives precisely the allowed cyclic descent. In characteristic $p$ at $n=p$, its equation is $(t-1)^p=0$, proving the last assertion.
+\end{proof}
+
+
+\begin{proof}[Proof of Theorem~\ref{thm-ring-integral-descent}]
+For $\Z_p$, Lemma~\ref{lem-ring-wild-descent} proves the necessary restriction when $p$ divides $n$. If $p\nmid n$, Proposition~\ref{prop-ring-finite-flat-polygons} gives a finite \'etale system. Proposition~\ref{prop-ring-small-etale-polygons} gives all three exceptional pairs. This proves part~\textup{(a)} without requiring either the vertex scheme or the rotation group to split.
+
+For $\Z[1/M]$, base change to $\Z_p$ is available for every prime $p\nmid M$. If such a prime divides $n$, part~\textup{(a)} forces $n=3,4,6$. The case $n=6$ also forces two to divide $M$, because a six-vertex system cannot extend to $\Z_2$. Apart from these cases, every prime divisor of $n$ must divide $M$. Conversely, the explicit triangle and square exist over $\Z$, the hexagon exists whenever two is inverted, and the $\mu_n$ construction is finite \'etale whenever $n$ is a unit. This proves part~\textup{(b)} and its stated special cases. Over $\Q$, $n$ is always invertible, so every degree occurs. Proposition~\ref{prop-ring-finite-flat-polygons} proves part~\textup{(c)}.
+\end{proof}
+
+\begin{remark}\label{rem-ring-cycle-descent}
+A chosen cyclic graph with only dihedral changes of its labelling would be extra descent data. For that different notion the Galois action $b$ in Lemma~\ref{lem-ring-rotation-character} would itself take only the values $\pm1$, forcing a primitive rotation trace to be rational over $\Q$. Its rational degrees would then be only $3,4,6$. Grothendieck's construction on scan~48 permits the cyclotomic action on $\mu_n$ for every $n$, so it is the cyclic-group notion of Definition~\ref{def-ring-etale-polygon} that is used here. We make no assertion that all forms of this object are classified by the existence theorem.
+\end{remark}
+
+\section{Consequences and remaining questions}\label{sec-ring-consequences}
+The faithful polygon parameter scheme, the quadratic smoothness locus, and the faithful-incidence locus answer different parts of Grothendieck's programme. The first keeps a global finite-order equation and an exact-order condition on every geometric fibre. The second is determined by the two continuants and their half-discriminants. The third is a collection of determinantal nonincidence conditions for a specified abstract quotient. The integral examples show that degeneration of a quadric need not destroy any selected face. The two weak configurations show that global flag connectivity does not replace residual connectivity. The all-odd adjoint theorem then quantifies a further defect: several abstract edges or triangles can partition the points of one common supporting subspace even though the full geometric flag has trivial stabilizer.
+
+For this adjoint family the support classification is complete at every odd modulus. The characteristic-two problem remains separate: the scalar and trace-zero modules no longer split, the displayed reflection basis has determinant minus two, and the three-dimensional determinant-sign argument cannot simply be repeated. A characteristic-two substitute must specify its representation and its intended geometric supports before an analogous injectivity question can be posed.
+
+The polygon theorem classifies the pinned proper branch of \eqref{eq-period-rotation}. The other determinant branch discussed on cote~78, scans~84--86, and full descent without a chosen flag are different functors. Theorem~\ref{thm-ring-integral-descent} classifies the possible degrees for the regular cyclic vertex-system problem over $\Z$, $\Z[1/2]$ and every $\Z_p$, while leaving the isomorphism classes of its forms separate. The finite-flat examples explain why replacing distinct vertices by length changes that question. Likewise the finite-type obstruction for infinite incidence structures does not obstruct the finite schemes of representations or the finite faithful-incidence opens constructed here.
+
+No theorem above classifies all regular polyhedra over finite fields or all regular maps over finite rings. The current triangular-modular-curve announcements discussed in Section~1 concern that broader programme. The concrete questions left here are the even-modulus support model, the other polygon branch, and the forms and descent of more general vertex systems. The obstruction in each has been identified; none is an unproved step in the main theorems.
+
+\subsection*{Method and records}
+The earlier counterexamples and integral constructions were produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026. The posted version records a prepublication review by Claude Opus~5.5 (Anthropic), effort max, on 30 November 2026, covering its proofs, source comparisons and finite computations, including 9,907 unit-ideal tests. That review belongs to the earlier version. The present general support theorem, proof reconstructions, literature comparison and text were produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode on 2 December 2026. Separate instances of that same model reconstructed the all-odd support theorem and the polygon functor before opening their candidate proofs, and independently reconstructed the two finite counterexamples and the nine integral models from their statements. These are same-model checks. The review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 3 December 2026 checked the objections to the posted version, distinguished the two source questions about parabolic quotients, reopened the affected citations, reproduced the finite certificates, and restored the publication and credit statements. On 4~December~2026 the abstract was rewritten, the first paragraph of the first section revised and two sentences added here, by Claude Fable~5.2 (Anthropic) at effort max, without change to any statement or proof. This paper belongs to \emph{Shapes and stratifications, II: combinatorial geometry and topology, conformal surgery, and his teaching}. No human has checked the mathematics or text.
+
+The exact computations are named \emph{Affine polyhedron certificates} and \emph{Faithful polygon parameter checks} in the \href{\workbenchurl}{series workbench}. They enumerate the finite groups and incidences, verify integral unit ideals, test the adjoint support stabilizers at all odd levels from three through thirty-five and at level 105, and compare polygon closure with direct affine iteration over finite fields, residue rings and rings with nilpotents. Known tetrahedral and small-order examples serve as positive controls. False connected-residue, universal-support-injectivity, and nilpotent-closure assertions are rejected by the same definitions-based tests. Each delivered program has an isolated replay with only its delivered inputs. These finite checks support the uniform arguments; they do not prove the assertions at untested moduli or all coefficient rings by extrapolation. Nothing here is claimed to be a formal verification in a proof assistant.
+
+The permanent address of the statement, source and checking records is \url{\recordurl}. This AI-produced text is dedicated to the public domain under CC0~1.0.
+
+\begin{thebibliography}{99}
+
+\bibitem[Bokowski and Kevin H.(2025)]{BokowskiKevin2025}
+Bokowski, J., \& Kevin H. (2025). Polyhedral embeddings of triangular regular maps of genus $g$, $2\leq g\leq14$, and neighborly spatial polyhedra. \emph{Symmetry, 17}(4), Article 622. \url{https://doi.org/10.3390/sym17040622}
+
+\bibitem[Borger and de Smit(2018)]{BorgerDeSmit2018}
+Borger, J., \& de Smit, B. (2018). \emph{Explicit class field theory and the algebraic geometry of $\Lambda$-rings} [Preprint]. arXiv:1809.02295. \url{https://arxiv.org/abs/1809.02295}
+
+\bibitem[Dolgachev and Duncan(2018)]{DolgachevDuncan2018}
+Dolgachev, I., \& Duncan, A. (2018). Regular pairs of quadratic forms on odd-dimensional spaces in characteristic 2. \emph{Algebra \& Number Theory, 12}(1), 99--132. \url{https://doi.org/10.2140/ant.2018.12.99}
+
+\bibitem[\emph{Counterexamples and integral models}(2026)]{EarlierPolyhedra2026}
+\emph{Counterexamples and integral models for Grothendieck's regular-polyhedron axioms}. (2026) [AI-produced preprint]. Hexagon:2612.00011. \url{https://hexagonmath.org/2612.00011}
+
+\bibitem[Grothendieck(1984/1997)]{GrothendieckEsquisse}
+Grothendieck, A. (1997). Sketch of a programme. In L. Schneps \& P. Lochak (Eds.), \emph{Geometric Galois actions 1} (London Mathematical Society Lecture Note Series, Vol.~242, pp.~243--283). Cambridge University Press. (Original manuscript written 1984.) \url{https://wstein.org/sga/circle/EsquisseEng.pdf}
+
+\bibitem[Grothendieck(n.d.-a)]{Grothendieck70}
+Grothendieck, A. (n.d.-a). \emph{Notes on geometric realizations of combinatorial structures} [Unpublished manuscript, cote~70; descriptive title]. Archives Grothendieck, Universit\'e de Montpellier. \url{https://grothendieck.umontpellier.fr/70.pdf}
+
+\bibitem[Grothendieck(n.d.-b)]{Grothendieck72}
+Grothendieck, A. (n.d.-b). \emph{Regular polyhedra and hyperpolyhedra} [Unpublished manuscript, cote~72; descriptive title]. Archives Grothendieck, Universit\'e de Montpellier. \url{https://grothendieck.umontpellier.fr/72.pdf}
+
+\bibitem[Grothendieck(n.d.-c)]{Grothendieck78}
+Grothendieck, A. (n.d.-c). \emph{Notes on regular polygons} [Unpublished manuscript, cote~78; descriptive title]. Archives Grothendieck, Universit\'e de Montpellier. \url{https://grothendieck.umontpellier.fr/78.pdf}
+
+\bibitem[Hua(2026a)]{Hua2026}
+Hua, M. (2026a). \emph{\'Enonc\'es des notes de travail de Grothendieck d\'emontr\'es en Lean~4, et questions ouvertes} (Version~3) [Edition and mathematical commentary]. Hexagon:2611.00125v3. \url{https://hexagonmath.org/2611.00125v3}
+
+\bibitem[Hua(2026b)]{Hua83}
+Hua, M. (2026b). \emph{Icosa\`edres, bi-icosa\`edres et alg\`ebres d'Azumaya de rang~4: Lecture modernis\'ee du dossier~83} [Edition and mathematical commentary; descriptive title]. Grothendieck project. \url{https://github.com/Commutator-IO/grothendieck-project/blob/main/transcripts/83/83.modern.tex}
+
+\bibitem[Huck(2009)]{Huck2009}
+Huck, C. (2009). A note on affinely regular polygons. \emph{European Journal of Combinatorics, 30}, 387--395. \url{https://doi.org/10.1016/j.ejc.2008.05.001}
+
+\bibitem[Ji(2023)]{Ji2023}
+Ji, C. (2023). \emph{A note on regular polyhedra over finite fields} [Preprint]. arXiv:2304.03345. \url{https://arxiv.org/abs/2304.03345}
+
+\bibitem[Ji(2026)]{JiVoight2026}
+Ji, C. (2026, September 23). \emph{Regular polyhedra over finite fields and triangular modular curves} [Seminar announcement; joint work with J. Voight]. Algebraic Geometry Seminar, University of Michigan. \url{https://events.umich.edu/event/149714}
+
+\bibitem[Monson(1991)]{Monson1991}
+Monson, B. (1991). Regular maps constructed from linear groups [Report of joint work with A. Ivi\'c Weiss]. In \emph{Diskrete Geometrie} (Tagungsbericht 24/1991, p.~11). Mathematisches Forschungsinstitut Oberwolfach. \url{https://oda.mfo.de/handle/mfo/599}
+
+\bibitem[Monson and Schulte(2008)]{MonsonSchulte2008}
+Monson, B., \& Schulte, E. (2008). \emph{Modular reduction in abstract polytopes} [Preprint]. arXiv:0805.1479. \url{https://arxiv.org/abs/0805.1479}
+
+\bibitem[The Stacks Project Authors(2026)]{Stacks}
+The Stacks Project Authors. (2026). \emph{The Stacks Project}. Tags~01HS, 01I3, 01V8, 04GK, and 054K. \url{https://stacks.math.columbia.edu}
+
+\bibitem[Stanier(2022a)]{StanierThesis2022}
+Stanier, M. (2022a). \emph{Farey maps, spectra and integer continued fractions} [Doctoral thesis, The Open University]. \url{https://doi.org/10.21954/ou.ro.00014cd6}
+
+\bibitem[Stanier(2022b)]{Stanier2022}
+Stanier, M. (2022b). Regular coverings and parallel products of Farey maps. \emph{Acta Mathematica Universitatis Comenianae, 91}(1), 1--18. \url{https://www.iam.fmph.uniba.sk/amuc/ojs/index.php/amuc/article/view/1723}
+
+\bibitem[Tangsupphathawat et~al.(2018)]{Tangsupphathawat2018}
+Tangsupphathawat, P., Komatsu, T., \& Laohakosol, V. (2018). Minimal polynomials of algebraic cosine values, II. \emph{Journal of Integer Sequences, 21}, Article 18.9.5. \url{https://cs.uwaterloo.ca/journals/JIS/VOL21/Laohakosol/lao8.html}
+
+\bibitem[Vince(1983)]{Vince1983}
+Vince, A. (1983). Combinatorial maps. \emph{Journal of Combinatorial Theory, Series B, 34}(1), 1--21. \url{https://doi.org/10.1016/0095-8956(83)90002-3}
+
+\end{thebibliography}
+
+\end{document}

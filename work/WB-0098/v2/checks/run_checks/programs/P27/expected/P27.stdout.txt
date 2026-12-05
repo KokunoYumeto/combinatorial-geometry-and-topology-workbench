@@ -1,0 +1,646 @@
+{
+  "status": "PASS",
+  "provenance": "new definition-based implementation, source-informed, not blind",
+  "universal_rows": [
+    {
+      "model": "tetrahedron",
+      "modulus": 0,
+      "parameters": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "group": 24,
+      "vertices": 4,
+      "lines": 6,
+      "planes": 4,
+      "flags": 24,
+      "max_shortest_word": 6,
+      "unit_ideal_tests": {
+        "vertex_plane": 4,
+        "vertex_line": 12,
+        "line_plane": 12,
+        "distinct_vertices": 6,
+        "distinct_lines": 15,
+        "distinct_planes": 6
+      },
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        -1,
+        0
+      ],
+      "seconds": 0.014
+    },
+    {
+      "model": "cube",
+      "modulus": 0,
+      "parameters": [
+        [
+          0,
+          0
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "group": 48,
+      "vertices": 8,
+      "lines": 12,
+      "planes": 6,
+      "flags": 48,
+      "max_shortest_word": 9,
+      "unit_ideal_tests": {
+        "vertex_plane": 24,
+        "vertex_line": 72,
+        "line_plane": 48,
+        "distinct_vertices": 28,
+        "distinct_lines": 66,
+        "distinct_planes": 15
+      },
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        0,
+        0
+      ],
+      "seconds": 0.041
+    },
+    {
+      "model": "octahedron",
+      "modulus": 0,
+      "parameters": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "group": 48,
+      "vertices": 6,
+      "lines": 12,
+      "planes": 8,
+      "flags": 48,
+      "max_shortest_word": 9,
+      "unit_ideal_tests": {
+        "vertex_plane": 24,
+        "vertex_line": 48,
+        "line_plane": 72,
+        "distinct_vertices": 15,
+        "distinct_lines": 66,
+        "distinct_planes": 28
+      },
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        -1,
+        0
+      ],
+      "seconds": 0.035
+    },
+    {
+      "model": "icosahedron",
+      "modulus": 0,
+      "parameters": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 20,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {
+        "vertex_plane": 180,
+        "vertex_line": 300,
+        "line_plane": 540,
+        "distinct_vertices": 66,
+        "distinct_lines": 435,
+        "distinct_planes": 190
+      },
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        -1,
+        0
+      ],
+      "seconds": 0.157
+    },
+    {
+      "model": "dodecahedron",
+      "modulus": 0,
+      "parameters": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "group": 120,
+      "vertices": 20,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {
+        "vertex_plane": 180,
+        "vertex_line": 540,
+        "line_plane": 300,
+        "distinct_vertices": 190,
+        "distinct_lines": 435,
+        "distinct_planes": 66
+      },
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        0,
+        1
+      ],
+      "seconds": 0.197
+    },
+    {
+      "model": "great_icosahedron",
+      "modulus": 0,
+      "parameters": [
+        [
+          -1,
+          0
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 20,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {
+        "vertex_plane": 180,
+        "vertex_line": 300,
+        "line_plane": 540,
+        "distinct_vertices": 66,
+        "distinct_lines": 435,
+        "distinct_planes": 190
+      },
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        -1,
+        0
+      ],
+      "seconds": 0.161
+    },
+    {
+      "model": "great_stellated_dodecahedron",
+      "modulus": 0,
+      "parameters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "group": 120,
+      "vertices": 20,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {
+        "vertex_plane": 180,
+        "vertex_line": 540,
+        "line_plane": 300,
+        "distinct_vertices": 190,
+        "distinct_lines": 435,
+        "distinct_planes": 66
+      },
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        -1,
+        -1
+      ],
+      "seconds": 0.214
+    },
+    {
+      "model": "small_stellated_dodecahedron",
+      "modulus": 0,
+      "parameters": [
+        [
+          -1,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 9,
+      "unit_ideal_tests": {
+        "vertex_plane": 84,
+        "vertex_line": 300,
+        "line_plane": 300,
+        "distinct_vertices": 66,
+        "distinct_lines": 435,
+        "distinct_planes": 66
+      },
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        -1,
+        -1
+      ],
+      "seconds": 0.146
+    },
+    {
+      "model": "great_dodecahedron",
+      "modulus": 0,
+      "parameters": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 9,
+      "unit_ideal_tests": {
+        "vertex_plane": 84,
+        "vertex_line": 300,
+        "line_plane": 300,
+        "distinct_vertices": 66,
+        "distinct_lines": 435,
+        "distinct_planes": 66
+      },
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        0,
+        1
+      ],
+      "seconds": 0.157
+    }
+  ],
+  "fibres": [
+    {
+      "model": "icosahedron",
+      "modulus": 2,
+      "parameters": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 20,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        1,
+        0
+      ],
+      "seconds": 0.095
+    },
+    {
+      "model": "dodecahedron",
+      "modulus": 2,
+      "parameters": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "group": 120,
+      "vertices": 20,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        0,
+        1
+      ],
+      "seconds": 0.126
+    },
+    {
+      "model": "great_icosahedron",
+      "modulus": 2,
+      "parameters": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 20,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        1,
+        0
+      ],
+      "seconds": 0.092
+    },
+    {
+      "model": "great_stellated_dodecahedron",
+      "modulus": 2,
+      "parameters": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "group": 120,
+      "vertices": 20,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        1,
+        1
+      ],
+      "seconds": 0.131
+    },
+    {
+      "model": "small_stellated_dodecahedron",
+      "modulus": 2,
+      "parameters": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 9,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        1,
+        1
+      ],
+      "seconds": 0.073
+    },
+    {
+      "model": "great_dodecahedron",
+      "modulus": 2,
+      "parameters": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 9,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        0,
+        1
+      ],
+      "seconds": 0.046
+    },
+    {
+      "model": "icosahedron",
+      "modulus": 5,
+      "parameters": [
+        [
+          4,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 20,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        4,
+        0
+      ],
+      "seconds": 0.055
+    },
+    {
+      "model": "dodecahedron",
+      "modulus": 5,
+      "parameters": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "group": 120,
+      "vertices": 20,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        0,
+        1
+      ],
+      "seconds": 0.074
+    },
+    {
+      "model": "great_icosahedron",
+      "modulus": 5,
+      "parameters": [
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 20,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        4,
+        0
+      ],
+      "seconds": 0.053
+    },
+    {
+      "model": "great_stellated_dodecahedron",
+      "modulus": 5,
+      "parameters": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "group": 120,
+      "vertices": 20,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 15,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        4,
+        4
+      ],
+      "seconds": 0.063
+    },
+    {
+      "model": "small_stellated_dodecahedron",
+      "modulus": 5,
+      "parameters": [
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 9,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        4,
+        4
+      ],
+      "seconds": 0.048
+    },
+    {
+      "model": "great_dodecahedron",
+      "modulus": 5,
+      "parameters": [
+        [
+          0,
+          1
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "group": 120,
+      "vertices": 12,
+      "lines": 30,
+      "planes": 12,
+      "flags": 120,
+      "max_shortest_word": 9,
+      "unit_ideal_tests": {},
+      "all_residues_connected": true,
+      "face_rotation_trace": [
+        0,
+        1
+      ],
+      "seconds": 0.052
+    }
+  ],
+  "universal_unit_ideal_tests": 9907,
+  "controls": {
+    "known_tetrahedron_counts": true,
+    "inherited_swapped_stellation_labels_rejected": true,
+    "mod5_is_nonreduced_quadratic_ring": true,
+    "nonunit_incidence_negative_control": true
+  }
+}
+

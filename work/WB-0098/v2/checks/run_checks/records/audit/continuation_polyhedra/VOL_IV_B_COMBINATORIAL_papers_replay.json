@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "classification": "computation or formal certificate: computational reproduction, not a fresh independent proof",
+  "date": "2026-12-03",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "command": "python -I -S ring_reproof.py",
+  "initial_inputs": [
+    "ring_reproof.py"
+  ],
+  "seconds": 0.8522414979997848,
+  "results": [
+    {
+      "file": "ring_incidence_certificates.json",
+      "sha256": "033cb3191ccdc23c760c4f47503012306818b399a8b06154b44734700f235be0",
+      "bytes": 526664,
+      "same_as_checkpoint11": true
+    },
+    {
+      "file": "ring_finite_witnesses.json",
+      "sha256": "0e792b7e5a9499e2d092c0481160cc2bb445678210598c043781574cb5adcdc8",
+      "bytes": 748601,
+      "same_as_checkpoint11": true
+    },
+    {
+      "file": "ring_reproof_results.json",
+      "sha256": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c",
+      "bytes": 9135,
+      "same_as_checkpoint11": true
+    }
+  ]
+}

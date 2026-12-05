@@ -1,0 +1,32 @@
+{
+  "input_sha256": "c818cbe9b0f69c363eefbd030ac2f382a0fc6cf7c6cd2ddf42ab9e57f3d58ab7",
+  "records": [
+    {
+      "bytes": 10725,
+      "name": "VERDICTS.tsv",
+      "sha256": "7c96a54079b132efa91ae5bf712b86903db84b7974ec13f594f0ede185e7d883"
+    },
+    {
+      "bytes": 5036,
+      "name": "SOURCE_CHECKS.tsv",
+      "sha256": "8e850a78f69569c8bf405257cc209a3d1c91a816b198cb18fcdbbb8695e25a4b"
+    },
+    {
+      "bytes": 5446,
+      "name": "SOURCE_FILE_HASHES.tsv",
+      "sha256": "af1f895fc8abc13a4f0dcda6817e4b7cf27c05249606aed8d8f36a1088aa3663"
+    },
+    {
+      "bytes": 19755,
+      "name": "REVIEW.md",
+      "sha256": "d042d04450e0c200dc791fee11d812b544baaf5f8a261a113661de5890d3ec56"
+    },
+    {
+      "bytes": 42200,
+      "name": "CHECK_EVENTS.tsv",
+      "sha256": "7a243326a0afca473a9f01c3dddbeeacb8784af717814dae696c852e24296cfc"
+    }
+  ],
+  "scope": "Exports archived authored metadata and review text byte for byte. Historical reading, checking, independence, and source-hash records remain historical; this export does not repeat those actions.",
+  "status": "PASS"
+}

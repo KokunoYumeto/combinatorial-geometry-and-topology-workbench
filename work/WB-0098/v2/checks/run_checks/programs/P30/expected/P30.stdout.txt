@@ -1,0 +1,1495 @@
+{
+  "A": {
+    "moduli": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "powers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "residue_ring_closure_comparisons": 19440
+  },
+  "B": {
+    "false_all_supports_injective_control_rejected": true,
+    "levels": [
+      {
+        "edge_fibre": 1,
+        "face_fibre": 1,
+        "n": 3,
+        "points_per_line": 2,
+        "points_per_plane": 3,
+        "vertices": 4
+      },
+      {
+        "edge_fibre": 1,
+        "face_fibre": 1,
+        "n": 5,
+        "points_per_line": 2,
+        "points_per_plane": 3,
+        "vertices": 12
+      },
+      {
+        "edge_fibre": 1,
+        "face_fibre": 1,
+        "n": 7,
+        "points_per_line": 2,
+        "points_per_plane": 3,
+        "vertices": 24
+      },
+      {
+        "edge_fibre": 1,
+        "face_fibre": 3,
+        "n": 9,
+        "points_per_line": 2,
+        "points_per_plane": 9,
+        "vertices": 36
+      },
+      {
+        "edge_fibre": 1,
+        "face_fibre": 2,
+        "n": 11,
+        "points_per_line": 2,
+        "points_per_plane": 6,
+        "vertices": 60
+      },
+      {
+        "edge_fibre": 2,
+        "face_fibre": 3,
+        "n": 15,
+        "points_per_line": 4,
+        "points_per_plane": 9,
+        "vertices": 48
+      },
+      {
+        "edge_fibre": 2,
+        "face_fibre": 3,
+        "n": 21,
+        "points_per_line": 4,
+        "points_per_plane": 9,
+        "vertices": 96
+      },
+      {
+        "edge_fibre": 1,
+        "face_fibre": 5,
+        "n": 25,
+        "points_per_line": 2,
+        "points_per_plane": 15,
+        "vertices": 300
+      },
+      {
+        "edge_fibre": 1,
+        "face_fibre": 9,
+        "n": 27,
+        "points_per_line": 2,
+        "points_per_plane": 27,
+        "vertices": 324
+      },
+      {
+        "edge_fibre": 2,
+        "face_fibre": 6,
+        "n": 33,
+        "points_per_line": 4,
+        "points_per_plane": 18,
+        "vertices": 240
+      },
+      {
+        "edge_fibre": 2,
+        "face_fibre": 3,
+        "n": 35,
+        "points_per_line": 4,
+        "points_per_plane": 9,
+        "vertices": 288
+      }
+    ]
+  },
+  "C": {
+    "edges": 75,
+    "false_connected_residue_control_rejected": true,
+    "flags": 300,
+    "planes": 25,
+    "residue_components": [
+      6,
+      6
+    ],
+    "vertices": 25
+  },
+  "D": {
+    "disjoint_edge_orbits": true,
+    "distance_histogram": {
+      "0": 1,
+      "1": 7,
+      "2": 21,
+      "3": 56,
+      "4": 63,
+      "5": 8
+    },
+    "double_coset_neighbours": [
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            1,
+            9
+          ],
+          [
+            0,
+            1,
+            3,
+            9
+          ],
+          [
+            0,
+            1,
+            3,
+            12
+          ],
+          [
+            0,
+            1,
+            9,
+            4
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            1,
+            9
+          ],
+          [
+            0,
+            1,
+            3,
+            3
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            4,
+            4
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            8
+          ],
+          [
+            0,
+            1,
+            1,
+            10
+          ],
+          [
+            0,
+            1,
+            3,
+            7
+          ],
+          [
+            0,
+            1,
+            3,
+            9
+          ],
+          [
+            0,
+            1,
+            4,
+            2
+          ],
+          [
+            0,
+            1,
+            4,
+            4
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          1,
+          3
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            9,
+            4
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          1,
+          5
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            12
+          ],
+          [
+            0,
+            1,
+            3,
+            3
+          ],
+          [
+            0,
+            1,
+            3,
+            7
+          ],
+          [
+            0,
+            1,
+            3,
+            9
+          ],
+          [
+            0,
+            1,
+            3,
+            12
+          ],
+          [
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            4,
+            3
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          1,
+          6
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            8
+          ],
+          [
+            0,
+            1,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            9
+          ],
+          [
+            0,
+            1,
+            4,
+            2
+          ],
+          [
+            0,
+            1,
+            9,
+            4
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          1,
+          7
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            9
+          ],
+          [
+            0,
+            1,
+            4,
+            2
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          1,
+          8
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            7
+          ],
+          [
+            0,
+            1,
+            3,
+            12
+          ],
+          [
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            4,
+            4
+          ],
+          [
+            0,
+            1,
+            9,
+            4
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          1,
+          9
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            1,
+            10
+          ],
+          [
+            0,
+            1,
+            3,
+            7
+          ],
+          [
+            0,
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            0,
+            10,
+            12
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          1,
+          10
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            6
+          ],
+          [
+            0,
+            1,
+            1,
+            12
+          ],
+          [
+            0,
+            1,
+            3,
+            3
+          ],
+          [
+            0,
+            1,
+            4,
+            3
+          ],
+          [
+            1,
+            0,
+            0,
+            1
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          1,
+          12
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            1,
+            8
+          ],
+          [
+            0,
+            1,
+            3,
+            2
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          3,
+          2
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            1,
+            6
+          ],
+          [
+            0,
+            1,
+            1,
+            12
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            4,
+            3
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          3,
+          3
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            3,
+            3
+          ],
+          [
+            0,
+            1,
+            4,
+            0
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          3,
+          6
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            1,
+            6
+          ],
+          [
+            0,
+            1,
+            1,
+            9
+          ],
+          [
+            0,
+            1,
+            1,
+            10
+          ],
+          [
+            0,
+            1,
+            3,
+            9
+          ],
+          [
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            4,
+            4
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          3,
+          7
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            1,
+            6
+          ],
+          [
+            0,
+            1,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            1,
+            8
+          ],
+          [
+            0,
+            1,
+            3,
+            7
+          ],
+          [
+            0,
+            1,
+            3,
+            12
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          3,
+          9
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            6
+          ],
+          [
+            0,
+            1,
+            1,
+            9
+          ],
+          [
+            0,
+            1,
+            3,
+            9
+          ],
+          [
+            0,
+            1,
+            4,
+            2
+          ],
+          [
+            0,
+            1,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            9,
+            4
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          3,
+          12
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            1,
+            6
+          ],
+          [
+            0,
+            1,
+            1,
+            9
+          ],
+          [
+            0,
+            1,
+            3,
+            3
+          ],
+          [
+            0,
+            1,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            3,
+            7
+          ],
+          [
+            0,
+            1,
+            9,
+            4
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            1,
+            8
+          ],
+          [
+            0,
+            1,
+            3,
+            12
+          ],
+          [
+            0,
+            1,
+            4,
+            3
+          ],
+          [
+            0,
+            1,
+            4,
+            4
+          ],
+          [
+            0,
+            1,
+            9,
+            4
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          4,
+          2
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            1,
+            6
+          ],
+          [
+            0,
+            1,
+            1,
+            12
+          ],
+          [
+            0,
+            1,
+            3,
+            3
+          ],
+          [
+            0,
+            1,
+            3,
+            12
+          ],
+          [
+            0,
+            1,
+            4,
+            2
+          ],
+          [
+            0,
+            1,
+            4,
+            4
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          4,
+          3
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            2
+          ],
+          [
+            0,
+            1,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            1,
+            9
+          ],
+          [
+            0,
+            1,
+            1,
+            10
+          ],
+          [
+            0,
+            1,
+            3,
+            7
+          ],
+          [
+            0,
+            1,
+            4,
+            2
+          ],
+          [
+            0,
+            1,
+            4,
+            3
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          4,
+          4
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            5
+          ],
+          [
+            0,
+            1,
+            1,
+            7
+          ],
+          [
+            0,
+            1,
+            1,
+            9
+          ],
+          [
+            0,
+            1,
+            3,
+            12
+          ],
+          [
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            4,
+            2
+          ]
+        ],
+        "rep": [
+          0,
+          1,
+          9,
+          4
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            12
+          ]
+        ],
+        "rep": [
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "neighbours": [
+          [
+            0,
+            1,
+            1,
+            10
+          ]
+        ],
+        "rep": [
+          1,
+          0,
+          10,
+          12
+        ]
+      }
+    ],
+    "double_cosets": 24,
+    "false_connected_residue_control_rejected": true,
+    "flags": 2184,
+    "folded": [
+      78,
+      546,
+      364
+    ],
+    "generated_folded_group": 2184,
+    "group": 1092,
+    "old": [
+      156,
+      546,
+      364
+    ],
+    "pair_distance": 5,
+    "vertex_residue_components": [
+      14,
+      14
+    ]
+  },
+  "E": [
+    {
+      "counts": [
+        4,
+        6,
+        4,
+        24,
+        6
+      ],
+      "flag_bijection": true,
+      "name": "tetrahedron",
+      "total": 55,
+      "unit_test_counts": {
+        "EE": 15,
+        "EF": 12,
+        "FF": 6,
+        "VE": 12,
+        "VF": 4,
+        "VV": 6
+      },
+      "vertex_residues_connected": true
+    },
+    {
+      "counts": [
+        8,
+        12,
+        6,
+        48,
+        9
+      ],
+      "flag_bijection": true,
+      "name": "cube",
+      "total": 253,
+      "unit_test_counts": {
+        "EE": 66,
+        "EF": 48,
+        "FF": 15,
+        "VE": 72,
+        "VF": 24,
+        "VV": 28
+      },
+      "vertex_residues_connected": true
+    },
+    {
+      "counts": [
+        6,
+        12,
+        8,
+        48,
+        9
+      ],
+      "flag_bijection": true,
+      "name": "octahedron",
+      "total": 253,
+      "unit_test_counts": {
+        "EE": 66,
+        "EF": 72,
+        "FF": 28,
+        "VE": 48,
+        "VF": 24,
+        "VV": 15
+      },
+      "vertex_residues_connected": true
+    },
+    {
+      "counts": [
+        12,
+        30,
+        20,
+        120,
+        15
+      ],
+      "flag_bijection": true,
+      "name": "icosahedron",
+      "total": 1711,
+      "unit_test_counts": {
+        "EE": 435,
+        "EF": 540,
+        "FF": 190,
+        "VE": 300,
+        "VF": 180,
+        "VV": 66
+      },
+      "vertex_residues_connected": true
+    },
+    {
+      "counts": [
+        20,
+        30,
+        12,
+        120,
+        15
+      ],
+      "flag_bijection": true,
+      "name": "dodecahedron",
+      "total": 1711,
+      "unit_test_counts": {
+        "EE": 435,
+        "EF": 300,
+        "FF": 66,
+        "VE": 540,
+        "VF": 180,
+        "VV": 190
+      },
+      "vertex_residues_connected": true
+    },
+    {
+      "counts": [
+        12,
+        30,
+        20,
+        120,
+        15
+      ],
+      "flag_bijection": true,
+      "name": "great icosahedron",
+      "total": 1711,
+      "unit_test_counts": {
+        "EE": 435,
+        "EF": 540,
+        "FF": 190,
+        "VE": 300,
+        "VF": 180,
+        "VV": 66
+      },
+      "vertex_residues_connected": true
+    },
+    {
+      "counts": [
+        20,
+        30,
+        12,
+        120,
+        15
+      ],
+      "flag_bijection": true,
+      "name": "great stellated dodecahedron",
+      "total": 1711,
+      "unit_test_counts": {
+        "EE": 435,
+        "EF": 300,
+        "FF": 66,
+        "VE": 540,
+        "VF": 180,
+        "VV": 190
+      },
+      "vertex_residues_connected": true
+    },
+    {
+      "counts": [
+        12,
+        30,
+        12,
+        120,
+        9
+      ],
+      "flag_bijection": true,
+      "name": "great dodecahedron",
+      "total": 1251,
+      "unit_test_counts": {
+        "EE": 435,
+        "EF": 300,
+        "FF": 66,
+        "VE": 300,
+        "VF": 84,
+        "VV": 66
+      },
+      "vertex_residues_connected": true
+    },
+    {
+      "counts": [
+        12,
+        30,
+        12,
+        120,
+        9
+      ],
+      "flag_bijection": true,
+      "name": "small stellated dodecahedron",
+      "total": 1251,
+      "unit_test_counts": {
+        "EE": 435,
+        "EF": 300,
+        "FF": 66,
+        "VE": 300,
+        "VF": 84,
+        "VV": 66
+      },
+      "vertex_residues_connected": true
+    }
+  ],
+  "author": "Independent referee; GPT-6 Astra Pro; no separate effort setting exposed",
+  "unit_control": {
+    "false_universal_separation_of_0_and_2e1_rejected": true,
+    "known_tetrahedral_separation": true
+  }
+}
+

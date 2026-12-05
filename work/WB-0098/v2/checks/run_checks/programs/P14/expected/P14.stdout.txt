@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-02T19:11:40.179617+00:00",
+  "checker": "GPT-6 Astra (OpenAI), ChatGPT Pro mode; reasoning effort not separately exposed",
+  "effort_setting": "not separately exposed",
+  "inventory_rows": 649,
+  "rows_by_cote": {
+    "70": 142,
+    "72": 247,
+    "78": 58,
+    "83": 202
+  },
+  "read_files": 78,
+  "read_words": 129965,
+  "all_manifests_report_full_read": true,
+  "legacy_scripts_executed": false,
+  "original_current_control": "finite_controls.py (F4 and F5 only)",
+  "ledger_comparison": "Exact source-item locators plus named topic candidates; a missing path is not a novelty claim.",
+  "independence": "Targeted historical/math audit; no claim to being an uninvolved referee. New adjoint proof audit was not inspected."
+}

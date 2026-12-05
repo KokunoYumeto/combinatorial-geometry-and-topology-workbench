@@ -1,0 +1,45 @@
+{
+  "id": "P13",
+  "representative": "audit/ring_notes/finite_controls.py",
+  "duplicates": [
+    "audit/ring_notes/finite_controls.py"
+  ],
+  "program_sha256": "9a5966b63228078e1e3d02b53acdcaeb17071a505301c33276c74bb97eb636c1",
+  "command": "python -I finite_controls.py",
+  "inputs": [
+    "audit/ring_notes/finite_controls.py"
+  ],
+  "outputs": [
+    {
+      "path": "finite_controls.json",
+      "bytes": 737,
+      "sha256": "c38e56167c823ed392c8f4528667b39bb20f1f8332e717020a6492d196de05ba"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.034,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P13",
+  "run_utc": "2026-12-03T16:19:01.534723+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "finite_controls.json",
+      "saved_as": "audit/continuation_code/results/P13/finite_controls.json",
+      "sha256": "c38e56167c823ed392c8f4528667b39bb20f1f8332e717020a6492d196de05ba",
+      "comparison": "byte-identical",
+      "expected": "audit/ring_notes/finite_controls.json",
+      "candidate_count": 1
+    },
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/ring_notes/finite_controls.json",
+      "sha256": "c38e56167c823ed392c8f4528667b39bb20f1f8332e717020a6492d196de05ba"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/ring_notes/finite_controls.py": "9a5966b63228078e1e3d02b53acdcaeb17071a505301c33276c74bb97eb636c1"
+  }
+}

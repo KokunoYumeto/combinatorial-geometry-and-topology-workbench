@@ -1,0 +1,31 @@
+{
+  "id": "P16",
+  "representative": "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_contact_matchings.py",
+  "duplicates": [
+    "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_contact_matchings.py"
+  ],
+  "program_sha256": "f2a09110f5f791e4dd64f261440eb1f1a24379b7b00b8317248744f263b502ac",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_contact_matchings.py",
+  "inputs": [
+    "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_contact_matchings.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 6.201,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P16",
+  "run_utc": "2026-12-03T16:19:09.789508+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_contact_matchings.json",
+      "sha256": "2d66a5e872061ae65e8ac27425b723435a17d051d1593e09647200a21c044920"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_contact_matchings.py": "f2a09110f5f791e4dd64f261440eb1f1a24379b7b00b8317248744f263b502ac"
+  }
+}

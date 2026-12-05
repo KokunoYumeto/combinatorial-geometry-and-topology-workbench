@@ -1,0 +1,51 @@
+{
+  "fixtures": [
+    {
+      "all_ordinary_diamonds": 0,
+      "all_vertexwise_identities": true,
+      "b": 6,
+      "band_squares": 6,
+      "boundary_identity": true,
+      "cell_formula_agreement": [
+        false,
+        true
+      ],
+      "coefficients": [
+        4,
+        6
+      ],
+      "connected": true,
+      "corner_lengths": {
+        "8": 6
+      },
+      "derivative_identity": true,
+      "edges_by_kind": {
+        "exceptional": 12,
+        "ordinary": 12
+      },
+      "euler": -8,
+      "n": 3,
+      "name": "A3",
+      "observed_f_vector": [
+        6,
+        24,
+        10
+      ],
+      "old_vertices": 3,
+      "ordinary_name_rule": "preserve",
+      "orientable": false,
+      "repeated_face_corner_classes": 6,
+      "saturated_partition_check": {
+        "accepted_partitions": 0,
+        "agrees_with_complete_extension_enumeration": true,
+        "mate_choice_checks": 0,
+        "prescribed_partitions": 0
+      },
+      "selected_ordinary_diamonds": 0,
+      "unselected_ordinary_diamonds": 0,
+      "valid_surface": false
+    }
+  ],
+  "implementation_sha256": "d469dc7121cb155d156cc67f6b5f97c1049fa7d7e07d40e00e090959204ebcd2",
+  "source": "independent covector, arc-path, fan, corridor and endpoint construction"
+}

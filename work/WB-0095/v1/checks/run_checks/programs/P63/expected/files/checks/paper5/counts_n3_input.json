@@ -1,0 +1,44 @@
+{
+  "case": "n3",
+  "n": 3,
+  "base_vectors": [
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      1
+    ]
+  ],
+  "pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "base_chirotope": [
+    [
+      0,
+      1,
+      2,
+      -1
+    ]
+  ],
+  "generation_method": "rank-two localization relation join"
+}

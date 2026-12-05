@@ -1,0 +1,249 @@
+{
+  "prepared_by": "GPT-6 Astra Pro",
+  "reasoning_setting": "not exposed",
+  "scope_note": "Primary files remain temporary outside the deliverable directory. Hashes identify actual downloaded bytes. Empty web-reference lists mean local primary-file reading without a retained web reference, not a claim of no source.",
+  "sources": [
+    {
+      "path": "tmp/relative_position_sources/Sturmfels_Ziegler_1993_author_preprint.pdf",
+      "bytes": 323447,
+      "sha256": "f43d574ad3d401f98e59fd2d6373ed8a1aaebe04a716a6ce6aca7cb200cebe0e",
+      "url": "https://www.mi.fu-berlin.de/math/groups/discgeom/ziegler/Preprintfiles/020PREPRINT.pdf",
+      "representation": "Author preprint, exact downloaded representation",
+      "read_scope": "Lemma 3.2; Section 3 definitions and Lemmas 3.6–3.7; Proposition 3.9 and proof; Lemma 3.10; Theorem 3.11 and Corollary 3.12 with proofs; Section 4 Lemma 4.1, Propositions 4.2 and 4.4 with proofs, Corollary 4.5.",
+      "web_reference_ids": [
+        "turn961904736view0"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Richter_Gebert_Ziegler_1994_author.pdf",
+      "bytes": 272037,
+      "sha256": "999f98aeb55d587d73c6801fa7d6fdf6c272a52baa4332809b731756607cee36",
+      "url": "https://science-to-touch.com/Articles/jrg/13_BohneDress.pdf",
+      "representation": "21-page author version",
+      "read_scope": "Theorem 4.1, author pp. 13–15, complete statement and proof.",
+      "web_reference_ids": [
+        "turn891672876view0"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Richter_Gebert_Ziegler_1994_published.pdf",
+      "bytes": 2381649,
+      "sha256": "7a39c45f467b7ef27306e6d80d12085a62cf77ec7c2cf8861eb714216ce48875",
+      "url": "https://www.mi.fu-berlin.de/math/groups/discgeom/ziegler/Publishedfiles/036PUBLISHED.pdf",
+      "representation": "Published scan, downloaded but not visually read here",
+      "read_scope": "Located; text extraction empty. Do not attribute a fresh reading of published pp. 224–225 to this audit.",
+      "web_reference_ids": [
+        "turn350498257view0"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Ziegler_1993_higher_Bruhat.pdf",
+      "bytes": 1830388,
+      "sha256": "c38eca8a40c80d1758806a4b2d332968a708595d98d98e8e29f6ef25bee8337f",
+      "url": "https://www.mi.fu-berlin.de/math/groups/discgeom/ziegler/Preprintfiles/025PREPRINT.pdf",
+      "representation": "26-page author preprint",
+      "read_scope": "Complete Section 7, pp. 23–24, Propositions 7.1–7.2; Section 3 Lemma 3.3, Corollary 3.5, Proposition 3.6; Section 4 Theorem 4.1 uniform-extension dictionary and initial proof.",
+      "web_reference_ids": [
+        "turn668508128view0"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Chau_2412_10532v1.pdf",
+      "bytes": 330863,
+      "sha256": "39ed76c1c11a4816f7f42307ac222fa838c42462492c946d4b37fdde758493db",
+      "url": "https://arxiv.org/pdf/2412.10532v1",
+      "representation": "arXiv v1; submission record 2024-12-13",
+      "read_scope": "Introductory Main Theorems 1.1–1.3, Section 7 Lemmas 7.2–7.3 and Theorem 7.4 with complete proofs, selected Section 6 context. Later internal HTML date is not treated as a new version.",
+      "web_reference_ids": [
+        "turn437738052view0",
+        "turn145217428view0",
+        "turn145217428view1"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Bergold_Felsner_Scheucher_2023.pdf",
+      "bytes": 847515,
+      "sha256": "c7f47ede39efe7685523ed9da8cece7e41060ad4e09894bec635db154c7169c5",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol258-socg2023/LIPIcs.SoCG.2023.17/LIPIcs.SoCG.2023.17.pdf",
+      "representation": "Published SoCG 2023 Article 17",
+      "read_scope": "Introduction pp. 1–4, Levi two-point and odd-rank extension statements; not all proofs.",
+      "web_reference_ids": [
+        "turn836519965view0"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Bergold_Egeling_Hoang_2025.pdf",
+      "bytes": 831912,
+      "sha256": "0bf2529b422102feef28d3821c4c81b197ec6daf63802c94b3f5be1aa82c087e",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol332-socg2025/LIPIcs.SoCG.2025.16/LIPIcs.SoCG.2025.16.pdf",
+      "representation": "Published SoCG 2025 Article 16",
+      "read_scope": "Cover authors, Definitions 1–3, Theorem 1, Corollary 4, Section 8 context. The statistic is positive signs, not zero contacts.",
+      "web_reference_ids": [
+        "turn668508128view1",
+        "turn317399281view0"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Bailey_1997.pdf",
+      "bytes": 3540110,
+      "sha256": "c643c943947f66d9af295f65f701674dc4220d687138f60e9b136f103daa62bd",
+      "url": "https://www.math.ucdavis.edu/~deloera/MISC/LA-BIBLIO/trunk/ReinerVictor/Reiner7.pdf",
+      "representation": "1997 Minnesota thesis, 116 PDF pages",
+      "read_scope": "Visually read rendered PDF pp. 40–42 = printed pp. 33–35: Theorem 4.1 and row-pattern figures. No full-thesis reading.",
+      "web_reference_ids": [
+        "turn692102380view1"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Backman_Santos_Yuen_1904_03562v3.pdf",
+      "bytes": 500881,
+      "sha256": "a04befc62a17fe2e9f4a5d0592622fe2f0f59ee2b1654bfbf55a3b1af76216f5",
+      "url": "https://arxiv.org/pdf/1904.03562v3",
+      "representation": "arXiv v3, 2023-12-13",
+      "read_scope": "Section 2 numbering checked. Item 2.4 is a definition; this is not the representation for the 2026 journal Lemma 2.4.",
+      "web_reference_ids": [],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Backman_Santos_Yuen_2026_published.pdf",
+      "bytes": 559599,
+      "sha256": "3ae6cbaf43ad4fc050bb70a5b9d4fb793b73e70febded0e2a2104f92a3811045",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00454-026-00834-w.pdf",
+      "representation": "Published 2026, DCG 75, 969–994",
+      "read_scope": "Published HTML Section 2.1 read through Definitions/Lemmas 2.1–2.4; PDF Lemma 2.4 verified on printed p. 978.",
+      "web_reference_ids": [
+        "turn212284924view0",
+        "turn226964145view0",
+        "turn212284924view1"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Felsner_Weil_2001.pdf",
+      "bytes": 395712,
+      "sha256": "a6995529d08034c0735b3f9b0b9a4f9dae01ac0a5f3864d88728c6d04f85c828",
+      "url": "https://page.math.tu-berlin.de/~felsner/Paper/sas-dam-rev.pdf",
+      "representation": "Author version September 1999, 26 pages",
+      "read_scope": "Initial arrangement definitions in Section 1.1; complete Section 2 Lemma 1 proof, Claims A–B, author pp. 3–5.",
+      "web_reference_ids": [
+        "turn411611370view1"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Welker_Ziegler_Zivaljevic_1999.pdf",
+      "bytes": 489692,
+      "sha256": "513f01bfc643048fc64f1cd028da5a67411039b50b0e873e1b68089d545a6f2b",
+      "url": "https://www.mi.fu-berlin.de/math/groups/discgeom/ziegler/Preprintfiles/041PREPRINT.pdf",
+      "representation": "Author preprint dated 1997-10-09",
+      "read_scope": "Lemma 2.4 statement, printed p. 9, and following projection-lemma statement. Not all later proofs.",
+      "web_reference_ids": [
+        "turn411611370view2"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Richter_Gebert_Ziegler_handbook.pdf",
+      "bytes": 344894,
+      "sha256": "156ea58f0be1b2a2a561d2f8840567d519622c85d4e9d0344874ecfdf8a5bf9b",
+      "url": "https://science-to-touch.com/Articles/jrg/21_OrientedMatroids.pdf",
+      "representation": "24-page author handbook chapter",
+      "read_scope": "Section 7.1.4 pp. 6–7 and Section 7.2.3 pp. 10–11, definitions and chirotope axioms.",
+      "web_reference_ids": [
+        "turn411611370view3"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Esquisse.pdf",
+      "bytes": 241341,
+      "sha256": "318e4b2c661c33d7c4bae2d86d346ac00b4f57ac097ed1f091b8c77f6eb57e4a",
+      "url": "https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/EsquisseFr.pdf",
+      "representation": "Accessed French edition",
+      "read_scope": "Section 8 opening through printed pp. 39–41, especially the relative-position surface on p. 41; extracted-text lines 1499–1600.",
+      "web_reference_ids": [],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Poliakova_2607_21420v1.pdf",
+      "bytes": 461298,
+      "sha256": "2368c91691d29edad63dcf977b28683ce5d893714910cf08b95016a1023a7f56",
+      "url": "https://arxiv.org/pdf/2607.21420v1",
+      "representation": "arXiv v1, 2026-07-23; nine pages",
+      "read_scope": "Complete primary PDF, every definition, statement and proof; figure caption read, geometry of figure not needed for the theorem. Key Proposition 3.1 p. 4, Lemma 3.4 p. 6, Theorem 3.10 p. 7.",
+      "web_reference_ids": [
+        "turn511597659academia7"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Reiner_1999_published.pdf",
+      "bytes": 852770,
+      "sha256": "6ff61c5034b30b12f56072d4ca59e57aa050a4badfa6d80350995ca5fc8e3ea0",
+      "url": "https://library.slmath.org/books/Book38/files/reiner.pdf",
+      "representation": "Published MSRI chapter, 1999, printed pp. 293–336",
+      "read_scope": "Cover; higher Bruhat discussion, Conjecture 6.9 and Question 6.11, printed pp. 326–328.",
+      "web_reference_ids": [
+        "turn824684418view0"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Dobbins_2021_published.pdf",
+      "bytes": 1215501,
+      "sha256": "46d9b3d44d7e307859e3cb28dad6b2ffab27ff5d668e19765ffbb86b2856d43c",
+      "url": "https://www.numdam.org/item/10.5802/jep.171.pdf",
+      "representation": "Published JEP 2021, 8, 1225–1274",
+      "read_scope": "Section 2.6 realization-space definitions; Theorems 2.7.1–2.7.2 and scope; Section 3.3 proof paragraph for 2.7.1. Intermediate lemmas not all independently reconstructed.",
+      "web_reference_ids": [
+        "turn614760221search6",
+        "turn614760221search7",
+        "turn614760221search8"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Adenbaum_etal_2403_07989v1_abs.html",
+      "bytes": 39687,
+      "sha256": "83621a3d767db8f3df4d57ac9a10b540f2728701768515d01986baa0ce82cb7b",
+      "url": "https://arxiv.org/abs/2403.07989v1",
+      "representation": "Versioned arXiv abstract and metadata, not full text",
+      "read_scope": "Abstract and version record only; used solely to delimit the finite-Coxeter weak-order scope.",
+      "web_reference_ids": [
+        "turn890549217view1"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "external/rings/hua.pdf",
+      "bytes": 3610273,
+      "sha256": "91bca0c58d8622873bf6e208dcc95dd63612e20723d6e17ddf2a268cb98c4656",
+      "url": "https://hexagonmath.org/pdf/2611.00125v3",
+      "representation": "Exact cached primary v3 PDF; download provenance independently recorded in audit/rings/PREPARATION_HANDOFF.md",
+      "read_scope": "Section 61, printed pp. 310–313, full text and limitations; no Lean execution.",
+      "web_reference_ids": [
+        "turn961904736view2",
+        "turn836519965view1"
+      ],
+      "accessed_date": "2026-12-02"
+    }
+  ],
+  "search_scope": [
+    "corank-three higher Bruhat facial intervals enumeration",
+    "higher Bruhat Boolean intervals rank enumeration",
+    "higher Bruhat n-3 f-vector",
+    "nonuniform alternating extension enumeration",
+    "cyclic zonotope corank-three tilings enumeration",
+    "partial coconsistent sets contacts zeros",
+    "exact initial total sequences 10,33,96,267 and 722,1921,5050"
+  ],
+  "novelty_limit": "The opened primary sources do not contain R4/R5 enumeration. This is a bounded assessment, not an exhaustive theorem of absence. AI review websites were not relied on as mathematical evidence."
+}

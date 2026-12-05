@@ -1,0 +1,52 @@
+{
+  "id": "P64",
+  "representative": "code/VOL_IV_B_COMBINATORIAL_papers_straight_certificate.py",
+  "duplicates": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_straight_certificate.py"
+  ],
+  "program_sha256": "38b311e5afc7da6a7261130cb386928bc198ca09a1ac9bcd01db9b48ce226c05",
+  "command": "python -B VOL_IV_B_COMBINATORIAL_papers_straight_certificate.py",
+  "inputs": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_straight_certificate.py"
+  ],
+  "input_hashes": {
+    "code/VOL_IV_B_COMBINATORIAL_papers_straight_certificate.py": "38b311e5afc7da6a7261130cb386928bc198ca09a1ac9bcd01db9b48ce226c05"
+  },
+  "outputs": [
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_straight_double_vertices.tex",
+      "bytes": 611,
+      "sha256": "614de77f827b14574cb2a55afc9ac1882c772f2dc64e6afa04eace460ff47309"
+    },
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_straight_certificate.json",
+      "bytes": 14800,
+      "sha256": "63b3c869333224f4dfea49f86ddea06e9f2cc4c636e0fd2fd198a96c11c269bd"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.033,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P64_closed",
+  "run_utc": "2026-12-03T16:21:45.954070+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_straight_double_vertices.tex",
+      "saved_as": "audit/continuation_code/results/P64/VOL_IV_B_COMBINATORIAL_papers_straight_double_vertices.tex",
+      "sha256": "614de77f827b14574cb2a55afc9ac1882c772f2dc64e6afa04eace460ff47309",
+      "comparison": "byte-identical",
+      "expected": "audit/continuation/relative_position_auxiliary/VOL_IV_B_COMBINATORIAL_papers_straight_double_vertices.tex",
+      "candidate_count": 1
+    },
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_straight_certificate.json",
+      "saved_as": "audit/continuation_code/results/P64/VOL_IV_B_COMBINATORIAL_papers_straight_certificate.json",
+      "sha256": "63b3c869333224f4dfea49f86ddea06e9f2cc4c636e0fd2fd198a96c11c269bd",
+      "comparison": "byte-identical",
+      "expected": "audit/continuation/relative_position_auxiliary/VOL_IV_B_COMBINATORIAL_papers_straight_certificate.json",
+      "candidate_count": 1
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

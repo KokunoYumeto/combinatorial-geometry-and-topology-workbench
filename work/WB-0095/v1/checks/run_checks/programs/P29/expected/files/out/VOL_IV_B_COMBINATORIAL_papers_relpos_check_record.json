@@ -1,0 +1,190 @@
+{
+  "prepared_by": "GPT-6 Astra Pro",
+  "reasoning_setting": "not exposed",
+  "date": "2026-12-02",
+  "original_program": {
+    "path": "VOL_IV_B_COMBINATORIAL_papers/audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_independent_check.py",
+    "bytes": 12085,
+    "sha256": "b2ede5aa3df12f41dad7d294328bfea81fcb8c833c0d21e5795e5da24a9efe8b"
+  },
+  "runs": [
+    {
+      "command": "python VOL_IV_B_COMBINATORIAL_papers/audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_independent_check.py",
+      "exit_code": 0,
+      "output": {
+        "path": "VOL_IV_B_COMBINATORIAL_papers/audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_independent_output.json",
+        "bytes": 16926,
+        "sha256": "9fc31ce6d9b1633667d5519830d494c5389d18000f6e51ff850a08a2abd8704b"
+      },
+      "scope": "Exact enumeration A3–A6 and B6; all accepted signatures pass full signed-basis-exchange; local/global alternating identities; all perfect matchings through 14 labels, accepted signatures exchange-checked; invalid six-line word; seven-line contact counterexample; exact straight dual counts."
+    },
+    {
+      "command": "python VOL_IV_B_COMBINATORIAL_papers/audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_independent_check.py --refinement",
+      "exit_code": 0,
+      "output": {
+        "path": "VOL_IV_B_COMBINATORIAL_papers/audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_refinement_output.json",
+        "bytes": 2333,
+        "sha256": "60545cbb0700b226261a89b321b5e549fad8df2f8918511e032e75e9d341c3b9"
+      },
+      "scope": "All rank-two row arrays for alternating n=3,...,10; exact rational comparison with R4 and incidence relation n B_j=(n-2j)c_j. No full exchange recheck of all n=7,...,10 arrays."
+    }
+  ],
+  "supplied_checker_reproduction": {
+    "path": "source/held_back/E_IVB_RELPOS/fork2_relpos_check.py",
+    "bytes": 20645,
+    "sha256": "48c798505954e2b3192ea80e1bf9582d90644d83a97b7ce0f197cc2cd3a46b8e",
+    "command": "python source/held_back/E_IVB_RELPOS/fork2_relpos_check.py",
+    "exit_code": 0,
+    "observed_final_status": "all checks pass",
+    "attribution": "Source credits Claude Opus 5.5, 2026-11-30; rerun by GPT-6 Astra Pro on 2026-12-02.",
+    "independence": "Reproduction only; not a second independently written endpoint-gluing algorithm.",
+    "cases": [
+      {
+        "description": "three lines",
+        "c": [
+          4,
+          6
+        ],
+        "f": [
+          12,
+          24,
+          10
+        ],
+        "euler": -2
+      },
+      {
+        "description": "four generic lines",
+        "c": [
+          12,
+          18,
+          3
+        ],
+        "f": [
+          36,
+          72,
+          33
+        ],
+        "euler": -3
+      },
+      {
+        "description": "triple point plus line",
+        "c": [
+          6,
+          9
+        ],
+        "f": [
+          18,
+          36,
+          15
+        ],
+        "euler": -3
+      },
+      {
+        "description": "five generic lines",
+        "c": [
+          31,
+          50,
+          15
+        ],
+        "f": [
+          100,
+          200,
+          96
+        ],
+        "euler": -4
+      },
+      {
+        "description": "five-line near-pencil",
+        "c": [
+          8,
+          12
+        ],
+        "f": [
+          24,
+          48,
+          20
+        ],
+        "euler": -4
+      },
+      {
+        "description": "two triple points",
+        "c": [
+          20,
+          31,
+          7
+        ],
+        "f": [
+          62,
+          124,
+          58
+        ],
+        "euler": -4
+      },
+      {
+        "description": "complete quadrilateral",
+        "c": [
+          16,
+          24,
+          3
+        ],
+        "f": [
+          48,
+          96,
+          43
+        ],
+        "euler": -5
+      },
+      {
+        "description": "six lines, one triple point",
+        "c": [
+          53,
+          90,
+          33,
+          1
+        ],
+        "f": [
+          186,
+          372,
+          177
+        ],
+        "euler": -9
+      },
+      {
+        "description": "alternating six lines",
+        "c": [
+          74,
+          132,
+          57,
+          4
+        ],
+        "f": [
+          288,
+          576,
+          267
+        ],
+        "euler": -21
+      },
+      {
+        "description": "second six-line arrangement",
+        "c": [
+          80,
+          150,
+          75,
+          10
+        ],
+        "f": [
+          360,
+          720,
+          315
+        ],
+        "euler": -45
+      }
+    ],
+    "scope": "Every tested corner circuit has four corners in distinct faces; connected, nonorientable; identities and named counterexamples pass. Console output inspected; no fabricated raw log timestamp."
+  },
+  "limits": [
+    "Finite tests do not prove the general local-link theorem.",
+    "No human review or formal proof-assistant verification is claimed.",
+    "The parent has been asked to reconstruct R1–R5 from statements before opening the proof audit."
+  ]
+}

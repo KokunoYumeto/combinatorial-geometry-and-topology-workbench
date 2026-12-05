@@ -1,0 +1,40 @@
+{
+  "category": "finite mathematical checker",
+  "command": "python -B VOL_IV_B_COMBINATORIAL_papers_relative_position_straight_dual.py",
+  "expected_outputs": [
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stdout",
+      "repository_path": "predeposit/LOCAL-relative_position/v0-predeposit/checks/programs/P59/expected/P59.stdout.txt"
+    },
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stderr",
+      "repository_path": "predeposit/LOCAL-relative_position/v0-predeposit/checks/programs/P59/expected/P59.stderr.txt"
+    }
+  ],
+  "inputs": [
+    {
+      "exported_sha256": "ad034912543f5af5b7af63dd5b82d950b532bcde6178c05c56ff2b64369aa15a",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "ad034912543f5af5b7af63dd5b82d950b532bcde6178c05c56ff2b64369aa15a",
+      "repository_path": "predeposit/LOCAL-relative_position/v0-predeposit/checks/programs/P59/inputs/VOL_IV_B_COMBINATORIAL_papers_relative_position_straight_dual.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_relative_position_straight_dual.py",
+      "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_straight_dual.py"
+    }
+  ],
+  "owner": "relative_position",
+  "prior_run": "predeposit/LOCAL-relative_position/v0-predeposit/checks/programs/P59/PRIOR_RUN.json",
+  "prior_run_date": "2026-12-03T16:21:45.176178+00:00",
+  "prior_status": "PASS",
+  "program_aliases": [
+    {
+      "sha256": "ad034912543f5af5b7af63dd5b82d950b532bcde6178c05c56ff2b64369aa15a",
+      "source_locator": "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_straight_dual.py"
+    }
+  ],
+  "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+  "run_id": "P59",
+  "runtime": "Python3; standard library only",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+}

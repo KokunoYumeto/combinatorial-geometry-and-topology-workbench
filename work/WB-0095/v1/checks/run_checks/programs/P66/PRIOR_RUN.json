@@ -1,0 +1,30 @@
+{
+  "id": "P66",
+  "representative": "audit/inventory_conformal_research/VOL_IV_B_COMBINATORIAL_papers_RELPOS_AUX_CHECK.py",
+  "duplicates": [
+    "audit/inventory_conformal_research/VOL_IV_B_COMBINATORIAL_papers_RELPOS_AUX_CHECK.py"
+  ],
+  "program_sha256": "4d9721b5bc73efb8aa79a6fb21ef7d2f25449f893f9ad557b3f0ce579eeb3d0a",
+  "command": "python -I -S VOL_IV_B_COMBINATORIAL_papers_RELPOS_AUX_CHECK.py",
+  "inputs": [
+    "audit/inventory_conformal_research/VOL_IV_B_COMBINATORIAL_papers_RELPOS_AUX_CHECK.py"
+  ],
+  "input_hashes": {
+    "audit/inventory_conformal_research/VOL_IV_B_COMBINATORIAL_papers_RELPOS_AUX_CHECK.py": "4d9721b5bc73efb8aa79a6fb21ef7d2f25449f893f9ad557b3f0ce579eeb3d0a"
+  },
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P66_30pssl8p",
+  "run_utc": "2026-12-03T16:27:19.803031+00:00",
+  "scope": "Source-exposed finite cross-product, sign, and Mobius-band incidence checks; not a new independent general proof.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/inventory_conformal_research/VOL_IV_B_COMBINATORIAL_papers_RELPOS_AUX_CHECK.json",
+      "sha256": "2b2a7e5f593def9fa67dbec4e8ad929a5098db2ab5390751b29e2c0eeb6aa9a3"
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

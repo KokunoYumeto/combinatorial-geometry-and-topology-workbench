@@ -1,0 +1,169 @@
+{
+  "id": "P63",
+  "representative": "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_localizations.py",
+  "duplicates": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_localizations.py"
+  ],
+  "program_sha256": "68bb3b2e562d31d43dd73bd42d752d3a88d561bd5c9f7769c3c0a133b961aaac",
+  "command": "python -B VOL_IV_B_COMBINATORIAL_papers_relative_position_localizations.py",
+  "inputs": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_localizations.py"
+  ],
+  "input_hashes": {
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_localizations.py": "68bb3b2e562d31d43dd73bd42d752d3a88d561bd5c9f7769c3c0a133b961aaac"
+  },
+  "outputs": [
+    {
+      "path": "checks/paper5/localization_summary.json",
+      "bytes": 1639,
+      "sha256": "31711eec3488d628a9efc95d67e762b02e1c16ea56c45c969ce8a569d0959112"
+    },
+    {
+      "path": "checks/paper5/counts_n6_three_pair_input.json",
+      "bytes": 1826,
+      "sha256": "73ac69dd592e0afb219013a53046eb1801b0af9bd159189bbea7ec2af69ec45b"
+    },
+    {
+      "path": "checks/paper5/counts_n6_three_pair_positions.txt",
+      "bytes": 11427,
+      "sha256": "5b2d5ed356aeab7f9537a53db26e1d7290c8b02d504a6bf3cef197219c943f3c"
+    },
+    {
+      "path": "checks/paper5/counts_n6_convex_input.json",
+      "bytes": 1811,
+      "sha256": "b14d50a401dd15c4bb282a23d84b52b8ce94023721f93d19b51cf8a5fccba26d"
+    },
+    {
+      "path": "checks/paper5/counts_n6_convex_positions.txt",
+      "bytes": 9746,
+      "sha256": "3b28ef65e137f49b0753f2c877ad4edd42af624d19fd53fae3216aab24e3f558"
+    },
+    {
+      "path": "checks/paper5/counts_n5_input.json",
+      "bytes": 1134,
+      "sha256": "e28c989ddcbef455e2467f6cbf56f480651f92e14a8617b55f678256ab4e6e24"
+    },
+    {
+      "path": "checks/paper5/counts_n5_positions.txt",
+      "bytes": 2301,
+      "sha256": "137255064a4b043e6721e4dc662eb54084ddb8128672d84f91b1e6b6318c2a33"
+    },
+    {
+      "path": "checks/paper5/counts_n4_input.json",
+      "bytes": 686,
+      "sha256": "2c3d884f5ab0b3d4bb278d6527cd17d2a3b1e6d3845bf7ab01c0f6bba1f8ebf1"
+    },
+    {
+      "path": "checks/paper5/counts_n4_positions.txt",
+      "bytes": 463,
+      "sha256": "410844684af6f3a98ba3fbd87a126874a232c92ecddf3c94abd7a80ebe01c98e"
+    },
+    {
+      "path": "checks/paper5/counts_n3_input.json",
+      "bytes": 414,
+      "sha256": "1dda530321fe520f45b47312710b0895936b2ca1e5bd43b3cfc6cad3559fa364"
+    },
+    {
+      "path": "checks/paper5/counts_n3_positions.txt",
+      "bytes": 67,
+      "sha256": "2b8a011f215ebf17c3ba692d5a508f0bf322b920cea7b131eac090ff0965f4fe"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.124,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P63_closed",
+  "run_utc": "2026-12-03T16:21:45.920223+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "checks/paper5/localization_summary.json",
+      "saved_as": "audit/continuation_code/results/P63/checks/paper5/localization_summary.json",
+      "sha256": "31711eec3488d628a9efc95d67e762b02e1c16ea56c45c969ce8a569d0959112",
+      "comparison": "new output; no prior artifact with this name",
+      "expected": null,
+      "candidate_count": 0
+    },
+    {
+      "generated": "checks/paper5/counts_n6_three_pair_input.json",
+      "saved_as": "audit/continuation_code/results/P63/checks/paper5/counts_n6_three_pair_input.json",
+      "sha256": "73ac69dd592e0afb219013a53046eb1801b0af9bd159189bbea7ec2af69ec45b",
+      "comparison": "new output; no prior artifact with this name",
+      "expected": null,
+      "candidate_count": 0
+    },
+    {
+      "generated": "checks/paper5/counts_n6_three_pair_positions.txt",
+      "saved_as": "audit/continuation_code/results/P63/checks/paper5/counts_n6_three_pair_positions.txt",
+      "sha256": "5b2d5ed356aeab7f9537a53db26e1d7290c8b02d504a6bf3cef197219c943f3c",
+      "comparison": "new output; no prior artifact with this name",
+      "expected": null,
+      "candidate_count": 0
+    },
+    {
+      "generated": "checks/paper5/counts_n6_convex_input.json",
+      "saved_as": "audit/continuation_code/results/P63/checks/paper5/counts_n6_convex_input.json",
+      "sha256": "b14d50a401dd15c4bb282a23d84b52b8ce94023721f93d19b51cf8a5fccba26d",
+      "comparison": "new output; no prior artifact with this name",
+      "expected": null,
+      "candidate_count": 0
+    },
+    {
+      "generated": "checks/paper5/counts_n6_convex_positions.txt",
+      "saved_as": "audit/continuation_code/results/P63/checks/paper5/counts_n6_convex_positions.txt",
+      "sha256": "3b28ef65e137f49b0753f2c877ad4edd42af624d19fd53fae3216aab24e3f558",
+      "comparison": "new output; no prior artifact with this name",
+      "expected": null,
+      "candidate_count": 0
+    },
+    {
+      "generated": "checks/paper5/counts_n5_input.json",
+      "saved_as": "audit/continuation_code/results/P63/checks/paper5/counts_n5_input.json",
+      "sha256": "e28c989ddcbef455e2467f6cbf56f480651f92e14a8617b55f678256ab4e6e24",
+      "comparison": "new output; no prior artifact with this name",
+      "expected": null,
+      "candidate_count": 0
+    },
+    {
+      "generated": "checks/paper5/counts_n5_positions.txt",
+      "saved_as": "audit/continuation_code/results/P63/checks/paper5/counts_n5_positions.txt",
+      "sha256": "137255064a4b043e6721e4dc662eb54084ddb8128672d84f91b1e6b6318c2a33",
+      "comparison": "new output; no prior artifact with this name",
+      "expected": null,
+      "candidate_count": 0
+    },
+    {
+      "generated": "checks/paper5/counts_n4_input.json",
+      "saved_as": "audit/continuation_code/results/P63/checks/paper5/counts_n4_input.json",
+      "sha256": "2c3d884f5ab0b3d4bb278d6527cd17d2a3b1e6d3845bf7ab01c0f6bba1f8ebf1",
+      "comparison": "new output; no prior artifact with this name",
+      "expected": null,
+      "candidate_count": 0
+    },
+    {
+      "generated": "checks/paper5/counts_n4_positions.txt",
+      "saved_as": "audit/continuation_code/results/P63/checks/paper5/counts_n4_positions.txt",
+      "sha256": "410844684af6f3a98ba3fbd87a126874a232c92ecddf3c94abd7a80ebe01c98e",
+      "comparison": "new output; no prior artifact with this name",
+      "expected": null,
+      "candidate_count": 0
+    },
+    {
+      "generated": "checks/paper5/counts_n3_input.json",
+      "saved_as": "audit/continuation_code/results/P63/checks/paper5/counts_n3_input.json",
+      "sha256": "1dda530321fe520f45b47312710b0895936b2ca1e5bd43b3cfc6cad3559fa364",
+      "comparison": "new output; no prior artifact with this name",
+      "expected": null,
+      "candidate_count": 0
+    },
+    {
+      "generated": "checks/paper5/counts_n3_positions.txt",
+      "saved_as": "audit/continuation_code/results/P63/checks/paper5/counts_n3_positions.txt",
+      "sha256": "2b8a011f215ebf17c3ba692d5a508f0bf322b920cea7b131eac090ff0965f4fe",
+      "comparison": "new output; no prior artifact with this name",
+      "expected": null,
+      "candidate_count": 0
+    }
+  ],
+  "comparison_summary": "new output; no prior artifact with this name"
+}

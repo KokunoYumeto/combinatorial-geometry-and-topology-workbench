@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "source_work": "Earlier unpublished surface manuscript, POLISH_TOPOLOGY_PERIODS, deployed-polygon section",
+  "source_locator": "returns/POLISH_TOPOLOGY_PERIODS/papers/05_relative_positions/polygon_invariant.tex",
+  "source_sha256": "5eefab8274f04d6e45086db87c32f6b4d3d732a8dee1e026951614e52e67030b",
+  "destination": "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_polygons.tex",
+  "credit": "Earlier proofs adapted and integrated; no novelty claimed for these auxiliary results",
+  "changes": "Explicit earlier-source credit; integrated labels and citations; notation B_str avoids confusion with B(M); corrected cross-references; compact elementary tether remark; exact numerical certificate to follow",
+  "label_map": {
+    "sec:polygons": "sec-relpos-polygons",
+    "eq:polygon-combined": "eq-relpos-word-combined",
+    "eq:polygon-gp": "eq-relpos-word-gp",
+    "prop:disk-criterion": "lem-relpos-disk-arcs",
+    "prop:polygon-injective": "prop-relpos-word-injective",
+    "eq:polygon-expansion": "eq-relpos-word-expansion",
+    "prop:packet-order": "prop-relpos-word-packets",
+    "prop:polygon-image": "prop-relpos-word-image",
+    "eq:polygon-triangle": "eq-relpos-word-triangle",
+    "prop:polygon-obstruction": "prop-relpos-word-obstruction",
+    "prop:polygon-reconstruction": "prop-relpos-weighted-recovery",
+    "eq:polygon-corridor": "eq-relpos-word-corridor",
+    "prop:straight-blowup": "prop-relpos-straight-parameter",
+    "thm:examples": "ex-relpos-six",
+    "sec:six": "sec-relpos-examples",
+    "sec:links": "sec-relpos-surface-proof",
+    "sec:construction": "sec-relpos-surface-definition"
+  }
+}

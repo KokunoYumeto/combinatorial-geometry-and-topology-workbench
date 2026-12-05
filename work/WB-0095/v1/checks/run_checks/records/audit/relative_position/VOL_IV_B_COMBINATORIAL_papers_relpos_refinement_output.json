@@ -1,0 +1,122 @@
+{
+  "attribution": "GPT-6 Astra Pro; separate reasoning setting not exposed",
+  "results": {
+    "3": {
+      "enumerated_c": [
+        4,
+        6
+      ],
+      "no_contact_on_last_line": {
+        "1": 2,
+        "0": 4
+      },
+      "counted_by": "independent rank-two row constraint enumeration"
+    },
+    "4": {
+      "enumerated_c": [
+        12,
+        18,
+        3
+      ],
+      "no_contact_on_last_line": {
+        "1": 9,
+        "0": 12
+      },
+      "counted_by": "independent rank-two row constraint enumeration"
+    },
+    "5": {
+      "enumerated_c": [
+        31,
+        50,
+        15
+      ],
+      "no_contact_on_last_line": {
+        "1": 30,
+        "2": 3,
+        "0": 31
+      },
+      "counted_by": "independent rank-two row constraint enumeration"
+    },
+    "6": {
+      "enumerated_c": [
+        74,
+        132,
+        57,
+        4
+      ],
+      "no_contact_on_last_line": {
+        "1": 88,
+        "2": 19,
+        "0": 74
+      },
+      "counted_by": "independent rank-two row constraint enumeration"
+    },
+    "7": {
+      "enumerated_c": [
+        169,
+        336,
+        189,
+        28
+      ],
+      "no_contact_on_last_line": {
+        "1": 240,
+        "2": 81,
+        "3": 4,
+        "0": 169
+      },
+      "counted_by": "independent rank-two row constraint enumeration"
+    },
+    "8": {
+      "enumerated_c": [
+        376,
+        832,
+        576,
+        132,
+        5
+      ],
+      "no_contact_on_last_line": {
+        "1": 624,
+        "2": 288,
+        "3": 33,
+        "0": 376
+      },
+      "counted_by": "independent rank-two row constraint enumeration"
+    },
+    "9": {
+      "enumerated_c": [
+        823,
+        2016,
+        1656,
+        516,
+        45
+      ],
+      "no_contact_on_last_line": {
+        "1": 1568,
+        "2": 920,
+        "3": 172,
+        "4": 5,
+        "0": 823
+      },
+      "counted_by": "independent rank-two row constraint enumeration"
+    },
+    "10": {
+      "enumerated_c": [
+        1782,
+        4800,
+        4560,
+        1800,
+        255,
+        6
+      ],
+      "no_contact_on_last_line": {
+        "1": 3840,
+        "2": 2736,
+        "3": 720,
+        "4": 51,
+        "0": 1782
+      },
+      "counted_by": "independent rank-two row constraint enumeration"
+    }
+  },
+  "arithmetic": "exact integer/rational"
+}

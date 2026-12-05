@@ -1,0 +1,28 @@
+{
+  "frozen_at": "2026-12-02T15:55:59.731854+00:00",
+  "status": "R1\u2013R5 reconstructed before candidate proof access",
+  "candidate_proof_unopened": true,
+  "exposure": "statement-only packet; declared primary sources BSY published Lemma2.4, Chau Section7, Poliakova entire9pages",
+  "files": [
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ROOT_RELPOS_INDEPENDENT_REPROOF.md",
+      "sha256": "7ac96f5365381b29be4fa0b43f61bd3d726f22e0237a451cc51b994e47ddffc1"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_relative_rank2_orders.py",
+      "sha256": "f32b2170470c05c9eff904bae4b01b4bd1ab11c30f62f86519208189ba199402"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ternary_copackets.py",
+      "sha256": "1ee19ab0bb6b996fbd2dce77d86c1140dc11af9b4ecda572015922fe5446bf72"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_contact_matchings.py",
+      "sha256": "f2a09110f5f791e4dd64f261440eb1f1a24379b7b00b8317248744f263b502ac"
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_RELPOSEMPTY_REPLAY.json",
+      "sha256": "42fb908595956a15fbe3020d1607188ad983770460e22e94a1ee0e5a719264a7"
+    }
+  ]
+}

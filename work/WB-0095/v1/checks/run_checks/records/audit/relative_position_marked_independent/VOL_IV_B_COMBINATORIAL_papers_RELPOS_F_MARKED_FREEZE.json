@@ -1,0 +1,32 @@
+{
+  "status": "strict_statement_only_independent_derivation_frozen",
+  "task_started_utc": "2026-12-02 18:24:56 UTC",
+  "frozen_utc": "2026-12-02 18:46:55 UTC",
+  "reviewer": "historical/root/convolution_final_referee",
+  "model": "GPT-6 Astra Pro / OpenAI / ChatGPT Pro; separate reasoning-effort setting not exposed",
+  "exposure_boundary": "No relative-position manuscript body, candidate proof, author handoff, other referee reconstruction, or audit other than the named statements-only packet was opened before this freeze.",
+  "conclusion": "Marked puncture and attached-Mobius-band assertions independently derived; no remaining mathematical gap in that scope.",
+  "proof": {
+    "path": "audit/relative_position_marked_independent/VOL_IV_B_COMBINATORIAL_papers_RELPOS_F_MARKED_INDEPENDENT.md",
+    "sha256": "19675c7a757c744bce88b9270a74d7a3b7ea7945f4f7c780721c752bdf883961"
+  },
+  "statement_packet": {
+    "path": "audit/relative_position_authoring/VOL_IV_B_COMBINATORIAL_papers_RELPOS_A_F_STATEMENTS_ONLY.md",
+    "sha256": "5808359ef3c709a33fe375db7ad86e77ceca4f90fa7ecf7ef3761ff2cd3beca5"
+  },
+  "primary_sources": [
+    {
+      "citation": "Sturmfels, B., & Ziegler, G. M. (1993). Extension spaces of oriented matroids. Discrete & Computational Geometry, 10, 23-45.",
+      "url": "https://link.springer.com/content/pdf/10.1007/BF02573961.pdf",
+      "sha256": "8c2a94707acb7ae4cc44fa427d22221c31ea4add988ae57e4e6ed30826321560",
+      "locators": "Lemma 3.1 p.29; Lemma 3.2 and proof p.29; Definition 3.4 p.30; Lemma 3.10 p.34; Corollary 3.12 p.35; Lemma 4.1 p.37; Proposition 4.2 and full proof pp.37-38; proof of Theorem 1.2 p.38; minimal-program discussion p.39; Corollary 4.5 and proof p.40"
+    },
+    {
+      "description": "Original author preprint, copied from the permitted pre-existing primary-source cache; not another worker's reconstruction",
+      "sha256": "f43d574ad3d401f98e59fd2d6373ed8a1aaebe04a716a6ce6aca7cb200cebe0e"
+    }
+  ],
+  "external_source_directory": "external/relative_position_marked_independent/",
+  "excluded_scope": "Main E surface/corner claim and later cube, square-kernel, counting, and comparison clauses of Main F",
+  "next_gate": "Independently reconstruct Main E from the same statement packet before opening any candidate proof."
+}

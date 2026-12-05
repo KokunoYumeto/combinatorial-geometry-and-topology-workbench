@@ -1,0 +1,3 @@
+# Current manuscript status — 3 December 2026
+
+The manuscript has 38 pages. All main A–F proofs, their strict same-model reconstructions, the complete manuscript referee, and all current-page inspections are complete. Section 7 contains the restored signed-polygon recognition/reconstruction, obstruction and straight-parameter comparisons, with a separate full targeted check and independently replayed finite certificates. These are credited auxiliary results, not new main claims. Current hashes and review scope are in the continuation review record. Global inventory and package assembly remain collection-level work.

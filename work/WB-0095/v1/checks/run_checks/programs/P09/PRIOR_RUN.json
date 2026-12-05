@@ -1,0 +1,39 @@
+{
+  "id": "P09",
+  "representative": "papers/relative_position/code/VOL_IV_B_COMBINATORIAL_papers_relative_position_certificates.py",
+  "duplicates": [
+    "papers/relative_position/code/VOL_IV_B_COMBINATORIAL_papers_relative_position_certificates.py"
+  ],
+  "program_sha256": "4b7d9333769b29ab4c520195a7bbf20ccd1c431d664a91cf75ee3f4655e99421",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_relative_position_certificates.py --output results.json",
+  "inputs": [
+    "papers/relative_position/code/VOL_IV_B_COMBINATORIAL_papers_relative_position_certificates.py"
+  ],
+  "outputs": [
+    {
+      "path": "results.json",
+      "bytes": 36956,
+      "sha256": "28c67681bbdc8374c1640789139c9d0c1751938fecf4abebc81c43f92ef08101"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 16.76,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P09",
+  "run_utc": "2026-12-03T16:19:16.505394+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "results.json",
+      "saved_as": "audit/continuation_code/results/P09/results.json",
+      "sha256": "28c67681bbdc8374c1640789139c9d0c1751938fecf4abebc81c43f92ef08101",
+      "comparison": "byte-identical",
+      "expected": "papers/relative_position/code/VOL_IV_B_COMBINATORIAL_papers_relative_position_certificates.json",
+      "candidate_count": 1
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "papers/relative_position/code/VOL_IV_B_COMBINATORIAL_papers_relative_position_certificates.py": "4b7d9333769b29ab4c520195a7bbf20ccd1c431d664a91cf75ee3f4655e99421"
+  }
+}

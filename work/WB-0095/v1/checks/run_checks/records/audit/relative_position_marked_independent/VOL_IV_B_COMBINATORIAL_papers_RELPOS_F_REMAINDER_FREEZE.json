@@ -1,0 +1,16 @@
+{
+  "status": "strict_statement_only_independent_derivation_frozen",
+  "frozen_utc": "2026-12-02 19:43:34 UTC",
+  "reviewer": "historical/root/convolution_final_referee",
+  "model": "GPT-6 Astra Pro / OpenAI / ChatGPT Pro; separate reasoning-effort setting not exposed",
+  "proof_path": "audit/relative_position_marked_independent/VOL_IV_B_COMBINATORIAL_papers_RELPOS_F_REMAINDER_INDEPENDENT.md",
+  "proof_sha256": "ab433749f66b06244448eb3c3190f7a4cd0c795b75c59f81185a39e517c0c624",
+  "statement_packet_sha256": "5808359ef3c709a33fe375db7ad86e77ceca4f90fa7ecf7ef3761ff2cd3beca5",
+  "prior_marked_F_proof_sha256": "19675c7a757c744bce88b9270a74d7a3b7ea7945f4f7c780721c752bdf883961",
+  "prior_E_proof_sha256": "70467da4e57ec5d2668ccba5e95d1b0ad066ec5772393fa7097f2ad4f38ea827",
+  "exposure_boundary": "Only the authorized statement packet, original Sturmfels-Ziegler source, and this agent's own frozen derivations were read. No relative-position candidate manuscript/proof, author handoff, other referee reconstruction, or other audit was opened before this freeze.",
+  "scope": "All remaining clauses of Main F: selected-square geometric embedding with full one-skeleton and every band rectangle; exact port criterion; fundamental-group normal-closure kernel; omitted-square and higher-cube counts; equivalence iff no triple contacts; continuous blow-down.",
+  "granted_inputs": "D's regular extension cells and boundary identities; this agent's independent E and marked-F derivations.",
+  "conclusion": "No remaining mathematical gap in this scope. Together with the marked-F freeze, all clauses of Main F have a strict independent reconstruction.",
+  "next_action": "Candidate E/F proof comparison is permitted only after this recorded freeze."
+}

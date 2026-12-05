@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-12-02",
+  "timestamp_utc": "2026-12-02T18:37:07.448323+00:00",
+  "sources": [
+    {
+      "key": "Sturmfels_Ziegler_1993",
+      "url": "https://link.springer.com/content/pdf/10.1007/BF02573961.pdf",
+      "path": "external/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_Sturmfels_Ziegler_1993.pdf",
+      "sha256": "8c2a94707acb7ae4cc44fa427d22221c31ea4add988ae57e4e6ed30826321560",
+      "text_sha256": "c1248e78fdb6d2c842338213aa4ac3964c3d665a54dd9341488d243f4907c9b5",
+      "scope_read": "Definitions, Proposition 4.2 and proof, Lemma 4.1, Corollary 4.5; published pp. 23–25,37–40; external proof read during the project-statements-only phase, before candidate proofs"
+    },
+    {
+      "key": "Poliakova_2026",
+      "url": "https://arxiv.org/pdf/2607.21420v1",
+      "path": "external/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_Poliakova_2026.pdf",
+      "sha256": "2368c91691d29edad63dcf977b28683ce5d893714910cf08b95016a1023a7f56",
+      "text_sha256": "89e820582b16e1b2f3c826ccfa10d23a388557275168c8bdf52b99a7659b41c4",
+      "scope_read": "Entire 8-page preprint, with particular checking of Propositions 2.1,2.2,3.1, Lemma 3.4 and Theorem 3.10"
+    },
+    {
+      "key": "Chau_2024",
+      "url": "https://arxiv.org/pdf/2412.10532v1",
+      "path": "external/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_Chau_2024.pdf",
+      "sha256": "39ed76c1c11a4816f7f42307ac222fa838c42462492c946d4b37fdde758493db",
+      "text_sha256": "e77ce2706e538f145066755f49265a1dce4bef7b83105ea0008f0224db44ed9c",
+      "scope_read": "Abstract and Section 7, pp. 21–25: Lemmas 7.2–7.3 and Theorem 7.4"
+    },
+    {
+      "key": "Backman_Santos_Yuen_2026",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00454-026-00834-w.pdf",
+      "path": "external/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_Backman_Santos_Yuen_2026.pdf",
+      "sha256": "3ae6cbaf43ad4fc050bb70a5b9d4fb793b73e70febded0e2a2104f92a3811045",
+      "text_sha256": "732646a746d55f956fc83de63b6f29b69b8d30d90834d4e13fc814e14593174f",
+      "scope_read": "Published metadata and Section 2.1 through Lemma 2.4, especially localization criterion p. 978; HTML primary version also checked"
+    },
+    {
+      "key": "Felsner_Weil_2001",
+      "url": "https://page.math.tu-berlin.de/~felsner/Paper/sas-dam-rev.pdf",
+      "path": "external/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_Felsner_Weil_2001.pdf",
+      "sha256": "a6995529d08034c0735b3f9b0b9a4f9dae01ac0a5f3864d88728c6d04f85c828",
+      "text_sha256": "faf5242aead7de76a349686277756a906567684c31201091555b3e7a4f4b4fcf",
+      "scope_read": "Author version Section 1.1 p.2; sweep setup p.3; Lemma 1 Claims A–B pp.4–5"
+    },
+    {
+      "key": "Ziegler_1993",
+      "url": "https://www.mi.fu-berlin.de/math/groups/discgeom/ziegler/Preprintfiles/025PREPRINT.pdf",
+      "path": "external/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_Ziegler_1993.pdf",
+      "sha256": "c38eca8a40c80d1758806a4b2d332968a708595d98d98e8e29f6ef25bee8337f",
+      "text_sha256": "280b7e7f9682064b8f8eb365378fab620ba7546a3654f8eebcf818c536935a16",
+      "scope_read": "Author version Theorem 4.1 pp.10–11; Theorems 4.4–4.5 pp.14–15; Proposition 7.1 pp.23–24 and adjacent inversion generating function distinction"
+    },
+    {
+      "key": "Welker_Ziegler_Zivaljevic_1999",
+      "url": "https://www.mi.fu-berlin.de/math/groups/discgeom/ziegler/Preprintfiles/041PREPRINT.pdf",
+      "path": "external/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_Welker_Ziegler_Zivaljevic_1999.pdf",
+      "sha256": "513f01bfc643048fc64f1cd028da5a67411039b50b0e873e1b68089d545a6f2b",
+      "text_sha256": "0922451aa891f9e899956cb2087ae65e90287ff48b9201f80dfbc842be3c5812",
+      "scope_read": "Author version Lemma 2.4 p.9 and cofibration hypotheses"
+    },
+    {
+      "key": "Hua_2026",
+      "url": "https://hexagonmath.org/pdf/2611.00125v3",
+      "path": "external/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_Hua_2026.pdf",
+      "sha256": "91bca0c58d8622873bf6e208dcc95dd63612e20723d6e17ddf2a268cb98c4656",
+      "text_sha256": "16ddaa5a1d5ace902e68a5b76d7172d245ec8387aad5237637ab3e8dabd8bb5b",
+      "scope_read": "Title page and Section 61 pp.310–313, distinguishing formal finite cube statements from unproved global monodromy and polygon claims"
+    }
+  ],
+  "fresh_search_queries": [
+    "Sturmfels Ziegler 1993 extension spaces oriented matroids rank 3 contraction map sphere theorem pdf",
+    "rank 3 oriented matroid extension poset homotopy sphere punctures parallel extensions",
+    "Poliakova 2026 higher Bruhat orders facial intervals corank three",
+    "Chau higher Bruhat orders B(n n-3) 2024 enumeration",
+    "Backman Santos Yuen 2026 Lemma 2.4 Las Vergnas localization",
+    "contact polynomial alternating oriented matroid",
+    "Boolean intervals B(n,n-3) enumeration",
+    "higher Bruhat Boolean enumeration corank",
+    "higher Bruhat face numbers cyclic",
+    "rank three extension space cubical",
+    "alternating matroid extensions non-uniform enumeration",
+    "corank-three Boolean intervals count"
+  ],
+  "novelty_scope": "No previously published all-rank contact/Boolean coefficient formula found in these searches; this is a bounded literature-search conclusion, not proof of universal novelty. Structural matching/facial correspondence and zero-contact enumeration are prior results.",
+  "archival_access_limit_record": "external/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_Grothendieck_154_ACCESS_LIMIT.json",
+  "source_exclusion": "All downloaded primary-source PDFs and extracted source text are outside VOL_IV_B_COMBINATORIAL_papers and must not be included in the deliverable archive."
+}

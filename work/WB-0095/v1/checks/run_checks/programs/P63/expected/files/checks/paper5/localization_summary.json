@@ -1,0 +1,83 @@
+[
+  {
+    "case": "n3",
+    "counts": [
+      4,
+      6
+    ],
+    "vertices": 12,
+    "edges": 24,
+    "faces": 10,
+    "crosscaps": 4,
+    "F_minus_one": -2,
+    "Fprime_minus_one": 6,
+    "search_nodes": 49,
+    "positions_sha256": "2b8a011f215ebf17c3ba692d5a508f0bf322b920cea7b131eac090ff0965f4fe"
+  },
+  {
+    "case": "n4",
+    "counts": [
+      12,
+      18,
+      3
+    ],
+    "vertices": 36,
+    "edges": 72,
+    "faces": 33,
+    "crosscaps": 5,
+    "F_minus_one": -3,
+    "Fprime_minus_one": 12,
+    "search_nodes": 187,
+    "positions_sha256": "410844684af6f3a98ba3fbd87a126874a232c92ecddf3c94abd7a80ebe01c98e"
+  },
+  {
+    "case": "n5",
+    "counts": [
+      31,
+      50,
+      15
+    ],
+    "vertices": 100,
+    "edges": 200,
+    "faces": 96,
+    "crosscaps": 6,
+    "F_minus_one": -4,
+    "Fprime_minus_one": 20,
+    "search_nodes": 601,
+    "positions_sha256": "137255064a4b043e6721e4dc662eb54084ddb8128672d84f91b1e6b6318c2a33"
+  },
+  {
+    "case": "n6_convex",
+    "counts": [
+      74,
+      132,
+      57,
+      4
+    ],
+    "vertices": 288,
+    "edges": 576,
+    "faces": 267,
+    "crosscaps": 23,
+    "F_minus_one": -5,
+    "Fprime_minus_one": 30,
+    "search_nodes": 1759,
+    "positions_sha256": "3b28ef65e137f49b0753f2c877ad4edd42af624d19fd53fae3216aab24e3f558"
+  },
+  {
+    "case": "n6_three_pair",
+    "counts": [
+      80,
+      150,
+      75,
+      10
+    ],
+    "vertices": 360,
+    "edges": 720,
+    "faces": 315,
+    "crosscaps": 47,
+    "F_minus_one": -5,
+    "Fprime_minus_one": 30,
+    "search_nodes": 1963,
+    "positions_sha256": "5b2d5ed356aeab7f9537a53db26e1d7290c8b02d504a6bf3cef197219c943f3c"
+  }
+]

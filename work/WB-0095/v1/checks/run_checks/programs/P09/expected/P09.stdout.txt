@@ -1,0 +1,19 @@
+alternating 3 [4, 6]
+alternating 4 [12, 18, 3]
+alternating 5 [31, 50, 15]
+alternating 6 [74, 132, 57, 4]
+alternating 7 [169, 336, 189, 28]
+alternating 8 [376, 832, 576, 132, 5]
+alternating 9 [823, 2016, 1656, 516, 45]
+alternating 10 [1782, 4800, 4560, 1800, 255, 6]
+B6 [80, 150, 75, 10]
+three_concurrent_plus_transversal [6, 9]
+two_triple_vertices [12, 18, 2]
+three_triple_vertices [26, 42, 12, 1]
+saturated 4 3 3
+saturated 6 15 4
+saturated 8 105 5
+saturated 10 945 6
+saturated 12 10395 7
+saturated 14 135135 8
+wrote results.json

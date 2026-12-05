@@ -1,0 +1,420 @@
+{
+  "reviewer": "GPT-6 Astra (OpenAI, ChatGPT Pro mode)",
+  "separate_reasoning_effort_setting": "not exposed",
+  "human_check": false,
+  "timestamp_utc": "2026-12-02T18:48:28.627869+00:00",
+  "pdf": "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relative_position.pdf",
+  "pdf_sha256": "7090a19df15afd5545e4d778dbb6c6b6a2a3a74480a62d8090dfc915478f8844",
+  "page_count": 28,
+  "renderer": "pdftoppm -png -r 95; all individual pages viewed in two-page sheets",
+  "all_pages_visually_inspected": true,
+  "pages": [
+    {
+      "page": 1,
+      "visual_inspection": "pass",
+      "topics": "Title, blank author field, abstract, normalized model attribution, introduction",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-01.png",
+      "png_sha256": "8eb0fd4ca8f49f104e5b6757c97821a6534b728b8afada32d1976c34d67365b4",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 2,
+      "visual_inspection": "pass",
+      "topics": "Definitions and contact-polynomial formula; Boolean-interval setup",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-02.png",
+      "png_sha256": "e24458ea08c2d8ef60d4b4e19e09c8f53dee9b928f54474d14167c89ca07cb1a",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 3,
+      "visual_inspection": "pass",
+      "topics": "Theorems B and C, rank and signed-compatibility formulae",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-03.png",
+      "png_sha256": "25e1c809efcb2f15879777fa9efef9a7cc8d2b214215347767c90274dc656054",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 4,
+      "visual_inspection": "pass",
+      "topics": "Boundary identities and reflection quotient definition",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-04.png",
+      "png_sha256": "6b7b01cae035a1fbf76d63599c5a8ff29e0154e5901b8fe9d7189189334456a9",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 5,
+      "visual_inspection": "pass",
+      "topics": "Exceptional endpoint convention, genus statements, marked-comparison statement",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-05.png",
+      "png_sha256": "ad2ea1937508cab646260728e0fd0d8156acc4e5636fde23ca88bfcda6b84855",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 6,
+      "visual_inspection": "pass",
+      "topics": "Selected-square conclusions, sources and scope, proof overview",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-06.png",
+      "png_sha256": "6192d0706366bd8b47628344550a72c87aa70f4a2667979fd86735d1618a803b",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 7,
+      "visual_inspection": "pass",
+      "topics": "Proof overview and forced-rows lemma",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-07.png",
+      "png_sha256": "1084169c3bf24e1e1adb1269d29645445d6391d9b92634179c0d723d569f0ca1",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 8,
+      "visual_inspection": "pass",
+      "topics": "Signed-graph proof, six-line locality, alternating matching list",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-08.png",
+      "png_sha256": "858d34c39b6edf3aa1e84fb6dd9593ef7bce5b1e290b3702e2f15f3f781aa8e4",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 9,
+      "visual_inspection": "pass",
+      "topics": "Cyclic matching proof and zero-row characterization",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-09.png",
+      "png_sha256": "65fe0a085b9fcda691026ffbd21733af98ad4f087f5fcf3710c83abdbb3464a4",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 10,
+      "visual_inspection": "pass",
+      "topics": "Row characterization and weighted recurrence",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-10.png",
+      "png_sha256": "0a9fcf5ca989928d36218f59d7e71b381147f282f48e4d61c6c2a15cbb35b2a3",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 11,
+      "visual_inspection": "pass",
+      "topics": "Rectangular transition and weighted contraction formulae",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-11.png",
+      "png_sha256": "73437a879ded632a840ed90114bcf2b3b125abd70eb4e22a66da1876147ceddc",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 12,
+      "visual_inspection": "pass",
+      "topics": "Zero bridge, distinguished-line count, coefficient setup",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-12.png",
+      "png_sha256": "655ac4c2d4b04789d9e2a0f1764ca85bf79cb621a1a025a890016c5227930809",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 13,
+      "visual_inspection": "pass",
+      "topics": "All coefficient boundary cases and Boolean-interval proof",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-13.png",
+      "png_sha256": "bcadaf5ca808ad6d81db5144ca6265bbe5d7d274ee1fa8b11660c36ce57e5cd2",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 14,
+      "visual_inspection": "pass",
+      "topics": "Boolean orientation factor and contraction-map statement/proof",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-14.png",
+      "png_sha256": "5c29577ff83fa7660c7afa6eef230e3c5f693c05492d7b87bfe4cc6510f764f6",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 15,
+      "visual_inspection": "pass",
+      "topics": "Equivariant quotient and regular-cell construction",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-15.png",
+      "png_sha256": "b3007abe37d67859cc79fcab157912a169fb3c49c3f7077c4e9cd4ede9f3641e",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 16,
+      "visual_inspection": "pass",
+      "topics": "Contact derivative identity, subdivision count, fan-order start",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-16.png",
+      "png_sha256": "31672b2908c03005ad033996606c7d7763fd8bd8b105d457f27cce9712c6f5f4",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 17,
+      "visual_inspection": "pass",
+      "topics": "Fan-order completion, corridors, repeated-contact lens",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-17.png",
+      "png_sha256": "771a926bdd54fde3c0765ded8da311a409534022200e6ecc062543ad9edc7b1a",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 18,
+      "visual_inspection": "pass",
+      "topics": "Rank-three sweep argument and ordinary four-corner table",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-18.png",
+      "png_sha256": "51dc67a1b9ebc8f0bedf736a006a8bcd7835c3226e0564454a918065a3b8e60b",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 19,
+      "visual_inspection": "pass",
+      "topics": "Ordinary corner completion and exceptional strips",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-19.png",
+      "png_sha256": "ca115d86cb7a4d0ce26b34613327e3c97f7ebedfa0f0db8e8ca87fe5c8580344",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 20,
+      "visual_inspection": "pass",
+      "topics": "Mobius-band formula, regularity, connectivity and Euler calculation",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-20.png",
+      "png_sha256": "897ccc7152428077de7886f5c2731401aee4c36e21d2e611f9678aa0aa958a6d",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 21,
+      "visual_inspection": "pass",
+      "topics": "Surface theorem end and contact-coefficient table with determinant list",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-21.png",
+      "png_sha256": "6fa009781c4bd8574a05b5ffb54a0e99247cd7f8d0d126bf8a2efa5b6138b005",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 22,
+      "visual_inspection": "pass",
+      "topics": "Complete fifteen-matching certificate table and straight-line comparison",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-22.png",
+      "png_sha256": "7dcd5ab0782bc26c3a1b286d30535eca8da259e58141e7293b1e3cf410449582",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 23,
+      "visual_inspection": "pass",
+      "topics": "Seven-line contact-support example and marked-comparison appendix setup",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-23.png",
+      "png_sha256": "6768873709889b2834ebb8e4725e138062c3ec0acbc87f5f1b5f282b7da86b64",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 24,
+      "visual_inspection": "pass",
+      "topics": "Marked meridian ordering and puncture proposition",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-24.png",
+      "png_sha256": "c5143d58c7bcc9501050d5f000e19cd9f2954aba7e4992dcb2c798e7f1b01cd3",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 25,
+      "visual_inspection": "pass",
+      "topics": "Marked gluing proof and selected-square construction",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-25.png",
+      "png_sha256": "f83ad0412232d1434c2345a411335584047d9fd668b3cadb2e8138c1edc89a89",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 26,
+      "visual_inspection": "pass",
+      "topics": "Selected-square inclusion, missing-cell count, blowdown, provenance start",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-26.png",
+      "png_sha256": "8f0b911a47cc46e5a3b10a7b28689cfe7006de8ae5abffdc222344283fbdf994",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 27,
+      "visual_inspection": "pass",
+      "topics": "Completed proof-review provenance, checker scope and first three references",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-27.png",
+      "png_sha256": "c4e036c08ca7da6ca0eca187c6c417ba8155f952c764cd7f231a6a271eb31176",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    },
+    {
+      "page": 28,
+      "visual_inspection": "pass",
+      "topics": "Remaining references and exact source locators",
+      "png": "audit/relative_position_referee/VOL_IV_B_COMBINATORIAL_papers_final_render/VOL_IV_B_COMBINATORIAL_papers_final_page-28.png",
+      "png_sha256": "73b54068a6387695496cf23bec2992d956c04a78cecfa78d57a74b841cbd6165",
+      "checks": [
+        "legibility",
+        "margins and clipping",
+        "equation and table alignment",
+        "page-break continuity",
+        "missing glyphs or overlaps"
+      ]
+    }
+  ],
+  "final_build_passes": 3,
+  "each_build_exit_code": 0,
+  "actual_build_warnings_or_box_diagnostics": [],
+  "tex_sha256": {
+    "VOL_IV_B_COMBINATORIAL_papers_relative_position.tex": "daa3134248d67a54c0eefb147dd9b6ca3e9da9db4c9c8dc8f4ca783ff85694f0",
+    "VOL_IV_B_COMBINATORIAL_papers_relpos_boundary.tex": "249d1e5ee844e9039471aa6faa632eddf04453801c46bae62e9f15136c65fc63",
+    "VOL_IV_B_COMBINATORIAL_papers_relpos_closing.tex": "150408113f19b5f883f09a71e72c9fa161b0c13a67785a17acb4a09a086c935b",
+    "VOL_IV_B_COMBINATORIAL_papers_relpos_comparison.tex": "e2b5efedf475925b705c1e92f440311603229886e80942b3614ded8c10e4fe08",
+    "VOL_IV_B_COMBINATORIAL_papers_relpos_enumeration.tex": "2af84eb702821567123f7dc36886230bd3245e4eb8e8a5f0e5bfc329a7d3cdf0",
+    "VOL_IV_B_COMBINATORIAL_papers_relpos_examples.tex": "7276aab25ae7bc4cd9811c65768eec12092a6584cb3979816bb911ec1974c93d",
+    "VOL_IV_B_COMBINATORIAL_papers_relpos_references.tex": "6cd3b5f6bb5704e71d173adbdb479962d815d9f37b07c30c3fb51856e8395fc3",
+    "VOL_IV_B_COMBINATORIAL_papers_relpos_saturation.tex": "026633475fefaccb470cb6a3e40f97e7d381589c32fdbb3060ca4ceba6464398",
+    "VOL_IV_B_COMBINATORIAL_papers_relpos_surface.tex": "522f8cbd1fe4b573fe1be476323831763be595d959fb3591263082ea2a5697cd"
+  },
+  "bib_sha256": "0fa819c5dfeef86d4f1ebf6524c6e30e5756d55aaa2c5af624863e91fdb6eb61"
+}

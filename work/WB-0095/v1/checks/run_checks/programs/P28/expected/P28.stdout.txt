@@ -1,0 +1,39 @@
+{
+  "output": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P28/VOL_IV_B_COMBINATORIAL_papers_relpos_independent_output.json",
+  "examples": {
+    "A3": [
+      4,
+      6
+    ],
+    "A4": [
+      12,
+      18,
+      3
+    ],
+    "A5": [
+      31,
+      50,
+      15
+    ],
+    "A6": [
+      74,
+      132,
+      57,
+      4
+    ],
+    "B6": [
+      80,
+      150,
+      75,
+      10
+    ]
+  },
+  "max_contacts": {
+    "4": 3,
+    "6": 4,
+    "8": 5,
+    "10": 6,
+    "12": 7,
+    "14": 8
+  }
+}

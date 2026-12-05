@@ -1,0 +1,15 @@
+{
+  "status": "strict_statement_only_independent_derivation_frozen",
+  "frozen_utc": "2026-12-02 19:40:41 UTC",
+  "reviewer": "historical/root/convolution_final_referee",
+  "model": "GPT-6 Astra Pro / OpenAI / ChatGPT Pro; separate reasoning-effort setting not exposed",
+  "proof_path": "audit/relative_position_marked_independent/VOL_IV_B_COMBINATORIAL_papers_RELPOS_E_INDEPENDENT.md",
+  "proof_sha256": "70467da4e57ec5d2668ccba5e95d1b0ad066ec5772393fa7097f2ad4f38ea827",
+  "statement_packet_sha256": "5808359ef3c709a33fe375db7ad86e77ceca4f90fa7ecf7ef3761ff2cd3beca5",
+  "primary_published_SZ_pdf_sha256": "8c2a94707acb7ae4cc44fa427d22221c31ea4add988ae57e4e6ed30826321560",
+  "exposure_boundary": "Only the authorized statement packet and original Sturmfels-Ziegler source were read. No relative-position candidate manuscript/proof, author handoff, other referee reconstruction, or other audit was opened before this freeze.",
+  "scope": "All clauses of Main E: complete event/corner classification, surface and regularity, connectedness, nonorientability, counts, genus, correction criterion and listed alternating arithmetic.",
+  "granted_inputs": "D's regular extension-cell construction and boundary identities; Main A formula only for arithmetic specialization.",
+  "remaining_scope_before_candidate_exposure": "Geometric inclusion and remaining clauses of Main F, to be independently reconstructed in a separate frozen record.",
+  "conclusion": "No remaining mathematical gap in the assigned Main E reconstruction."
+}

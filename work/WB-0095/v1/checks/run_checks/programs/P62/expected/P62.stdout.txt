@@ -1,0 +1,27 @@
+{
+  "checked": 3840,
+  "false_words_with_three_candidates": 48,
+  "first_witness": {
+    "failed_old_line_restrictions": [
+      5,
+      6
+    ],
+    "word": [
+      1,
+      2,
+      -3,
+      -4,
+      -6,
+      -5,
+      -1,
+      -2,
+      3,
+      4,
+      6,
+      5
+    ]
+  },
+  "method": "rank-two localization restrictions on each old line",
+  "status": "PASS",
+  "valid_oriented_stable_words": 148
+}

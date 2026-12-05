@@ -1,0 +1,153 @@
+{
+  "model": "GPT-6 Astra Pro",
+  "reasoning_setting": "not exposed",
+  "date": "2026-12-02",
+  "prior_manifest_sha256": "2fa8204f23ceba895de8bafbcd64172dd1b56f370ec6e27ae1547b64a26a5a2e",
+  "primary_sources": [
+    {
+      "path": "tmp/relative_position_sources/Sturmfels_Ziegler_1993_author_preprint.pdf",
+      "bytes": 323447,
+      "sha256": "f43d574ad3d401f98e59fd2d6373ed8a1aaebe04a716a6ce6aca7cb200cebe0e",
+      "url": "https://www.mi.fu-berlin.de/math/groups/discgeom/ziegler/Preprintfiles/020PREPRINT.pdf",
+      "representation": "Author preprint, exact downloaded representation",
+      "read_scope": "Lemma 3.2; Section 3 definitions and Lemmas 3.6–3.7; Proposition 3.9 and proof; Lemma 3.10; Theorem 3.11 and Corollary 3.12 with proofs; Section 4 Lemma 4.1, Propositions 4.2 and 4.4 with proofs, Corollary 4.5.",
+      "web_reference_ids": [
+        "turn961904736view0"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Ziegler_1993_higher_Bruhat.pdf",
+      "bytes": 1830388,
+      "sha256": "c38eca8a40c80d1758806a4b2d332968a708595d98d98e8e29f6ef25bee8337f",
+      "url": "https://www.mi.fu-berlin.de/math/groups/discgeom/ziegler/Preprintfiles/025PREPRINT.pdf",
+      "representation": "26-page author preprint",
+      "read_scope": "Complete Section 7, pp. 23–24, Propositions 7.1–7.2; Section 3 Lemma 3.3, Corollary 3.5, Proposition 3.6; Section 4 Theorem 4.1 uniform-extension dictionary and initial proof.",
+      "web_reference_ids": [
+        "turn668508128view0"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Chau_2412_10532v1.pdf",
+      "bytes": 330863,
+      "sha256": "39ed76c1c11a4816f7f42307ac222fa838c42462492c946d4b37fdde758493db",
+      "url": "https://arxiv.org/pdf/2412.10532v1",
+      "representation": "arXiv v1; submission record 2024-12-13",
+      "read_scope": "Introductory Main Theorems 1.1–1.3, Section 7 Lemmas 7.2–7.3 and Theorem 7.4 with complete proofs, selected Section 6 context. Later internal HTML date is not treated as a new version.",
+      "web_reference_ids": [
+        "turn437738052view0",
+        "turn145217428view0",
+        "turn145217428view1"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Bergold_Felsner_Scheucher_2023.pdf",
+      "bytes": 847515,
+      "sha256": "c7f47ede39efe7685523ed9da8cece7e41060ad4e09894bec635db154c7169c5",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol258-socg2023/LIPIcs.SoCG.2023.17/LIPIcs.SoCG.2023.17.pdf",
+      "representation": "Published SoCG 2023 Article 17",
+      "read_scope": "Introduction pp. 1–4, Levi two-point and odd-rank extension statements; not all proofs.",
+      "web_reference_ids": [
+        "turn836519965view0"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Backman_Santos_Yuen_2026_published.pdf",
+      "bytes": 559599,
+      "sha256": "3ae6cbaf43ad4fc050bb70a5b9d4fb793b73e70febded0e2a2104f92a3811045",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00454-026-00834-w.pdf",
+      "representation": "Published 2026, DCG 75, 969–994",
+      "read_scope": "Published HTML Section 2.1 read through Definitions/Lemmas 2.1–2.4; PDF Lemma 2.4 verified on printed p. 978.",
+      "web_reference_ids": [
+        "turn212284924view0",
+        "turn226964145view0",
+        "turn212284924view1"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Felsner_Weil_2001.pdf",
+      "bytes": 395712,
+      "sha256": "a6995529d08034c0735b3f9b0b9a4f9dae01ac0a5f3864d88728c6d04f85c828",
+      "url": "https://page.math.tu-berlin.de/~felsner/Paper/sas-dam-rev.pdf",
+      "representation": "Author version September 1999, 26 pages",
+      "read_scope": "Initial arrangement definitions in Section 1.1; complete Section 2 Lemma 1 proof, Claims A–B, author pp. 3–5.",
+      "web_reference_ids": [
+        "turn411611370view1"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Welker_Ziegler_Zivaljevic_1999.pdf",
+      "bytes": 489692,
+      "sha256": "513f01bfc643048fc64f1cd028da5a67411039b50b0e873e1b68089d545a6f2b",
+      "url": "https://www.mi.fu-berlin.de/math/groups/discgeom/ziegler/Preprintfiles/041PREPRINT.pdf",
+      "representation": "Author preprint dated 1997-10-09",
+      "read_scope": "Lemma 2.4 statement, printed p. 9, and following projection-lemma statement. Not all later proofs.",
+      "web_reference_ids": [
+        "turn411611370view2"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Esquisse.pdf",
+      "bytes": 241341,
+      "sha256": "318e4b2c661c33d7c4bae2d86d346ac00b4f57ac097ed1f091b8c77f6eb57e4a",
+      "url": "https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/EsquisseFr.pdf",
+      "representation": "Accessed French edition",
+      "read_scope": "Section 8 opening through printed pp. 39–41, especially the relative-position surface on p. 41; extracted-text lines 1499–1600.",
+      "web_reference_ids": [],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Poliakova_2607_21420v1.pdf",
+      "bytes": 461298,
+      "sha256": "2368c91691d29edad63dcf977b28683ce5d893714910cf08b95016a1023a7f56",
+      "url": "https://arxiv.org/pdf/2607.21420v1",
+      "representation": "arXiv v1, 2026-07-23; nine pages",
+      "read_scope": "Complete primary PDF, every definition, statement and proof; figure caption read, geometry of figure not needed for the theorem. Key Proposition 3.1 p. 4, Lemma 3.4 p. 6, Theorem 3.10 p. 7.",
+      "web_reference_ids": [
+        "turn511597659academia7"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "external/nets_bases/hatcher2002.pdf",
+      "url": "https://pi.math.cornell.edu/~hatcher/AT/AT.pdf",
+      "bytes": 8121741,
+      "sha256": "bebb3032bf9021b956da3bd070eb6c67dc662cf849be9cdf6679f677560e5618",
+      "read_scope": "Theorem 1.20 p.43, Theorem 4.5 p.346, Theorem 4.32 pp.366–367; statements freshly read in exact cached text and official PDF metadata reopened",
+      "web_reference_ids": [
+        "turn158835070view0",
+        "turn926190780view2",
+        "turn926190780view3"
+      ],
+      "accessed_date": "2026-12-02"
+    },
+    {
+      "path": "tmp/relative_position_sources/Putman_classification_surfaces.pdf",
+      "url": "https://academicweb.nd.edu/~andyp/notes/ClassificationSurfacesLong.pdf",
+      "bytes": 664736,
+      "sha256": "a81d134de02b466c937ff27d339b9b5164647ceb1461f154e3551300724afc4d",
+      "read_scope": "Theorem 4.12 statement p.13 and located Section6 proof; classification statement, not a full rereading of all22pages",
+      "web_reference_ids": [
+        "turn158835070view1",
+        "turn926190780view1"
+      ],
+      "accessed_date": "2026-12-02"
+    }
+  ],
+  "additional_metadata_verification": {
+    "WZZ_published_DOI": "10.1515/crll.1999.509.117",
+    "publisher_ref": "turn158835070search0",
+    "author_PDF_ref": "turn926190780view0",
+    "Felsner_Weil_publisher_ref": "turn264890480search0",
+    "Felsner_Weil_DOI": "10.1016/S0166-218X(00)00232-8",
+    "Poliakova_current_arxiv_search": "turn264890480academia36"
+  },
+  "source_policy": "No external source copies in paper or audit output; downloaded representations stay under external or tmp/relative_position_sources.",
+  "novelty_limit": "The primary comparisons separate the known zero-contact count and matching/facial structure from the full coefficient count. No exhaustive worldwide priority claim is made."
+}

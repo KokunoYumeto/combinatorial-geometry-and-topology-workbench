@@ -1,0 +1,460 @@
+{
+  "dual_edges": 117,
+  "dual_faces": 69,
+  "dual_lines": [
+    [
+      0,
+      1,
+      -1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      -4,
+      12
+    ],
+    [
+      1,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      -1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      -2
+    ],
+    [
+      1,
+      1,
+      -1
+    ],
+    [
+      1,
+      2,
+      -2
+    ],
+    [
+      2,
+      -1,
+      -4
+    ],
+    [
+      2,
+      1,
+      -3
+    ],
+    [
+      3,
+      -4,
+      4
+    ],
+    [
+      3,
+      1,
+      -3
+    ],
+    [
+      3,
+      2,
+      -6
+    ],
+    [
+      4,
+      -3,
+      -4
+    ]
+  ],
+  "dual_vertex_multiplicities": {
+    "2": 42,
+    "3": 1,
+    "5": 6
+  },
+  "dual_vertices": 49,
+  "dual_vertices_on_each_dual_line": [
+    8,
+    7,
+    8,
+    7,
+    8,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "method": "exact primitive-integer intersections of the 15 dual lines",
+  "ordinary_counts_by_zeros": {
+    "0": 69,
+    "1": 117,
+    "2": 42,
+    "3": 1
+  },
+  "ordinary_multiple_vertices": [
+    {
+      "point": [
+        0,
+        0,
+        1
+      ],
+      "zeros": 3
+    },
+    {
+      "point": [
+        0,
+        1,
+        0
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        0,
+        2,
+        1
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        0,
+        4,
+        -3
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        0,
+        4,
+        -1
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        1,
+        -2,
+        1
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        1,
+        -1,
+        0
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        1,
+        0,
+        0
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        1,
+        1,
+        2
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        1,
+        3,
+        2
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        2,
+        -1,
+        1
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        2,
+        1,
+        2
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        2,
+        2,
+        3
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        2,
+        3,
+        2
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        2,
+        3,
+        3
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        3,
+        0,
+        2
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        3,
+        3,
+        4
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        4,
+        -14,
+        -5
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        4,
+        -3,
+        1
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        4,
+        0,
+        -3
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        4,
+        1,
+        3
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        4,
+        3,
+        3
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        4,
+        3,
+        5
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        4,
+        7,
+        4
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        4,
+        10,
+        7
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        4,
+        13,
+        4
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        5,
+        -2,
+        3
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        5,
+        2,
+        2
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        6,
+        6,
+        5
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        7,
+        -6,
+        5
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        7,
+        -2,
+        4
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        7,
+        4,
+        4
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        8,
+        -13,
+        -5
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        8,
+        -7,
+        -3
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        8,
+        -1,
+        -1
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        8,
+        15,
+        9
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        8,
+        17,
+        11
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        8,
+        21,
+        15
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        10,
+        4,
+        7
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        12,
+        0,
+        -1
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        13,
+        4,
+        10
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        14,
+        4,
+        11
+      ],
+      "zeros": 2
+    },
+    {
+      "point": [
+        26,
+        12,
+        17
+      ],
+      "zeros": 2
+    }
+  ],
+  "ordinary_straight_positions": 229,
+  "status": "PASS",
+  "sum_zeros_over_ordinary_straight_positions": 204
+}

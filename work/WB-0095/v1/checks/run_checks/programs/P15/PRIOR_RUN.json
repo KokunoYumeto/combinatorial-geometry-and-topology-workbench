@@ -1,0 +1,45 @@
+{
+  "id": "P15",
+  "representative": "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_relative_rank2_orders.py",
+  "duplicates": [
+    "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_relative_rank2_orders.py"
+  ],
+  "program_sha256": "f32b2170470c05c9eff904bae4b01b4bd1ab11c30f62f86519208189ba199402",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_relative_rank2_orders.py",
+  "inputs": [
+    "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_relative_rank2_orders.py"
+  ],
+  "outputs": [
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_relative_rank2_orders.json",
+      "bytes": 1120,
+      "sha256": "f45f089450d81f5b7ad39859cfb1237711cdd1784b2a7a0503b926074c22f208"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 5.67,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P15",
+  "run_utc": "2026-12-03T16:19:07.205746+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_relative_rank2_orders.json",
+      "saved_as": "audit/continuation_code/results/P15/VOL_IV_B_COMBINATORIAL_papers_relative_rank2_orders.json",
+      "sha256": "f45f089450d81f5b7ad39859cfb1237711cdd1784b2a7a0503b926074c22f208",
+      "comparison": "byte-identical",
+      "expected": "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_relative_rank2_orders.json",
+      "candidate_count": 1
+    },
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_relative_rank2_orders.json",
+      "sha256": "f45f089450d81f5b7ad39859cfb1237711cdd1784b2a7a0503b926074c22f208"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_relative_rank2_orders.py": "f32b2170470c05c9eff904bae4b01b4bd1ab11c30f62f86519208189ba199402"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "prepared_by": "GPT-6 Astra Pro",
+  "reasoning_setting": "not exposed",
+  "date": "2026-12-02",
+  "scope_note": "Hashes identify exact bytes and do not imply a full reading. Read scopes are explicit. Source files are not copied into the deliverable directory.",
+  "items": [
+    {
+      "path": "upload/PROMPT(20261202-113156).md",
+      "bytes": 57585,
+      "sha256": "6ec27d8b19b9aa7abf08c4b806eaed447248c3b27d917476279203282609e363",
+      "status": "read_full",
+      "read_scope": "Full original task prompt, read at the beginning of the delegated preparation work."
+    },
+    {
+      "path": "source/held_back/E_IVB_RELPOS/paper.tex",
+      "bytes": 158231,
+      "sha256": "41e851340abdd880d05ee819626082983f15f222edc697e86873f43bcf415522",
+      "status": "read_full",
+      "read_scope": "All 3004 lines: definitions, statements, proofs, numerical fixtures, provenance and bibliography."
+    },
+    {
+      "path": "source/first_run/papers/relative_position_surface/VOL_IV_B_COMBINATORIAL_relative_position_surface.tex",
+      "bytes": 157426,
+      "sha256": "6094a8cb8d865f56f1b08e63ae2cd9ba446a209714b7ece4be72adf98ebd8ea5",
+      "status": "compared_to_read_full_version",
+      "read_scope": "Full diff to the controlling held-back version inspected; mathematical statements and proofs agree."
+    },
+    {
+      "path": "source/held_back/E_IVB_RELPOS/LITERATURE_LOCAL.md",
+      "bytes": 5775,
+      "sha256": "7bb8d51b513871774830fbf5fe42173031346ff8cec8548b9904bf098c41cdf4",
+      "status": "read_full",
+      "read_scope": "Supplied literature record; external primary checking is listed separately."
+    },
+    {
+      "path": "source/held_back/E_IVB_RELPOS/fork2_relpos_check.py",
+      "bytes": 20645,
+      "sha256": "48c798505954e2b3192ea80e1bf9582d90644d83a97b7ce0f197cc2cd3a46b8e",
+      "status": "read_full_and_rerun",
+      "read_scope": "All 477 lines read after the original audit enumerator was written; freshly executed to completion. This is reproduction of the attributed source checker, not an independently authored gluing algorithm."
+    },
+    {
+      "path": "source/notes/reading_passes/first_reading_pro/MPL_154_001-045_unzipped/MPL_154_001-045_notes.md",
+      "bytes": 153393,
+      "sha256": "ae941a39aedd8248e15bf71597ceef8bb4b30121553ad8314f8fdc1b2b90cb31",
+      "status": "read_full",
+      "read_scope": "Complete reading, all mathematical, documentary and doubt items. This is a reading aid, not a fresh inspection of the original ink."
+    },
+    {
+      "path": "source/notes/reading_passes/first_reading_pro/MPL_81_038-055+154_046-076_unzipped/MPL_81_038-055+154_046-076_notes.md",
+      "bytes": 131033,
+      "sha256": "b0650a131a1092cfc653b872a8ee9b38c320f42c1443e406ae19a0d1bd969b02",
+      "status": "read_full",
+      "read_scope": "Complete reading, all mathematical, documentary and doubt items. This is a reading aid, not a fresh inspection of the original ink."
+    },
+    {
+      "path": "source/notes/reading_passes/first_reading_pro/MPL_154_077-126_unzipped/MPL_154_077-126_notes.md",
+      "bytes": 80020,
+      "sha256": "fae8a3bae1b726d65fbaf3e1226c85e35dbe1d39d24fee4b08e4d5bd6203930a",
+      "status": "read_full",
+      "read_scope": "Complete reading, all mathematical, documentary and doubt items. This is a reading aid, not a fresh inspection of the original ink."
+    },
+    {
+      "path": "source/notes/reading_passes/first_reading_pro/MPL_154_127-176_unzipped/MPL_154_127-176_notes.md",
+      "bytes": 95320,
+      "sha256": "636d91b6d78b1a902586ed557cf30bcde21d51e0ed1fadef1f04f4ec479581a3",
+      "status": "read_full",
+      "read_scope": "Complete reading, all mathematical, documentary and doubt items. This is a reading aid, not a fresh inspection of the original ink."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K154-01_3/K154-01_mathnotes.md",
+      "bytes": 11482,
+      "sha256": "99b3033a0d6d2067626980724165e9001ba04fb1477182868243be9a34ef4106",
+      "status": "read_full",
+      "read_scope": "Complete relevant mathematical-note or companion-note file."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K154-01_3/K154-01_notes.md",
+      "bytes": 2455,
+      "sha256": "bae28221dd24b3e5d3e9b8b8da7d27e266dd2af4eec5df77ca3e9ec02b780016",
+      "status": "read_full",
+      "read_scope": "Complete relevant mathematical-note or companion-note file."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K154-02/K154-02_mathnotes.md",
+      "bytes": 13615,
+      "sha256": "7553a4d3a82498bb000cc731e06e35d7255ec877c4619c4df26ceb7e7417b138",
+      "status": "read_full",
+      "read_scope": "Complete relevant mathematical-note or companion-note file."
+    },
+    {
+      "path": "source/notes/reading_passes/codex_web_and_work/K154-02/K154-02_notes.md",
+      "bytes": 4476,
+      "sha256": "a6698c4bf98f96284588f5ea9b4fe3905977c708467906585aa36ff933737534",
+      "status": "read_full",
+      "read_scope": "Complete relevant mathematical-note or companion-note file."
+    },
+    {
+      "path": "source/notes/dossiers/DOSSIER_STRATIFIED_FORMS_TEACHING/parts/root/hua154_comparison.md",
+      "bytes": 7822,
+      "sha256": "d943eb171fcc1b34d0dea07d96d328d9af6ed1fa9ad645189951c18d5a85e100",
+      "status": "read_full",
+      "read_scope": "Complete supplied dossier comparison or proof-check text; previous authorship and checking scope retained."
+    },
+    {
+      "path": "source/notes/dossiers/DOSSIER_STRATIFIED_FORMS_TEACHING/parts/root/pseudolines_audit.md",
+      "bytes": 14308,
+      "sha256": "7022b39fceaeecfeb67071ff1ff501e3bee21aae09618858d636732b5c9d3964",
+      "status": "read_full",
+      "read_scope": "Complete supplied dossier comparison or proof-check text; previous authorship and checking scope retained."
+    },
+    {
+      "path": "source/notes/dossiers/DOSSIER_STRATIFIED_FORMS_TEACHING/parts/stratified_154/proof_checks.md",
+      "bytes": 9228,
+      "sha256": "dc3a2bb135af55406c96dbc2ae03e69498981d1dc4841cbb48fdbdefa2542b1c",
+      "status": "read_full",
+      "read_scope": "Complete supplied dossier comparison or proof-check text; previous authorship and checking scope retained."
+    },
+    {
+      "path": "source/notes/dossiers/DOSSIER_STRATIFIED_FORMS_TEACHING/parts/teaching_154/dossier.md",
+      "bytes": 20491,
+      "sha256": "7105cd03b054d0132850f5eaadc77bac3de46dd64635dfaded3b79daef5ef9c8",
+      "status": "read_full",
+      "read_scope": "Complete supplied dossier comparison or proof-check text; previous authorship and checking scope retained."
+    },
+    {
+      "path": "source/notes/reading_passes/NOTES_INDEX.tsv",
+      "bytes": 301461,
+      "sha256": "b535cef6965dde4b050ae07bf8ad7e9fd113411cb696fb4ab7b4e21f6ebc329d",
+      "status": "queried_or_read_partial",
+      "read_scope": "Cote154 index entries queried, not a full reading of the global index."
+    },
+    {
+      "path": "source/literature/HUA_FINDINGS.tsv",
+      "bytes": 900674,
+      "sha256": "39a5c47521b0d9abd5d03b6555e8a71acf4650bf3b8ff53ef8601c44d6293e21",
+      "status": "queried_or_read_partial",
+      "read_scope": "Exact entry 154-dihedral-monodromy-half-turn (row 283 in this snapshot)."
+    },
+    {
+      "path": "source/first_run/CROSSWALK.tsv",
+      "bytes": 87180,
+      "sha256": "de8c3f11901092c8acceeb8d548bb7f91e311887ee92a6691059860f45775ee5",
+      "status": "queried_or_read_partial",
+      "read_scope": "Relative_position_surface entries selected and compared; not a full reading of the crosswalk. A long console selection was partly truncated."
+    },
+    {
+      "path": "source/RESULTS_LEDGER_20261201/tables/ENTRIES.tsv",
+      "bytes": 46601527,
+      "sha256": "4af932b2987ec93fb79ba2e183e0c50c411278e5c82b45aaf9b795d4a5490434",
+      "status": "queried_or_read_partial",
+      "read_scope": "RESEARCH_SA11 and related relative-position identifiers/metadata queried; not every global entry or every statement body read."
+    },
+    {
+      "path": "source/new_results/NEW_RESULTS.md",
+      "bytes": 182507,
+      "sha256": "bc0d76ef8d91bea5bb2c1337d8364a8796b3e35de7ee40c341976b64119963bd",
+      "status": "queried_or_read_partial",
+      "read_scope": "Relevant lines 90–125 identifying the unposted 41-page relative-position paper."
+    },
+    {
+      "path": "source/new_results/OPEN_QUESTIONS_OF_OUR_SERIES.md",
+      "bytes": 292966,
+      "sha256": "07e42e6b0428ea6c71eb6cd4bfd477b6db6e3562fc45a25055aad5d4db8cbfbe",
+      "status": "queried_or_read_partial",
+      "read_scope": "Relevant lines 195–225, including the conditional transport and principal/contact interpretation questions."
+    },
+    {
+      "path": "source/his_text/154/154_scan007.tex",
+      "bytes": 1844,
+      "sha256": "3cf9eaa0a4448335da14b999932a9feb5b2618ea642a3e29b195eb3ed5bfb564",
+      "status": "read_full",
+      "read_scope": "Complete supplied TeX transcription. No new visual inspection of original manuscript ink."
+    },
+    {
+      "path": "source/his_text/154/154_scan019.tex",
+      "bytes": 3537,
+      "sha256": "0f3ed2b96fd0ba82c7ef80b2aa95dc7f9852c39c7713c6810b2934fd57b45731",
+      "status": "read_full",
+      "read_scope": "Complete supplied TeX transcription. No new visual inspection of original manuscript ink."
+    },
+    {
+      "path": "source/his_text/154/154_scan056.tex",
+      "bytes": 7438,
+      "sha256": "4ee190cbbf2c6f24be7aa16680e10471def583803d7621b8b79f739e2954794f",
+      "status": "read_full",
+      "read_scope": "Complete supplied TeX transcription. No new visual inspection of original manuscript ink."
+    },
+    {
+      "path": "source/his_text/154/154_scan064.tex",
+      "bytes": 2666,
+      "sha256": "22cca92e8ccff454b6e076692bacc98ae0556a2235661477beff8f77ec5aa248",
+      "status": "read_full",
+      "read_scope": "Complete supplied TeX transcription. No new visual inspection of original manuscript ink."
+    },
+    {
+      "path": "source/his_text/154/154_scan086.tex",
+      "bytes": 3607,
+      "sha256": "6bd1ef4870c734a3cc6ef8ddbc58627ab509819632c7b6ab97274aaaf48044d6",
+      "status": "read_full",
+      "read_scope": "Complete supplied TeX transcription. No new visual inspection of original manuscript ink."
+    },
+    {
+      "path": "source/his_text/154/154_scan087.tex",
+      "bytes": 1291,
+      "sha256": "8b00c27e5112822e7cfa22c8bc030d1ea756a051d27f1e708be46b50fa9a4ee2",
+      "status": "read_full",
+      "read_scope": "Complete supplied TeX transcription. No new visual inspection of original manuscript ink."
+    },
+    {
+      "path": "source/his_text/154/154_scan088.tex",
+      "bytes": 3761,
+      "sha256": "0d424e987197c6504664596e5724917baca521501e339aba1b0bc5aef35a6e05",
+      "status": "read_full",
+      "read_scope": "Complete supplied TeX transcription. No new visual inspection of original manuscript ink."
+    },
+    {
+      "path": "source/his_text/154/154_scan093.tex",
+      "bytes": 4367,
+      "sha256": "56eeecff4e3a5cd7d7a5c444d425889622e588c5c10e0d40043bf7693225dac4",
+      "status": "read_full",
+      "read_scope": "Complete supplied TeX transcription. No new visual inspection of original manuscript ink."
+    },
+    {
+      "path": "source/his_text/154/154_scan151.tex",
+      "bytes": 9910,
+      "sha256": "90cdc7d48d46ebef75a190c705ed651a6d8630a48528f4bab605b6d93eeb913f",
+      "status": "read_full",
+      "read_scope": "Complete supplied TeX transcription. No new visual inspection of original manuscript ink."
+    },
+    {
+      "path": "source/his_text/154/154_scan154.tex",
+      "bytes": 5923,
+      "sha256": "0c56bd73bbbad64fa1e61443bcaf680d65dae53b49a2219cd359790410fb35b0",
+      "status": "read_full",
+      "read_scope": "Complete supplied TeX transcription. No new visual inspection of original manuscript ink."
+    },
+    {
+      "path": "source/his_text/154/154_scan120.tex",
+      "bytes": 9379,
+      "sha256": "938ad17a406ea503e8472add95450680233e3e401b99c2d983072f5afcb959c7",
+      "status": "read_partial",
+      "read_scope": "Lines 61–99, Euler/counting formula. Supplied TeX, not fresh ink inspection."
+    },
+    {
+      "path": "source/his_text/154/154_scan153.tex",
+      "bytes": 12692,
+      "sha256": "a477e937937823186ea2d11e0320c5d6533ef9ba143bd0f029e59bee64fd886c",
+      "status": "read_partial",
+      "read_scope": "Lines 140–169, fuseau hypotheses. Supplied TeX, not fresh ink inspection."
+    },
+    {
+      "path": "source/his_text/154/154_scan171.tex",
+      "bytes": 22538,
+      "sha256": "5363fdbb7b06f7266a45084117f158c721c77da992f5f84638c3c19f52bb3954",
+      "status": "read_partial",
+      "read_scope": "Lines 280–310, weighted incidence and side-section conditions. Supplied TeX, not fresh ink inspection."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "P60",
+  "representative": "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_dual_rowspaces.py",
+  "duplicates": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_dual_rowspaces.py"
+  ],
+  "program_sha256": "57e2525bba574efd51d183f4ca975783f406eac223e025862ac70338cd0e977f",
+  "command": "python -B VOL_IV_B_COMBINATORIAL_papers_relative_position_dual_rowspaces.py",
+  "inputs": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_dual_rowspaces.py"
+  ],
+  "input_hashes": {
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_dual_rowspaces.py": "57e2525bba574efd51d183f4ca975783f406eac223e025862ac70338cd0e977f"
+  },
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.082,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P60_closed",
+  "run_utc": "2026-12-03T16:21:45.262757+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [],
+  "comparison_summary": "All internal assertions passed; stdout retained; no saved-output equivalence claimed."
+}

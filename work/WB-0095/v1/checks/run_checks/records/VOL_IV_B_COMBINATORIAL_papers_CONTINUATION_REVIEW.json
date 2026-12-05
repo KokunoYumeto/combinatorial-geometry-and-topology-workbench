@@ -1,0 +1,29 @@
+{
+  "paper": "relative_position",
+  "review_completed_utc": "2026-12-03T16:30:52.388167+00:00",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "human_checked": false,
+  "pages": 38,
+  "all_pages_visually_inspected": true,
+  "visual_findings": "No clipping, overlap, broken glyphs, malformed displays, or page-layout defect found.",
+  "reading_scope": "All main proofs and the newly restored auxiliary section were read in full. Every rendered page was visually inspected, including the 42-point certificate table. The main A\u2013F statements are unchanged. The separate continuation reviewer checked the complete polygon packet, image criterion, obstruction, weights, straight blowup and quadrangulation proofs, and independently recomputed the finite incidences. This auxiliary review was candidate-exposed, not a statement-only reconstruction.",
+  "sha256": {
+    "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relative_position.tex": "eb08e44f420367c6eb65ffb868f84fc0fad71c3fb82ccfd20518ef6aebcfb4a0",
+    "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_boundary.tex": "249d1e5ee844e9039471aa6faa632eddf04453801c46bae62e9f15136c65fc63",
+    "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_closing.tex": "722f0789850794efd79c045e95aa2366df2e47269177579d09e4a8133844a6e8",
+    "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_comparison.tex": "e2b5efedf475925b705c1e92f440311603229886e80942b3614ded8c10e4fe08",
+    "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_enumeration.tex": "2af84eb702821567123f7dc36886230bd3245e4eb8e8a5f0e5bfc329a7d3cdf0",
+    "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_examples.tex": "33178600ffcc936f795cf5827afa8d946bf21010c4c1dd3364c1ac1a3a46b1a6",
+    "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_polygons.tex": "dc1b8a0c572b44bec2e0148f574c658e46e212964ac636b6acc3e8fd84da312a",
+    "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_references.tex": "fab0917d7189ba534e8ee44edf741cdff61b3b6d1d65aca1f75a0116003b67a1",
+    "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_saturation.tex": "026633475fefaccb470cb6a3e40f97e7d381589c32fdbb3060ca4ceba6464398",
+    "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_straight_vertices.tex": "614de77f827b14574cb2a55afc9ac1882c772f2dc64e6afa04eace460ff47309",
+    "papers/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_surface.tex": "522f8cbd1fe4b573fe1be476323831763be595d959fb3591263082ea2a5697cd"
+  },
+  "pdf_sha256": "eb31dc7d9ddeed57fc3a754e1d39e3625c14bcc24d841fcbc90031e44ad3fe27",
+  "log_findings": {
+    "overfull_boxes": 0,
+    "undefined_reference_warnings": 0
+  },
+  "historical_checks_relabelled_as_fresh": false
+}

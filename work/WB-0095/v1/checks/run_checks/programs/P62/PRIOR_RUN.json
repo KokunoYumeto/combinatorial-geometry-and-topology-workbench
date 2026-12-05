@@ -1,0 +1,28 @@
+{
+  "id": "P62",
+  "representative": "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_polygon_rank_two_audit.py",
+  "duplicates": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_polygon_rank_two_audit.py"
+  ],
+  "program_sha256": "e4734046dfe90f5fec137c97563094666df88cc58e9d780f79851b907fdc985b",
+  "command": "python -B VOL_IV_B_COMBINATORIAL_papers_relative_position_polygon_rank_two_audit.py",
+  "inputs": [
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_polygon_rank_two_audit.py",
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_localizations.py",
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_polygon_obstruction.py"
+  ],
+  "input_hashes": {
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_polygon_rank_two_audit.py": "e4734046dfe90f5fec137c97563094666df88cc58e9d780f79851b907fdc985b",
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_localizations.py": "68bb3b2e562d31d43dd73bd42d752d3a88d561bd5c9f7769c3c0a133b961aaac",
+    "code/VOL_IV_B_COMBINATORIAL_papers_relative_position_polygon_obstruction.py": "0422291d1be56ad4b18ec5f1d404510d1aa374b33a07a39291c6191c8abf31fa"
+  },
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.189,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P62_closed",
+  "run_utc": "2026-12-03T16:21:45.795762+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [],
+  "comparison_summary": "All internal assertions passed; stdout retained; no saved-output equivalence claimed."
+}

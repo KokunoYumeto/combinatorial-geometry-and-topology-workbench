@@ -1,0 +1,1 @@
+{"dual": [49, 117, 69], "negative_GP_terms": [-1, -1, -1], "ordinary": [69, 117, 42, 1], "pair_coverage": 105, "polygon_candidates": 3, "status": "pass"}

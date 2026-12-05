@@ -1,0 +1,80 @@
+{
+  "id": "P29",
+  "representative": "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_record_evidence.py",
+  "duplicates": [
+    "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_record_evidence.py"
+  ],
+  "program_sha256": "72f0e6aa34c849eff9127f861bda56587f7fafea55d423cc5a1d6a7f746c3243",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_relpos_record_evidence.py --output-dir out",
+  "inputs": [
+    "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_record_evidence.py",
+    "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_record_evidence_inputs.json"
+  ],
+  "input_hashes": {
+    "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_record_evidence.py": "72f0e6aa34c849eff9127f861bda56587f7fafea55d423cc5a1d6a7f746c3243",
+    "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_record_evidence_inputs.json": "7cc061747f61a457f470581f77acc37d05521122a0357ecacc451e92ddc5a4ed"
+  },
+  "outputs": [
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_relpos_check_record.json",
+      "bytes": 5022,
+      "sha256": "8d26d1425102bfc9eef5202bad6d073e3c165ee8a3cf85d3215db9c8de95d33d"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_relpos_external_sources.json",
+      "bytes": 12487,
+      "sha256": "2fa8204f23ceba895de8bafbcd64172dd1b56f370ec6e27ae1547b64a26a5a2e"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_relpos_note_item_index.json",
+      "bytes": 127769,
+      "sha256": "c0e16aae7ae331848846eb54bb667ab176137c65a564a9c62965882b6f46350d"
+    },
+    {
+      "path": "out/VOL_IV_B_COMBINATORIAL_papers_relpos_source_reading_manifest.json",
+      "bytes": 12708,
+      "sha256": "ed1cb4e37c5189c1ef697bd32e6a0be68b904ea29b66e638e8aa5a890773de3e"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.044,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P29_closed",
+  "run_utc": "2026-12-03T16:21:37.264214+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_relpos_check_record.json",
+      "saved_as": "audit/continuation_code/results/P29/out/VOL_IV_B_COMBINATORIAL_papers_relpos_check_record.json",
+      "sha256": "8d26d1425102bfc9eef5202bad6d073e3c165ee8a3cf85d3215db9c8de95d33d",
+      "comparison": "byte-identical",
+      "expected": "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_check_record.json",
+      "candidate_count": 1
+    },
+    {
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_relpos_external_sources.json",
+      "saved_as": "audit/continuation_code/results/P29/out/VOL_IV_B_COMBINATORIAL_papers_relpos_external_sources.json",
+      "sha256": "2fa8204f23ceba895de8bafbcd64172dd1b56f370ec6e27ae1547b64a26a5a2e",
+      "comparison": "byte-identical",
+      "expected": "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_external_sources.json",
+      "candidate_count": 1
+    },
+    {
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_relpos_note_item_index.json",
+      "saved_as": "audit/continuation_code/results/P29/out/VOL_IV_B_COMBINATORIAL_papers_relpos_note_item_index.json",
+      "sha256": "c0e16aae7ae331848846eb54bb667ab176137c65a564a9c62965882b6f46350d",
+      "comparison": "byte-identical",
+      "expected": "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_note_item_index.json",
+      "candidate_count": 1
+    },
+    {
+      "generated": "out/VOL_IV_B_COMBINATORIAL_papers_relpos_source_reading_manifest.json",
+      "saved_as": "audit/continuation_code/results/P29/out/VOL_IV_B_COMBINATORIAL_papers_relpos_source_reading_manifest.json",
+      "sha256": "ed1cb4e37c5189c1ef697bd32e6a0be68b904ea29b66e638e8aa5a890773de3e",
+      "comparison": "byte-identical",
+      "expected": "audit/relative_position/VOL_IV_B_COMBINATORIAL_papers_relpos_source_reading_manifest.json",
+      "candidate_count": 1
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

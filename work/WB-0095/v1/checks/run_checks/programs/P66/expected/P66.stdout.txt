@@ -1,0 +1,62 @@
+{
+  "scope": "Fresh exact finite arithmetic and incidence check, independent implementation after candidate exposure; not formal verification or a blind review.",
+  "dual_line_count": 15,
+  "intersection_multiplicities": {
+    "2": 42,
+    "3": 1,
+    "5": 6
+  },
+  "dual_cell_counts": [
+    49,
+    117,
+    69
+  ],
+  "straight_positions": 229,
+  "strict_transform_counts": [
+    73,
+    147,
+    69
+  ],
+  "cubical_counts": [
+    235,
+    468,
+    234
+  ],
+  "blowup_quadrangulation_counts": [
+    229,
+    468,
+    234
+  ],
+  "dual_counts": [
+    234,
+    468,
+    229
+  ],
+  "triangle_candidates": [
+    [
+      2,
+      -3
+    ],
+    [
+      -1,
+      -2
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "grassmann_pluecker_obstruction": [
+    -1,
+    -1,
+    -1
+  ],
+  "mobius_band": [
+    20,
+    30,
+    10
+  ],
+  "mobius_boundary_edges": 20,
+  "mobius_interior_edges": 10,
+  "all_assertions_passed": true
+}

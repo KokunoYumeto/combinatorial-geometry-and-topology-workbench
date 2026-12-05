@@ -1,0 +1,31 @@
+{
+  "id": "P17",
+  "representative": "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_ternary_copackets.py",
+  "duplicates": [
+    "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_ternary_copackets.py"
+  ],
+  "program_sha256": "1ee19ab0bb6b996fbd2dce77d86c1140dc11af9b4ecda572015922fe5446bf72",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_ternary_copackets.py",
+  "inputs": [
+    "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_ternary_copackets.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.201,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P17",
+  "run_utc": "2026-12-03T16:19:07.407417+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_ternary_copackets.json",
+      "sha256": "1de522731d08f06d98835b0c7b58658bd4e5d95f6f959b50a27048ef578a09d4"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/relative_position_root/VOL_IV_B_COMBINATORIAL_papers_ternary_copackets.py": "1ee19ab0bb6b996fbd2dce77d86c1140dc11af9b4ecda572015922fe5446bf72"
+  }
+}

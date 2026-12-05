@@ -1,0 +1,92 @@
+{
+  "false_words_with_at_least_three_candidates": 48,
+  "first_witness": {
+    "failed_gp_relation": {
+      "labels": [
+        5,
+        1,
+        3,
+        6,
+        7
+      ],
+      "products": [
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "triangle_candidates": [
+      {
+        "index": 1,
+        "labels": [
+          2,
+          -3
+        ]
+      },
+      {
+        "index": 6,
+        "labels": [
+          -1,
+          -2
+        ]
+      },
+      {
+        "index": 8,
+        "labels": [
+          3,
+          4
+        ]
+      }
+    ],
+    "word": [
+      1,
+      2,
+      -3,
+      -4,
+      -6,
+      -5,
+      -1,
+      -2,
+      3,
+      4,
+      6,
+      5
+    ]
+  },
+  "half_words_checked": 3840,
+  "method": "complete signed half-word search with independent determinant and GP tests",
+  "old_line_vectors": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      4,
+      1
+    ],
+    [
+      3,
+      9,
+      1
+    ],
+    [
+      4,
+      16,
+      1
+    ],
+    [
+      5,
+      25,
+      1
+    ]
+  ],
+  "status": "PASS",
+  "valid_oriented_stable_words": 148
+}

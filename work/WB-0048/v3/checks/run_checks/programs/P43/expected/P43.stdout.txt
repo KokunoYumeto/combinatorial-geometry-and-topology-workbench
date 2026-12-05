@@ -1,0 +1,74 @@
+{
+  "A4": {
+    "automorphism_classes": 4,
+    "commutator_conjugacy_class_size": 9,
+    "derived_subgroup_order": 256,
+    "elementary_group_sorted_bytes_sha256": "8c37b46d6342037f643cc84ef3b54e0501731d98ae64f8305867e4060665b60f",
+    "elementary_image_order": 110592,
+    "false_controls": [
+      {
+        "control": "an inner automorphism does not enlarge the image",
+        "rejected": true
+      },
+      {
+        "control": "deleting one pair invalidates the action domain",
+        "rejected": true
+      },
+      {
+        "control": "the commutator is not central",
+        "rejected": true
+      }
+    ],
+    "full_group_sorted_bytes_sha256": "ec7be1645c6ed9efb32167ef7b2b793b2c37ddeab7bdc22a7092987267fd025f",
+    "full_image_generated_order": 995328,
+    "generating_pairs": 96,
+    "group_order": 12,
+    "index": 9,
+    "inner_classes": 8,
+    "quotient_orders": [
+      48,
+      24
+    ],
+    "triple_type_counts": {
+      "(2, 3, 3)": 24,
+      "(3, 2, 3)": 24,
+      "(3, 3, 2)": 24,
+      "(3, 3, 3)": 24
+    },
+    "universal_quotient_order": 2304
+  },
+  "H": {
+    "exponent": 8,
+    "false_controls": [
+      {
+        "control": "a seed cannot obstruct its own orbit",
+        "rejected": true
+      },
+      {
+        "control": "a repeated-generator pair does not generate H",
+        "rejected": true
+      },
+      {
+        "control": "the two witness pairs are not elementary equivalent",
+        "rejected": true
+      }
+    ],
+    "group_order": 256,
+    "orbit_sizes": [
+      12288,
+      12288
+    ],
+    "orbits_disjoint": true,
+    "second_simultaneous_conjugacy_class_size": 128,
+    "seed_generator_orders": [
+      4,
+      4,
+      4
+    ],
+    "seed_product_orders": [
+      8,
+      8
+    ]
+  },
+  "description": "Independent finite definition-based checks; abstract structure requires the accompanying proof."
+}

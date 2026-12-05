@@ -1,0 +1,141 @@
+{
+  "A4": {
+    "automorphism_class_count": 4,
+    "automorphism_image_order": 24,
+    "false_controls_rejected": [
+      "elementary_image_is_full_symmetric_group"
+    ],
+    "full_image_transitive": true,
+    "generating_pairs": 96,
+    "group_order": 12,
+    "inner_class_count": 8,
+    "inner_class_to_nonzero_F3_vector": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "inner_degree8_generators": [
+      [
+        7,
+        3,
+        2,
+        6,
+        4,
+        0,
+        1,
+        5
+      ],
+      [
+        7,
+        1,
+        4,
+        6,
+        2,
+        5,
+        3,
+        0
+      ],
+      [
+        3,
+        4,
+        5,
+        0,
+        1,
+        2,
+        6,
+        7
+      ],
+      [
+        0,
+        2,
+        1,
+        3,
+        5,
+        4,
+        7,
+        6
+      ]
+    ],
+    "inner_image_element_orders": {
+      "1": 1,
+      "2": 13,
+      "3": 8,
+      "4": 6,
+      "6": 8,
+      "8": 12
+    },
+    "inner_image_order": 48,
+    "operation_image_order": 110592,
+    "outer_antipodal_partition": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        6,
+        7
+      ]
+    ]
+  },
+  "H2": {
+    "exponent": 8,
+    "false_controls_rejected": [
+      "elementary_transitivity",
+      "inner_merges_orbits"
+    ],
+    "generating_pairs": 24576,
+    "operation_orbit_sizes": [
+      12288,
+      12288
+    ],
+    "order": 256,
+    "seed_inner_orbit_sizes": [
+      128,
+      128
+    ],
+    "seed_matrices_as_10bit_integers": [
+      17,
+      640,
+      704
+    ],
+    "simultaneous_inner_conjugation_preserves_both_operation_orbits": true
+  },
+  "method": "fresh exact definitions; standard library; no source programs or saved tables"
+}

@@ -1,0 +1,44 @@
+{
+  "A4": {
+    "automorphism_classes": 4,
+    "generating_pairs": 96,
+    "group_order": 12,
+    "inner_classes": 8,
+    "operation_orders": [
+      110592,
+      48,
+      24
+    ],
+    "transvection_cube_inner_word_all_pairs": true,
+    "types": {
+      "(2, 3, 3)": 24,
+      "(3, 2, 3)": 24,
+      "(3, 3, 2)": 24,
+      "(3, 3, 3)": 24
+    },
+    "universal_quotient_order": 2304,
+    "universal_translation_order": 256
+  },
+  "H": {
+    "elementary_orbits": [
+      12288,
+      12288
+    ],
+    "exponent": 8,
+    "fourth_powers_central": true,
+    "generating_pairs": 24576,
+    "group_order": 256,
+    "orbit_invariants": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "witness_values": [
+      0,
+      1
+    ]
+  }
+}

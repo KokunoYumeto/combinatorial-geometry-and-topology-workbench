@@ -1,0 +1,15 @@
+{
+  "frozen_at_utc": "2026-12-02T15:52:06.388977+00:00",
+  "exposure": "Statement-only extract and the standard-result search excerpts listed in the reconstruction. No manuscript, local input, author program, proof notes, or root reconstruction opened.",
+  "empty_directory_replay": {
+    "successful": true,
+    "output_identical": true,
+    "wrote_no_local_inputs": true
+  },
+  "sha256": {
+    "VOL_IV_B_COMBINATORIAL_papers/audit/operations_root/VOL_IV_B_COMBINATORIAL_papers_OPERATIONS_STATEMENTS_ONLY.tex": "fe4ac0d89b3f1cdd0d32f68fc0afb14b7460168c937375c05a33c76b3a33fcb1",
+    "VOL_IV_B_COMBINATORIAL_papers/audit/operations_referee/VOL_IV_B_COMBINATORIAL_papers_operations_referee_blind_reconstruction.md": "c16180fb59661e4a159197f18d3a9350268ad08c448e8b80515cd1ae8dfda77a",
+    "VOL_IV_B_COMBINATORIAL_papers/audit/operations_referee/VOL_IV_B_COMBINATORIAL_papers_operations_referee_checker.py": "26879b93ffc6979aff7b1e840fd3ca71755650fb34dda0af160074f06ab5b9a0",
+    "VOL_IV_B_COMBINATORIAL_papers/audit/operations_referee/VOL_IV_B_COMBINATORIAL_papers_operations_referee_checker_output.json": "3752b0d33bfaa2e31a600410642bb0ccff9bad6a2ad3e13ae7538760de7b3712"
+  }
+}

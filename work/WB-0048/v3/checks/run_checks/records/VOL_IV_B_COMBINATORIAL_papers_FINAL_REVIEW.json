@@ -1,0 +1,97 @@
+{
+  "date_utc": "2026-12-02T16:21:15.571857+00:00",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "effort": "Separate reasoning-effort setting not exposed",
+  "final_pdf_sha256": "6271d25a2f82051771415b86f057021dec84d53f7939e77c63c2c5e607e27e1f",
+  "pages": 17,
+  "whole_text_root_read": {
+    "words_before_final_attribution_edit": 7222,
+    "lines": 621,
+    "coverage": "All main and local-input lines, all statements, proofs and references; final changed attribution sentences reread.",
+    "finding": "No remaining mathematical or expository objection."
+  },
+  "referee_report": "audit/operations_referee/VOL_IV_B_COMBINATORIAL_papers_operations_referee_report.md",
+  "referee_accepted_pdf_sha256": "68086d9254207ae703e1e3dbee131e7bcef2108b1d48d057df435ce55ddef958",
+  "post_referee_change": "After final referee acceptance root only added the explicit production date and organization to the abstract; no mathematical statement, proof, formula, or citation changed.",
+  "root_visual": {
+    "method": "Rendered at fitz scale1.3 and displayed every four-page sheet; all pages actually viewed.",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "finding": "No clipping, collisions, unresolved references, broken equations, unreadable tables or misplaced content."
+  },
+  "independent_record": "audit/operations_referee/VOL_IV_B_COMBINATORIAL_papers_operations_referee_BLIND_FREEZE.json",
+  "scope": "Root independently reconstructed the original index and witness statements before proof exposure. A further uninvolved worker independently reconstructed all final main statements, including the new tetrahedral module structure and full-image comparison, before opening the candidate proof. That worker then read all621lines of the assembled source, every proof and primary-source comparison, resolved OR-1\u2013OR-3, and inspected every final17page. Root subsequently read the entire assembled source as the second reader, checking both mathematics and exposition. The independent structure reconstruction and author proof are distinct arguments.",
+  "sources": {
+    "papers/profinite_operations/VOL_IV_B_COMBINATORIAL_papers_profinite_operations.tex": "4cf911aab91b2c1a72869adfe0ce1adc070ba500dd98bb335f78ef18e15812d0",
+    "papers/profinite_operations/VOL_IV_B_COMBINATORIAL_papers_operations_structure.tex": "100b6180c324ef211b8f93571897d4376cccbf5f1a6978ca27caf3326a417017",
+    "papers/profinite_operations/VOL_IV_B_COMBINATORIAL_papers_operations_witness.tex": "046d49932f81720e180f31adb493c5cedb52b94557b87e30ec13a90a40d27353",
+    "papers/profinite_operations/VOL_IV_B_COMBINATORIAL_papers_operations_tetrahedral.tex": "6a0d5cc731f80ec4e71669cd82259561321eff6cd86aea01c81d7f0b078a1622",
+    "papers/profinite_operations/VOL_IV_B_COMBINATORIAL_papers_operations_relations.tex": "c587cb96e5ab481d1785292709bf4ddf7108ead990c14f66e90fbd0cfaab3d55",
+    "papers/profinite_operations/VOL_IV_B_COMBINATORIAL_papers_operations_closing.tex": "f9dffd09be2d2ce7bf6cbffbf147f49562f67b1baea8e81d9a890395cd071ca7",
+    "papers/profinite_operations/VOL_IV_B_COMBINATORIAL_papers_operations_references.tex": "4a8383ec97c189d4a2c4de9161521e9c3a8372d82f2b2fae9a135cbe679f97b2",
+    "papers/profinite_operations/VOL_IV_B_COMBINATORIAL_papers_profinite_operations.pdf": "d114b1c8b6a2fe9840e5fe738078a3f755bba63135c9b8454326532b522333ec"
+  },
+  "historical_manifests": "Preserved without recharacterizing their older16/21page or pending-referee scope. This is a clearly dated successor.",
+  "human_checked": false,
+  "previous_final_pdf_sha256": "d114b1c8b6a2fe9840e5fe738078a3f755bba63135c9b8454326532b522333ec",
+  "latest_editorial_review_utc": "2026-12-02T18:44:28.554468+00:00",
+  "current_tex_sha256": {
+    "VOL_IV_B_COMBINATORIAL_papers_operations_closing.tex": "39e0b9f955c7c29fbb02e954e32d941b5894e185d20cb2dc18ec47904f2ef253",
+    "VOL_IV_B_COMBINATORIAL_papers_operations_references.tex": "4a8383ec97c189d4a2c4de9161521e9c3a8372d82f2b2fae9a135cbe679f97b2",
+    "VOL_IV_B_COMBINATORIAL_papers_operations_relations.tex": "fee986b2844bbf611f706944a0ab3ea928003dc0decf2d940e229e6d53f304a4",
+    "VOL_IV_B_COMBINATORIAL_papers_operations_structure.tex": "100b6180c324ef211b8f93571897d4376cccbf5f1a6978ca27caf3326a417017",
+    "VOL_IV_B_COMBINATORIAL_papers_operations_tetrahedral.tex": "6a0d5cc731f80ec4e71669cd82259561321eff6cd86aea01c81d7f0b078a1622",
+    "VOL_IV_B_COMBINATORIAL_papers_operations_witness.tex": "d205527f40fa590d683020bea5f5ec1d9a51096387999d3e7c532925b40f9754",
+    "VOL_IV_B_COMBINATORIAL_papers_profinite_operations.tex": "1ada4cb70ef1eaf83fbc0920876eec87a85b9149886f9ac69563b5ff7a2963c8"
+  },
+  "final_editorial_verification": {
+    "reason": "Normalize the requested model/mode attribution; give every formal OPS remark a unique label; record the now-completed general unit-generated ring theorem in TRI further questions. No previously proved statement or proof is changed.",
+    "changed_pages_visually_inspected": [
+      1,
+      16
+    ],
+    "remaining_pages_pixel_identical_to_previously_inspected_version": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17
+    ],
+    "all_final_pages_covered": true,
+    "diagnostics": {
+      "LaTeX Warning": 0,
+      "Overfull": 0,
+      "Underfull": 0,
+      "undefined": 0,
+      "Missing character": 0
+    },
+    "outcome": "All ten changed pages actually displayed and read; no visible defect. No mathematical statement or proof was modified. TRI adds the verified companion Theorem A to the further-questions discussion; OPS assigns labels to two existing remarks."
+  }
+}

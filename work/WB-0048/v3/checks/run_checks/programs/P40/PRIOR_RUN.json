@@ -1,0 +1,45 @@
+{
+  "id": "P40",
+  "representative": "audit/operations_root/VOL_IV_B_COMBINATORIAL_papers_operations_definition_checks.py",
+  "duplicates": [
+    "audit/operations_root/VOL_IV_B_COMBINATORIAL_papers_operations_definition_checks.py"
+  ],
+  "program_sha256": "cc119149a7efd773ed7de4b7390e929b3b313e316884ed0a88ffc3c57d8cb94a",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_operations_definition_checks.py",
+  "inputs": [
+    "audit/operations_root/VOL_IV_B_COMBINATORIAL_papers_operations_definition_checks.py"
+  ],
+  "outputs": [
+    {
+      "path": "VOL_IV_B_COMBINATORIAL_papers_operations_definition_results.json",
+      "bytes": 2040,
+      "sha256": "6b93ba61518fa2fb3cca1995a49ccc39a831fde1475291e1f6606de2cea7f0a5"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 2.903,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P40",
+  "run_utc": "2026-12-03T16:19:31.279041+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_operations_definition_results.json",
+      "saved_as": "audit/continuation_code/results/P40/VOL_IV_B_COMBINATORIAL_papers_operations_definition_results.json",
+      "sha256": "6b93ba61518fa2fb3cca1995a49ccc39a831fde1475291e1f6606de2cea7f0a5",
+      "comparison": "byte-identical",
+      "expected": "audit/operations_root/VOL_IV_B_COMBINATORIAL_papers_operations_definition_results.json",
+      "candidate_count": 1
+    },
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/operations_root/VOL_IV_B_COMBINATORIAL_papers_operations_definition_results.json",
+      "sha256": "6b93ba61518fa2fb3cca1995a49ccc39a831fde1475291e1f6606de2cea7f0a5"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/operations_root/VOL_IV_B_COMBINATORIAL_papers_operations_definition_checks.py": "cc119149a7efd773ed7de4b7390e929b3b313e316884ed0a88ffc3c57d8cb94a"
+  }
+}

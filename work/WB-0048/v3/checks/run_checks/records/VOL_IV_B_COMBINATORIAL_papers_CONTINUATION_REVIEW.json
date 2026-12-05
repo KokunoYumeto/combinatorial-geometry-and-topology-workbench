@@ -1,0 +1,29 @@
+{
+  "date_utc": "2026-12-03T16:09:15.904156+00:00",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "scope": "supplement-letter continuation; no new body mathematics",
+  "historical_final_review": "VOL_IV_B_COMBINATORIAL_papers_FINAL_REVIEW.json",
+  "build": {
+    "paper": "profinite_operations",
+    "pages": 17,
+    "pdf_sha256": "8cd13a44fdca971d075ec20ea87324d91a5f2dbd545fc01c238fbc6a6e9dd746",
+    "warnings": [],
+    "build_passes": 3,
+    "returncodes": [
+      0,
+      0,
+      0
+    ]
+  },
+  "source_hashes": {
+    "VOL_IV_B_COMBINATORIAL_papers_operations_closing.tex": "4c4bc3e44f17fa5cd2597858561d55712c40e73f937f751d8b7c85e493d916e3",
+    "VOL_IV_B_COMBINATORIAL_papers_operations_references.tex": "4a8383ec97c189d4a2c4de9161521e9c3a8372d82f2b2fae9a135cbe679f97b2",
+    "VOL_IV_B_COMBINATORIAL_papers_operations_relations.tex": "fee986b2844bbf611f706944a0ab3ea928003dc0decf2d940e229e6d53f304a4",
+    "VOL_IV_B_COMBINATORIAL_papers_operations_structure.tex": "100b6180c324ef211b8f93571897d4376cccbf5f1a6978ca27caf3326a417017",
+    "VOL_IV_B_COMBINATORIAL_papers_operations_tetrahedral.tex": "6a0d5cc731f80ec4e71669cd82259561321eff6cd86aea01c81d7f0b078a1622",
+    "VOL_IV_B_COMBINATORIAL_papers_operations_witness.tex": "d205527f40fa590d683020bea5f5ec1d9a51096387999d3e7c532925b40f9754",
+    "VOL_IV_B_COMBINATORIAL_papers_profinite_operations.tex": "e1ea1f2a67bda4ca0cc8b97444d804299cb7ce9ab65dccb776393a75f4ee6cc2"
+  },
+  "fresh_evidence": "../../audit/continuation_operations_tri/",
+  "all_pages_visually_inspected": true
+}

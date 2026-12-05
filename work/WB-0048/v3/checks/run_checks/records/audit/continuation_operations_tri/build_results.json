@@ -1,0 +1,26 @@
+[
+  {
+    "paper": "profinite_operations",
+    "pages": 17,
+    "pdf_sha256": "8cd13a44fdca971d075ec20ea87324d91a5f2dbd545fc01c238fbc6a6e9dd746",
+    "warnings": [],
+    "build_passes": 3,
+    "returncodes": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "paper": "triangulated_surfaces",
+    "pages": 22,
+    "pdf_sha256": "ab8d639abf1e5475e1d24a91eb6f671596b18a5ec9ff0d3c8a910878404c3da8",
+    "warnings": [],
+    "build_passes": 3,
+    "returncodes": [
+      0,
+      0,
+      0
+    ]
+  }
+]

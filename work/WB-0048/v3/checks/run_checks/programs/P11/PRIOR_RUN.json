@@ -1,0 +1,33 @@
+{
+  "id": "P11",
+  "representative": "papers/profinite_operations/code/operations_check.py",
+  "duplicates": [
+    "papers/profinite_operations/code/operations_check.py",
+    "REVIEWS/E_IVB_SCHWARZ_V2/next_version/code/operations_check.py",
+    "REVIEWS/E_IVB_SCHWARZ/next_version/code/operations_check.py"
+  ],
+  "program_sha256": "2b9d7ebe65f0bf10f1be6d5b13172a02c8072afe397f49a69fb77f35f9a8478c",
+  "command": "python -I operations_check.py",
+  "inputs": [
+    "papers/profinite_operations/code/operations_check.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 3.061,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P11",
+  "run_utc": "2026-12-03T16:19:03.587522+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "papers/profinite_operations/checks/operations_check.json",
+      "sha256": "f9c11d1a3c15ebad7d49b7795e0fa184384d94b54d3345e5d28e6e222b0326e9"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "papers/profinite_operations/code/operations_check.py": "2b9d7ebe65f0bf10f1be6d5b13172a02c8072afe397f49a69fb77f35f9a8478c"
+  }
+}

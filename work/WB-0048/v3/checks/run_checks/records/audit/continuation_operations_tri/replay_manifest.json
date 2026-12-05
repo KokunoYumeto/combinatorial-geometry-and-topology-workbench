@@ -1,0 +1,20 @@
+[
+  {
+    "name": "operations",
+    "returncode": 0,
+    "program": "papers/profinite_operations/code/operations_check.py",
+    "sha256": "2b9d7ebe65f0bf10f1be6d5b13172a02c8072afe397f49a69fb77f35f9a8478c",
+    "isolated_directory": "runtime/tmp/ivb_review_operations_0lzy_2jg",
+    "stdout_bytes": 747,
+    "stderr_bytes": 0
+  },
+  {
+    "name": "triangulations",
+    "returncode": 0,
+    "program": "audit/triangulations/VOL_IV_B_COMBINATORIAL_papers_triangulation_family_check.py",
+    "sha256": "cce4bd07443de5dd36cb12591ac10f11732a3526eced345cdbbfeabbace5c55c",
+    "isolated_directory": "runtime/tmp/ivb_review_triangulations_hu96w36g",
+    "stdout_bytes": 5778,
+    "stderr_bytes": 0
+  }
+]

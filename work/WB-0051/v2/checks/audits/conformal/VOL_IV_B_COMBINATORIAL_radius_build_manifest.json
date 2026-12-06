@@ -1,0 +1,45 @@
+{
+  "paper": "radius_domain",
+  "date": "2026-11-30",
+  "pages": 17,
+  "statements": 20,
+  "current_events": 27,
+  "visual_pages_checked": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "expert_reading": "complete",
+  "newcomer_reading": "complete",
+  "overfull_boxes": 0,
+  "underfull_boxes": 0,
+  "unresolved_references": 0,
+  "files": {
+    "VOL_IV_B_COMBINATORIAL_radius_domain.tex": {
+      "bytes": 60776,
+      "sha256": "3f26ca07e8e3223f92ca81045d6d7e7706a9428b8ba446c57f9810bf45119810"
+    },
+    "VOL_IV_B_COMBINATORIAL_radius_domain.pdf": {
+      "bytes": 379377,
+      "sha256": "4c35cbbf3cdb13616e55458b8534336898acd29c63a419cc2ee306483af2c14e"
+    },
+    "VOL_IV_B_COMBINATORIAL_radius_references.bib": {
+      "bytes": 3777,
+      "sha256": "30f4a3be730872110d8237261060db44236f065f7c1f042e2cf919579026f497"
+    }
+  }
+}

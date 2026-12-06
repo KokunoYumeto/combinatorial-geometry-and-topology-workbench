@@ -1,0 +1,15 @@
+{
+  "sympy_version": "1.14.0",
+  "one_weight_pullback": "-1/u**2",
+  "two_weight_pullback": "-1/u**2",
+  "one_weight_radius": 4,
+  "two_weight_radius_each": 1,
+  "three_weight_vertical_trajectory": "-4*(4*t**2 - 3)/((2*t - I)**2*(2*t + I)**2)",
+  "three_weight_unit_map_derivative_squared": "27/16",
+  "three_weight_radius_squared": "16/27",
+  "separating_tensor_modulus_supremum": 16,
+  "loop_tensor_modulus_supremum": 1,
+  "orange_annulus_rational_certificate": "1024/21 > 4*(22/7)^2 > 4*pi^2",
+  "pi_upper_bound": "2636194211744361035424790317757879357071655647554078081436653451212942592452239648/839126679498715326788897075291857743232243385703261908249626703560352325439453125",
+  "all_assertions_passed": true
+}

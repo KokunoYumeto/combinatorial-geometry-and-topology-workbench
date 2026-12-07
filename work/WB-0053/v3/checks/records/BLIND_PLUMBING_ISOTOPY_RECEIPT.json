@@ -1,0 +1,193 @@
+{
+  "adverse_controls": [
+    {
+      "name": "Solvable actual Mobius plumbing family",
+      "result": "Exact lambda=16*t/(4+t)^2 agrees through quartic"
+    },
+    {
+      "name": "Deliberately omit mixed cubic term",
+      "result": "Residual -1/4 at the Mobius family; nonzero required"
+    },
+    {
+      "name": "Fourth germ coefficients at the next order",
+      "result": "Cubic derivatives vanish while quartic derivatives are nonzero polynomials"
+    },
+    {
+      "name": "Formal calculation without actual family",
+      "resolution": "Actual family and normalized meromorphic section proved before coefficient equations"
+    },
+    {
+      "name": "Taylor comparison outside local plumbing domain",
+      "resolution": "Common open disk contains the entire full canonical tensor circle"
+    },
+    {
+      "name": "Different surfaces with equal tensors alone",
+      "resolution": "Fixed-surface geodesic comparison and explicit descended biholomorphism contradiction supplied"
+    },
+    {
+      "name": "Tensor scaling mismatch",
+      "resolution": "g_i=r_i*w_i implies g_1*g_2=t equals the frame tensor exactly on the canonical sewing circle"
+    }
+  ],
+  "agent": "/root/paper5_blind_plumbing",
+  "comparison_phase": {
+    "requested_after_freeze": true,
+    "target_comparison_performed": false
+  },
+  "computation": {
+    "algorithm": "Symbolic inverse-jet equations, 16 exact Laurent coefficient matching equations through quartic, series quotient recursion, independent Schwarzian coefficient equations",
+    "development_failure_disclosed": "First development run stopped on an accidentally reversed assertion requiring the quartic sensitivity to vanish. The computed sensitivity was correctly nonzero; the assertion was corrected to require nonzero sensitivity before the final clean replay.",
+    "fresh_empty_folder_final_replay": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "BLIND_PLUMBING_ISOTOPY_CHECK.py"
+      ],
+      "copied_entries_before_run": [
+        "BLIND_PLUMBING_ISOTOPY_CHECK.py"
+      ],
+      "copied_source_sha256": "7fa3ff3a4d3782c4c09195f0401d7dc2c63a095497239ac1a923d746c73d841d",
+      "directory": "/tmp/paper5_blind_plumbing_final_replay_2o_ytrk1",
+      "exact_stdout": "Python 3.12.16\nSymPy 1.14.0\nLaurent matching equations solved exactly: 16\nlambda_t^1 = 1\nlambda_t^2 = -1/2\nlambda_t^3 = 4*beta1*beta2 - 5*beta1/4 - 5*beta2/4 + 9/16\nlambda_t^4 = 19*beta1*beta2/2 - 9*beta1*gamma2 - beta1 - 9*beta2*gamma1 - beta2 + 6*gamma1*gamma2 + 3*gamma1/2 + 3*gamma2/2 - 1/16\nd(cubic)/d(gamma1) = 0\nd(cubic)/d(gamma2) = 0\nd(cubic)/d(delta1) = 0\nd(cubic)/d(delta2) = 0\nd(quartic)/d(gamma1) = -3*(6*beta2 - 4*gamma2 - 1)/2\nd(quartic)/d(gamma2) = -3*(6*beta1 - 4*gamma1 - 1)/2\nExact Mobius-family control: -t**4/16 + 3*t**3/16 - t**2/2 + t\nAdverse control (remove mixed cubic term), residual = -1/4\nCanonical quadratic coefficient = 1/2\nCanonical cubic germ coefficient = (5*length_squared + 21)/(16*(length_squared + 4))\nCanonical sewing cubic = (11*s1*s2 + 44*s1 + 44*s2 + 177)/(64*(s1 + 4)*(s2 + 4))\nBalanced (1,1) sewing cubic = 69/400\nBalanced minus (alpha,2) sewing cubic = (8*alpha_squared + 7)/(12800*(alpha_squared + 4))\nThe last rational expression is strictly positive for 0 < alpha < 1.\nPASS: all exact coefficient identities and adverse controls.\n",
+      "exit_status": 0,
+      "finished_utc": "2026-12-07T03:14:26.513981+00:00",
+      "initial_entries": [],
+      "python_version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+      "source_unchanged_after_replay": true,
+      "started_utc": "2026-12-07T03:14:24.967055+00:00",
+      "stderr": "",
+      "stdout_path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/BLIND_PLUMBING_ISOTOPY_CHECK.stdout.txt",
+      "stdout_sha256": "4bc903cda1d3bf5afe2b8e424add06aec9c7163089978eeb34f55922ac117426"
+    },
+    "input_file_reads": [],
+    "network_operations": [],
+    "program_path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/BLIND_PLUMBING_ISOTOPY_CHECK.py",
+    "program_sha256": "7fa3ff3a4d3782c4c09195f0401d7dc2c63a095497239ac1a923d746c73d841d",
+    "standalone": true
+  },
+  "exposure": [
+    {
+      "role": "Definitions and statements only; no target proofs",
+      "semantic_read_ranges": [
+        "lines 1-153"
+      ],
+      "sequence": 1,
+      "source": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/STATEMENT_ONLY_PACKET.tex",
+      "type": "target statement packet",
+      "whole_file_sha256": "be52ace724c296ab1a5d72f5b07e15ee613b3cf3b24d50801995e1c12e2a3c08"
+    },
+    {
+      "exact_dependencies": [
+        "Canonical full-core existence and uniqueness at prescribed length",
+        "Strict increase and continuity of r(lambda)",
+        "r(lambda) tends to zero as lambda tends to zero",
+        "Full cap extension into an embedded collar; also proved explicitly in the reconstruction"
+      ],
+      "semantic_read_ranges": [
+        "keyword-location scan",
+        "lines 83-145",
+        "lines 680-715",
+        "lines 1110-1133"
+      ],
+      "sequence": 2,
+      "source": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex",
+      "type": "explicitly permitted separately audited background",
+      "unused_extra_fact_read": "The radius range upper endpoint equals 4",
+      "whole_file_sha256": "dcb338322bbdaa79caf9971769015129542f56f82626d013c8f9075fc36706b0"
+    },
+    {
+      "clock_sample_after_first_background_web_group_utc": "2026-12-07T03:06:41Z",
+      "incidental_exposure": "Search responses included unrelated background snippets; no target-paper proof queries or target proof snippets were used.",
+      "opened_primary_sources": [
+        {
+          "exact_dependency": "Proper flat analytic plumbing family with xy=t fixture",
+          "locators": [
+            "section 8.3, pages 27-28",
+            "Grauert discussion, page 19"
+          ],
+          "reference_ids": [
+            "turn977528670view0",
+            "turn906031793view1",
+            "turn906031793view2"
+          ],
+          "url": "https://people.math.harvard.edu/~kochs/DMC.pdf"
+        },
+        {
+          "exact_dependency": "Degree-zero cohomology base change and local freeness under constant fiber dimension, reduced base, and flatness",
+          "locators": [
+            "section 7, pages 62-64, especially Satz 5"
+          ],
+          "reference_ids": [
+            "turn906031793view0",
+            "turn635092256view0",
+            "turn635092256view1",
+            "turn635092256view2",
+            "turn589598111view0"
+          ],
+          "url": "https://www.numdam.org/item/PMIHES_1960__5__5_0.pdf"
+        }
+      ],
+      "queries": [
+        "Hubbard Koch analytic construction Deligne Mumford plumbing holomorphic family xy t pdf",
+        "Grauert direct image theorem cohomology base change compact complex curve H1 zero holomorphic family pdf",
+        "site.people.math.harvard.edu kochs DMC \"Grauert\"",
+        "Grauert Ein Theorem analytischen Garbentheorie direct image 1960 original"
+      ],
+      "sequence": 3,
+      "type": "external primary background web retrieval"
+    },
+    {
+      "direct_open": "Returned access error (turn524988354view0)",
+      "exact_dependency": "Ambient isotopy of essential two-sided homotopic embedded circles, supported on a compact subset of the punctured surface",
+      "incidental_exposure": "Other snippets on this classical topological theorem were returned; only the primary PDF theorem is relied upon.",
+      "locator": "Theorem 2.1, page 86; proof reference to Appendix, page 89",
+      "primary_pdf_indexed_excerpt_ids": [
+        "turn720933389search23",
+        "turn720933389search26"
+      ],
+      "primary_source_url": "https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6005-11511_2006_Article_BF02392203.pdf",
+      "queries": [
+        "Epstein Curves on 2-manifolds isotopies 1966 pdf geodesic homotopic simple curves isotopic",
+        "site.math.harvard.edu hyperbolic surface unique closed geodesic simple closed curve isotopy notes",
+        "Epstein \"Curves on 2-manifolds and isotopies\" \"2.1\"",
+        "Epstein \"Curves on 2-manifolds and isotopies\" pdf projecteuclid"
+      ],
+      "sequence": 4,
+      "type": "external primary isotopy background"
+    }
+  ],
+  "first_clock_sample_utc": "2026-12-07T03:03:15Z",
+  "freeze_utc": "2026-12-07T03:14:26.514197+00:00",
+  "full_proofs": {
+    "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/BLIND_PLUMBING_ISOTOPY_REPROOF.md",
+    "sha256": "7973cf69022baf5f37dc3a8e68c4bb8eb4f4511e22ceb1975d5267426163e5bd",
+    "theorem_B": {
+      "actual_family": "Explicit xy=t construction; O(first infinity) has h0=2, h1=0 on every fiber; Grauert base change and two explicit independent normalizing functionals produce the actual holomorphic F_t",
+      "canonical_beta": "Developing map i*w^(-i*lambda), unique rational three-puncture Schwarzian, and two explicit coefficient equations",
+      "canonical_sewing_coefficient": "Exact substitution with linear cancellation",
+      "higher_jet_exclusion": "Pole bounds and the complete nine-equation dependency list show every fourth and higher germ coefficient is absent",
+      "jet_calculation": "All nine required Laurent matching equations derived from the single holomorphic function at the node and solved explicitly"
+    },
+    "theorem_C": {
+      "balanced_pair": "(1,1)",
+      "exact_cubic_gap": "(8*alpha^2+7)/(12800*(alpha^2+4)) > 0",
+      "fixed_surface": "The unequal-pair fiber at that specified phase",
+      "sewing_circle_access": "Embedded collar extension gives a common analytic disk strictly beyond |t|=r(1)^2",
+      "specified_phase": "Least theta in [0,2*pi] maximizing the absolute difference of the two cross-ratio functions on the common tensor circle",
+      "tensor_inequality": "Equality would force geodesic length 2*pi and the same phase; explicit core identifications descend to a forbidden labelled biholomorphism with the balanced fiber",
+      "two_cuts": "Its analytic toric sewing circle and its complete-hyperbolic geodesic representative",
+      "unequal_pair": "(alpha,2) with r(alpha)=r(1)^2/r(2) and 0<alpha<1"
+    }
+  },
+  "initial_packet_exposure_time_precision": "The packet read occurred immediately before the first clock sample; an exact earlier timestamp was not sampled.",
+  "manuscript_modified": false,
+  "other_agent_work_exposed_before_freeze": false,
+  "paper": "05_2612.00028v2",
+  "prior_target_review_exposed_before_freeze": false,
+  "schema": "statement-only-independent-reconstruction-v1",
+  "scope": [
+    "Theorem B",
+    "Theorem C"
+  ],
+  "status": "Both theorems independently proved; frozen before target-proof comparison",
+  "target_proof_exposed_before_freeze": false
+}

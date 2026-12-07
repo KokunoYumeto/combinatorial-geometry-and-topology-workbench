@@ -1,0 +1,86 @@
+{
+  "utc": "2026-12-07T03:13:59.758030+00:00",
+  "status": "proposal; not yet inserted; independent source-scope adjudication requested",
+  "report_sha256": "6c45287c8c296d4c41d456bf3327e818680a6050e85318945f2b9d2d72337a44",
+  "sources": [
+    {
+      "name": "radnell_schippers",
+      "url": "https://arxiv.org/src/math-ph/0507031",
+      "final_url": "https://arxiv.org/src/math-ph/0507031",
+      "bytes": 62229,
+      "sha256": "d777286ff3757164a2eafbf22f382dfa55b042bf59373b704617eef29280605c",
+      "type": "application/gzip",
+      "path": "/tmp/paper5-root-literature/radnell_schippers.bin",
+      "members": [
+        "RadnellSchippers_Oct13.bbl",
+        "RadnellSchippers_Oct13.tex",
+        "quasisew_small.pstex",
+        "quasisew_small.pstex_t"
+      ]
+    },
+    {
+      "name": "maloni_series",
+      "url": "https://arxiv.org/src/1001.2515",
+      "final_url": "https://arxiv.org/src/1001.2515",
+      "bytes": 503965,
+      "sha256": "a1b65d4bde53605215e91a52e778acbc524d40441d9b00687edb022d03616266",
+      "type": "application/gzip",
+      "path": "/tmp/paper5-root-literature/maloni_series.bin",
+      "members": [
+        "Figure1_13.pdf",
+        "Figure1_14.pdf",
+        "Figure1_15.pdf",
+        "Figure1_16.pdf",
+        "Figure1_2.pdf",
+        "Figure1_3.pdf",
+        "Figure1_7.pdf",
+        "Figure1_8.pdf",
+        "Figure2_4.pdf",
+        "Figure2_5.pdf",
+        "Figure4_10.pdf",
+        "Figure4_11.pdf",
+        "Figure4_14.pdf",
+        "Figure4_16.pdf",
+        "Figure4_17.pdf",
+        "Figure4_2.pdf",
+        "Figure4_5.pdf",
+        "ms.tex"
+      ]
+    },
+    {
+      "name": "yamada",
+      "url": "https://www.jstage.jst.go.jp/article/kodaimath1978/3/1/3_1_114/_pdf/-char/en",
+      "final_url": "https://www.jstage.jst.go.jp/article/kodaimath1978/3/1/3_1_114/_pdf/-char/en",
+      "bytes": 1883223,
+      "sha256": "53a8a290d852b6c7276939bb6c27336ac8cb1c701c7d14f551fa99f1fecb6d15",
+      "type": "application/pdf;charset=UTF-8",
+      "path": "/tmp/paper5-root-literature/yamada.pdf"
+    }
+  ],
+  "radnell_pdf_attempts": [
+    {
+      "url": "https://arxiv.org/pdf/math-ph/0507031v2?download=1",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://export.arxiv.org/pdf/math-ph/0507031v2",
+      "error": "HTTP Error 500: Internal Server Error"
+    },
+    {
+      "url": "https://webdoc.sub.gwdg.de/ebook/serien/e/mpi_mathematik/2005/63.pdf",
+      "path": "/tmp/paper5-root-literature/radnell_schippers_pdf_2.pdf",
+      "bytes": 406822,
+      "sha256": "7006d9b615e106edc1bf0132fb8995189cfaa99a3075c55df357e41a09fb843e"
+    }
+  ],
+  "direct_yamada_pdf_pages_viewed": [
+    12,
+    13,
+    27
+  ],
+  "direct_yamada_printed_pages_viewed": [
+    125,
+    126,
+    140
+  ]
+}

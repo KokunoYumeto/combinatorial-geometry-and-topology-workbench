@@ -1,0 +1,117 @@
+{
+  "paper": "hexagon:2612.00028v2",
+  "reviewer": "/root/trace_source_audit; GPT-6 Astra Pro; separate mode and effort not exposed",
+  "run_time_utc": "2026-12-07T03:07:45.369377+00:00",
+  "source_retrieval": [
+    {
+      "path": "checks/README.md",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/combinatorial-geometry-and-topology-workbench/main/work/WB-0053/v2/checks/README.md",
+      "status": 200,
+      "bytes": 231,
+      "sha256": "336dc3b7583afe0112814d395f8496641445e472de854a71293ca617d11959d7",
+      "git_blob": "4f521b84ed41a00103e633b576dabb8fe57989a3"
+    },
+    {
+      "path": "checks/code/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic.py",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/combinatorial-geometry-and-topology-workbench/main/work/WB-0053/v2/checks/code/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic.py",
+      "status": 200,
+      "bytes": 4202,
+      "sha256": "42722f5e8b20227aabb2325168502945ed1709696d955224a038c734a81611e3",
+      "git_blob": "76bae9d09dc8be26f38fb4b02493111c24f94ce7"
+    },
+    {
+      "path": "checks/code/VOL_IV_B_COMBINATORIAL_plumbing_coefficients.py",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/combinatorial-geometry-and-topology-workbench/main/work/WB-0053/v2/checks/code/VOL_IV_B_COMBINATORIAL_plumbing_coefficients.py",
+      "status": 200,
+      "bytes": 4429,
+      "sha256": "863da2a00cc2a67fee2d880ad552ac858f5a1c089aae0a9abc731888df440bc2",
+      "git_blob": "551c9ba8a3409d407e4fc02a807a20e720c893c0"
+    },
+    {
+      "path": "checks/fork2/fork2_toric_check.py",
+      "url": "https://raw.githubusercontent.com/KokunoYumeto/combinatorial-geometry-and-topology-workbench/main/work/WB-0053/v2/checks/fork2/fork2_toric_check.py",
+      "status": 200,
+      "bytes": 3864,
+      "sha256": "2dfb03d59e2baa593a168735de6ac8dd5e3643b0d19b124aca3b5e87cbde0dd5",
+      "git_blob": "99877a88e37047872fd432a20ae641a8d75659e1"
+    }
+  ],
+  "runs": [
+    {
+      "program": "VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic.py",
+      "unchanged_program_sha256": "42722f5e8b20227aabb2325168502945ed1709696d955224a038c734a81611e3",
+      "temporary_program": "/tmp/paper5_source_audit/replays/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic/checks/code/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic.py",
+      "cwd": "/tmp/paper5_source_audit/replays/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/tmp/paper5_source_audit/replays/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic/checks/code/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic.py"
+      ],
+      "exit_code": 0,
+      "seconds": 2.861,
+      "stdout_file": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic.stdout.txt",
+      "stdout_sha256": "d040241873fa2cd8d62602fc15593c070b6ddd0261a65f780b27d5f95bd89b04",
+      "stderr_file": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 1097,
+      "stderr_bytes": 0,
+      "preparation": "Created expected audits/conformal directory; original code unchanged.",
+      "delivered_program": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/original/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic.py",
+      "generated_output": {
+        "temporary_path": "/tmp/paper5_source_audit/replays/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic/checks/audits/inventory/INDEPENDENT_TORIC_CUBIC_RESULT.json",
+        "delivered_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/generated_outputs/INDEPENDENT_TORIC_CUBIC_RESULT.json",
+        "bytes": 1097,
+        "sha256": "d040241873fa2cd8d62602fc15593c070b6ddd0261a65f780b27d5f95bd89b04",
+        "identical_to_stdout": true
+      }
+    },
+    {
+      "program": "VOL_IV_B_COMBINATORIAL_plumbing_coefficients.py",
+      "unchanged_program_sha256": "863da2a00cc2a67fee2d880ad552ac858f5a1c089aae0a9abc731888df440bc2",
+      "temporary_program": "/tmp/paper5_source_audit/replays/VOL_IV_B_COMBINATORIAL_plumbing_coefficients/checks/code/VOL_IV_B_COMBINATORIAL_plumbing_coefficients.py",
+      "cwd": "/tmp/paper5_source_audit/replays/VOL_IV_B_COMBINATORIAL_plumbing_coefficients",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/tmp/paper5_source_audit/replays/VOL_IV_B_COMBINATORIAL_plumbing_coefficients/checks/code/VOL_IV_B_COMBINATORIAL_plumbing_coefficients.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.839,
+      "stdout_file": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/VOL_IV_B_COMBINATORIAL_plumbing_coefficients.stdout.txt",
+      "stdout_sha256": "6a9f6793522bcc9eb402d13beed9d30634a7eaa07ca981759d0653da7468e279",
+      "stderr_file": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/VOL_IV_B_COMBINATORIAL_plumbing_coefficients.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 3478,
+      "stderr_bytes": 0,
+      "preparation": "Created expected audits/conformal directory; original code unchanged.",
+      "delivered_program": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/original/VOL_IV_B_COMBINATORIAL_plumbing_coefficients.py",
+      "generated_output": {
+        "temporary_path": "/tmp/paper5_source_audit/replays/VOL_IV_B_COMBINATORIAL_plumbing_coefficients/checks/audits/conformal/VOL_IV_B_COMBINATORIAL_plumbing_coefficients.json",
+        "delivered_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/generated_outputs/VOL_IV_B_COMBINATORIAL_plumbing_coefficients.json",
+        "bytes": 3478,
+        "sha256": "6a9f6793522bcc9eb402d13beed9d30634a7eaa07ca981759d0653da7468e279",
+        "identical_to_stdout": true
+      }
+    },
+    {
+      "program": "fork2_toric_check.py",
+      "unchanged_program_sha256": "2dfb03d59e2baa593a168735de6ac8dd5e3643b0d19b124aca3b5e87cbde0dd5",
+      "temporary_program": "/tmp/paper5_source_audit/replays/fork2_toric_check/checks/fork2/fork2_toric_check.py",
+      "cwd": "/tmp/paper5_source_audit/replays/fork2_toric_check",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/tmp/paper5_source_audit/replays/fork2_toric_check/checks/fork2/fork2_toric_check.py"
+      ],
+      "exit_code": 0,
+      "seconds": 4.249,
+      "stdout_file": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/fork2_toric_check.stdout.txt",
+      "stdout_sha256": "e94ccaab769937f59a1748c011e02a6932c6e5aad664c8c68373b0d7c1ed1425",
+      "stderr_file": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/fork2_toric_check.stderr.txt",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 124,
+      "stderr_bytes": 0,
+      "preparation": "Created expected audits/conformal directory; original code unchanged.",
+      "delivered_program": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/original/fork2_toric_check.py"
+    }
+  ],
+  "scope": "Exact finite symbolic replays only; analytic family, convergence, Laurent bounds, and isotopy arguments require mathematical proof.",
+  "source_delivery_authorization": "Parent instructed delivery of each original program once in checks/original, citing the user program-deliverable exception; external papers and scans remain temporary."
+}

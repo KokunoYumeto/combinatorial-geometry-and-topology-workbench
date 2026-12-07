@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-07T03:04:40.713572+00:00",
+  "source_sha256": "1c3a949058d3e527989d4dea9a7b2c11389f452ee982964af44511a460c9434f",
+  "directory": "/tmp/paper5-original-numbering-qotif45q",
+  "returncode": 0,
+  "purpose": "Single original-source build solely to bind actual printed unit numbers; not final corrected-build gate.",
+  "tex_environment": {
+    "recovery_used": true,
+    "cache": "/tmp/complexity_texmf",
+    "map_inputs": [
+      "/usr/share/texmf/fonts/map/dvips/lm/lm.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/cm.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/cmextra.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/latxfont.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/symbols.map"
+    ],
+    "recovery_note": "Existing format/database files were unavailable. Installed TeX sources are used directly.\n"
+  }
+}

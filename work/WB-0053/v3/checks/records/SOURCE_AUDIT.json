@@ -1,0 +1,665 @@
+{
+  "paper": "hexagon:2612.00028v2",
+  "reviewer": "/root/trace_source_audit",
+  "model": "GPT-6 Astra Pro",
+  "separate_mode_and_effort": "not exposed by runtime",
+  "completed_utc": "2026-12-07T03:27:46.944116+00:00",
+  "source": {
+    "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/source/isotopic_cuts_canonical_tangent_tensors.tex",
+    "bytes": 60181,
+    "lines": 692,
+    "sha256": "1c3a949058d3e527989d4dea9a7b2c11389f452ee982964af44511a460c9434f",
+    "reading": "All 692 actual lines, every proof and bibliography read in bounded chunks during this task; source/applicability review, with independent theorem reproofs recorded separately."
+  },
+  "sources": [
+    {
+      "key": "Grothendieck67",
+      "url": "https://grothendieck.umontpellier.fr/67.pdf",
+      "primary_locator": "Physical PDF 55–61,65–68,71–82; footer = physical minus one",
+      "representation": "Original manuscript PDF; all 23 cited pages directly viewed",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper2_source_audit/Grothendieck67/source.pdf",
+          "bytes": 54021657,
+          "sha256": "69be60f7fe3f3456992dd71a60bce03b99dbc7ebc4c0a9497183e605b33586b8"
+        }
+      ],
+      "limitation": "Unused handwritten dimension digit on physical p77 uncertain; tensor/isotopy passages readable",
+      "web_refs": [],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "Mondello",
+      "url": "https://ems.press/content/serial-article-files/31778",
+      "primary_locator": "Theorem 5.4 p660/PDF26; adjoining construction and §5.5 p661/PDF27; v2 TeX thm:grafting lines3495–3543",
+      "representation": "Versioned TeX then published PDF",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_src/source.bin",
+          "bytes": 99839,
+          "sha256": "2903d7d47dda0264320d26f90ba6f8acb4fb422e21e3e68dc5d2c36fe9628154"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_src/extracted/Triang-submitted.tex",
+          "bytes": 170614,
+          "sha256": "ce1aa16781b87241b736a7dfc6e2e8b88d864a6fc548c4112f068630ce785aee"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_published/source.pdf",
+          "bytes": 737488,
+          "sha256": "422704aaf610ea6838ef51588ead7640df9b150c8b18bad6316157acd07cd33f"
+        }
+      ],
+      "limitation": "",
+      "web_refs": [
+        "turn463960024view2",
+        "turn636446266view2"
+      ],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "RadiusDomain",
+      "url": "https://hexagonmath.org/2612.00008v2",
+      "primary_locator": "Theorems A–C; Lemmas3.1,4.3; §6; Example7.1",
+      "representation": "Supplied v2 TeX and closed corrected paper2 source",
+      "actual_source_files": [
+        {
+          "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/source/canonical_caps_conformal_radii.tex",
+          "bytes": 65369,
+          "sha256": "3f725add21a45660a10fe645033b0147f7500296a41f3607ed8bef52fef7078a"
+        },
+        {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex",
+          "bytes": 66932,
+          "sha256": "dcb338322bbdaa79caf9971769015129542f56f82626d013c8f9075fc36706b0"
+        }
+      ],
+      "limitation": "S01: old title/unversioned URL needs current v2 title/version precision; mathematical locators correct",
+      "web_refs": [],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "CapRigidity",
+      "url": "https://hexagonmath.org/api/v1/works/2612.00005v1/source?path=one_cap_determines_every_boundary_length.tex",
+      "primary_locator": "Version1 §5 Proposition5.1 and proof; TeX345–408",
+      "representation": "Actual versioned TeX via web",
+      "actual_source_files": [],
+      "limitation": "Binary source download403; no full source hash asserted; versioned source header controls over landing-page later-title metadata",
+      "web_refs": [
+        "turn129413858view3",
+        "turn944572028view0",
+        "turn922018144view2"
+      ],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "Grauert",
+      "url": "https://www.numdam.org/item/PMIHES_1960__5__5_0.pdf",
+      "primary_locator": "§7 subsections4–6 Satz5 pp62–64/PDF61–63",
+      "representation": "Original published PDF text",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/Grauert/source.pdf",
+          "bytes": 7632181,
+          "sha256": "0559856be254902e7dd116725732117606912ab7d72b0f0fe88b600566829cde"
+        }
+      ],
+      "limitation": "",
+      "web_refs": [],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "GrauertCorrection",
+      "url": "https://www.numdam.org/item/PMIHES_1963__16__35_0.pdf",
+      "primary_locator": "Entire correction pp35–36/PDF2–3",
+      "representation": "Original published PDF text",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/GrauertCorrection/source.pdf",
+          "bytes": 229804,
+          "sha256": "04b24590e8c56e1a05c0cb520843e8160447ebb560d9ca2394b0682d83ed489c"
+        }
+      ],
+      "limitation": "",
+      "web_refs": [],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "HubbardKoch",
+      "url": "https://arxiv.org/abs/1301.0062v1",
+      "primary_locator": "§§4,8; Theorem9.11 PDF36; Theorem10.1 PDF36–38; complete Appendix PDF41–42; TeX460–610,1022–1092,1400–1474,1608–1646",
+      "representation": "Actual versioned TeX before PDF",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/HubbardKoch/source.bin",
+          "bytes": 503787,
+          "sha256": "5f215b2750b72ca325d974e2a08deb758ab39fc5c386ee7fe6588cd90f956d56"
+        },
+        {
+          "path": "/tmp/paper5_source_audit/primary/HubbardKoch/tex/DMCarXiv.tex",
+          "bytes": 132597,
+          "sha256": "39bd16c81fb73cc8c06100e4f40d40f22f699952c3644b739ee625d230b7886d"
+        },
+        {
+          "path": "/tmp/paper5_source_audit/primary/HubbardKoch/source.pdf",
+          "bytes": 1164062,
+          "sha256": "85c87d1f92c1dd9ccf3cb088b8b4111156e57b7b1143e44c191da5ec03e3928a"
+        }
+      ],
+      "limitation": "Local chart theorem used locally; no global arbitrary-plumbing injectivity inferred",
+      "web_refs": [],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "Hinich",
+      "url": "https://arxiv.org/abs/math/0606240v2",
+      "primary_locator": "Corollary1.1, §§2.1–2.3; TeX130–400",
+      "representation": "Actual versioned TeX before PDF",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/Hinich/source.bin",
+          "bytes": 6029,
+          "sha256": "e8655da55a4ea3c358c7ae873565fb3f721fdec428823bcbc515e9f49908bd1d"
+        },
+        {
+          "path": "/tmp/paper5_source_audit/primary/Hinich/tex/source.tex",
+          "bytes": 16286,
+          "sha256": "e201175593bd2a8c91fd3b125a90335aba5aba52f912b70d552e813276abe2a0"
+        },
+        {
+          "path": "/tmp/paper5_source_audit/primary/Hinich/source.pdf",
+          "bytes": 108268,
+          "sha256": "fa882d8f2f2529e9cbee8daf4ce1f139911b65feeacc2893741d00c7bf942e6c"
+        }
+      ],
+      "limitation": "Example concerns arbitrary chosen germs away from node; no unproved canonical-family specialization used",
+      "web_refs": [],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "Kra",
+      "url": "https://www.researchgate.net/publication/275415921_Horocyclic_coordinates_for_Riemann_surfaces_and_moduli_spaces_I_Teichmuller_and_Riemann_spaces_of_Kleinian_groups",
+      "primary_locator": "Complete AppendixIII §§14.1–14.5 pp574–576",
+      "representation": "Full-text representation of author-uploaded article",
+      "actual_source_files": [],
+      "limitation": "AMS and author-upload PDF requests403; complete appendix text/formulas read; no PDF image/hash claimed",
+      "web_refs": [
+        "turn129413858view2",
+        "turn955603510view0",
+        "turn955603510view1",
+        "turn955603510view2",
+        "turn776712435view1"
+      ],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "FarbMargalit",
+      "url": "https://euclid.nmu.edu/~joshthom/teaching/ma589/farbmarg.pdf",
+      "primary_locator": "Published Prop1.3 pp24–25/PDF41–42;1.6 pp27–28/PDF44–45;1.10 p34/PDF51;2.6–2.7 pp55–57/PDF72–74",
+      "representation": "Author draft then published book PDF; published55–57 also directly viewed",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/FarbMargalit/source.pdf",
+          "bytes": 3609750,
+          "sha256": "46c4cc848134ba38d6e7fe15462aac3069796db23b0e34a50a9018773d7fc7f2"
+        },
+        {
+          "path": "/tmp/paper5_source_audit/primary/FarbMargalitPublished/source.pdf",
+          "bytes": 2799621,
+          "sha256": "c1d20309290cdcb3f8c0d22edc511b3abe0b8e6bb648d72e316e02a57fed0d93"
+        }
+      ],
+      "limitation": "",
+      "web_refs": [
+        "turn636446266view0",
+        "turn636446266view1"
+      ],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "Stacks",
+      "url": "https://stacks.math.columbia.edu/tag/0H1F",
+      "primary_locator": "Tag0H1F Remark33.43.9",
+      "representation": "Official primary text",
+      "actual_source_files": [],
+      "limitation": "",
+      "web_refs": [
+        "turn977670638view0"
+      ],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "LiontouNestoridis",
+      "url": "https://arxiv.org/abs/1705.02254v4",
+      "primary_locator": "Theorem1.1 PDF1; Lemma2.2; Theorem3.1; Cor3.1.1(2)–(4) PDF7–8; TeX35–190",
+      "representation": "Actual versioned TeX before PDF",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/LiontouNestoridis/source.bin",
+          "bytes": 7945,
+          "sha256": "abc0da1537067642b3a6903293e2e6107eec6fe0ca37ccff1b11233170309311"
+        },
+        {
+          "path": "/tmp/paper5_source_audit/primary/LiontouNestoridis/tex/source.tex",
+          "bytes": 25904,
+          "sha256": "19353ac530c6bc5fb01afbe1f30fa22fa3c6c663940bffe18fd5268d9d5689be"
+        },
+        {
+          "path": "/tmp/paper5_source_audit/primary/LiontouNestoridis/source.pdf",
+          "bytes": 129308,
+          "sha256": "40c7b99869b1d2cdc4d24bf23e9f2f39c3852625a58ca6312c64d956f551fcb5"
+        }
+      ],
+      "limitation": "Local slit conclusion only; genuine rectifiable Jordan sector verified in target",
+      "web_refs": [],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "Hamilton",
+      "url": "https://www.math.stonybrook.edu/~bishop/classes/math627.S25/Hamilton_ConfWeld.pdf",
+      "primary_locator": "§5 p145/PDF9",
+      "representation": "Original chapter PDF; cited page directly viewed",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/Hamilton/source.pdf",
+          "bytes": 862180,
+          "sha256": "accb0a04170e18c079b09ba192dbf634e78ba9b15c454296032cfaf5405d8313"
+        }
+      ],
+      "limitation": "",
+      "web_refs": [
+        "turn733964433view0"
+      ],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "MarshallRohde",
+      "url": "https://sites.math.washington.edu/~marshall/preprints/loewner/loewner9.pdf",
+      "primary_locator": "Lemma2.2 author-preprint p5; target published locator p767",
+      "representation": "Author-hosted full preprint PDF",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/MarshallRohde/source.pdf",
+          "bytes": 322877,
+          "sha256": "9ac0c5591bb325dd973ba9189bd53023b08263f64b700ddc99645d7f057af2c2"
+        }
+      ],
+      "limitation": "Published p767 image unverified; preprint has placeholder pagination; discovered CiteSeer route404. Exact statement also checked in published Lind Lemma6",
+      "web_refs": [
+        "turn974419802search45"
+      ],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "Lind",
+      "url": "https://acadsci.fi/mathematica/Vol30/lind.pdf",
+      "primary_locator": "Lemma6 p156/PDF14",
+      "representation": "Original published PDF",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/Lind/source.pdf",
+          "bytes": 151602,
+          "sha256": "f6581e6c032748fd5925862505b29b497ecc1a3d4a504a613d84ea524b82fb8e"
+        }
+      ],
+      "limitation": "",
+      "web_refs": [
+        "turn776712435view0"
+      ],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "Bishop1990",
+      "url": "https://journals.msp.org/mscand/article/download/1359/1358",
+      "primary_locator": "Unnumbered Theorem pp61–62/PDF1–2; Cor1 p62",
+      "representation": "Original published PDF; both cited pages directly viewed",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/Bishop1990/source.pdf",
+          "bytes": 1033812,
+          "sha256": "b8a9641195afd4dca4bdd49d26a096ef3b7bb0039b3b8fe7c82d1e39bf82196e"
+        }
+      ],
+      "limitation": "",
+      "web_refs": [
+        "turn387103145view2",
+        "turn733964433view1"
+      ],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "Bishop2007",
+      "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v166-n3-p01.pdf",
+      "primary_locator": "§4 pp630–632/PDF18–20",
+      "representation": "Original published PDF",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/Bishop2007/source.pdf",
+          "bytes": 2035033,
+          "sha256": "6b9eb26e1baaf3e2de3712c5d96d68f6b7e5d17b05d4d64f20842845281badd1"
+        }
+      ],
+      "limitation": "",
+      "web_refs": [
+        "turn129413858view1",
+        "turn922018144search36"
+      ],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    },
+    {
+      "key": "Younsi",
+      "url": "https://www.acadsci.fi/mathematica/Vol43/vol43pp0463-0473.pdf",
+      "primary_locator": "§1 pp463–464/PDF1–2; Theorem4.1 p471/PDF9",
+      "representation": "Versioned TeX obtained first; actual published PDF passages read",
+      "actual_source_files": [
+        {
+          "path": "/tmp/paper5_source_audit/primary/Younsi/source.bin",
+          "bytes": 11792,
+          "sha256": "b44da7c78be2baca5c0772fe5ed99f5911e68da9d0308c2dc294291ff656b325"
+        },
+        {
+          "path": "/tmp/paper5_source_audit/primary/Younsi/tex/source.tex",
+          "bytes": 38427,
+          "sha256": "1e3c521ae9f315859701f3d0e122c82e7a031646798f573ba101a784769d0d35"
+        },
+        {
+          "path": "/tmp/paper5_source_audit/primary/Younsi/source.pdf",
+          "bytes": 166397,
+          "sha256": "8bb2ab943fcd89ba7e5e7abeb2bb8be544eb8be1f1df166cb6a9fe8aca0d165c"
+        }
+      ],
+      "limitation": "",
+      "web_refs": [
+        "turn974419802search48",
+        "turn974419802search49"
+      ],
+      "mathematical_use_status": "checked at cited scope",
+      "applicability_note": "See SOURCE_AUDIT.md source section for this key, with the combined Grauert/Correction and MarshallRohde/Lind sections."
+    }
+  ],
+  "citation_key_count": 18,
+  "citation_occurrence_count": 30,
+  "findings": [
+    {
+      "id": "S01",
+      "kind": "credit and citation",
+      "location": "RadiusDomain bibliography and matching SOURCES.tsv row",
+      "old_title": "The radius domain and geodesic-gluing image in Grothendieck's conformal surgery",
+      "recommended_title": "Canonical caps are determined by their conformal radii, which fill the strict support domain",
+      "recommended_version": "hexagon:2612.00008v2",
+      "recommended_url": "https://hexagonmath.org/2612.00008v2",
+      "disposition": "Recommend title/version repair; mathematical locators valid; no manuscript edit by this reviewer.",
+      "subtype": "presentation/source precision"
+    }
+  ],
+  "status": "Existing 18-reference audit complete within recorded representation limits; no paper closure claimed.",
+  "radius_crosswalk": {
+    "v2_sha256": "3f725add21a45660a10fe645033b0147f7500296a41f3607ed8bef52fef7078a",
+    "corrected_paper2_sha256": "dcb338322bbdaa79caf9971769015129542f56f82626d013c8f9075fc36706b0",
+    "statement_environment_checks": [
+      {
+        "label": "thm-radius-domain",
+        "identical_statement_environment": true,
+        "v2_sha256": "881724235289b3000ffd8b9f8ae12c56e59d2fa441c32f5e783438cf34d505a8",
+        "corrected_sha256": "881724235289b3000ffd8b9f8ae12c56e59d2fa441c32f5e783438cf34d505a8"
+      },
+      {
+        "label": "thm-radius-limit",
+        "identical_statement_environment": true,
+        "v2_sha256": "6e9ba024bb63f2bfc01846446944c927b04aed81b263dc56a170dcef001cdc6e",
+        "corrected_sha256": "6e9ba024bb63f2bfc01846446944c927b04aed81b263dc56a170dcef001cdc6e"
+      },
+      {
+        "label": "thm-radius-graph",
+        "identical_statement_environment": true,
+        "v2_sha256": "674d8f70f949f6708a2e7351ec960c09d5415c066c9bb12276548fb35927108e",
+        "corrected_sha256": "674d8f70f949f6708a2e7351ec960c09d5415c066c9bb12276548fb35927108e"
+      },
+      {
+        "label": "lem-radius-regularity",
+        "identical_statement_environment": true,
+        "v2_sha256": "88a989b1fba06d414958a150039cce531a934aa7bcbc3b36fc092cd2d111fca4",
+        "corrected_sha256": "88a989b1fba06d414958a150039cce531a934aa7bcbc3b36fc092cd2d111fca4"
+      },
+      {
+        "label": "lem-radius-collar",
+        "identical_statement_environment": true,
+        "v2_sha256": "df663c9193d4883017c37860ea8b1f0925468e73473434b5ace43ba176884670",
+        "corrected_sha256": "df663c9193d4883017c37860ea8b1f0925468e73473434b5ace43ba176884670"
+      },
+      {
+        "label": "ex-radius-slit",
+        "identical_statement_environment": true,
+        "v2_sha256": "408d2191bccb77836b3c4dd9377ceb18229d3f340b674d6fe08c162fd36a9146",
+        "corrected_sha256": "408d2191bccb77836b3c4dd9377ceb18229d3f340b674d6fe08c162fd36a9146"
+      }
+    ],
+    "freshly_read_corrected_ranges": [
+      "109–235",
+      "335–357",
+      "675–735",
+      "975–1165"
+    ],
+    "scope": "Actual v2 statement environments crosschecked; closed paper2 corrected source reread as citation input; no paper2 records changed."
+  },
+  "prior_candidate_comparison": {
+    "prior_path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_audit_20261201/next_version/toric_sewing_and_isotopy_in_grothendiecks_conformal_surgery.tex",
+    "prior_sha256": "604f9775bda78a1ad46b61592e0e110a9d6b4562de62b047a7418e4fde4ef550",
+    "current_sha256": "1c3a949058d3e527989d4dea9a7b2c11389f452ee982964af44511a460c9434f",
+    "changed_blocks": [
+      {
+        "operation": "replace",
+        "prior_lines": [
+          30,
+          30
+        ],
+        "current_lines": [
+          30,
+          36
+        ]
+      },
+      {
+        "operation": "delete",
+        "prior_lines": [
+          34,
+          37
+        ],
+        "current_lines": null,
+        "current_lines_empty_boundary": 40
+      },
+      {
+        "operation": "replace",
+        "prior_lines": [
+          567,
+          567
+        ],
+        "current_lines": [
+          569,
+          571
+        ]
+      },
+      {
+        "operation": "replace",
+        "prior_lines": [
+          587,
+          587
+        ],
+        "current_lines": [
+          591,
+          591
+        ]
+      }
+    ],
+    "conclusion": "Title/disclosure placement/date, closing version history, and explicit CapRigidity version1 qualification only; mathematical body unchanged."
+  },
+  "known_prior_repairs": [
+    "Grauert §7 subsections4–6 now includes Satz5",
+    "Physical scan convention explicit; footers one lower",
+    "CapRigidity v1 explicitly anchored and actual proposition checked",
+    "Current title already states the finding",
+    "RadiusDomain Lemma3.1/§6 joint-regularity locator correct",
+    "RadiusDomain TheoremA/Example7.1 range locator correct; Lemma4.3 enlargement separately cited"
+  ],
+  "history_scope": "Both prior REVIEW files, CHANGES, CHECK_EVENTS, SOURCE_CHECKS, VERDICTS, INPUT_SHA256 and prior-audit next-version diff were read. Historical checks are not new reading. The prior research review concerns a 66-page merged successor and inherited cp11 checks. The whole 3305-line later merged diff was inventoried, not freshly audited.",
+  "input_inventory": [
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/CHECK_HISTORY.md",
+      "bytes": 2269,
+      "sha256": "a49ad5a7a836fc99fba9d5f148b181856db8a1aa9ca491f93d97c5a0dfed0cb2",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_audit_20261201/CHANGES.md",
+      "bytes": 3116,
+      "sha256": "60b57b4f535e68c59849d2d064919c7cda779de7319dc747b8dad446bc75cfb5",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_audit_20261201/CHECK_EVENTS.tsv",
+      "bytes": 25846,
+      "sha256": "7a141b45f9ba36d10a8894127ceb2d368848781e707d1b656ec7dc5d1a44a7a0",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_audit_20261201/REVIEW.md",
+      "bytes": 28406,
+      "sha256": "2de351ded836711fac209cdc95b5da9f44af2aeff1834115c304377b06d3f182",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_audit_20261201/next_version/toric_sewing_and_isotopy_in_grothendiecks_conformal_surgery.tex",
+      "bytes": 59794,
+      "sha256": "604f9775bda78a1ad46b61592e0e110a9d6b4562de62b047a7418e4fde4ef550",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_audit_20261201/next_version.diff",
+      "bytes": 6875,
+      "sha256": "81620f84d1cad78512531cec4b044cd30cc21a443070c6f8432e9de877b008f9",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_TORIC/CHANGES.md",
+      "bytes": 1617,
+      "sha256": "3621f6c9341eae1114928b056baecc05afc47bda3a6ea56769bcf9f1b67630ec",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_TORIC/CHECK_EVENTS.tsv",
+      "bytes": 12752,
+      "sha256": "6745901a04a7a07e3d0e345225ce6388ac51618defdac8dd5522f090a8456ea9",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_TORIC/INPUT_SHA256.json",
+      "bytes": 343,
+      "sha256": "ee10bcbd59964c3ab3f80a9ddd128482fee46d21e7aaaa129b368672214bb437",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_TORIC/POSTED_TO_MERGED.diff",
+      "bytes": 197209,
+      "sha256": "d0c9c303acec12b43df723e2378fc194ad8dfe918bb47d43cfc374e7f32d0ef3",
+      "read_scope": "inventoried only; whole later merged diff not reread"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_TORIC/REVIEW.md",
+      "bytes": 12666,
+      "sha256": "a053953696afcb4cf72f9705fe6953dfde6ac2ee66f2d27504ebf46602ba67d3",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_TORIC/SOURCE_CHECKS.tsv",
+      "bytes": 8942,
+      "sha256": "b9b80fd28f26a1a6fd06f1ccd22df7f5fb4464dfdccf8eff7f1bd2209417aa7e",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_TORIC/VERDICTS.tsv",
+      "bytes": 10326,
+      "sha256": "e24306abf37f8c5730958cb63f28cb9e38c75eace5c9cc191b32b12111623a72",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/records/CHECK_EVENTS.tsv",
+      "bytes": 11800,
+      "sha256": "380ba09c940e6d5a54e0b73313285d9775fb8c175cbd8fd952fc9472d08cf35c",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/records/PROVENANCE.md",
+      "bytes": 2408,
+      "sha256": "621036be2a545f695d34bebe218f901079992e94791218bf513d2917a43d0fd6",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/records/README.md",
+      "bytes": 1556,
+      "sha256": "f43a711e3ad453c4045bbd697e1f62e13f923e3ad0ca18b93171ace0246cfc73",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/records/SOURCES.tsv",
+      "bytes": 4524,
+      "sha256": "f51dae2c28cf681db444f942bb2f2881c50f35918819b7d7f5ce47e064f79e24",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/records/STATEMENTS.tsv",
+      "bytes": 11663,
+      "sha256": "703d218581093107b7aee79210a053c433fd104d7067418ee233cd338867e0d3",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/source/isotopic_cuts_canonical_tangent_tensors.tex",
+      "bytes": 60181,
+      "sha256": "1c3a949058d3e527989d4dea9a7b2c11389f452ee982964af44511a460c9434f",
+      "read_scope": "full relevant file read; prior corrected source compared in full to current fully read source"
+    }
+  ],
+  "original_computations": {
+    "count": 3,
+    "receipt": "../checks/ORIGINAL_COMPUTATION_REPLAY.json",
+    "status": "All 3 originals fetched, read and rerun unchanged in separate fresh directories; all exit 0, no stderr",
+    "delivered": "Each original once under checks/original; stdout/stderr and generated JSON outputs delivered",
+    "scope": "Finite symbolic checks; analytic family, pole bounds and isotopy arguments have separate mathematical proofs."
+  },
+  "novelty_scope": "See NOVELTY_SCOPE.md for actual fresh queries and exact Erbin Möbius map; parent/fibers worker separately check Yamada and Radnell–Schippers; no originality certification.",
+  "record_artifacts": {
+    "SOURCE_AUDIT.md": {
+      "bytes": 19099,
+      "sha256": "02f3249c73814c17011e91dba04616d1a53f5cbac8d730052d694df659b37a66"
+    },
+    "NOVELTY_SCOPE.md": {
+      "bytes": 4351,
+      "sha256": "6457e4fbc24e84b79b7e31087cdd0b0983e6d477f7045938cb140a701eb77d68"
+    },
+    "GROTHENDIECK_PRIMARY_PAGES.json": {
+      "bytes": 6665,
+      "sha256": "3ffda1f8ff7b63c22f198a55f3f0aea809ba7dcf7874e1ee17949b49bba73686"
+    }
+  },
+  "final_record_checks": {
+    "source_keys": 18,
+    "citation_use_rows": 30,
+    "cited_key_set_matches_bibliography": true,
+    "six_radius_environments_byte_identical": true
+  }
+}

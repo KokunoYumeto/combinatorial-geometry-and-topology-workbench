@@ -1,0 +1,145 @@
+{
+  "completed_utc": "2026-12-07T03:29:34.635979+00:00",
+  "computation": {
+    "existing_exact_control": "Frozen BLIND_PLUMBING_ISOTOPY_CHECK.py verified the normalized Mobius family through quartic in its final empty-folder replay",
+    "existing_program_or_receipt_changed": false,
+    "new_algebra_program_executed": false,
+    "new_algebra_proof": "All rational maps, their marked-point values, parameter scaling, and coefficient substitution are displayed in full in the report"
+  },
+  "exact_correspondence": {
+    "alternate_source_to_target_coordinate": "v -> (Z-v)/(Z*(1-v))",
+    "component_map": "z=1-xi=2*u/(u+2*b)",
+    "derivative_one_germ": "g=u/b=z/(1-z/2)",
+    "exact_target_cross_ratio": "Lambda(t)=1/Z(b^2*t)=16*t/(4+t)^2=t/(1+t/4)^2",
+    "global_coordinate": "W=u_1=q/u_2",
+    "inverse_component_map": "u=b*z/(1-z/2)",
+    "marking_table": [
+      {
+        "mark": "gluing",
+        "u": "0",
+        "xi": "1",
+        "z": "0"
+      },
+      {
+        "mark": "first retained",
+        "u": "2*b",
+        "xi": "0",
+        "z": "1"
+      },
+      {
+        "mark": "second retained",
+        "u": "-2*b",
+        "xi": "infinity",
+        "z": "infinity"
+      }
+    ],
+    "parameter": "t=q/b^2",
+    "simultaneous_within_pair_swap": "(A,B,C,D)->(B,A,D,C)",
+    "source_frame_map_alternate_order": "N_plus(W)=((4*b^2+q)/(8*b^2))*(W-2*b)/(W-q/(2*b))",
+    "source_frame_map_same_order": "N(W)=1/M(W)",
+    "source_frame_values_ABCD": [
+      "0",
+      "1",
+      "infinity",
+      "Z(q)"
+    ],
+    "source_frame_values_BADC": [
+      "0",
+      "1",
+      "infinity",
+      "Z(q)"
+    ],
+    "target_cubic_germ_coefficients": [
+      "1/4",
+      "1/4"
+    ],
+    "target_map_values_ABCD": [
+      "infinity",
+      "1",
+      "0",
+      "16*b^2*q/(4*b^2+q)^2"
+    ],
+    "target_mobius_map": "M(W)=(8*b^2/(4*b^2+q))*(W+q/(2*b))/(W+2*b)",
+    "target_ordered_marks": {
+      "A_first_infinity": "-2*b",
+      "B_first_one": "2*b",
+      "C_second_infinity": "-q/(2*b)",
+      "D_second_one": "q/(2*b)"
+    },
+    "taylor_coefficients_through_quartic": [
+      "1",
+      "-1/2",
+      "3/16",
+      "-1/16"
+    ]
+  },
+  "frozen_files_preserved_and_reverified": {
+    "BLIND_PLUMBING_ISOTOPY_CHECK.py": "7fa3ff3a4d3782c4c09195f0401d7dc2c63a095497239ac1a923d746c73d841d",
+    "BLIND_PLUMBING_ISOTOPY_CHECK.stdout.txt": "4bc903cda1d3bf5afe2b8e424add06aec9c7163089978eeb34f55922ac117426",
+    "BLIND_PLUMBING_ISOTOPY_FREEZE.sha256": "8eca653ca2ca19b191d38a8ec5c56a3064102f40a26f4656c84650153b469d59",
+    "BLIND_PLUMBING_ISOTOPY_RECEIPT.json": "e0e3d3853e4d0dfd4481625a34f939b136f2187b7bf6a4a86c922ffc52a69b16",
+    "BLIND_PLUMBING_ISOTOPY_REPROOF.md": "7973cf69022baf5f37dc3a8e68c4bb8eb4f4511e22ceb1975d5267426163e5bd"
+  },
+  "manuscript_modified": false,
+  "mathematical_scope": {
+    "canonical_germ_comparison": "beta_cap(lambda)-1/4=1/16+1/(16*(lambda^2+4))>0 for lambda>0, in the same fixed three-mark normalization",
+    "established_credit": "Exact all-orders Mobius-coordinate specialization of Theorem B at beta_1=beta_2=1/4",
+    "priority_scope": "The checked version contains the formula; earliest-publication priority was not audited. The passage cites earlier Mobius-vertex work.",
+    "relation_to_general_coefficient": "Evaluation homomorphism C[beta_1,beta_2] -> C at (1/4,1/4), whose kernel contains beta_1-1/4 and beta_2-1/4",
+    "yamadas_role": "The broader Yamada attribution is handled by the parent literature audit; this check adds an explicitly verified exact special case"
+  },
+  "paper_under_audit": "05_2612.00028v2",
+  "post_freeze_source_aware": true,
+  "primary_source": {
+    "archive_bytes": 213510,
+    "archive_path": "/tmp/paper5_source_audit/primary/ErbinNovelty/source.bin",
+    "archive_sha256": "43ee8c92a297aad77155f3f613cfe0e79251845caf94e474e39a68e249164269",
+    "author": "Harold Erbin",
+    "equation_labels": [
+      "eq:ws:half",
+      "eq:ws:plumbing",
+      "eq:ws:cross-ratio"
+    ],
+    "exact_passage": "sections/06-worldsheet.tex lines 224-259, paragraph The asymmetric cubic vertex",
+    "main_file_sha256": "60b5f1148901500d46b707bbb8739d762d429a313da40f6951325c978fa9b69b",
+    "main_title_author_file": "/tmp/paper5_source_audit/primary/ErbinNovelty/tex/cubic-closed-sft.tex",
+    "pdf_available_in_this_pass": false,
+    "printed_pdf_locator_verified": false,
+    "retrieval_agent": "/root/trace_source_audit",
+    "retrieval_receipt_path": "/tmp/paper5_source_audit/primary/ErbinNovelty/receipt.json",
+    "retrieval_receipt_sha256": "20cf4df66d8f6722e8531e5ae8a6d1847298a8b7f717db233e384379f5a3be0d",
+    "source_file": "/tmp/paper5_source_audit/primary/ErbinNovelty/tex/sections/06-worldsheet.tex",
+    "source_file_sha256": "7d410f00c94d4478b2b53d7e9e9edf4760ae77a3f6f6f9308b2fb0059ba5a038",
+    "title": "A cubic closed string field theory",
+    "title_author_locator": "cubic-closed-sft.tex lines 171-178",
+    "version": "arXiv:2611.14670v1",
+    "versioned_archive_url": "https://arxiv.org/src/2611.14670v1",
+    "web_abstract_open_result": "Access error from https://arxiv.org/abs/2611.14670v1, reference turn420036422view0; actual versioned primary TeX was read locally"
+  },
+  "report": {
+    "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md",
+    "sha256": "1543237c3fba6132e20fa0f20fd61997f4c392368414961bb7999664b389eae0"
+  },
+  "reviewer": "/root/paper5_blind_plumbing",
+  "schema": "post-freeze-nonauthor-special-case-source-check-v1",
+  "source_exposure": [
+    "Parent supplied the proposed correspondence as a post-freeze task",
+    "Source-audit agent supplied archive/source paths, title/version/hashes and proposed four-point map",
+    "Actual section source lines 175-280 read",
+    "Actual main source title/author keyword hits read",
+    "Actual section lines 1-95 and puncture/cross-ratio keyword hits read, including later source line 390 describing the normalizing map",
+    "Versioned archive retrieval receipt read",
+    "No complete-paper reading or wider result-absence claim performed"
+  ],
+  "source_parameters": {
+    "component_global_coordinate": "xi=(2*b-u)/(2*b+u)",
+    "cross_ratio": "Z(q)=(q+4*b^2)^2/(16*b^2*q)",
+    "notation": "b in the report is Erbin beta, distinct from target cubic coefficients beta_1 and beta_2",
+    "punctured_disk": "0<abs(q)<4*b^2",
+    "seam": "u_1*u_2=q",
+    "vertex_application_range": "b>=(1+sqrt(2))/2"
+  },
+  "started_clock_sample_utc": "2026-12-07T03:23:33Z",
+  "status": "PASS: exact coordinate, marking, and parameter correspondence verified; explicit special-case credit warranted",
+  "suggested_credit_sentence": "Erbin also gives the exact Mobius-coordinate sewing Z(q)=(q+4b^2)^2/(16b^2q); with component coordinate z=1-xi, parameter t=q/b^2, and the corresponding ordering of the four marks, it is the specialization beta_1=beta_2=1/4 of Theorem B, for which Lambda=1/Z=t/(1+t/4)^2."
+}

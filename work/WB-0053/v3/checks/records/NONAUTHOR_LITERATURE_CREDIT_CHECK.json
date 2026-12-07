@@ -1,0 +1,126 @@
+{
+  "schema": "nonauthor-literature-credit-check/v1",
+  "reviewer_agent": "/root/paper5_blind_fibers",
+  "proposal_author": "/root",
+  "reviewer_wrote_proposal": false,
+  "completed_at_utc": "2026-12-07T03:29:10.531197+00:00",
+  "decision": "approve both proposed minimal credit additions",
+  "report": {
+    "filename": "NONAUTHOR_LITERATURE_CREDIT_CHECK.md",
+    "sha256": "97374ae3b9cb6b1440cf119881388a7c2fc777c0d9c0a846332fb4669acbd3de",
+    "bytes": 14498
+  },
+  "proposal": {
+    "filename": "ROOT_LITERATURE_COMPARISON_PROPOSAL.md",
+    "sha256": "6c45287c8c296d4c41d456bf3327e818680a6050e85318945f2b9d2d72337a44",
+    "reviewed_sha256": "6c45287c8c296d4c41d456bf3327e818680a6050e85318945f2b9d2d72337a44"
+  },
+  "sources": [
+    {
+      "name": "Radnell-Schippers",
+      "source_archive": {
+        "path": "/tmp/paper5-root-literature/radnell_schippers.bin",
+        "sha256": "d777286ff3757164a2eafbf22f382dfa55b042bf59373b704617eef29280605c"
+      },
+      "tex": {
+        "path": "/tmp/paper5-root-literature/radnell_schippers/RadnellSchippers_Oct13.tex",
+        "sha256": "275ef820a28203f0776737ef225aeea9b5197dd32c41e93a7510a79fea146ce7",
+        "read_line_ranges": [
+          [
+            1090,
+            1140
+          ],
+          [
+            1870,
+            2210
+          ],
+          [
+            3260,
+            3400
+          ]
+        ]
+      },
+      "earlier_pdf_witness": {
+        "path": "/tmp/paper5-root-literature/radnell_schippers_pdf_2.pdf",
+        "sha256": "7006d9b615e106edc1bf0132fb8995189cfaa99a3075c55df357e41a09fb843e",
+        "identity": "MPI 2005-63; not falsely labelled arXiv v2 PDF"
+      },
+      "theorems_checked": [
+        "5.9 cap-border bijection",
+        "6.7 holomorphic sewing"
+      ],
+      "decision": "approve"
+    },
+    {
+      "name": "Yamada",
+      "pdf": {
+        "path": "/tmp/paper5-root-literature/yamada.pdf",
+        "sha256": "53a8a290d852b6c7276939bb6c27336ac8cb1c701c7d14f551fa99f1fecb6d15",
+        "text_read_printed_page_ranges": [
+          [
+            115,
+            116
+          ],
+          [
+            123,
+            128
+          ],
+          [
+            140,
+            142
+          ]
+        ],
+        "visually_inspected_printed_pages": [
+          125,
+          126,
+          140
+        ]
+      },
+      "theorems_checked": [
+        "fixed-coordinate pinching construction",
+        "Theorem 3 and node-holomorphy paragraph",
+        "Theorem 4 all-order expansion",
+        "Example 1 genus-zero coordinate"
+      ],
+      "decision": "approve"
+    }
+  ],
+  "exact_maps_verified": [
+    "cap-coordinate removal and inverse disk insertion",
+    "morphism extension phi_2^{-1} composed with phi_1",
+    "toric pairing psi_2^{-1} composed with J composed with psi_1",
+    "phase-change cancellation",
+    "inactive-mark auxiliary rigging refill and forgetting",
+    "equal-length Fermi metric compatibility",
+    "Yamada epsilon=t/(R1 R2) coordinate rescaling and tensor conversion",
+    "minus sign in bidifferential evaluation recovering dZ",
+    "fixed-complement numerator integral and denominator square-root recovery"
+  ],
+  "technical_clarifications": [
+    {
+      "topic": "termwise neck integration",
+      "assessment": "fiberwise primitive formula is correct; fixed-complement formula in the report avoids unproved termwise integration across a shrinking neck",
+      "manuscript_credit_change_required": false
+    },
+    {
+      "topic": "phase and inactive-mark conventions",
+      "assessment": "explicit phase descent and refill/forget maps identify the exact target data",
+      "manuscript_credit_change_required": false
+    },
+    {
+      "topic": "holomorphic sewing scope",
+      "assessment": "Radnell-Schippers general rigged sewing is holomorphic; the canonical assignment is pulled back with its stated real-analytic dependence",
+      "manuscript_credit_change_required": false
+    }
+  ],
+  "new_special_cubic_predecessor_claimed": false,
+  "exhaustive_literature_nonexistence_claimed": false,
+  "separate_proposals_not_adjudicated": [
+    "Erbin Mobius special-case credit",
+    "RadiusDomain bibliography-title/version update"
+  ],
+  "external_downloads_by_this_reviewer": false,
+  "raw_external_source_copied_into_deliverables": false,
+  "target_mathematical_faults_found": [],
+  "target_manuscript_edits": []
+}

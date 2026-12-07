@@ -1,0 +1,153 @@
+{
+  "applied_utc": "2026-12-07T03:37:24.354448+00:00",
+  "original_sha256": "1c3a949058d3e527989d4dea9a7b2c11389f452ee982964af44511a460c9434f",
+  "candidate_sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+  "source_changes": [
+    {
+      "id": "C01",
+      "location": "Title date",
+      "kind": "presentation",
+      "old": "\\date{6 December 2026}",
+      "new": "\\date{7 December 2026}",
+      "reason": "Identify the actual date of the prepared next version.",
+      "check": "Current client date; source date literal checked before insertion."
+    },
+    {
+      "id": "C02",
+      "location": "Credit, known inputs, and scope: after classical plumbing paragraph",
+      "kind": "credit and citation",
+      "old": "The quasisymmetric welding theorem and rectifiable-boundary regularity used later are established results.",
+      "new": "Convergent variational expansions for fixed-coordinate plumbing were obtained by Yamada \\cite[Theorems~3--4, pp.~123--127; Example~1, pp.~140--142]{Yamada}. The cubic calculation here extracts the normalized four-point coefficient needed for the canonical-cap comparison.\n\nThe quasisymmetric welding theorem and rectifiable-boundary regularity used later are established results.",
+      "reason": "Credit the earlier convergent fixed-coordinate expansion machinery and its genus-zero coordinate example.",
+      "check": "Separate pre-insertion primary-source and exact-map check in NONAUTHOR_LITERATURE_CREDIT_CHECK.md; root read the complete report and sources/comparison, then accepted."
+    },
+    {
+      "id": "C03",
+      "location": "Credit, known inputs, and scope: after Yamada credit",
+      "kind": "credit and citation",
+      "old": "The quasisymmetric welding theorem and rectifiable-boundary regularity used later are established results.",
+      "new": "Erbin also gives the exact M\\\"obius-coordinate sewing $Z(q)=(q+4b^2)^2/(16b^2q)$, where $b$ denotes his stub parameter \\cite[paragraph ``The asymmetric cubic vertex'']{Erbin}; writing $\\xi$ for his component coordinate and setting $z=1-\\xi$, parameter $t=q/b^2$, and the corresponding ordering of the four marks, it is the specialization $\\beta_1=\\beta_2=1/4$ of Theorem~\\ref{thm-toric-cubic}, for which $\\Lambda=1/Z=t/(1+t/4)^2$.\n\nThe quasisymmetric welding theorem and rectifiable-boundary regularity used later are established results.",
+      "reason": "Credit the verified all-orders Mobius special case under the explicit component, parameter and marking maps.",
+      "check": "Separate pre-insertion NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md; root read the complete report and actual primary paragraph, verified all four marked-point maps and parameter rescaling. Final source reader separately checked the added identification of xi as the earlier source component coordinate."
+    },
+    {
+      "id": "C04",
+      "location": "Immediately before Proposition 5.2",
+      "kind": "credit and citation",
+      "old": "\\begin{proposition}[The full-cap geodesic equivalence]\\label{prop-toric-full-cap-equivalence}",
+      "new": "The passage between full cap coordinates and parametrized boundaries is the border--puncture correspondence of Radnell and Schippers \\cite[Theorem~5.9]{RadnellSchippers}; their Theorem~6.7 proves holomorphicity of sewing. The next proposition records its restriction to canonical caps with equal-length pairings, including the compatibility of the sewn hyperbolic metric.\n\n\\begin{proposition}[The full-cap geodesic equivalence]\\label{prop-toric-full-cap-equivalence}",
+      "reason": "Credit the established cap/border passage and holomorphic sewing, with the exact canonical equal-length restriction.",
+      "check": "Separate pre-insertion primary-source and exact-map check in NONAUTHOR_LITERATURE_CREDIT_CHECK.md; root read the complete report and sources/comparison, then accepted."
+    },
+    {
+      "id": "C05",
+      "location": "Bibliography: RadiusDomain",
+      "kind": "credit and citation",
+      "old": "\\bibitem{RadiusDomain}\nThe radius domain and geodesic-gluing image in {Grothendieck}'s conformal\n  surgery.\n\\newblock Shapes and stratifications, II: combinatorial geometry and topology,\n  conformal surgery, and his teaching, 2026.\n\\newblock AI-produced paper, hexagon:2612.00008, Theorems A--C, Lemmas 3.1 and 4.3,\n  Section 6 and Example 7.1.\n\\newblock \\url{https://hexagonmath.org/2612.00008}.",
+      "new": "\\bibitem{RadiusDomain}\nCanonical caps are determined by their conformal radii, which fill the strict\n  support domain.\n\\newblock Shapes and stratifications, II: combinatorial geometry and topology,\n  conformal surgery, and his teaching, 2026.\n\\newblock AI-produced paper, hexagon:2612.00008v2, Theorems A--C,\n  Lemmas 3.1 and 4.3, Section 6 and Example 7.1.\n\\newblock \\url{https://hexagonmath.org/2612.00008v2}.",
+      "reason": "Use the actual v2 title and explicit versioned locator; all cited mathematical locators remain correct.",
+      "check": "SOURCE_AUDIT.md S01 and its exact original/corrected radius-source crosswalk; root checked the actual cited title and locators and accepted the complete source report."
+    },
+    {
+      "id": "C06",
+      "location": "Bibliography: new Erbin entry",
+      "kind": "credit and citation",
+      "old": "\\bibitem{FarbMargalit}",
+      "new": "\\bibitem{Erbin}\nHarold Erbin.\n\\newblock A cubic closed string field theory, 2026.\n\\newblock arXiv:2611.14670v1, paragraph ``The asymmetric cubic vertex''.\n\\newblock \\url{https://arxiv.org/abs/2611.14670v1}.\n\n\\bibitem{FarbMargalit}",
+      "reason": "Supply the exact version and named paragraph of the credited rational sewing calculation.",
+      "check": "Separate pre-insertion NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md; root read the complete report and actual primary paragraph, verified all four marked-point maps and parameter rescaling."
+    },
+    {
+      "id": "C07",
+      "location": "Bibliography: new RadnellSchippers entry",
+      "kind": "credit and citation",
+      "old": "\\bibitem{RadiusDomain}",
+      "new": "\\bibitem{RadnellSchippers}\nDavid Radnell and Eric Schippers.\n\\newblock Quasisymmetric sewing in rigged {Teichm\\\"uller} space.\n\\newblock {\\em Communications in Contemporary Mathematics}, 8:481--534, 2006.\n\\newblock arXiv:math-ph/0507031v2, Theorems 5.9 and 6.7.\n\\newblock \\url{https://arxiv.org/abs/math-ph/0507031v2}.\n\n\\bibitem{RadiusDomain}",
+      "reason": "Supply the verified article and exact theorem numbering in the stated v2 source.",
+      "check": "Separate pre-insertion primary-source and exact-map check in NONAUTHOR_LITERATURE_CREDIT_CHECK.md; root read the complete report and sources/comparison, then accepted."
+    },
+    {
+      "id": "C08",
+      "location": "Bibliography: new Yamada entry",
+      "kind": "credit and citation",
+      "old": "\\bibitem{Younsi}",
+      "new": "\\bibitem{Yamada}\nAkira Yamada.\n\\newblock Precise variational formulas for abelian differentials.\n\\newblock {\\em Kodai Mathematical Journal}, 3:114--143, 1980.\n\\newblock Theorems 3--4, pp.~123--127; Example 1, pp.~140--142.\n\\newblock \\url{https://doi.org/10.2996/kmj/1138036124}.\n\n\\bibitem{Younsi}",
+      "reason": "Supply the actual journal and exact verified expansion/example locators.",
+      "check": "Separate pre-insertion primary-source and exact-map check in NONAUTHOR_LITERATURE_CREDIT_CHECK.md; root read the complete report and sources/comparison, then accepted."
+    },
+    {
+      "id": "C09",
+      "location": "Closing provenance paragraph",
+      "kind": "presentation",
+      "old": "\n\\begingroup\n\\raggedright\n\\begin{thebibliography}{10}",
+      "new": "\nVersion~3 (7 December 2026): GPT-6 Astra Pro (OpenAI, ChatGPT Work) checked this paper, added the Radnell--Schippers, Yamada and Erbin credits, and corrected the title and version of the radius-paper citation.\n\n\\begingroup\n\\raggedright\n\\begin{thebibliography}{10}",
+      "reason": "Name this check and the exact correction scope in the required single closing sentence.",
+      "check": "Current model/mode/date and accepted correction list checked literally; original historical paragraphs, disclosure, CC0 and record links are retained."
+    },
+    {
+      "id": "C14",
+      "location": "Credit, known inputs, and scope: Yamada paragraph",
+      "kind": "credit and citation",
+      "old": "The cubic calculation here extracts the normalized four-point coefficient needed for the canonical-cap comparison.",
+      "new": "Hu and Norton give a convergent recursive construction of normalized Abelian differentials under simultaneous plumbing \\cite[Theorem~3.3, equations~(3.3) and~(3.9); Remark~3.5; \\S5.3]{HuNorton}. The cubic calculation here extracts the normalized four-point coefficient needed for the canonical-cap comparison.",
+      "reason": "Complete the prior optional variational-formula lead with the actual simultaneous-plumbing recursion and the proved auxiliary-period/cross-ratio map.",
+      "check": "HU_NORTON_LEAD_DISPOSITION.md and separate NONAUTHOR_HU_NORTON_CHECK.md completed and read in full by root before insertion; exact approved sentence retained."
+    },
+    {
+      "id": "C15",
+      "location": "Bibliography: new HuNorton entry",
+      "kind": "credit and citation",
+      "old": "\\bibitem{HubbardKoch}",
+      "new": "\\bibitem{HuNorton}\nXuntao Hu and Chaya Norton.\n\\newblock General variational formulas for Abelian differentials, 2018.\n\\newblock arXiv:1706.05366v2, Theorem 3.3, equations (3.3) and (3.9),\n  Remark 3.5 and \\S5.3.\n\\newblock \\url{https://arxiv.org/abs/1706.05366v2}.\n\n\\bibitem{HubbardKoch}",
+      "reason": "Supply the exact version, authors, title and inspected construction locators.",
+      "check": "Actual arXiv v2 primary source/PDF and version history; separate nonauthor report verifies 16 May 2018 version, exact normalization and locators."
+    },
+    {
+      "id": "C16",
+      "location": "Closing provenance paragraph: literature list",
+      "kind": "presentation",
+      "old": "added the Radnell--Schippers, Yamada and Erbin credits",
+      "new": "added the Radnell--Schippers, Yamada, Hu--Norton and Erbin credits",
+      "reason": "Make the single closing check sentence include the final adopted credit.",
+      "check": "Literal comparison with the accepted amendment list; one closing sentence retained."
+    }
+  ],
+  "mathematical_statement_changes": false,
+  "mathematical_proof_changes": false,
+  "separate_preinsertion_checks": [
+    "NONAUTHOR_LITERATURE_CREDIT_CHECK.md",
+    "NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md",
+    "SOURCE_AUDIT.md",
+    "HU_NORTON_LEAD_DISPOSITION.md",
+    "NONAUTHOR_HU_NORTON_CHECK.md"
+  ],
+  "preparation_note": "An initial bookkeeping command failed at Python parsing because a quoted TeX citation ended a single-quoted raw string. It performed no filesystem mutation. This successful command uses a triple-quoted literal.",
+  "status": "Accepted final candidate; all paper closure gates passed.",
+  "candidate_history": [
+    {
+      "sha256": "8858b2854762a8bc3986928d5e49184da201d35ebf156f3d88ff607d6af55bda",
+      "state": "First complete candidate; subsequently clarified Erbin component variable."
+    },
+    {
+      "sha256": "cb034b44c836cf7c56cbd07dd67797431f9ab36dbfa2e33fe350d02465fbe4ac",
+      "state": "Final notation-clarified candidate",
+      "updated_utc": "2026-12-07T03:39:28.681936+00:00",
+      "exact_old": "with component coordinate $z=1-\\xi$",
+      "exact_new": "writing $\\xi$ for his component coordinate and setting $z=1-\\xi$",
+      "precheck": "/root/trace_source_audit literal source check; exact map already proved by /root/paper5_blind_plumbing."
+    },
+    {
+      "sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+      "state": "Final Hu\u2013Norton credit candidate",
+      "updated_utc": "2026-12-07T04:01:43.025714+00:00",
+      "changes": [
+        "C14",
+        "C15",
+        "C16"
+      ]
+    }
+  ],
+  "final_adoption_utc": "2026-12-07T04:05:57.259299+00:00",
+  "final_source_sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+  "final_pdf_sha256": "fa021c379db5691cac603df6fca96d8d7dee695edd135f2df6f54247ceeeb36b"
+}

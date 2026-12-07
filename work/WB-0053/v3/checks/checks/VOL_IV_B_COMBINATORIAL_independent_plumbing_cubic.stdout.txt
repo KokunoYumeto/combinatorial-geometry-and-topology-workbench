@@ -1,0 +1,59 @@
+{
+  "assertions": "all passed",
+  "balanced_1_1_cubic": "69/400",
+  "canonical_cubic_coefficient": "11/64 + 1/((64*lambda1**2 + 256)*(lambda2**2 + 4))",
+  "cross_ratio_through_cubic": "4*b1*b2*t**3 - 5*b1*t**3/4 - 5*b2*t**3/4 + 9*t**3/16 - t**2/2 + t",
+  "higher_fourth_and_fifth_germ_coefficients_absent": true,
+  "matched_slots": [
+    [
+      3,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      -1,
+      2
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "method": "fresh exact symbolic Laurent matching; analytic convergence is proved separately",
+  "solution": {
+    "A01": "a2",
+    "A02": "a1*(4*a2**2 - 3*b2)",
+    "A12": "-a2**2 + b2",
+    "B11": "1",
+    "B12": "2*a1*a2",
+    "B13": "13*a1**2*a2**2 - 7*a1**2*b2 - 7*a2**2*b1 + 4*b1*b2",
+    "B22": "-a1",
+    "B23": "-3*a2*(2*a1**2 - b1)",
+    "B33": "2*a1**2 - b1"
+  },
+  "strict_cubic_gap_lower_bound": "7/51200",
+  "unbalanced_2_b_cubic_strict_upper_for_positive_b": "353/2048"
+}

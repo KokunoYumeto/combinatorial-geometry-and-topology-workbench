@@ -1,0 +1,80 @@
+{
+  "utc": "2026-12-07T04:02:50.236965+00:00",
+  "source_sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+  "pdf_sha256": "fa021c379db5691cac603df6fca96d8d7dee695edd135f2df6f54247ceeeb36b",
+  "pages": [
+    {
+      "page": 10,
+      "observer": "/root",
+      "directly_viewed": true,
+      "image_sha256": "872de568218cc0cada02cab6cc72dfb00763c66d0417e8c5cb22e6d158651185",
+      "observation": "Canonical coefficient substitution, formulas20–22 and inverse-radius construction are readable; all fractions, references and page boundary fit.",
+      "verdict": "PASS: no substantive layout or glyph issue"
+    },
+    {
+      "page": 11,
+      "observer": "/root",
+      "directly_viewed": true,
+      "image_sha256": "00d4b4e333fd58ad3bce7ad1fb4df28e9d4a885c37603b05632e07aaa0ddc3f5",
+      "observation": "The fixed-surface proof, Fermi metric and tensor inequality are legible; Example4.2 and Proposition5.1 begin with complete statements and no clipping.",
+      "verdict": "PASS: no substantive layout or glyph issue"
+    },
+    {
+      "page": 12,
+      "observer": "/root",
+      "directly_viewed": true,
+      "image_sha256": "8123315ea47fb78d2566f8ab2077f99b5e630d184f390c2de7cdd32fb7ae1b47",
+      "observation": "Analytic annulus formulas and full-cap equivalence render correctly; Radnell–Schippers credit and numbered reference18 appear clearly.",
+      "verdict": "PASS: no substantive layout or glyph issue"
+    },
+    {
+      "page": 13,
+      "observer": "/root",
+      "directly_viewed": true,
+      "image_sha256": "c8ffec898232cfb9dd54efb67ee07bbdbeba878949b477350832cbf872025517",
+      "observation": "Slope stabilizer, compactification proof and Section6 start fit; integral at foot is complete, with distinct brackets and limits.",
+      "verdict": "PASS: no substantive layout or glyph issue"
+    },
+    {
+      "page": 14,
+      "observer": "/root",
+      "directly_viewed": true,
+      "image_sha256": "1c801a7340b6bdb61beb60735954273212c41fc6c38def62cd60eabeb526e27d",
+      "observation": "Fubini bound, coordinate maps, inverse-AC argument and Cantor example are readable; no missing glyph or overlap.",
+      "verdict": "PASS: no substantive layout or glyph issue"
+    },
+    {
+      "page": 15,
+      "observer": "/root",
+      "directly_viewed": true,
+      "image_sha256": "491e73abf576ce6bc9670c25e07c092ba174e96e6f478d1ffcb52c616aaa4cc3",
+      "observation": "Interior Cantor discrepancy, folded map, Bishop/removability proof and section conclusion render correctly, including all case braces and roots.",
+      "verdict": "PASS: no substantive layout or glyph issue"
+    },
+    {
+      "page": 16,
+      "observer": "/root",
+      "directly_viewed": true,
+      "image_sha256": "94f1e6a8047fa91383b97236d9641f2981cfaa90f5d10a1df25273f692d70cc8",
+      "observation": "All historical provenance and single Version3 closing sentence are retained; Hu–Norton is legibly included; CC0, records link and bibliography start fit.",
+      "verdict": "PASS: no substantive layout or glyph issue"
+    },
+    {
+      "page": 17,
+      "observer": "/root",
+      "directly_viewed": true,
+      "image_sha256": "2027bf5ac9d8742602be74ac4ad16b7583ba9587b6bdb6a53760d42905c9ca09",
+      "observation": "The new Hu–Norton entry11 gives both authors, title,2018,v2, exact construction locators and URL without collision. Other bibliography entries and corrected radius title/version fit.",
+      "verdict": "PASS: no substantive layout or glyph issue"
+    },
+    {
+      "page": 18,
+      "observer": "/root",
+      "directly_viewed": true,
+      "image_sha256": "2221469cdaf836970d72c43fddb7b476fae48fbd10b8480304ea81cc03368497",
+      "observation": "Stacks, Yamada DOI and locators, and Younsi references are complete and legible; remaining white space is ordinary final-bibliography pagination.",
+      "verdict": "PASS: no substantive layout or glyph issue"
+    }
+  ],
+  "scope": "Every final image10–18 individually emitted and directly viewed; no montage or text-only substitution."
+}

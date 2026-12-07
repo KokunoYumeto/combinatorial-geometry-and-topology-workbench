@@ -1,0 +1,519 @@
+{
+  "schema": "source-comparison-and-mathematical-referee/v1",
+  "reviewer_agent": "/root/paper5_blind_fibers",
+  "model": "GPT-6 Astra Pro",
+  "effort_selector": "not exposed",
+  "completed_at_utc": "2026-12-07T03:29:10.531197+00:00",
+  "result": "pass all 41 mathematical units; no target mathematical amendment requested",
+  "report": {
+    "filename": "SOURCE_COMPARISON_AND_REFEREE.md",
+    "sha256": "a1a1ecc664f05307a2e095e74cc102fd976d5053848cf6021b02e316c2e814b3",
+    "bytes": 27337
+  },
+  "target_source": {
+    "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/source/isotopic_cuts_canonical_tangent_tensors.tex",
+    "sha256": "1c3a949058d3e527989d4dea9a7b2c11389f452ee982964af44511a460c9434f",
+    "bytes": 60181,
+    "lines": 692,
+    "complete_text_read": true,
+    "first_comparison_clock_utc": "2026-12-07T03:14:25Z",
+    "complete_text_read_by_utc": "2026-12-07T03:14:34.735661+00:00",
+    "truncated_initial_output_repaired_by": "explicit reread of lines 220-480"
+  },
+  "blind_proof": {
+    "filename": "BLIND_FIBERS_REPROOF.md",
+    "frozen_at_utc": "2026-12-07T03:13:23.577402+00:00",
+    "sha256": "0cd126d3b96181cab32ae648d8032b608ef37e6213193f83d60a3e4130a6be2e",
+    "unchanged": true,
+    "target_proof_seen_before_freeze": false
+  },
+  "blind_receipt_unchanged": true,
+  "theorem_A_comparison": {
+    "shared": "same difference slice and positive restricted Hessian",
+    "source_global_step": "positive recession, bounded sublevels, closed convex minimizer, uniform collapse excludes boundary",
+    "independent_global_step": "properness of each difference slice using logarithmic box bounds, uniform collapse and support defect",
+    "independent_projection_step": "exact component supports plus explicit nearest-point separation",
+    "all_source_steps_checked": true,
+    "extra_explicit_checks": [
+      "empty index cases",
+      "loop flags",
+      "full tangent-frame formulas",
+      "signed stabilizer representation",
+      "actual R/{plus-or-minus} coarse fiber"
+    ]
+  },
+  "named_unit_count": 19,
+  "numbered_equation_count": 22,
+  "total_unit_count": 41,
+  "named_units": [
+    {
+      "unit": "Definition 1.1",
+      "label": "def-toric-pairing",
+      "title": "Toric boundary pairing",
+      "statement_lines": [
+        58,
+        68
+      ],
+      "proof_lines": null,
+      "status": "pass",
+      "check": "pointed antiholomorphic disk form and tensor normalization"
+    },
+    {
+      "unit": "Theorem A",
+      "label": "thm-toric-fibers",
+      "title": "All toric fibers",
+      "statement_lines": [
+        99,
+        116
+      ],
+      "proof_lines": [
+        244,
+        248
+      ],
+      "status": "pass",
+      "check": "complete frozen proof and source minimization argument"
+    },
+    {
+      "unit": "Theorem B",
+      "label": "thm-toric-cubic",
+      "title": "The cubic sewing coefficient",
+      "statement_lines": [
+        126,
+        144
+      ],
+      "proof_lines": [
+        317,
+        368
+      ],
+      "status": "pass",
+      "check": "analytic family, pole bounds, cubic matching, cap substitution"
+    },
+    {
+      "unit": "Theorem C",
+      "label": "thm-toric-isotopy",
+      "title": "Failure of isotopy descent",
+      "statement_lines": [
+        146,
+        148
+      ],
+      "proof_lines": [
+        408,
+        427
+      ],
+      "status": "pass",
+      "check": "fixed unbalanced surface and geodesic reconstruction contradiction"
+    },
+    {
+      "unit": "Lemma 2.1",
+      "label": "lem-toric-common-image",
+      "title": "The common radial image",
+      "statement_lines": [
+        187,
+        189
+      ],
+      "proof_lines": [
+        190,
+        196
+      ],
+      "status": "pass",
+      "check": "support inclusion, equal-branch inverse, rank and affine dimension"
+    },
+    {
+      "unit": "Proposition 2.2",
+      "label": "prop-toric-difference-slice",
+      "title": "The unique difference slice",
+      "statement_lines": [
+        198,
+        204
+      ],
+      "proof_lines": [
+        205,
+        242
+      ],
+      "status": "pass",
+      "check": "positive Hessian, recession sublevel compactness, boundary exclusion, implicit inverse"
+    },
+    {
+      "unit": "Corollary 2.3",
+      "label": "cor-toric-dimensions-disks",
+      "title": "Dimensions and prescribed external disks",
+      "statement_lines": [
+        250,
+        252
+      ],
+      "proof_lines": [
+        253,
+        259
+      ],
+      "status": "pass",
+      "check": "Euler and flag counts, embedded-domain reconstruction condition"
+    },
+    {
+      "unit": "Proposition 3.1",
+      "label": "prop-toric-exact-plumbing",
+      "title": "The exact plumbing comparison",
+      "statement_lines": [
+        265,
+        267
+      ],
+      "proof_lines": [
+        268,
+        279
+      ],
+      "status": "pass",
+      "check": "exact collar quotient and tangent chain rule"
+    },
+    {
+      "unit": "Lemma 3.2",
+      "label": "lem-toric-analytic-coordinate",
+      "title": "The analytic normalized coordinate",
+      "statement_lines": [
+        281,
+        283
+      ],
+      "proof_lines": [
+        284,
+        298
+      ],
+      "status": "pass",
+      "check": "flat proper node family, degree-one bundle cohomology and normalized section"
+    },
+    {
+      "unit": "Lemma 3.3",
+      "label": "lem-toric-pole-orders",
+      "title": "Pole orders of the Taylor coefficients",
+      "statement_lines": [
+        300,
+        310
+      ],
+      "proof_lines": [
+        311,
+        315
+      ],
+      "status": "pass",
+      "check": "node divisibility and t^(m+2) threshold for omitted negative powers"
+    },
+    {
+      "unit": "Lemma 4.1",
+      "label": "lem-toric-different-surfaces",
+      "title": "A common tensor with different sewn surfaces",
+      "statement_lines": [
+        378,
+        380
+      ],
+      "proof_lines": [
+        381,
+        406
+      ],
+      "status": "pass",
+      "check": "valid radius choice, coefficient gap, common analytic disk and phase selection"
+    },
+    {
+      "unit": "Example 4.2",
+      "label": "ex-toric-same-product",
+      "title": "Noninjectivity on cut objects",
+      "statement_lines": [
+        429,
+        431
+      ],
+      "proof_lines": null,
+      "status": "pass",
+      "check": "actual radius range, identical product and differing labelled cap data"
+    },
+    {
+      "unit": "Proposition 5.1",
+      "label": "prop-toric-nontoric-cut",
+      "title": "An analytic cut without a canonical toric pairing",
+      "statement_lines": [
+        437,
+        439
+      ],
+      "proof_lines": [
+        440,
+        452
+      ],
+      "status": "pass",
+      "check": "analytic annulus map and nonconstant pairing product"
+    },
+    {
+      "unit": "Proposition 5.2",
+      "label": "prop-toric-full-cap-equivalence",
+      "title": "The full-cap geodesic equivalence",
+      "statement_lines": [
+        454,
+        456
+      ],
+      "proof_lines": [
+        457,
+        461
+      ],
+      "status": "pass",
+      "check": "Fermi metric sewing, inverse object maps and inverse morphism maps"
+    },
+    {
+      "unit": "Proposition 5.3",
+      "label": "prop-toric-cut-class-moduli",
+      "title": "A cut-class moduli component is not an algebraic curve",
+      "statement_lines": [
+        465,
+        467
+      ],
+      "proof_lines": [
+        468,
+        477
+      ],
+      "status": "pass",
+      "check": "slope-stabilizer quotient and universal-cover obstruction"
+    },
+    {
+      "unit": "Proposition 6.1",
+      "label": "prop-toric-slit-biAC",
+      "title": "The local absolute-continuity obstruction",
+      "statement_lines": [
+        485,
+        487
+      ],
+      "proof_lines": [
+        488,
+        519
+      ],
+      "status": "pass",
+      "check": "Jordan localization, Hardy density, inverse and composition absolute continuity"
+    },
+    {
+      "unit": "Example 6.2",
+      "label": "ex-toric-cantor",
+      "title": "A rectifiable graph that cannot be a finite-length slit welding",
+      "statement_lines": [
+        521,
+        527
+      ],
+      "proof_lines": [
+        528,
+        539
+      ],
+      "status": "pass",
+      "check": "graph-length and inverse-Lipschitz bounds, explicit interior AC failure"
+    },
+    {
+      "unit": "Example 6.3",
+      "label": "ex-toric-power-fold",
+      "title": "A different obstruction at the fold",
+      "statement_lines": [
+        543,
+        549
+      ],
+      "proof_lines": [
+        550,
+        552
+      ],
+      "status": "pass",
+      "check": "adjacent-interval ratios and divergent fold ratio"
+    },
+    {
+      "unit": "Proposition 6.4",
+      "label": "prop-toric-rectifiable-inputs",
+      "title": "Rectifiable inputs need not have a rectifiable output",
+      "statement_lines": [
+        554,
+        556
+      ],
+      "proof_lines": [
+        557,
+        559
+      ],
+      "status": "pass",
+      "check": "comparison homeomorphism, removable rectifiable seam, area contradiction"
+    }
+  ],
+  "equations": [
+    {
+      "number": 1,
+      "label": "eq-toric-length",
+      "line": 53,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 2,
+      "label": "eq-toric-pairing",
+      "line": 60,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 3,
+      "label": "eq-toric-tensor",
+      "line": 64,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 4,
+      "label": "eq-toric-component-domain",
+      "line": 77,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 5,
+      "label": "eq-toric-target",
+      "line": 85,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 6,
+      "label": "eq-toric-difference",
+      "line": 95,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 7,
+      "label": "eq-toric-product",
+      "line": 105,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 8,
+      "label": "eq-toric-general-germs",
+      "line": 121,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 9,
+      "label": "eq-toric-cubic-general",
+      "line": 128,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 10,
+      "label": "eq-toric-cubic-cap",
+      "line": 140,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 11,
+      "label": "eq-toric-recession-input",
+      "line": 177,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 12,
+      "label": "eq-toric-minimum",
+      "line": 212,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 13,
+      "label": "eq-toric-positive-recession",
+      "line": 216,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 14,
+      "label": "eq-toric-crossratio-coordinate",
+      "line": 294,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 15,
+      "label": "eq-toric-laurent",
+      "line": 302,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 16,
+      "label": "eq-toric-inverse-jets",
+      "line": 322,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 17,
+      "label": "eq-toric-matching",
+      "line": 334,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 18,
+      "label": "eq-toric-matched-coefficients",
+      "line": 345,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 19,
+      "label": "eq-toric-numerator",
+      "line": 351,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 20,
+      "label": "eq-toric-radius-range",
+      "line": 373,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 21,
+      "label": "eq-toric-balanced-choice",
+      "line": 383,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    },
+    {
+      "number": 22,
+      "label": "eq-toric-coefficient-gap",
+      "line": 393,
+      "status": "pass",
+      "detail": "See the equation-by-equation ledger and supporting calculations in SOURCE_COMPARISON_AND_REFEREE.md."
+    }
+  ],
+  "faults_found": [],
+  "primary_source_scope": {
+    "read": [
+      "complete target source",
+      "expressly allowed audited R2 manuscript",
+      "Radnell-Schippers TeX selected definitions/proofs and earlier MPI PDF text witness",
+      "Yamada original journal PDF text and printed page images 125,126,140"
+    ],
+    "not_claimed_as_read_here": [
+      "Grothendieck scans",
+      "Mondello original",
+      "CapRigidity original",
+      "Grauert original and correction",
+      "Hubbard-Koch original",
+      "Kra original",
+      "Hinich original",
+      "Farb-Margalit original",
+      "Stacks page",
+      "Liontou-Nestoridis original",
+      "Hamilton original",
+      "Marshall-Rohde original",
+      "Lind original",
+      "Bishop originals",
+      "Younsi original"
+    ],
+    "remaining_original_citation_authenticity_scope": "separate source worker; named established mathematical inputs used in the proof check"
+  },
+  "program_gate": {
+    "receipt": "BLIND_FIBERS_PROGRAM_SUPPLEMENT_RECEIPT.json",
+    "exact_original_source_and_stdout_preserved": true,
+    "finalized_portable_program_replayed_from_new_empty_directory": true,
+    "new_broader_tests_added": false
+  },
+  "target_manuscript_edits": []
+}

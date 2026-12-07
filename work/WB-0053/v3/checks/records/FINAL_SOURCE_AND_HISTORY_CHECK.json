@@ -1,0 +1,166 @@
+{
+  "paper": "hexagon:2612.00028 prepared v3",
+  "reviewer": "/root/trace_source_audit",
+  "model": "GPT-6 Astra Pro",
+  "separate_mode_and_effort": "not exposed by runtime",
+  "completed_utc": "2026-12-07T03:43:27.758266+00:00",
+  "candidate": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+    "bytes": 62292,
+    "lines": 720,
+    "sha256": "cb034b44c836cf7c56cbd07dd67797431f9ab36dbfa2e33fe350d02465fbe4ac"
+  },
+  "scope": "Final literal/source-credit/bibliography/history and metadata check. Existing18-key source audit remains separate; new Radnell/Yamada mathematical source checks are adopted from named nonauthor records; Erbin exact map also independently established in this reviewer’s novelty record. No new whole-candidate mathematical referee or visual/build claim.",
+  "literal_checks": [
+    {
+      "location": "line160 and Yamada bibliography",
+      "disposition": "pass",
+      "basis": "Approved sentence and exact journal/title/year/DOI/locators match NONAUTHOR_LITERATURE_CREDIT_CHECK.md; this reviewer additionally checked journal PDF first-page identity."
+    },
+    {
+      "location": "line162 and Erbin bibliography",
+      "disposition": "pass after xi clarification",
+      "basis": "Actual primary versioned TeX and NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md agree on rational family, b, t=q/b², beta1=beta2=1/4 and Lambda=1/Z; final sentence now expressly identifies xi as Erbin component coordinate."
+    },
+    {
+      "location": "line458 and RadnellSchippers bibliography",
+      "disposition": "pass",
+      "basis": "Approved border/puncture, phase-descended sewing and equal-length metric scope matches NONAUTHOR_LITERATURE_CREDIT_CHECK.md. Theorem5.9/6.7 numbers and publication entry match that primary-reading record; this reviewer checked author/title in actual TeX and MPI first page."
+    },
+    {
+      "location": "RadiusDomain bibliography",
+      "disposition": "pass; S01 adopted",
+      "basis": "Exact current v2 title/identifier/URL; all original theorem/lemma/section/example locators retained."
+    },
+    {
+      "location": "Version2 historical paragraph and Version3 closing note",
+      "disposition": "pass",
+      "basis": "Version2 paragraph byte-identical to original. New closing note describes the three adopted credits and one title/version repair without changing historical production/check claims."
+    }
+  ],
+  "exact_change_reproduction": {
+    "receipt_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/CORRECTION_INSERTION.json",
+    "receipt_sha256": "2259f47cb0f5ee8c2a65651115bb3e6ebada1c72f204772da81a4f3f5bd408b5",
+    "changes_applied": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08",
+      "C09"
+    ],
+    "first_stage_sha256": "cb034b44c836cf7c56cbd07dd67797431f9ab36dbfa2e33fe350d02465fbe4ac",
+    "final_source_reproduced_byte_for_byte": true,
+    "extra_change": "Only the explicitly recorded xi notation clarification after C01–C09"
+  },
+  "history_reconciliation": {
+    "known_current_v2_repairs": [
+      "Grauert subsection4–6",
+      "Physical-PDF scan convention",
+      "Explicit CapRigidity version1",
+      "Correct RadiusDomain Lemma3.1/§6 and TheoremA/Example7.1 locators"
+    ],
+    "Yamada": {
+      "prior_file": "prior_audit_20261201/REVIEW.md",
+      "line": 105,
+      "scope": "Explicit earlier-general-plumbing background lead; called optional credit and not mandatory correction. Current exact primary/map check supports a concrete new target credit, not a first discovery of the name."
+    },
+    "RadnellSchippers": {
+      "prior_file": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_TORIC/POSTED_TO_MERGED.diff",
+      "lines": [
+        133,
+        3280,
+        3281
+      ],
+      "scope": "Broader merged-treatment rigged-surface attribution and bibliography entry. Neither supplied REVIEW/VERDICTS identifies an outstanding target correction for the present proposition."
+    },
+    "Erbin": {
+      "search_scope": "Both complete supplied prior-review folders, exact names case-insensitive",
+      "hits": 0,
+      "scope": "No supplied prior target-finding or credit mention found; current amendment follows actual new passage and exact map check."
+    },
+    "search_command": [
+      "rg",
+      "-n",
+      "-i",
+      "radnell|schippers|yamada|erbin",
+      "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_audit_20261201",
+      "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_TORIC"
+    ],
+    "narrow_later_diff_reading": "Only name hits and context lines115–145 and3274–3287 were read; no whole successor audit."
+  },
+  "metadata_checks": {
+    "original_rows": 18,
+    "final_rows": 21,
+    "unchanged_original_rows": 17,
+    "unchanged_rows_byte_identical": true,
+    "changed_original_row": "RadiusDomain; citation and address only",
+    "new_rows": [
+      "Erbin",
+      "RadnellSchippers",
+      "Yamada"
+    ],
+    "final_bibliography_and_metadata_key_sets_equal": true,
+    "original_citation_use_table_preserved_sha256": "f9b91ee8d2b9bf804f1bd60afa65b4085e5d3c6114a082736a1900f2a6ac064f",
+    "original_uses": 30,
+    "final_uses": 33,
+    "final_citation_keys": 21
+  },
+  "remaining_source_representation_limits": "Exactly those in SOURCE_AUDIT.md and the separate new-credit reports; no binary/page/hash access claim has been silently upgraded.",
+  "status": "PASS for final source-credit/history and metadata scope; no paper closure claim.",
+  "basis_files": {
+    "SOURCE_AUDIT.md": {
+      "bytes": 19099,
+      "sha256": "02f3249c73814c17011e91dba04616d1a53f5cbac8d730052d694df659b37a66"
+    },
+    "SOURCE_AUDIT.json": {
+      "bytes": 31674,
+      "sha256": "4afdc987e243df2bcac00a4580d1ece8cdb95c4adde714672076d48f9afab64c"
+    },
+    "SOURCE_USES.tsv": {
+      "bytes": 9116,
+      "sha256": "f9b91ee8d2b9bf804f1bd60afa65b4085e5d3c6114a082736a1900f2a6ac064f"
+    },
+    "NONAUTHOR_LITERATURE_CREDIT_CHECK.md": {
+      "bytes": 14498,
+      "sha256": "97374ae3b9cb6b1440cf119881388a7c2fc777c0d9c0a846332fb4669acbd3de"
+    },
+    "NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md": {
+      "bytes": 10246,
+      "sha256": "1543237c3fba6132e20fa0f20fd61997f4c392368414961bb7999664b389eae0"
+    },
+    "NOVELTY_SCOPE.md": {
+      "bytes": 4351,
+      "sha256": "6457e4fbc24e84b79b7e31087cdd0b0983e6d477f7045938cb140a701eb77d68"
+    }
+  },
+  "produced_files": {
+    "SOURCES.tsv": {
+      "bytes": 5936,
+      "sha256": "f82419cfee36d7cba3ec85e34e4b5295ac3461986f1ed90ca8b5d9db265f4f72"
+    },
+    "METADATA_CHANGES.json": {
+      "bytes": 8286,
+      "sha256": "69adb6185e66a2dc53d651fe13ae2fc9d4210c4f4661cf982b5060d8b915405f"
+    },
+    "SOURCES.diff": {
+      "bytes": 4925,
+      "sha256": "0b7f831d723c2c67a71557895374b5bac80a553aef15f6ea75f1ba214e164205"
+    },
+    "SOURCE_USES_FINAL.tsv": {
+      "bytes": 14905,
+      "sha256": "d6db503b95b39812cad522ee186a882a7ec16fac554deb518249325af38ab4c3"
+    },
+    "SOURCES_README.md": {
+      "bytes": 2643,
+      "sha256": "5d3933edeb089153427485de9ca0de9b4f04c0d96409b158123ed327838f2241"
+    },
+    "FINAL_SOURCE_AND_HISTORY_CHECK.md": {
+      "bytes": 6623,
+      "sha256": "c32c7fc272dcc5925e567209b2370b3af207547b3cd9cd89828d8246d39176a2"
+    }
+  }
+}

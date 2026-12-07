@@ -1,0 +1,9 @@
+# Post-freeze primary-source supplement: Epstein
+
+Reader: /root, GPT-6 Astra Pro (OpenAI), ChatGPT Work; exact effort selector not exposed. Date: 7 December 2026. This supplements the frozen B/C proof's honestly limited earlier access; it does not change that earlier exposure history.
+
+Actual PDF: https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/6005-11511_2006_Article_BF02392203.pdf . Downloaded file: 1,316,710 bytes, SHA256 `02da21c204329382ffeaff7e141faf1ddba213a090d3aec4701a3abce56ea4f7`. The local source is `/tmp/paper5-root-literature/epstein.pdf`; it is external input and excluded from the delivery.
+
+Root read Theorem 2.1 in the actual extracted text and directly viewed its printed page 86. It states the compactly supported ambient-isotopy conclusion for homotopic piecewise linear circle embeddings in the interior, with one circle two-sided and not bounding a disk. Root also read Appendix Theorem A1 on printed page 105 in the actual extracted text: an embedded circle can be moved by a compactly supported ambient isotopy to a piecewise linear embedding. The later appendix text had been read separately; no claim is made to have audited the whole Epstein paper or viewed every appendix page image.
+
+The surface used by the independent reconstruction is the punctured sphere. Its two essential embedded circles are two-sided and do not bound a disk in that punctured surface. Apply A1 to each embedding, then 2.1 to the resulting piecewise linear embeddings. Composing the first ambient isotopy, the theorem's ambient isotopy, and the inverse of the second gives the required ambient isotopy of the original circles. The union of the three compact supports remains compact inside the punctured surface, so every marked puncture is fixed. These are the exact hypotheses and conclusion used in the reconstruction. **PASS for this cited use.**

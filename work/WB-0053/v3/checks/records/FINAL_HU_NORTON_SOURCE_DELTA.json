@@ -1,0 +1,181 @@
+{
+  "paper": "hexagon:2612.00028 prepared v3",
+  "reviewer": "/root/trace_source_audit",
+  "model": "GPT-6 Astra Pro",
+  "separate_mode_and_effort": "not exposed by runtime",
+  "completed_utc": "2026-12-07T04:03:25.546189+00:00",
+  "candidate": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+    "bytes": 62765,
+    "lines": 727,
+    "sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870"
+  },
+  "previous_candidate_sha256": "cb034b44c836cf7c56cbd07dd67797431f9ab36dbfa2e33fe350d02465fbe4ac",
+  "scope": "Literal Hu–Norton credit/bibliography/closing-note and source-metadata supplement; no new whole-paper proof, PDF review or target mathematical error finding",
+  "full_reports_read": [
+    "HU_NORTON_LEAD_DISPOSITION.md",
+    "NONAUTHOR_HU_NORTON_CHECK.md"
+  ],
+  "literal_methods_sentence": "Hu and Norton give a convergent recursive construction of normalized Abelian differentials under simultaneous plumbing \\cite[Theorem~3.3, equations~(3.3) and~(3.9); Remark~3.5; \\S5.3]{HuNorton}.",
+  "literal_bibliography_block": "\\bibitem{HuNorton}\nXuntao Hu and Chaya Norton.\n\\newblock General variational formulas for Abelian differentials, 2018.\n\\newblock arXiv:1706.05366v2, Theorem 3.3, equations (3.3) and (3.9),\n  Remark 3.5 and \\S5.3.\n\\newblock \\url{https://arxiv.org/abs/1706.05366v2}.\n\n",
+  "literal_new_closing_list": "Radnell--Schippers, Yamada, Hu--Norton and Erbin credits",
+  "exact_three_change_reverse_check": {
+    "restored_previous_source_sha256": "cb034b44c836cf7c56cbd07dd67797431f9ab36dbfa2e33fe350d02465fbe4ac",
+    "restored_previous_bytes": 62292,
+    "passed": true
+  },
+  "primary_identity": {
+    "authors": [
+      "Xuntao Hu",
+      "Chaya Norton"
+    ],
+    "title": "General Variational Formulas for Abelian Differentials",
+    "version": "arXiv:1706.05366v2",
+    "version_date": "16 May 2018",
+    "bibliography_url": "https://arxiv.org/abs/1706.05366v2",
+    "primary_source_url": "https://arxiv.org/src/1706.05366v2",
+    "primary_pdf_url": "https://arxiv.org/pdf/1706.05366v2",
+    "artifacts": [
+      {
+        "path": "/tmp/paper5_hu_norton/hu_norton_1706.05366v2.pdf",
+        "bytes": 433968,
+        "sha256": "451f60c0530bb4dd82bc2791b4280b1a595168ded7b8966755b751ed1b911b31"
+      },
+      {
+        "path": "/tmp/paper5_hu_norton/hu_norton_1706.05366v2_source.bin",
+        "bytes": 34223,
+        "sha256": "a480b90fd217fee72df9c3198ef75e6adf79aa6d598fe356291d3bcda19befe1"
+      },
+      {
+        "path": "/tmp/paper5_hu_norton/source/hu_norton.tex",
+        "bytes": 116200,
+        "sha256": "df6791a0f163560d9083e2f6eb7bddf19adb6a4389296c18da83d8f044a64daa"
+      }
+    ],
+    "actual_reading_by_this_reviewer": "Both full source-check reports; actual versioned PDF first-page author/title/version/date; hashes of all three primary artifacts. The complete mathematical primary passages were read by the named plumbing and independent fibers reviewers; this supplement adopts their separately proved maps and bounded source checks."
+  },
+  "applicability_and_limits": "Methods sentence matches the approved convergent recursion at Theorem3.3, equations3.3/3.9, Remark3.5 and §5.3. Both reports construct an actual stable auxiliary genus-two family, specify residues/cycles, and prove the target cross-ratio is the exponential of its fixed-t off-diagonal period limit. Their source cautions and exclusion of literal general complex-period formulas remain explicit; no new target proof dependency or whole-source correctness claim is introduced.",
+  "prior_history": {
+    "file": "prior_audit_20261201/REVIEW.md",
+    "line": 105,
+    "scope": "Yamada and Hu–Norton were both identified as optional earlier general plumbing-expansion background; neither was made a mandatory outstanding target correction in that review. The current checked Hu–Norton amendment completes that prior lead.",
+    "new_finding_count_policy": "Grouped with Yamada in existing finding C1; no new target mathematics finding."
+  },
+  "metadata_delta": {
+    "id": "M05",
+    "kind": "credit and citation",
+    "action": "add row",
+    "key": "HuNorton",
+    "old": null,
+    "new": {
+      "key": "HuNorton",
+      "citation": "Xuntao Hu and Chaya Norton. General variational formulas for Abelian differentials, 2018. arXiv:1706.05366v2, Theorem 3.3, equations (3.3) and (3.9), Remark 3.5 and \\S5.3. https://arxiv.org/abs/1706.05366v2.",
+      "address": "https://arxiv.org/abs/1706.05366v2",
+      "used": "cited in the paper",
+      "how_read": "Current versioned primary reading: HU_NORTON_LEAD_DISPOSITION.md; separate primary and exact-map check: NONAUTHOR_HU_NORTON_CHECK.md; final literal and metadata check: FINAL_HU_NORTON_SOURCE_DELTA.md"
+    },
+    "old_literal_row": null,
+    "new_literal_row": "HuNorton\tXuntao Hu and Chaya Norton. General variational formulas for Abelian differentials, 2018. arXiv:1706.05366v2, Theorem 3.3, equations (3.3) and (3.9), Remark 3.5 and \\S5.3. https://arxiv.org/abs/1706.05366v2.\thttps://arxiv.org/abs/1706.05366v2\tcited in the paper\tCurrent versioned primary reading: HU_NORTON_LEAD_DISPOSITION.md; separate primary and exact-map check: NONAUTHOR_HU_NORTON_CHECK.md; final literal and metadata check: FINAL_HU_NORTON_SOURCE_DELTA.md\n",
+    "reason": "Complete the previously identified Hu–Norton optional methods-credit lead with the actual v2 recursion and exact target-family comparison; grouped with Yamada in existing finding C1",
+    "finding_group_as_supplied_by_parent": "C1: Yamada and Hu–Norton expansion-method credit",
+    "basis": [
+      "HU_NORTON_LEAD_DISPOSITION.md",
+      "NONAUTHOR_HU_NORTON_CHECK.md",
+      "FINAL_HU_NORTON_SOURCE_DELTA.md"
+    ]
+  },
+  "previous_metadata_snapshot": {
+    "SOURCES.tsv": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/pre_hu_norton_metadata/SOURCES.tsv",
+      "bytes": 5936,
+      "sha256": "f82419cfee36d7cba3ec85e34e4b5295ac3461986f1ed90ca8b5d9db265f4f72"
+    },
+    "METADATA_CHANGES.json": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/pre_hu_norton_metadata/METADATA_CHANGES.json",
+      "bytes": 8286,
+      "sha256": "69adb6185e66a2dc53d651fe13ae2fc9d4210c4f4661cf982b5060d8b915405f"
+    },
+    "SOURCES.diff": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/pre_hu_norton_metadata/SOURCES.diff",
+      "bytes": 4925,
+      "sha256": "0b7f831d723c2c67a71557895374b5bac80a553aef15f6ea75f1ba214e164205"
+    },
+    "SOURCES_README.md": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/pre_hu_norton_metadata/SOURCES_README.md",
+      "bytes": 2643,
+      "sha256": "5d3933edeb089153427485de9ca0de9b4f04c0d96409b158123ed327838f2241"
+    },
+    "SOURCE_USES_FINAL.tsv": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/pre_hu_norton_metadata/SOURCE_USES_FINAL.tsv",
+      "bytes": 14905,
+      "sha256": "d6db503b95b39812cad522ee186a882a7ec16fac554deb518249325af38ab4c3"
+    }
+  },
+  "previous_final_reports_preserved": {
+    "FINAL_SOURCE_AND_HISTORY_CHECK.md": {
+      "bytes": 6623,
+      "sha256": "c32c7fc272dcc5925e567209b2370b3af207547b3cd9cd89828d8246d39176a2"
+    },
+    "FINAL_SOURCE_AND_HISTORY_CHECK.json": {
+      "bytes": 7461,
+      "sha256": "3e961059b19de906b8634bbd11acd8f5d1bda1c238cb0077f684a0b773714eec"
+    }
+  },
+  "metadata_checks": {
+    "previous_rows": 21,
+    "final_rows": 22,
+    "previous_metadata_rows_all_byte_identical": true,
+    "new_key": "HuNorton",
+    "bibliography_metadata_key_sets_equal": true,
+    "previous_citation_uses": 33,
+    "final_citation_uses": 34,
+    "final_citation_keys": 22,
+    "original30_use_table_preserved_sha256": "f9b91ee8d2b9bf804f1bd60afa65b4085e5d3c6114a082736a1900f2a6ac064f"
+  },
+  "metadata_delta_from_previous": "--- pre_hu_norton_metadata/SOURCES.tsv\n+++ SOURCES.tsv\n@@ -9,6 +9,7 @@\n Grothendieck67\tAlexandre Grothendieck. Notes on conformal surgery and related questions, {Montpellier} archive, cote 67. Manuscript, University of Montpellier. Scans 55--61, 65--68, and 71--82. https://grothendieck.umontpellier.fr/67.pdf.\thttps://grothendieck.umontpellier.fr/67.pdf\tcited in the paper\tsee PROVENANCE.md, Citations\n Hamilton\tD. H. Hamilton. Conformal welding. In R. K\\\"uhnau, editor, {\\em Handbook of Complex Analysis: Geometric Function Theory}, volume 1, pages 137--146. Elsevier, 2002.\t\tcited in the paper\tsee PROVENANCE.md, Citations\n Hinich\tVladimir Hinich. Plumbing coordinates on {Teichm\\\"uller} space: a counterexample, 2006. arXiv:math/0606240v2, Corollary 1.1 and Sections 2.1--2.3.\thttps://arxiv.org/abs/math/0606240v2\tcited in the paper\tsee PROVENANCE.md, Citations\n+HuNorton\tXuntao Hu and Chaya Norton. General variational formulas for Abelian differentials, 2018. arXiv:1706.05366v2, Theorem 3.3, equations (3.3) and (3.9), Remark 3.5 and \\S5.3. https://arxiv.org/abs/1706.05366v2.\thttps://arxiv.org/abs/1706.05366v2\tcited in the paper\tCurrent versioned primary reading: HU_NORTON_LEAD_DISPOSITION.md; separate primary and exact-map check: NONAUTHOR_HU_NORTON_CHECK.md; final literal and metadata check: FINAL_HU_NORTON_SOURCE_DELTA.md\n HubbardKoch\tJohn H. Hubbard and Sarah Koch. An analytic construction of the {Deligne--Mumford} compactification of the moduli space of curves, 2013. arXiv:1301.0062v1, Sections 4 and 8, Theorems 9.11 and 10.1, and Appendix.\thttps://arxiv.org/abs/1301.0062v1\tcited in the paper\tsee PROVENANCE.md, Citations\n Kra\tIrwin Kra. Horocyclic coordinates for {Riemann} surfaces and moduli spaces. {I}. {\\em Journal of the American Mathematical Society}, 3:499--578, 1990.\t\tcited in the paper\tsee PROVENANCE.md, Citations\n Lind\tJoan R. Lind. A sharp condition for the {Loewner} equation to generate slits. {\\em Annales Academi\\ae{} Scientiarum Fennic\\ae{} Mathematica}, 30:143--158, 2005.\t\tcited in the paper\tsee PROVENANCE.md, Citations\n",
+  "basis_files": {
+    "HU_NORTON_LEAD_DISPOSITION.md": {
+      "bytes": 20623,
+      "sha256": "aa1df70d529257db4a45bcde45e4aa245a3eafe8b75c12829769b7218a033c2a"
+    },
+    "NONAUTHOR_HU_NORTON_CHECK.md": {
+      "bytes": 19855,
+      "sha256": "b3a684186c62f18ebe7df5f6290968be2f5225c334f52e367ac7c9a68e4f9379"
+    },
+    "SOURCE_AUDIT.md": {
+      "bytes": 19099,
+      "sha256": "02f3249c73814c17011e91dba04616d1a53f5cbac8d730052d694df659b37a66"
+    },
+    "FINAL_SOURCE_AND_HISTORY_CHECK.md": {
+      "bytes": 6623,
+      "sha256": "c32c7fc272dcc5925e567209b2370b3af207547b3cd9cd89828d8246d39176a2"
+    }
+  },
+  "updated_artifacts": {
+    "SOURCES.tsv": {
+      "bytes": 6407,
+      "sha256": "afc9293488a716ae223e43d8b47ee1fad0b9abb55f48e5b8e39e54f6dced0560"
+    },
+    "METADATA_CHANGES.json": {
+      "bytes": 11944,
+      "sha256": "3f426d2498b168b262e8070c365be11448909db8bd2ea100ca7b441a3fd336b1"
+    },
+    "SOURCES.diff": {
+      "bytes": 6904,
+      "sha256": "6773136e6cbd070a8920ba09313526b5b908709ed7b6ededaaf8ca37749dd980"
+    },
+    "SOURCES_README.md": {
+      "bytes": 3555,
+      "sha256": "8a7646244956f6e4eabf47fca8a8347e2a4086fba5bc58e87d9ba48ee55cb5a3"
+    },
+    "SOURCE_USES_FINAL.tsv": {
+      "bytes": 16869,
+      "sha256": "ddaf9a37da34f3828d485fc72484175f2aac0ba4841ae0d338eedb7a5ab970a4"
+    }
+  },
+  "status": "PASS for final Hu–Norton source/metadata delta at the stated hash; no paper closure claim.",
+  "companion_markdown": {
+    "bytes": 6066,
+    "sha256": "40128f88e5cd4bdccde6edcbaba68e814b5459fc65045d8a395330f557540af9"
+  }
+}

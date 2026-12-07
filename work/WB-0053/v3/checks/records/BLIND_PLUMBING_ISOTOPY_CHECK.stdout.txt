@@ -1,0 +1,22 @@
+Python 3.12.16
+SymPy 1.14.0
+Laurent matching equations solved exactly: 16
+lambda_t^1 = 1
+lambda_t^2 = -1/2
+lambda_t^3 = 4*beta1*beta2 - 5*beta1/4 - 5*beta2/4 + 9/16
+lambda_t^4 = 19*beta1*beta2/2 - 9*beta1*gamma2 - beta1 - 9*beta2*gamma1 - beta2 + 6*gamma1*gamma2 + 3*gamma1/2 + 3*gamma2/2 - 1/16
+d(cubic)/d(gamma1) = 0
+d(cubic)/d(gamma2) = 0
+d(cubic)/d(delta1) = 0
+d(cubic)/d(delta2) = 0
+d(quartic)/d(gamma1) = -3*(6*beta2 - 4*gamma2 - 1)/2
+d(quartic)/d(gamma2) = -3*(6*beta1 - 4*gamma1 - 1)/2
+Exact Mobius-family control: -t**4/16 + 3*t**3/16 - t**2/2 + t
+Adverse control (remove mixed cubic term), residual = -1/4
+Canonical quadratic coefficient = 1/2
+Canonical cubic germ coefficient = (5*length_squared + 21)/(16*(length_squared + 4))
+Canonical sewing cubic = (11*s1*s2 + 44*s1 + 44*s2 + 177)/(64*(s1 + 4)*(s2 + 4))
+Balanced (1,1) sewing cubic = 69/400
+Balanced minus (alpha,2) sewing cubic = (8*alpha_squared + 7)/(12800*(alpha_squared + 4))
+The last rational expression is strictly positive for 0 < alpha < 1.
+PASS: all exact coefficient identities and adverse controls.

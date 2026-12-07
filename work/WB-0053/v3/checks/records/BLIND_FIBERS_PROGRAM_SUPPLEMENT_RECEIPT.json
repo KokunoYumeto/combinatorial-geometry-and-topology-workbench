@@ -1,0 +1,53 @@
+{
+  "schema": "blind-reproof-program-supplement/v1",
+  "original_source": {
+    "filename": "BLIND_FIBERS_LINEAR_ALGEBRA_ORIGINAL.py",
+    "sha256": "8189724c75cec38cbde29f3de0cc6d9631c60a64bd555722c90351eda74df0a6",
+    "provenance": "Exact Python body copied from the actually executed tool call whose output chunk ID was 6bdff3; historical execution completed 2026-12-07T03:12:44.196954+00:00."
+  },
+  "original_stdout": {
+    "filename": "BLIND_FIBERS_LINEAR_ALGEBRA_ORIGINAL.stdout",
+    "sha256": "5cadee7bb25d3aa05334997739b3397b7b05e73a241d597b5aa1312a2ea15839",
+    "provenance": "Exact historical stdout preserved from that tool result."
+  },
+  "portable_program": {
+    "filename": "BLIND_FIBERS_LINEAR_ALGEBRA_CHECK.py",
+    "sha256": "23075634e42f9f35ff96312049d5faf95613d53c516b01562cd2de699e66408a",
+    "change_from_original": "Only the two input-location lines are changed: the frozen proof is loaded next to this finalized program, with no absolute workspace dependency."
+  },
+  "runner": {
+    "filename": "BLIND_FIBERS_REPLAY.py",
+    "sha256": "c29189fddab49f7a7b578cfbd13b3dfe30d919c2ba9e012116cd593d5b3fe10b"
+  },
+  "fresh_replay": {
+    "started_at_utc": "2026-12-07T03:16:20.292538+00:00",
+    "ended_at_utc": "2026-12-07T03:16:20.337036+00:00",
+    "directory": "/tmp/paper5_fibers_final_replay_msrx592w",
+    "initial_directory_empty": true,
+    "copied_inputs": [
+      {
+        "filename": "BLIND_FIBERS_LINEAR_ALGEBRA_CHECK.py",
+        "sha256": "23075634e42f9f35ff96312049d5faf95613d53c516b01562cd2de699e66408a",
+        "bytes": 1685
+      },
+      {
+        "filename": "BLIND_FIBERS_REPROOF.md",
+        "sha256": "0cd126d3b96181cab32ae648d8032b608ef37e6213193f83d60a3e4130a6be2e",
+        "bytes": 32550
+      }
+    ],
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "BLIND_FIBERS_LINEAR_ALGEBRA_CHECK.py"
+    ],
+    "cwd": "/tmp/paper5_fibers_final_replay_msrx592w",
+    "network_used": false,
+    "dependencies": "Python standard library only",
+    "exit_code": 0,
+    "stdout_filename": "BLIND_FIBERS_LINEAR_ALGEBRA_REPLAY.stdout",
+    "stderr_filename": "BLIND_FIBERS_LINEAR_ALGEBRA_REPLAY.stderr"
+  },
+  "frozen_proof_unchanged": true,
+  "frozen_receipt_unchanged": true,
+  "role": "Supplementary exact finite-dimensional algebra verification; the mathematical proof covers arbitrary graph cardinalities."
+}

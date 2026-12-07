@@ -1,0 +1,107 @@
+{
+  "schema": "final-candidate-referee/v1",
+  "reviewer_agent": "/root/paper5_blind_fibers",
+  "model": "GPT-6 Astra Pro",
+  "effort_selector": "not exposed",
+  "completed_at_utc": "2026-12-07T03:42:15Z",
+  "decision": "approved at the mathematical and source-amendment level",
+  "required_fixes": [],
+  "report": {
+    "filename": "FINAL_CANDIDATE_REFEREE.md",
+    "sha256": "8d7b23796121d9f5e4d274706a78fe13093e363dae0bda9858ff32a685a3f760"
+  },
+  "candidate": {
+    "path": "next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+    "sha256": "cb034b44c836cf7c56cbd07dd67797431f9ab36dbfa2e33fe350d02465fbe4ac",
+    "bytes": 62292,
+    "lines": 720,
+    "hash_independently_recomputed": true,
+    "size_independently_recomputed": true
+  },
+  "original": {
+    "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/source/isotopic_cuts_canonical_tangent_tensors.tex",
+    "sha256": "1c3a949058d3e527989d4dea9a7b2c11389f452ee982964af44511a460c9434f",
+    "hash_independently_recomputed": true
+  },
+  "reading_coverage": {
+    "complete_initial_candidate_read": true,
+    "initial_candidate_sha256": "8858b2854762a8bc3986928d5e49184da201d35ebf156f3d88ff607d6af55bda",
+    "initial_candidate_lines": 720,
+    "truncated_first_output_repaired_by": "Explicit reread of candidate lines 255-470",
+    "complete_initial_read_by_utc": "2026-12-07T03:38:06Z",
+    "final_exact_delta_read": true,
+    "old_literal": "with component coordinate $z=1-\\xi$",
+    "new_literal": "writing $\\xi$ for his component coordinate and setting $z=1-\\xi$",
+    "final_hash_and_delta_verified_by_utc": "2026-12-07T03:40:13Z",
+    "actual_diff_read": true,
+    "change_log_read": true,
+    "correction_history_checked": true
+  },
+  "unchanged_mathematics": {
+    "named_statement_blocks": 19,
+    "proof_environments": 17,
+    "numbered_equations": 22,
+    "all_existing_statement_blocks_byte_identical": true,
+    "all_existing_proof_blocks_byte_identical": true,
+    "all_existing_numbered_equations_byte_identical": true,
+    "all_existing_labels_and_order_retained": true,
+    "verification": "Complete candidate reading plus full actual diff: every inserted credit lies outside the existing statement/proof blocks and every removed line belongs to the title date or RadiusDomain bibliography entry. Stored diff replay exactly reproduces the final candidate.",
+    "previous_full_mathematical_review": "SOURCE_COMPARISON_AND_REFEREE.md/json"
+  },
+  "diff_replay": {
+    "diff_path": "next_version.diff",
+    "diff_sha256": "4c98d7f54d97e0fd2095eda2e603f05bf5deffc02f6e9075169bc55616ac7027",
+    "fresh_directory": "/tmp/paper5_final_diff_check_7AbUQj",
+    "input": "fresh copy of the exact deposited source",
+    "command": "patch --batch -p1 < next_version.diff",
+    "exit_code": 0,
+    "rejected_hunks": 0,
+    "stdout": "patching file isotopic_cuts_canonical_tangent_tensors.tex\n",
+    "result_sha256": "cb034b44c836cf7c56cbd07dd67797431f9ab36dbfa2e33fe350d02465fbe4ac",
+    "matches_final_candidate": true,
+    "initial_gnu_diff_text_comparison": "Different context placement around a blank line; textual diff mismatch resolved by successful exact patch replay, with no source defect.",
+    "bespoke_program_written_or_run": false,
+    "standard_utilities_used": ["diff", "cmp", "patch", "rg", "wc", "sha256sum", "cp", "mktemp"]
+  },
+  "reviewed_change_records": {
+    "CHANGES.md": "7162a3422533679b609e22c638bdaf40df0b8747925c53872add4d6411c1d73c",
+    "records/CORRECTION_INSERTION.json": "2259f47cb0f5ee8c2a65651115bb3e6ebada1c72f204772da81a4f3f5bd408b5"
+  },
+  "changes": [
+    {"id": "C01", "scope": "title date", "decision": "approved"},
+    {"id": "C02", "scope": "Yamada credit paragraph", "decision": "approved", "support": "NONAUTHOR_LITERATURE_CREDIT_CHECK.md; primary material previously inspected by this reviewer"},
+    {"id": "C03", "scope": "Erbin credit paragraph and explicit xi naming", "decision": "approved", "support": "NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md; displayed coordinate, parameter, marking, and rational-function algebra checked here"},
+    {"id": "C04", "scope": "Radnell-Schippers credit paragraph", "decision": "approved", "support": "NONAUTHOR_LITERATURE_CREDIT_CHECK.md; primary material previously inspected by this reviewer"},
+    {"id": "C05", "scope": "RadiusDomain title and v2 locator", "decision": "approved", "support": "SOURCE_AUDIT.md finding S01; title also agrees with the allowed radius manuscript already read"},
+    {"id": "C06", "scope": "Erbin bibliography entry", "decision": "approved", "support": "NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md"},
+    {"id": "C07", "scope": "Radnell-Schippers bibliography entry", "decision": "approved", "support": "NONAUTHOR_LITERATURE_CREDIT_CHECK.md"},
+    {"id": "C08", "scope": "Yamada bibliography entry", "decision": "approved", "support": "NONAUTHOR_LITERATURE_CREDIT_CHECK.md"},
+    {"id": "C09", "scope": "one closing version-3 check sentence", "decision": "approved", "support": "Accurately states the performed check and the exact amendment scope"}
+  ],
+  "additional_approval_material_read": {
+    "NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md": {
+      "sha256": "1543237c3fba6132e20fa0f20fd61997f4c392368414961bb7999664b389eae0",
+      "whole_report_read": true,
+      "new_independent_original_Erbin_source_read_claimed": false
+    },
+    "SOURCE_AUDIT.md": {
+      "sha256": "02f3249c73814c17011e91dba04616d1a53f5cbac8d730052d694df659b37a66",
+      "required_scope_read": "S01 RadiusDomain title/version finding and surrounding source-scope information"
+    },
+    "NONAUTHOR_LITERATURE_CREDIT_CHECK.md": {
+      "sha256": "97374ae3b9cb6b1440cf119881388a7c2fc777c0d9c0a846332fb4669acbd3de",
+      "role": "This reviewer's earlier primary-source approval of the two exact inserted paragraphs"
+    }
+  },
+  "preserved_original_material": [
+    "title",
+    "disclosure",
+    "CC0 dedication",
+    "series lines",
+    "records links",
+    "historical check paragraphs"
+  ],
+  "manuscript_edits_by_this_reviewer": [],
+  "pdf_build_or_rendered_page_inspection_claimed_here": false,
+  "remaining_root_responsibility": "final build and complete rendered-page inspection"
+}

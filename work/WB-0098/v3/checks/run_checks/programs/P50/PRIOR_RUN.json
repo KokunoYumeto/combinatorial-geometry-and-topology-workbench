@@ -1,0 +1,73 @@
+{
+  "id": "P50",
+  "representative": "audit/rings_independent/ring_reproof.py",
+  "duplicates": [
+    "audit/rings_independent/ring_reproof.py",
+    "audit/continuation_polyhedra/clean_replay/ring_reproof.py",
+    "audit/rings_independent/empty_folder_rerun/ring_reproof.py"
+  ],
+  "program_sha256": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd",
+  "command": "python -I ring_reproof.py",
+  "inputs": [
+    "audit/rings_independent/ring_reproof.py"
+  ],
+  "outputs": [
+    {
+      "path": "ring_reproof_results.json",
+      "bytes": 9135,
+      "sha256": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c"
+    },
+    {
+      "path": "ring_finite_witnesses.json",
+      "bytes": 748601,
+      "sha256": "0e792b7e5a9499e2d092c0481160cc2bb445678210598c043781574cb5adcdc8"
+    },
+    {
+      "path": "ring_incidence_certificates.json",
+      "bytes": 526664,
+      "sha256": "033cb3191ccdc23c760c4f47503012306818b399a8b06154b44734700f235be0"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 1.448,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P50",
+  "run_utc": "2026-12-03T16:19:38.887408+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "ring_reproof_results.json",
+      "saved_as": "audit/continuation_code/results/P50/ring_reproof_results.json",
+      "sha256": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c",
+      "comparison": "byte-identical",
+      "expected": "audit/rings_independent/ring_reproof_results.json",
+      "candidate_count": 3
+    },
+    {
+      "generated": "ring_finite_witnesses.json",
+      "saved_as": "audit/continuation_code/results/P50/ring_finite_witnesses.json",
+      "sha256": "0e792b7e5a9499e2d092c0481160cc2bb445678210598c043781574cb5adcdc8",
+      "comparison": "byte-identical",
+      "expected": "audit/rings_independent/ring_finite_witnesses.json",
+      "candidate_count": 3
+    },
+    {
+      "generated": "ring_incidence_certificates.json",
+      "saved_as": "audit/continuation_code/results/P50/ring_incidence_certificates.json",
+      "sha256": "033cb3191ccdc23c760c4f47503012306818b399a8b06154b44734700f235be0",
+      "comparison": "byte-identical",
+      "expected": "audit/rings_independent/ring_incidence_certificates.json",
+      "candidate_count": 3
+    },
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/rings_independent/ring_reproof_results.json",
+      "sha256": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/rings_independent/ring_reproof.py": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd"
+  }
+}

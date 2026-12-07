@@ -1,0 +1,31 @@
+{
+  "id": "P26",
+  "representative": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+  "duplicates": [
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py"
+  ],
+  "program_sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+  "inputs": [
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 2.698,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P26",
+  "run_utc": "2026-12-03T16:19:19.203597+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "JSON-identical (formatting only)",
+      "expected": "audit/rings/POLYGON_FUNCTOR_TESTS.json",
+      "sha256": "9111e5524cbbb2f0cf91ea8237fb73633bfb5f287774fd18b4bde41ea4c26e78"
+    }
+  ],
+  "comparison_summary": "JSON-identical (formatting only)",
+  "input_hashes": {
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290"
+  }
+}

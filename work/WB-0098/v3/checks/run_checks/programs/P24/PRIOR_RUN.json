@@ -1,0 +1,51 @@
+{
+  "id": "P24",
+  "representative": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py",
+  "duplicates": [
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py"
+  ],
+  "program_sha256": "3b2dd15e30ded1e561fd88832b9b6e808dd3ac69d39df75878d77ef93bb3bb8d",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py",
+  "inputs": [
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py",
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py",
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_integral_models.py",
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+    "audit/rings/ADJOINT_SUPPORT_TESTS.json",
+    "audit/rings/INTEGRAL_MODEL_TESTS.json",
+    "audit/rings/POLYGON_FUNCTOR_TESTS.json"
+  ],
+  "input_hashes": {
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py": "3b2dd15e30ded1e561fd88832b9b6e808dd3ac69d39df75878d77ef93bb3bb8d",
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py": "6c0ceeef64673d9b386073595c73a8f5111a71a8ce84cd5f8f613ddc2cb9f89f",
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_integral_models.py": "312926589faf74e2e793ed1008816f0a2aa504ba025a2b05f0fecdd3b5b97091",
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+    "audit/rings/ADJOINT_SUPPORT_TESTS.json": "3883ec8aed7a55537ed0d08bb01da7921d6b6fce50301d5f3ef54bd722e57f63",
+    "audit/rings/INTEGRAL_MODEL_TESTS.json": "8beb60cd5027fc1ff626bfd35c3808e86d0e293e8e3fd6a7c9c4b1bcbbb1259c",
+    "audit/rings/POLYGON_FUNCTOR_TESTS.json": "5f72802811ff457176665b6a49977924f90a1e0e2a63a90a8fbb2d47374dc19f"
+  },
+  "outputs": [
+    {
+      "path": "CLEAN_ROOM_TESTS.json",
+      "bytes": 1374,
+      "sha256": "a33799ca4387e6a60300f86032a56afa363492c67f836f6d3c5cb94b86d5e668"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 20.303,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P24_closed",
+  "run_utc": "2026-12-03T16:21:57.527756+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "CLEAN_ROOM_TESTS.json",
+      "saved_as": "audit/continuation_code/results/P24/CLEAN_ROOM_TESTS.json",
+      "sha256": "a33799ca4387e6a60300f86032a56afa363492c67f836f6d3c5cb94b86d5e668",
+      "comparison": "no identical saved output; fresh result",
+      "expected": null,
+      "candidate_count": 1
+    }
+  ],
+  "comparison_summary": "no identical saved output; fresh result"
+}

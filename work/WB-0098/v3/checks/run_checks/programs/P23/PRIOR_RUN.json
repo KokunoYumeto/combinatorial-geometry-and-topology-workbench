@@ -1,0 +1,31 @@
+{
+  "id": "P23",
+  "representative": "audit/rings/BLIND_CAPPING_CHECKS.py",
+  "duplicates": [
+    "audit/rings/BLIND_CAPPING_CHECKS.py"
+  ],
+  "program_sha256": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0",
+  "command": "python -I BLIND_CAPPING_CHECKS.py",
+  "inputs": [
+    "audit/rings/BLIND_CAPPING_CHECKS.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 21.828,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P23",
+  "run_utc": "2026-12-03T16:19:38.171356+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+      "expected": "audit/rings/BLIND_CAPPING_CHECKS.json",
+      "sha256": "6597ba06dfa4378f093068e0d4d81070f41a18158d954e1c8a72f12559338379"
+    }
+  ],
+  "comparison_summary": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+  "input_hashes": {
+    "audit/rings/BLIND_CAPPING_CHECKS.py": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0"
+  }
+}

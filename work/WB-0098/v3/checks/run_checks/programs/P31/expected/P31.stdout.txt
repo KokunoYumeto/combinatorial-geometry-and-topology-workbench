@@ -1,0 +1,32 @@
+{
+  "all_centres_match_determinant_when_neighbouring_coefficients_nonzero": true,
+  "all_degree_two_invariant_spaces_dimension_two": true,
+  "all_polar_and_half_discriminants_match_geometric_smoothness": true,
+  "cases": 337,
+  "characteristic_two_golden_conic_radical_quadratic_value": 1,
+  "characteristics": [
+    2,
+    3,
+    5
+  ],
+  "false_centre_criterion_without_neighbour_hypothesis_rejected": {
+    "b": [
+      0
+    ],
+    "centre": true,
+    "compact_disc": 0,
+    "detH": 0,
+    "m": 2,
+    "p": 3,
+    "quadric_disc": 0
+  },
+  "false_polar_determinant_criterion_in_odd_characteristic_two_rejected": true,
+  "ranks": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}
+

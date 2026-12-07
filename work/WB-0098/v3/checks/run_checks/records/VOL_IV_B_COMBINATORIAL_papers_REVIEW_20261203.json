@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-03",
+  "reviewer": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "scope": "Supplement differential review; historical checkpoint-11 proof checks retained without relabelling as fresh",
+  "pdf_pages": 36,
+  "pdflatex_exit_codes": [
+    0,
+    0,
+    0
+  ],
+  "warnings": 0,
+  "unresolved_references": 0,
+  "overfull_boxes": 0,
+  "underfull_boxes": 0,
+  "abstract_words_whitespace": 177,
+  "displayed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "final_reinspection_pages": [
+    34,
+    35,
+    36
+  ],
+  "pages_1_to_33_pixel_identical_to_displayed_revision": true,
+  "files": [
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_regular_figures.tex",
+      "sha256": "1230d14b976d66e4feaec562317c755bea738876a1dae5d42946c71a1debd613",
+      "bytes": 72669
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_all_odd.tex",
+      "sha256": "5b79a302aafd02728f6c58d5499cc588aa1615dd60110695e0fc6498a8b9fe09",
+      "bytes": 14856
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_closing.tex",
+      "sha256": "436aff526f37e65cd40faf338643d7d2184019ba360d25e4e808deffb42c3c84",
+      "bytes": 4943
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_descent.tex",
+      "sha256": "5c0511d346a63fedabb12e2716a6f1ec1c5d94d362d23c89200f91b2fa3ba6b8",
+      "bytes": 8559
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_normal_forms.tex",
+      "sha256": "da01ddfb705d28ef6fa0bd0ce4ee1b24facbcd86b4164a26de988d9f891924f7",
+      "bytes": 9985
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_quadrics.tex",
+      "sha256": "1f305baad3870da9148fa314ce96c5c6e147834395bfa57017526f18e003d0c9",
+      "bytes": 10373
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_references.tex",
+      "sha256": "70a293332539a3ad040055db44c32ed01ad3dec36434817a1ab52d55658d06e0",
+      "bytes": 5197
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_regular_figures.pdf",
+      "sha256": "d03671692f1338bc68caf7199a7e178002333c3c9c2c9f92b9b4d16c78d62a5f",
+      "bytes": 555817
+    }
+  ],
+  "independent_targeted_check": "audit/continuation/VOL_IV_B_COMBINATORIAL_papers_ROOT_LETTER_CHECKS.md, section 4",
+  "fresh_replays": [
+    "audit/continuation_polyhedra/VOL_IV_B_COMBINATORIAL_papers_replay.json",
+    "audit/continuation_polyhedra/VOL_IV_B_COMBINATORIAL_papers_referee_replay.json"
+  ]
+}

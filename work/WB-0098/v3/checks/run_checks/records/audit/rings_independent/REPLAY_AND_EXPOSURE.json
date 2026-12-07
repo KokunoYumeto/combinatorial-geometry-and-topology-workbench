@@ -1,0 +1,58 @@
+{
+  "classification": "independent statement-only reproof",
+  "command": [
+    "runtime/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-I",
+    "-S",
+    "ring_reproof.py"
+  ],
+  "delivered_inputs_copied": [
+    "ring_reproof.py"
+  ],
+  "empty_directory_before_copy": [],
+  "human_check": false,
+  "input_sha256": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd",
+  "isolated_mode": true,
+  "model": "GPT-6 Astra Pro",
+  "output_comparisons": [
+    {
+      "byte_identical": true,
+      "bytes": 526664,
+      "file": "ring_incidence_certificates.json",
+      "sha256": "033cb3191ccdc23c760c4f47503012306818b399a8b06154b44734700f235be0"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 748601,
+      "file": "ring_finite_witnesses.json",
+      "sha256": "0e792b7e5a9499e2d092c0481160cc2bb445678210598c043781574cb5adcdc8"
+    },
+    {
+      "byte_identical": true,
+      "bytes": 9135,
+      "file": "ring_reproof_results.json",
+      "sha256": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c"
+    }
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "reasoning_effort": "not separately exposed",
+  "returncode": 0,
+  "site_packages_disabled": true,
+  "source_exposure": {
+    "excluded_claims": [
+      "all-odd adjoint theorem",
+      "polygon parameter functor"
+    ],
+    "external_literature_used": [],
+    "historical_primary_scans": "not read for this independent reproof",
+    "prior_ring_audits_read": [],
+    "prior_ring_programs_read": [],
+    "ring_proofs_read": [],
+    "statement_file": "audit/rings/MAIN_STATEMENTS_ONLY.md",
+    "statement_sha256": "9dbce585367129b76b3bb6a6327f26519931186eab1e3d0ec71ebf27fb2069d1"
+  },
+  "stderr_empty": true,
+  "stdout_identical_to_results": true,
+  "utc_completed": "2026-12-02T13:50:59.397165+00:00"
+}

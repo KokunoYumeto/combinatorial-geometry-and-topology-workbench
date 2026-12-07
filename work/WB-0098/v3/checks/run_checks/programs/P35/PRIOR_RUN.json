@@ -1,0 +1,93 @@
+{
+  "id": "P35",
+  "representative": "audit/continuation_polyhedra/write_review.py",
+  "duplicates": [
+    "audit/continuation_polyhedra/write_review.py"
+  ],
+  "program_sha256": "72f0e6aa34c849eff9127f861bda56587f7fafea55d423cc5a1d6a7f746c3243",
+  "command": "python -I write_review.py --output-dir out",
+  "inputs": [
+    "audit/continuation_polyhedra/write_review.py",
+    "audit/continuation_polyhedra/write_review_inputs.json"
+  ],
+  "input_hashes": {
+    "audit/continuation_polyhedra/write_review.py": "72f0e6aa34c849eff9127f861bda56587f7fafea55d423cc5a1d6a7f746c3243",
+    "audit/continuation_polyhedra/write_review_inputs.json": "c818cbe9b0f69c363eefbd030ac2f382a0fc6cf7c6cd2ddf42ab9e57f3d58ab7"
+  },
+  "outputs": [
+    {
+      "path": "out/CHECK_EVENTS.tsv",
+      "bytes": 42200,
+      "sha256": "7a243326a0afca473a9f01c3dddbeeacb8784af717814dae696c852e24296cfc"
+    },
+    {
+      "path": "out/REVIEW.md",
+      "bytes": 19755,
+      "sha256": "d042d04450e0c200dc791fee11d812b544baaf5f8a261a113661de5890d3ec56"
+    },
+    {
+      "path": "out/SOURCE_FILE_HASHES.tsv",
+      "bytes": 5446,
+      "sha256": "af1f895fc8abc13a4f0dcda6817e4b7cf27c05249606aed8d8f36a1088aa3663"
+    },
+    {
+      "path": "out/SOURCE_CHECKS.tsv",
+      "bytes": 5036,
+      "sha256": "8e850a78f69569c8bf405257cc209a3d1c91a816b198cb18fcdbbb8695e25a4b"
+    },
+    {
+      "path": "out/VERDICTS.tsv",
+      "bytes": 10725,
+      "sha256": "7c96a54079b132efa91ae5bf712b86903db84b7974ec13f594f0ede185e7d883"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.05,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P35_closed",
+  "run_utc": "2026-12-03T16:21:37.316515+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "out/CHECK_EVENTS.tsv",
+      "saved_as": "audit/continuation_code/results/P35/out/CHECK_EVENTS.tsv",
+      "sha256": "7a243326a0afca473a9f01c3dddbeeacb8784af717814dae696c852e24296cfc",
+      "comparison": "byte-identical",
+      "expected": "REVIEWS/E_IVB_POLYHEDRA/CHECK_EVENTS.tsv",
+      "candidate_count": 9
+    },
+    {
+      "generated": "out/REVIEW.md",
+      "saved_as": "audit/continuation_code/results/P35/out/REVIEW.md",
+      "sha256": "d042d04450e0c200dc791fee11d812b544baaf5f8a261a113661de5890d3ec56",
+      "comparison": "byte-identical",
+      "expected": "REVIEWS/E_IVB_POLYHEDRA/REVIEW.md",
+      "candidate_count": 8
+    },
+    {
+      "generated": "out/SOURCE_FILE_HASHES.tsv",
+      "saved_as": "audit/continuation_code/results/P35/out/SOURCE_FILE_HASHES.tsv",
+      "sha256": "af1f895fc8abc13a4f0dcda6817e4b7cf27c05249606aed8d8f36a1088aa3663",
+      "comparison": "byte-identical",
+      "expected": "REVIEWS/E_IVB_POLYHEDRA/SOURCE_FILE_HASHES.tsv",
+      "candidate_count": 1
+    },
+    {
+      "generated": "out/SOURCE_CHECKS.tsv",
+      "saved_as": "audit/continuation_code/results/P35/out/SOURCE_CHECKS.tsv",
+      "sha256": "8e850a78f69569c8bf405257cc209a3d1c91a816b198cb18fcdbbb8695e25a4b",
+      "comparison": "byte-identical",
+      "expected": "REVIEWS/E_IVB_POLYHEDRA/SOURCE_CHECKS.tsv",
+      "candidate_count": 9
+    },
+    {
+      "generated": "out/VERDICTS.tsv",
+      "saved_as": "audit/continuation_code/results/P35/out/VERDICTS.tsv",
+      "sha256": "7c96a54079b132efa91ae5bf712b86903db84b7974ec13f594f0ede185e7d883",
+      "comparison": "byte-identical",
+      "expected": "REVIEWS/E_IVB_POLYHEDRA/VERDICTS.tsv",
+      "candidate_count": 8
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

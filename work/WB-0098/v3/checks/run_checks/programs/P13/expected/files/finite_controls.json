@@ -1,0 +1,42 @@
+{
+  "checker": "GPT-6 Astra Pro",
+  "method": "original exhaustive finite control; no prior script imported",
+  "f5": {
+    "vertices": 12,
+    "directions": 6,
+    "edges": [
+      30,
+      30
+    ],
+    "triangles": [
+      20,
+      20
+    ],
+    "projected_triangle_sets": [
+      10,
+      10
+    ],
+    "six_set_complement_swaps_triangle_sets": true,
+    "antipode_of_one_endpoint_swaps_edge_relations": true
+  },
+  "f4": {
+    "trace1_determinant_fibers": [
+      20,
+      20,
+      12,
+      12
+    ],
+    "selected_determinant": "t+1",
+    "vertices": 12,
+    "edges": [
+      30,
+      30
+    ],
+    "triangles": [
+      20,
+      20
+    ],
+    "all_vertex_links_are_5_cycles": true,
+    "antipodism_is_U_plus_I": true
+  }
+}

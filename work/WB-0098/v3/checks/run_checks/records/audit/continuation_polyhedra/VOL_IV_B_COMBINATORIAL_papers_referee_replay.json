@@ -1,0 +1,104 @@
+{
+  "status": "PASS",
+  "classification": "computational reproduction of prior referee program",
+  "date": "2026-12-03",
+  "model": "GPT-6 Astra (OpenAI), ChatGPT Pro mode",
+  "command": "python -I -S VOL_IV_B_COMBINATORIAL_papers_referee_checks.py results.json",
+  "initial_inputs": [
+    "VOL_IV_B_COMBINATORIAL_papers_referee_checks.py"
+  ],
+  "sha256": "fafc30cf05bfded50fbe28ff037d7c3d2ee07f5c0f98ce22692db80e0684fd62",
+  "byte_identical": true,
+  "unit_ideal_tests": 9907,
+  "closure_comparisons": 19440,
+  "support_levels": [
+    {
+      "edge_fibre": 1,
+      "face_fibre": 1,
+      "n": 3,
+      "points_per_line": 2,
+      "points_per_plane": 3,
+      "vertices": 4
+    },
+    {
+      "edge_fibre": 1,
+      "face_fibre": 1,
+      "n": 5,
+      "points_per_line": 2,
+      "points_per_plane": 3,
+      "vertices": 12
+    },
+    {
+      "edge_fibre": 1,
+      "face_fibre": 1,
+      "n": 7,
+      "points_per_line": 2,
+      "points_per_plane": 3,
+      "vertices": 24
+    },
+    {
+      "edge_fibre": 1,
+      "face_fibre": 3,
+      "n": 9,
+      "points_per_line": 2,
+      "points_per_plane": 9,
+      "vertices": 36
+    },
+    {
+      "edge_fibre": 1,
+      "face_fibre": 2,
+      "n": 11,
+      "points_per_line": 2,
+      "points_per_plane": 6,
+      "vertices": 60
+    },
+    {
+      "edge_fibre": 2,
+      "face_fibre": 3,
+      "n": 15,
+      "points_per_line": 4,
+      "points_per_plane": 9,
+      "vertices": 48
+    },
+    {
+      "edge_fibre": 2,
+      "face_fibre": 3,
+      "n": 21,
+      "points_per_line": 4,
+      "points_per_plane": 9,
+      "vertices": 96
+    },
+    {
+      "edge_fibre": 1,
+      "face_fibre": 5,
+      "n": 25,
+      "points_per_line": 2,
+      "points_per_plane": 15,
+      "vertices": 300
+    },
+    {
+      "edge_fibre": 1,
+      "face_fibre": 9,
+      "n": 27,
+      "points_per_line": 2,
+      "points_per_plane": 27,
+      "vertices": 324
+    },
+    {
+      "edge_fibre": 2,
+      "face_fibre": 6,
+      "n": 33,
+      "points_per_line": 4,
+      "points_per_plane": 18,
+      "vertices": 240
+    },
+    {
+      "edge_fibre": 2,
+      "face_fibre": 3,
+      "n": 35,
+      "points_per_line": 4,
+      "points_per_plane": 9,
+      "vertices": 288
+    }
+  ]
+}

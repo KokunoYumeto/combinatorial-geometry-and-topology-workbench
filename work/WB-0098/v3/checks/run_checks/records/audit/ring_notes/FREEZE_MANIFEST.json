@@ -1,0 +1,582 @@
+{
+  "frozen_utc": "2026-12-02T14:27:48.376526+00:00",
+  "checker": "GPT-6 Astra Pro",
+  "input_source_hashes": [
+    {
+      "id": "R01",
+      "path": "source/notes/reading_passes/first_reading_pro/MPL_72_035-081_unzipped/MPL_72_035-081_notes.md",
+      "sha256_at_freeze": "0628fda9358f2a392fe5ad85346ac0ccbf03f7d47393ea3b809e25905244360a",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R02",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-01/K70-01_mathnotes.md",
+      "sha256_at_freeze": "1b5cb2611627e0b877309ceea38273067482998cb4b265b6983c95dbb6453722",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R03",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-01/K70-01_notes.md",
+      "sha256_at_freeze": "00218a84d1bf78ed5969039ca69553d15e1c1ff7514cffd8a78a7530c3106136",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R04",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-02/K70-02_mathnotes.md",
+      "sha256_at_freeze": "9d3660379a40fb99ce691c44752469aa6fcf9b63c30b54a69961e94995caf697",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R05",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-02/K70-02_notes.md",
+      "sha256_at_freeze": "a8403e08ecc799cceedeab1c50def1944ee3f1b0938396d3ee7508b5fa2253fe",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R06",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-03/K70-03_mathnotes.md",
+      "sha256_at_freeze": "f9c2f59d79de767bb048157112f232bca8ee6475c8bf22366014e6bd8f1f7f7c",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R07",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-03/K70-03_notes.md",
+      "sha256_at_freeze": "8e6c1e3782dcccf945816423fc0d0df2ba558c153a00e439c94bce419c74451a",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R08",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-04/K70-04_mathnotes.md",
+      "sha256_at_freeze": "afdf2c45b4cc52c170f13c850a0b2256aa8d196823da8a3ea562ca79d280ddc1",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R09",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-04/K70-04_notes.md",
+      "sha256_at_freeze": "d5f4fff078697b6abbd6ec080a25b0db0c8e1f5208805f99c27e73664a681177",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R10",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-05/K70-05_mathnotes.md",
+      "sha256_at_freeze": "af1e03f650b110b3c5f62595336f031296f912ebb1088546d9cbbbdf71bd30df",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R11",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-05/K70-05_notes.md",
+      "sha256_at_freeze": "17b8b2c6a50674d367a470bfffde944b5573cdc81e5a3f26b1420c0a298f2d9d",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R12",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-06/K70-06_mathnotes.md",
+      "sha256_at_freeze": "a01ab313be3b78986574b92e0264417ff78986335364828616742a6605ed9b3b",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R13",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-06/K70-06_notes.md",
+      "sha256_at_freeze": "29917ddf7ea255174eb11aa0170dbb8694a7d1771a858fed87fba12014a31b34",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R14",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-07/K70-07_mathnotes.md",
+      "sha256_at_freeze": "3fa10990ba5eb496eafa1140ae1fdd2c35f11ef5237771e13d49754b1690cf51",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R15",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-07/K70-07_notes.md",
+      "sha256_at_freeze": "086b77db9965e4e1690e31e4260bd671d66973abd01166a6c1246d12e6e3f183",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R16",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-08/K70-08_mathnotes.md",
+      "sha256_at_freeze": "2cc986fbc0309a0e6f710a2c8c1be638af31c61ff5525731c98622e279b7c069",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R17",
+      "path": "source/notes/reading_passes/codex_web_and_work/K70-08/K70-08_notes.md",
+      "sha256_at_freeze": "e3817c55bdb9e0cf93ff65470ed69307fbc13aa0aa274788c6b3641c62678d05",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R18",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-01/K72-01_mathnotes.md",
+      "sha256_at_freeze": "8049ceeb5885e8dfbe42440613f0c2e6c90d1fe7467e82febb3a21739e342fb8",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R19",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-01/K72-01_notes.md",
+      "sha256_at_freeze": "aa5835ceb04fdf0b19e67534f84e5ea5852e8bab2e592f71d6189860f31e6c43",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R20",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-02/K72-02_mathnotes.md",
+      "sha256_at_freeze": "770f8b1db282b87607b4c8a0d6d9932edde10647d8f883de6083b027b0d75584",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R21",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-02/K72-02_notes.md",
+      "sha256_at_freeze": "20d3ed0d3580e697012fb9a865bdd001da7666e73068f4473571dc5c50d1184f",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R22",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-03/K72-03_mathnotes.md",
+      "sha256_at_freeze": "3388dcc05398b1bc5447404525e3370ccdf2da189ec207b5f4121601d6d5c470",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R23",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-03/K72-03_notes.md",
+      "sha256_at_freeze": "2fbff297c5e7fde224fc083bad12345f94979c752b529710cc3925dbd6d6180a",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R24",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-04/K72-04_mathnotes.md",
+      "sha256_at_freeze": "f611831b7ef74551d0144d53626b40b65ef7b71c9e326757ce5815f93443cf83",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R25",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-04/K72-04_notes.md",
+      "sha256_at_freeze": "2318b97b9739ee9100619477ff53ca89bee61e7c0c06ec89d699941c8a9ecae2",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R26",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-05/K72-05_mathnotes.md",
+      "sha256_at_freeze": "02cca127bd3d501804316ac8b186a59acc04e088ef3fec9d45769025b0b9045b",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R27",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-05/K72-05_notes.md",
+      "sha256_at_freeze": "cae9e13b3110c6e6101571bd956ee4cbd90f36c60593bb14ae09779c435f9f9e",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R28",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-06/K72-06_mathnotes.md",
+      "sha256_at_freeze": "6cad3f199ce3e96a9627dc6191264bf52a04e0bfa7afe9f7c81772203d3ce775",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R29",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-06/K72-06_notes.md",
+      "sha256_at_freeze": "9f4da9f2f51aef2c0b4a342c0273aa978857896ae7eecbcb5581d2c3cb99bb38",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R30",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-07/K72-07_mathnotes.md",
+      "sha256_at_freeze": "88736023f105544702d45950e91cb9acc68f3fce22893a48813a3877af6c8eae",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R31",
+      "path": "source/notes/reading_passes/codex_web_and_work/K72-07/K72-07_notes.md",
+      "sha256_at_freeze": "114936dd3ced4e07f8f84903493de0440adcbcb750a99263313108ceb438bff1",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R32",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-01/K78-01_mathnotes.md",
+      "sha256_at_freeze": "586cc475f273ce505b205682a73ce6d2c1364a455ea54a4f60b289dc3088a92a",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R33",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-01/K78-01_notes.md",
+      "sha256_at_freeze": "2cdb81d351d7a170758b5b67ae835afb49081286554032c53fb2539497d1168b",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R34",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-02/K78-02_mathnotes.md",
+      "sha256_at_freeze": "037f1438b804c7c50fed52d8781a4896ffbdd01cbe97571c009d134f3f418f11",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R35",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-02/K78-02_notes.md",
+      "sha256_at_freeze": "d56049405299e1ff4d40b89f07eb869bc984e71fddce02fa95bce187bac56a5c",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R36",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-03/K78-03_mathnotes.md",
+      "sha256_at_freeze": "f33e54bb0b244a83bdd403686940011be155c6be0f4b37c65fe96cf24be9a9ca",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R37",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-03/K78-03_notes.md",
+      "sha256_at_freeze": "85aaf4913d3d053de63f13d583e75da05160200a4193a9425e07e438734205cd",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R38",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-04/K78-04_mathnotes.md",
+      "sha256_at_freeze": "7000649b829b6ab4e2508da874913ce071545e7b6ad4d3f4f7ee8e3aefbf1a9a",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R39",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-04/K78-04_notes.md",
+      "sha256_at_freeze": "dee9654644a65b6d30efda9a4105f245d23bf5894c83c24a2daf93506238b250",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R40",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-05/K78-05_mathnotes.md",
+      "sha256_at_freeze": "96b7c1aaf297b98c5c9b76678842bec6234275bcb20cbbfc3cdf24fd8e6f9bb3",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R41",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-05/K78-05_notes.md",
+      "sha256_at_freeze": "9c06b0dd2cf3e5d22546a7df47c92aafa7af7c73c2cf8cfec362dd80a39878f8",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R42",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-06/K78-06_mathnotes.md",
+      "sha256_at_freeze": "5785c4f347c353a830c729396b2e4cfd284161e512bfb157755f5bb504a51f28",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R43",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-06/K78-06_notes.md",
+      "sha256_at_freeze": "6848a2f483777f5b58b85aed6b2bdc322235fbe56a4dd1157a762b61b9f46ee2",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R44",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-07/K78-07_mathnotes.md",
+      "sha256_at_freeze": "42596a8e8e84c22a02be1271849d7850d887abddca33027112027af98201d5ad",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R45",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-07/K78-07_notes.md",
+      "sha256_at_freeze": "16a93a19dfb3df8712324029fffd62c73805402a3ccdd5bc72678bc6613e81f2",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R46",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-08/K78-08_mathnotes.md",
+      "sha256_at_freeze": "9997ca03277a2367206d408a06fe9e1608eef98ae89020607929258cfb8a2f6e",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R47",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-08/K78-08_notes.md",
+      "sha256_at_freeze": "10559ef5486ed6f88a1b94854ea7c0f342f891d6344479440cbdd65d5f6b1825",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R48",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-09/K78-09_mathnotes.md",
+      "sha256_at_freeze": "11f76f898146c5adbfee8d38e3539b750d33d6933339f3b87139920ec17138dd",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R49",
+      "path": "source/notes/reading_passes/codex_web_and_work/K78-09/K78-09_notes.md",
+      "sha256_at_freeze": "57383ead0241733c0f5977e5c5392bd32fce2af3aae5bcc4a0c54f2b02714512",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R50",
+      "path": "source/notes/reading_passes/first_reading_pro/MPL_83_178-222_unzipped/MPL_83_178-222_notes.md",
+      "sha256_at_freeze": "340c840d86c1cb2270fb607d8b3ed1b07af936d6eba1a080385ea38fad288f0c",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R51",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-01/K83-01_mathnotes.md",
+      "sha256_at_freeze": "e602040d26799481d429ea44333f31496f07862f62772ba42d62181eaaa00a49",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R52",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-01/K83-01_notes.md",
+      "sha256_at_freeze": "fd9f502cb6d2b88e3826df6d152f03e417785bd18ba8838f3b6e31be4d624cf8",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R53",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-02/K83-02_mathnotes.md",
+      "sha256_at_freeze": "19da979ea0da9ebb95738f2796a0358cee97af5f1ca56c20ab24c024aa9f2779",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R54",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-02/K83-02_notes.md",
+      "sha256_at_freeze": "0282db04b1c58b9091c1185a0032c7c4cf4329deef11e6481176fcd23fc9d70c",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R55",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-03/K83-03_mathnotes.md",
+      "sha256_at_freeze": "ef3a4a70ca7d9cfb03ccc14f132ceff459645beadd3cc036cf2ac894db4b995b",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R56",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-03/K83-03_notes.md",
+      "sha256_at_freeze": "aea4f6f617dfdcd1004c5ac2d12afcdb60d70ec10e67550c4e174cc31b17e990",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R57",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-04/K83-04_mathnotes.md",
+      "sha256_at_freeze": "1849930d7cd98b677f8b9d308a4afb5e6981f6322295254f1c40f21ee3fa2b0b",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R58",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-04/K83-04_notes.md",
+      "sha256_at_freeze": "275f1e121deaf6a213b5918e2939352beced1690d789c7ffba184621a8e5cd49",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R59",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-05/K83-05_mathnotes.md",
+      "sha256_at_freeze": "7d065adf7464b45179314e545bd5ebc890433f8a7fef8bb4d3afe36acbf32199",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R60",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-05/K83-05_notes.md",
+      "sha256_at_freeze": "ccb9b29a5f1e71ad9b95888c6b9178946e245031bdf9abd6092e89294820e809",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R61",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-06/K83-06_mathnotes.md",
+      "sha256_at_freeze": "8c28f31b4183faddec21be482b85f2b356f5ed0885d4109013f6b6122375b4c5",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R62",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-06/K83-06_notes.md",
+      "sha256_at_freeze": "d8597d7a226d2345e0df2f66067a5765a8b23e8f63c4a8b9aa10bd45fbc561c1",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R63",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-07/K83-07_mathnotes.md",
+      "sha256_at_freeze": "00cb8acc8cfd7480ae9abdeee86399e7f845b9e8fae1d3b8372b4c13483ffd35",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R64",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-07/K83-07_notes.md",
+      "sha256_at_freeze": "f4fa1e96f1fb254f1a3aaf80b4cbd0dbc9ec4e5171c37e60d8633122450b75f2",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R65",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-08/K83-08_mathnotes.md",
+      "sha256_at_freeze": "32b903c11c15c437530cb40b5dee4c7e3a93d6620a4618b44cd9376126c2a6da",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R66",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-08/K83-08_notes.md",
+      "sha256_at_freeze": "3adc5118f9a2e37c6411562edc13c658bd2f09f69e322f32cfcb4855c716b52e",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R67",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-09/K83-09_mathnotes.md",
+      "sha256_at_freeze": "67268507075b7b5c30827a567d985dd2914aa73ac139431bd360a0834d824687",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R68",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-09/K83-09_notes.md",
+      "sha256_at_freeze": "e4f04e72bbc217fb7f4df84eedaf4b4e01a29417bc1265306180b87f8a9db153",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R69",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-10/K83-10_mathnotes.md",
+      "sha256_at_freeze": "6cc927829fb982dbccbc27ba164a9b1a139397a4d27c772073c0dd7027bdb5d3",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R70",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-10/K83-10_notes.md",
+      "sha256_at_freeze": "1251342abe134984dc20a28fc0991b3ada594ffd98f797f7a002a0f1e2cac1e8",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R71",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-11/K83-11_mathnotes.md",
+      "sha256_at_freeze": "4aacdbc3c530e37d91725c8ea2c6ebf54e2b1e1906f6a37398ab1c8b5284be8c",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R72",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-11/K83-11_notes.md",
+      "sha256_at_freeze": "23e01f482e10fb00c654c622a851c423b8972437fbc0e49262f79d3a7746ce2b",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R73",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-12/K83-12_mathnotes.md",
+      "sha256_at_freeze": "33432a220b64e84aa555cd9b0cece5fb70bf9e13e8746ca9d9dc53f58573d4c6",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R74",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-12/K83-12_notes.md",
+      "sha256_at_freeze": "03b7a764b73a51b565b7ec8215e18a8d51247e7b7b9986768ce1cc52bdec8b81",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R75",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-13/K83-13_mathnotes.md",
+      "sha256_at_freeze": "c59c973ab5ffcbaba1f011cea554bb90ae7f86becbd324cff349d709afa37d43",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R76",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-13/K83-13_notes.md",
+      "sha256_at_freeze": "16b0bc972f36bc3826d1f2ddd2e75a8ef8fc27d486acc05cd26d996108e96a0d",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R77",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-14/K83-14_mathnotes.md",
+      "sha256_at_freeze": "f2ef1384a8cdf29b9a2265be821b16ed6172cffd818f4b11b28afa385923841b",
+      "unchanged_from_read": true
+    },
+    {
+      "id": "R78",
+      "path": "source/notes/reading_passes/codex_web_and_work/K83-14/K83-14_notes.md",
+      "sha256_at_freeze": "60a9106a00833a45a6c2e3b9ca53dd4934486bd3dddffef3edce6abd7b4b75eb",
+      "unchanged_from_read": true
+    }
+  ],
+  "source_changes": [],
+  "invalid_inventory_paths": [],
+  "inventory_rows": 649,
+  "all78notes_fully_read": true,
+  "words": 129965,
+  "new_adjoints_proof_audit_read": false,
+  "legacy_programs_executed": false,
+  "checks": [
+    {
+      "event": "Original finite_controls.py completed",
+      "result": "F4/F5 counts and complementary triangle partition pass"
+    },
+    {
+      "event": "Hua source packaging correction",
+      "result": "Moved to external/ring_notes at14:21UTC; present at checkpoint03 creation; root informed, checkpoint preserved."
+    },
+    {
+      "event": "Full from_the_notes intermediate extraction",
+      "result": "Replaced inside deliverables by locator metadata; working extraction outside deliverables."
+    }
+  ],
+  "output_hashes": [
+    {
+      "path": "HANDOFF.md",
+      "sha256": "909a40fe821f2f4d455ef35b777d7dede0b6bfcfea2cb49d0854d5f2df1e5f12",
+      "bytes": 15169
+    },
+    {
+      "path": "build_inventory.py",
+      "sha256": "851ad3393becf3254e5f4129cb3a1cc5c5e1a6e8690a67696090aeca0d7fb839",
+      "bytes": 66326
+    },
+    {
+      "path": "claim_inventory.json",
+      "sha256": "6c9e36e52c36b6853c4c1cfb0ab7e6dd30c69c2ffa55842b37e0a28b0386c7e1",
+      "bytes": 676297
+    },
+    {
+      "path": "claim_inventory.tsv",
+      "sha256": "3b1016507f1715c167403ee4f617033348a009638ea382065c02f6551bcd75b8",
+      "bytes": 501208
+    },
+    {
+      "path": "cote83_manifest.json",
+      "sha256": "98bce4155db6f330fc2bf1a62e6dfbec541e1ea8e938bfd1b7b39c09f09dc00e",
+      "bytes": 18690
+    },
+    {
+      "path": "finite_controls.json",
+      "sha256": "c38e56167c823ed392c8f4528667b39bb20f1f8332e717020a6492d196de05ba",
+      "bytes": 737
+    },
+    {
+      "path": "finite_controls.py",
+      "sha256": "9a5966b63228078e1e3d02b53acdcaeb17071a505301c33276c74bb97eb636c1",
+      "bytes": 4295
+    },
+    {
+      "path": "from_notes_candidate_rows.json",
+      "sha256": "b977446e8cd60b432314a020b9feba07ce19b3a4e5ab6554c4e0669cdd7b98a0",
+      "bytes": 53367
+    },
+    {
+      "path": "hua83_retrieval.json",
+      "sha256": "ce6ec12880180505ca3cce3661837e2503ee3efb7ee64a8f340312c4bce8f127",
+      "bytes": 371
+    },
+    {
+      "path": "hua_scope_working.md",
+      "sha256": "ef88054a7bd364c3ee4025e2f8514f27f3574bc5f470af6c74cf66d534743585",
+      "bytes": 6415
+    },
+    {
+      "path": "inventory_summary.json",
+      "sha256": "ff9df05c52ac6d07100cdd2648ee2428086acbfa9651393c97153f98007d8a5b",
+      "bytes": 691
+    },
+    {
+      "path": "ledger_topic_candidates.json",
+      "sha256": "79c94b117a389ab5c0d355a026214f10b1410dc5cf1e3aad8e0c513fb78754bd",
+      "bytes": 43169
+    },
+    {
+      "path": "reading_manifest.json",
+      "sha256": "45cb075e55a7dc5c1552b194bfe8a830ce27f134535e65e2de853d3b8dea1272",
+      "bytes": 31822
+    },
+    {
+      "path": "task_scope.json",
+      "sha256": "5cf03b04477b2d2963107d1b18dbb3e1c9b8bbd3a8123d5737fddb75e675c907",
+      "bytes": 1185
+    },
+    {
+      "path": "working_cote70.md",
+      "sha256": "f39ff05d9017b5771b34102d3e6ab22b7b0fc56a5e9eb933c50f1d00821df482",
+      "bytes": 12328
+    },
+    {
+      "path": "working_cote72.md",
+      "sha256": "41c10f27e445ea2be835e0d825fee545bc46f669996e8b2fd3a26e06b580c3ec",
+      "bytes": 15440
+    },
+    {
+      "path": "working_cote78.md",
+      "sha256": "5c2b69a31b6f2e0009e7d153c86aefb92a393b55d0618e5fec2fada54f0b25c7",
+      "bytes": 15486
+    }
+  ]
+}

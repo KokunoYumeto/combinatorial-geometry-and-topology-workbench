@@ -1,0 +1,97 @@
+{
+  "source_posted_sha256": "82aa8d9bb1f6dcead55194362f850ac3df8d600a2efdf69774ad658c6c2c20c7",
+  "flattening": "recursive expansion of only local \\input files, without editorial rewriting",
+  "contains_external_source_copies": false,
+  "files": [
+    {
+      "file": "BUILD.md",
+      "bytes": 2545,
+      "sha256": "b297efb6f5c29f9d04f79b6c191b12da94c531540c44a9efc6b426274e5c70bb",
+      "canonical_byte_identical": true
+    },
+    {
+      "file": "CHANGES.md",
+      "bytes": 7611,
+      "sha256": "cb989441faa1445aff9712e0ddaa3d9228d2fe61c321a9b0068faca3da2b04ee",
+      "canonical_byte_identical": false
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_REVIEW_20261203.json",
+      "bytes": 2626,
+      "sha256": "2ceb92722f66cb95612f193bbdec8c932e19a40a29f2ed0137c3d3941a11f5da",
+      "canonical_byte_identical": true
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_regular_figures.pdf",
+      "bytes": 555817,
+      "sha256": "d03671692f1338bc68caf7199a7e178002333c3c9c2c9f92b9b4d16c78d62a5f",
+      "canonical_byte_identical": true
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_regular_figures.tex",
+      "bytes": 72669,
+      "sha256": "1230d14b976d66e4feaec562317c755bea738876a1dae5d42946c71a1debd613",
+      "canonical_byte_identical": true
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_regular_figures_DEPOSIT.md",
+      "bytes": 5509,
+      "sha256": "378a7a03cd4c79bf298c785a85cc4a665519df381b7892a6debfd0abbb12d941",
+      "canonical_byte_identical": true
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_all_odd.tex",
+      "bytes": 14856,
+      "sha256": "5b79a302aafd02728f6c58d5499cc588aa1615dd60110695e0fc6498a8b9fe09",
+      "canonical_byte_identical": true
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_closing.tex",
+      "bytes": 4943,
+      "sha256": "436aff526f37e65cd40faf338643d7d2184019ba360d25e4e808deffb42c3c84",
+      "canonical_byte_identical": true
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_descent.tex",
+      "bytes": 8559,
+      "sha256": "5c0511d346a63fedabb12e2716a6f1ec1c5d94d362d23c89200f91b2fa3ba6b8",
+      "canonical_byte_identical": true
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_normal_forms.tex",
+      "bytes": 9985,
+      "sha256": "da01ddfb705d28ef6fa0bd0ce4ee1b24facbcd86b4164a26de988d9f891924f7",
+      "canonical_byte_identical": true
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_quadrics.tex",
+      "bytes": 10373,
+      "sha256": "1f305baad3870da9148fa314ce96c5c6e147834395bfa57017526f18e003d0c9",
+      "canonical_byte_identical": true
+    },
+    {
+      "file": "VOL_IV_B_COMBINATORIAL_papers_ring_references.tex",
+      "bytes": 5197,
+      "sha256": "70a293332539a3ad040055db44c32ed01ad3dec36434817a1ab52d55658d06e0",
+      "canonical_byte_identical": true
+    },
+    {
+      "file": "checkpoint11_to_next_version.diff",
+      "bytes": 12282,
+      "sha256": "0a707659238bb6b98d05b8f645c4c78ef089a69e7ccbef8611f20fb07a63cc0e",
+      "canonical_byte_identical": false
+    },
+    {
+      "file": "paper_flattened_for_comparison.tex",
+      "bytes": 126273,
+      "sha256": "8dbdf385da8528f909cec41e75f2fdf15400aa4155480b1342d5521d5c4b7789",
+      "canonical_byte_identical": false
+    },
+    {
+      "file": "posted_to_next_version.diff",
+      "bytes": 147525,
+      "sha256": "47dc8dc5879b8db1e7bcd939ca92d11cf23abb8495e49487410c0ce771494ebc",
+      "canonical_byte_identical": false
+    }
+  ]
+}

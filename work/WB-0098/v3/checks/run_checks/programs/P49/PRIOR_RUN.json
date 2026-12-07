@@ -1,0 +1,119 @@
+{
+  "id": "P49",
+  "representative": "audit/rings_independent/replay_from_empty.py",
+  "duplicates": [
+    "audit/rings_independent/replay_from_empty.py"
+  ],
+  "program_sha256": "8268370c080c43c2ba4eaddad638c82def98aae90b67657a9244d12890cb8002",
+  "command": "python -I replay_from_empty.py",
+  "inputs": [
+    "audit/rings_independent/replay_from_empty.py",
+    "audit/rings_independent/ring_reproof.py",
+    "audit/rings_independent/ring_incidence_certificates.json",
+    "audit/rings_independent/ring_finite_witnesses.json",
+    "audit/rings_independent/ring_reproof_results.json",
+    "audit/rings_independent/STATEMENT_INPUT.md"
+  ],
+  "input_hashes": {
+    "audit/rings_independent/replay_from_empty.py": "8268370c080c43c2ba4eaddad638c82def98aae90b67657a9244d12890cb8002",
+    "audit/rings_independent/ring_reproof.py": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd",
+    "audit/rings_independent/ring_incidence_certificates.json": "033cb3191ccdc23c760c4f47503012306818b399a8b06154b44734700f235be0",
+    "audit/rings_independent/ring_finite_witnesses.json": "0e792b7e5a9499e2d092c0481160cc2bb445678210598c043781574cb5adcdc8",
+    "audit/rings_independent/ring_reproof_results.json": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c",
+    "audit/rings_independent/STATEMENT_INPUT.md": "9dbce585367129b76b3bb6a6327f26519931186eab1e3d0ec71ebf27fb2069d1"
+  },
+  "outputs": [
+    {
+      "path": "REPLAY_AND_EXPOSURE.json",
+      "bytes": 1927,
+      "sha256": "db893340ba28e2484dd3e1b1e8f4dec63401eb8cc684be04da701ea38c8e2ac1"
+    },
+    {
+      "path": "empty_folder_rerun/stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "empty_folder_rerun/stdout.json",
+      "bytes": 9135,
+      "sha256": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c"
+    },
+    {
+      "path": "empty_folder_rerun/ring_reproof_results.json",
+      "bytes": 9135,
+      "sha256": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c"
+    },
+    {
+      "path": "empty_folder_rerun/ring_finite_witnesses.json",
+      "bytes": 748601,
+      "sha256": "0e792b7e5a9499e2d092c0481160cc2bb445678210598c043781574cb5adcdc8"
+    },
+    {
+      "path": "empty_folder_rerun/ring_incidence_certificates.json",
+      "bytes": 526664,
+      "sha256": "033cb3191ccdc23c760c4f47503012306818b399a8b06154b44734700f235be0"
+    },
+    {
+      "path": "empty_folder_rerun/ring_reproof.py",
+      "bytes": 23268,
+      "sha256": "39ecf2facbb627c6b60569ce6b86a53c57021e99160ca2bd3a626a02f55c01cd"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 1.646,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P49_closed",
+  "run_utc": "2026-12-03T16:21:39.110846+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "REPLAY_AND_EXPOSURE.json",
+      "saved_as": "audit/continuation_code/results/P49/REPLAY_AND_EXPOSURE.json",
+      "sha256": "db893340ba28e2484dd3e1b1e8f4dec63401eb8cc684be04da701ea38c8e2ac1",
+      "comparison": "no identical saved output; fresh result",
+      "expected": null,
+      "candidate_count": 1
+    },
+    {
+      "generated": "empty_folder_rerun/stderr.txt",
+      "saved_as": "audit/continuation_code/results/P49/empty_folder_rerun/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "comparison": "byte-identical",
+      "expected": "audit/continuation_polyhedra/clean_replay/stderr.txt",
+      "candidate_count": 2
+    },
+    {
+      "generated": "empty_folder_rerun/stdout.json",
+      "saved_as": "audit/continuation_code/results/P49/empty_folder_rerun/stdout.json",
+      "sha256": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c",
+      "comparison": "byte-identical",
+      "expected": "audit/continuation_polyhedra/clean_replay/stdout.json",
+      "candidate_count": 3
+    },
+    {
+      "generated": "empty_folder_rerun/ring_reproof_results.json",
+      "saved_as": "audit/continuation_code/results/P49/empty_folder_rerun/ring_reproof_results.json",
+      "sha256": "8f9c03e0f72c89130fc64c97328d7320b1ef986ae04f96f8175952e0e3ac017c",
+      "comparison": "byte-identical",
+      "expected": "audit/rings_independent/ring_reproof_results.json",
+      "candidate_count": 3
+    },
+    {
+      "generated": "empty_folder_rerun/ring_finite_witnesses.json",
+      "saved_as": "audit/continuation_code/results/P49/empty_folder_rerun/ring_finite_witnesses.json",
+      "sha256": "0e792b7e5a9499e2d092c0481160cc2bb445678210598c043781574cb5adcdc8",
+      "comparison": "byte-identical",
+      "expected": "audit/rings_independent/ring_finite_witnesses.json",
+      "candidate_count": 3
+    },
+    {
+      "generated": "empty_folder_rerun/ring_incidence_certificates.json",
+      "saved_as": "audit/continuation_code/results/P49/empty_folder_rerun/ring_incidence_certificates.json",
+      "sha256": "033cb3191ccdc23c760c4f47503012306818b399a8b06154b44734700f235be0",
+      "comparison": "byte-identical",
+      "expected": "audit/rings_independent/ring_incidence_certificates.json",
+      "candidate_count": 3
+    }
+  ],
+  "comparison_summary": "byte-identical; no identical saved output; fresh result"
+}

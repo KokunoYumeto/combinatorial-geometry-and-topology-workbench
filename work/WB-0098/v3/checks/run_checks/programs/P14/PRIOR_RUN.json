@@ -1,0 +1,96 @@
+{
+  "id": "P14",
+  "representative": "audit/ring_notes/build_inventory.py",
+  "duplicates": [
+    "audit/ring_notes/build_inventory.py"
+  ],
+  "program_sha256": "6d7a6677a309a0dc667a3148ab580426a6aeb8a3567fe6d66603916b4311e37f",
+  "command": "python -I build_inventory.py",
+  "inputs": [
+    "audit/ring_notes/build_inventory.py",
+    "audit/ring_notes/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json",
+    "audit/ring_notes/reading_manifest.json",
+    "audit/ring_notes/cote83_manifest.json",
+    "audit/ring_notes/working_cote70.md",
+    "audit/ring_notes/working_cote72.md",
+    "audit/ring_notes/working_cote78.md"
+  ],
+  "input_hashes": {
+    "audit/ring_notes/build_inventory.py": "6d7a6677a309a0dc667a3148ab580426a6aeb8a3567fe6d66603916b4311e37f",
+    "audit/ring_notes/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json": "9b6eb8f30ba1cd6577a26029e1b2dde97131c20af052e2125fb26c722de4087f",
+    "audit/ring_notes/reading_manifest.json": "45cb075e55a7dc5c1552b194bfe8a830ce27f134535e65e2de853d3b8dea1272",
+    "audit/ring_notes/cote83_manifest.json": "98bce4155db6f330fc2bf1a62e6dfbec541e1ea8e938bfd1b7b39c09f09dc00e",
+    "audit/ring_notes/working_cote70.md": "f39ff05d9017b5771b34102d3e6ab22b7b0fc56a5e9eb933c50f1d00821df482",
+    "audit/ring_notes/working_cote72.md": "41c10f27e445ea2be835e0d825fee545bc46f669996e8b2fd3a26e06b580c3ec",
+    "audit/ring_notes/working_cote78.md": "5c2b69a31b6f2e0009e7d153c86aefb92a393b55d0618e5fec2fada54f0b25c7"
+  },
+  "outputs": [
+    {
+      "path": "inventory_summary.json",
+      "bytes": 755,
+      "sha256": "cfb3aa08d644bc5b9dac0213eb7db8c63ba005b92811f302b73705b107767309"
+    },
+    {
+      "path": "claim_inventory.json",
+      "bytes": 717833,
+      "sha256": "35b707bb6cab915cbb150c621d1066cd47b4fb0a4284027d7a3c9884779676af"
+    },
+    {
+      "path": "claim_inventory.tsv",
+      "bytes": 542744,
+      "sha256": "ece87ba2d074a0a991cdd420f516545670c52d9fcb24eb12ba455ea99472af79"
+    },
+    {
+      "path": "ledger_topic_candidates.json",
+      "bytes": 43169,
+      "sha256": "79c94b117a389ab5c0d355a026214f10b1410dc5cf1e3aad8e0c513fb78754bd"
+    }
+  ],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 0.106,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P14_closed",
+  "run_utc": "2026-12-03T16:21:37.331738+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "inventory_summary.json",
+      "saved_as": "audit/continuation_code/results/P14/inventory_summary.json",
+      "sha256": "cfb3aa08d644bc5b9dac0213eb7db8c63ba005b92811f302b73705b107767309",
+      "comparison": "byte-identical",
+      "expected": "audit/ring_notes/inventory_summary.json",
+      "candidate_count": 1
+    },
+    {
+      "generated": "claim_inventory.json",
+      "saved_as": "audit/continuation_code/results/P14/claim_inventory.json",
+      "sha256": "35b707bb6cab915cbb150c621d1066cd47b4fb0a4284027d7a3c9884779676af",
+      "comparison": "byte-identical",
+      "expected": "audit/ring_notes/claim_inventory.json",
+      "candidate_count": 1
+    },
+    {
+      "generated": "claim_inventory.tsv",
+      "saved_as": "audit/continuation_code/results/P14/claim_inventory.tsv",
+      "sha256": "ece87ba2d074a0a991cdd420f516545670c52d9fcb24eb12ba455ea99472af79",
+      "comparison": "byte-identical",
+      "expected": "audit/ring_notes/claim_inventory.tsv",
+      "candidate_count": 1
+    },
+    {
+      "generated": "ledger_topic_candidates.json",
+      "saved_as": "audit/continuation_code/results/P14/ledger_topic_candidates.json",
+      "sha256": "79c94b117a389ab5c0d355a026214f10b1410dc5cf1e3aad8e0c513fb78754bd",
+      "comparison": "byte-identical",
+      "expected": "audit/ring_notes/ledger_topic_candidates.json",
+      "candidate_count": 1
+    },
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/ring_notes/inventory_summary.json",
+      "sha256": "cfb3aa08d644bc5b9dac0213eb7db8c63ba005b92811f302b73705b107767309"
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

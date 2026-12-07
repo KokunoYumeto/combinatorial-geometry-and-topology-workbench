@@ -1,0 +1,31 @@
+{
+  "id": "P27",
+  "representative": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_integral_models.py",
+  "duplicates": [
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_integral_models.py"
+  ],
+  "program_sha256": "312926589faf74e2e793ed1008816f0a2aa504ba025a2b05f0fecdd3b5b97091",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_integral_models.py",
+  "inputs": [
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_integral_models.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 2.099,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P27",
+  "run_utc": "2026-12-03T16:19:21.303228+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+      "expected": "audit/rings/INTEGRAL_MODEL_TESTS.json",
+      "sha256": "d595effde5936a35a1dd7b55039bc390efa864dd3bd4d269e75b413c3ddccd15"
+    }
+  ],
+  "comparison_summary": "JSON-identical except runtime/timestamp fields (seconds, elapsed_seconds, runtime_seconds, timestamp_utc, time_utc)",
+  "input_hashes": {
+    "audit/rings/VOL_IV_B_COMBINATORIAL_papers_integral_models.py": "312926589faf74e2e793ed1008816f0a2aa504ba025a2b05f0fecdd3b5b97091"
+  }
+}

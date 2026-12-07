@@ -1,0 +1,94 @@
+{
+  "category": "mathematical replay wrapper",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py",
+  "expected_outputs": [
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stdout",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/expected/P24.stdout.txt"
+    },
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stderr",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/expected/P24.stderr.txt"
+    },
+    {
+      "comparison": "no identical saved output; fresh result",
+      "generated": "CLEAN_ROOM_TESTS.json",
+      "original_expected_locator": null,
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/expected/files/CLEAN_ROOM_TESTS.json"
+    }
+  ],
+  "inputs": [
+    {
+      "exported_sha256": "3b2dd15e30ded1e561fd88832b9b6e808dd3ac69d39df75878d77ef93bb3bb8d",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "3b2dd15e30ded1e561fd88832b9b6e808dd3ac69d39df75878d77ef93bb3bb8d",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py",
+      "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py"
+    },
+    {
+      "exported_sha256": "6c0ceeef64673d9b386073595c73a8f5111a71a8ce84cd5f8f613ddc2cb9f89f",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "6c0ceeef64673d9b386073595c73a8f5111a71a8ce84cd5f8f613ddc2cb9f89f",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py",
+      "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_adjoint_supports.py"
+    },
+    {
+      "exported_sha256": "312926589faf74e2e793ed1008816f0a2aa504ba025a2b05f0fecdd3b5b97091",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "312926589faf74e2e793ed1008816f0a2aa504ba025a2b05f0fecdd3b5b97091",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_integral_models.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_integral_models.py",
+      "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_integral_models.py"
+    },
+    {
+      "exported_sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "b9d24e52fc7829acafbe47944ff711af6955596005d684c7bbb6997865cd0290",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py",
+      "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_polygon_functor.py"
+    },
+    {
+      "exported_sha256": "3883ec8aed7a55537ed0d08bb01da7921d6b6fce50301d5f3ef54bd722e57f63",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "3883ec8aed7a55537ed0d08bb01da7921d6b6fce50301d5f3ef54bd722e57f63",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/ADJOINT_SUPPORT_TESTS.json",
+      "run_path": "ADJOINT_SUPPORT_TESTS.json",
+      "source_locator": "audit/rings/ADJOINT_SUPPORT_TESTS.json"
+    },
+    {
+      "exported_sha256": "8beb60cd5027fc1ff626bfd35c3808e86d0e293e8e3fd6a7c9c4b1bcbbb1259c",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "8beb60cd5027fc1ff626bfd35c3808e86d0e293e8e3fd6a7c9c4b1bcbbb1259c",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/INTEGRAL_MODEL_TESTS.json",
+      "run_path": "INTEGRAL_MODEL_TESTS.json",
+      "source_locator": "audit/rings/INTEGRAL_MODEL_TESTS.json"
+    },
+    {
+      "exported_sha256": "5f72802811ff457176665b6a49977924f90a1e0e2a63a90a8fbb2d47374dc19f",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "5f72802811ff457176665b6a49977924f90a1e0e2a63a90a8fbb2d47374dc19f",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/inputs/POLYGON_FUNCTOR_TESTS.json",
+      "run_path": "POLYGON_FUNCTOR_TESTS.json",
+      "source_locator": "audit/rings/POLYGON_FUNCTOR_TESTS.json"
+    }
+  ],
+  "owner": "regular_figures",
+  "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P24/PRIOR_RUN.json",
+  "prior_run_date": "2026-12-03T16:21:57.527756+00:00",
+  "prior_status": "PASS",
+  "program_aliases": [
+    {
+      "sha256": "3b2dd15e30ded1e561fd88832b9b6e808dd3ac69d39df75878d77ef93bb3bb8d",
+      "source_locator": "audit/rings/VOL_IV_B_COMBINATORIAL_papers_run_ring_checks.py"
+    }
+  ],
+  "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+  "run_id": "P24",
+  "runtime": "Python3; standard library only",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+}

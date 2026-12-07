@@ -1,0 +1,118 @@
+{
+  "category": "metadata exporter or validator",
+  "command": "python -I build_inventory.py",
+  "expected_outputs": [
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stdout",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/P14.stdout.txt"
+    },
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stderr",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/P14.stderr.txt"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "inventory_summary.json",
+      "original_expected_locator": "audit/ring_notes/inventory_summary.json",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/files/inventory_summary.json"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "claim_inventory.json",
+      "original_expected_locator": "audit/ring_notes/claim_inventory.json",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/files/claim_inventory.json"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "claim_inventory.tsv",
+      "original_expected_locator": "audit/ring_notes/claim_inventory.tsv",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/files/claim_inventory.tsv"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "ledger_topic_candidates.json",
+      "original_expected_locator": "audit/ring_notes/ledger_topic_candidates.json",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/files/ledger_topic_candidates.json"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "stdout",
+      "original_expected_locator": "audit/ring_notes/inventory_summary.json",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/expected/files/stdout"
+    }
+  ],
+  "inputs": [
+    {
+      "exported_sha256": "6d7a6677a309a0dc667a3148ab580426a6aeb8a3567fe6d66603916b4311e37f",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "6d7a6677a309a0dc667a3148ab580426a6aeb8a3567fe6d66603916b4311e37f",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/inputs/build_inventory.py",
+      "run_path": "build_inventory.py",
+      "source_locator": "audit/ring_notes/build_inventory.py"
+    },
+    {
+      "exported_sha256": "9b6eb8f30ba1cd6577a26029e1b2dde97131c20af052e2125fb26c722de4087f",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "9b6eb8f30ba1cd6577a26029e1b2dde97131c20af052e2125fb26c722de4087f",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/inputs/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json",
+      "source_locator": "audit/ring_notes/VOL_IV_B_COMBINATORIAL_papers_SOURCE_LOCATORS.json"
+    },
+    {
+      "exported_sha256": "45cb075e55a7dc5c1552b194bfe8a830ce27f134535e65e2de853d3b8dea1272",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "45cb075e55a7dc5c1552b194bfe8a830ce27f134535e65e2de853d3b8dea1272",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/inputs/reading_manifest.json",
+      "run_path": "reading_manifest.json",
+      "source_locator": "audit/ring_notes/reading_manifest.json"
+    },
+    {
+      "exported_sha256": "98bce4155db6f330fc2bf1a62e6dfbec541e1ea8e938bfd1b7b39c09f09dc00e",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "98bce4155db6f330fc2bf1a62e6dfbec541e1ea8e938bfd1b7b39c09f09dc00e",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/inputs/cote83_manifest.json",
+      "run_path": "cote83_manifest.json",
+      "source_locator": "audit/ring_notes/cote83_manifest.json"
+    },
+    {
+      "exported_sha256": "f39ff05d9017b5771b34102d3e6ab22b7b0fc56a5e9eb933c50f1d00821df482",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "f39ff05d9017b5771b34102d3e6ab22b7b0fc56a5e9eb933c50f1d00821df482",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/records/audit/ring_notes/working_cote70.md",
+      "run_path": "working_cote70.md",
+      "source_locator": "audit/ring_notes/working_cote70.md"
+    },
+    {
+      "exported_sha256": "41c10f27e445ea2be835e0d825fee545bc46f669996e8b2fd3a26e06b580c3ec",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "41c10f27e445ea2be835e0d825fee545bc46f669996e8b2fd3a26e06b580c3ec",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/records/audit/ring_notes/working_cote72.md",
+      "run_path": "working_cote72.md",
+      "source_locator": "audit/ring_notes/working_cote72.md"
+    },
+    {
+      "exported_sha256": "5c2b69a31b6f2e0009e7d153c86aefb92a393b55d0618e5fec2fada54f0b25c7",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "5c2b69a31b6f2e0009e7d153c86aefb92a393b55d0618e5fec2fada54f0b25c7",
+      "repository_path": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/records/audit/ring_notes/working_cote78.md",
+      "run_path": "working_cote78.md",
+      "source_locator": "audit/ring_notes/working_cote78.md"
+    }
+  ],
+  "owner": "regular_figures",
+  "prior_run": "predeposit/LOCAL-regular_figures/v0-predeposit/checks/programs/P14/PRIOR_RUN.json",
+  "prior_run_date": "2026-12-03T16:21:37.331738+00:00",
+  "prior_status": "PASS",
+  "program_aliases": [
+    {
+      "sha256": "6d7a6677a309a0dc667a3148ab580426a6aeb8a3567fe6d66603916b4311e37f",
+      "source_locator": "audit/ring_notes/build_inventory.py"
+    }
+  ],
+  "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+  "run_id": "P14",
+  "runtime": "Python3; standard library only",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv."
+}

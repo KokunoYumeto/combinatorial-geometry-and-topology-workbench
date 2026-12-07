@@ -1,0 +1,357 @@
+{
+  "reviewer": "/root/trace_source_audit",
+  "method": "PDF pages rendered with PyMuPDF 1.5x and actually opened with view_image; only opened pages listed.",
+  "images": [
+    {
+      "source_key": "McMullen",
+      "one_based_pdf_page": 27,
+      "temporary_image_path": "/tmp/paper2_source_audit/McMullen/images/pdf_page_027.png",
+      "sha256": "e11812b5dbe9c38efc940c83cc14ee495e4e3952d09f6cd77f09178d1e029587",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "McMullen",
+      "one_based_pdf_page": 28,
+      "temporary_image_path": "/tmp/paper2_source_audit/McMullen/images/pdf_page_028.png",
+      "sha256": "acbf95f51795479f78feb7c89f34d3e914049427cb40409200d89388cbabb800",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "McMullen",
+      "one_based_pdf_page": 29,
+      "temporary_image_path": "/tmp/paper2_source_audit/McMullen/images/pdf_page_029.png",
+      "sha256": "ed843ee24a4c19335dd8eca54446124702a15e1f6d5f9c10bec2bf484179b3df",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Liu",
+      "one_based_pdf_page": 2,
+      "temporary_image_path": "/tmp/paper2_source_audit/Liu/images/pdf_page_002.png",
+      "sha256": "03b13c8d49380e7a4577af2196926602cb6e7e1946ef851843633c4093eb0013",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Liu",
+      "one_based_pdf_page": 5,
+      "temporary_image_path": "/tmp/paper2_source_audit/Liu/images/pdf_page_005.png",
+      "sha256": "652662fb1dac60dfe905a6afa1056073753622708c5f83c759a198fb9349e1e5",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Liu",
+      "one_based_pdf_page": 8,
+      "temporary_image_path": "/tmp/paper2_source_audit/Liu/images/pdf_page_008.png",
+      "sha256": "aeb497070f60feb3e4ed8d35fcbe56d4488a1b361269c388527ddbcb472cbc23",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Liu",
+      "one_based_pdf_page": 9,
+      "temporary_image_path": "/tmp/paper2_source_audit/Liu/images/pdf_page_009.png",
+      "sha256": "bfc446ed236a514383fc54028aec49a66f029e4e49e2990d81cb092e307e7297",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Liu",
+      "one_based_pdf_page": 16,
+      "temporary_image_path": "/tmp/paper2_source_audit/Liu/images/pdf_page_016.png",
+      "sha256": "fb2810c463fe6c2f3e0ce7e15c8614a2926eb6a909311c1bf585587f398cfde4",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Mondello_published",
+      "one_based_pdf_page": 26,
+      "temporary_image_path": "/tmp/paper2_source_audit/Mondello_published/images/pdf_page_026.png",
+      "sha256": "095e25cdd3f9db205133adc34302d42e00abdfa536f802a7c418f0624736cf47",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Mondello_published",
+      "one_based_pdf_page": 27,
+      "temporary_image_path": "/tmp/paper2_source_audit/Mondello_published/images/pdf_page_027.png",
+      "sha256": "c2995d6a12753ab3f6603dd40f335a783576e481aa583419e7070e6a687cd824",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Mondello_published",
+      "one_based_pdf_page": 28,
+      "temporary_image_path": "/tmp/paper2_source_audit/Mondello_published/images/pdf_page_028.png",
+      "sha256": "cf02696bae0a16fe6a010e4ede4e3076e4eb76b674bc0676cd494662915b0502",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Mondello_published",
+      "one_based_pdf_page": 29,
+      "temporary_image_path": "/tmp/paper2_source_audit/Mondello_published/images/pdf_page_029.png",
+      "sha256": "1242e51e54e6e423b15d64ba536d2ed11a61318079e8d07e6d36c31d5ddf1117",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Mondello_published",
+      "one_based_pdf_page": 30,
+      "temporary_image_path": "/tmp/paper2_source_audit/Mondello_published/images/pdf_page_030.png",
+      "sha256": "b3f3343c318a13dca59edd4c3dab3a533e0b883c15b93cfd805bfb1cd8b4d120",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Mondello_published",
+      "one_based_pdf_page": 32,
+      "temporary_image_path": "/tmp/paper2_source_audit/Mondello_published/images/pdf_page_032.png",
+      "sha256": "8b4ed199b5b573493fd14c6bfc16c603b1e38d8d56c3eb88f1d5ee2b5487872b",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Mondello_published",
+      "one_based_pdf_page": 33,
+      "temporary_image_path": "/tmp/paper2_source_audit/Mondello_published/images/pdf_page_033.png",
+      "sha256": "aff32c5771ea5101d83469fc4f9308065bb12b08133bb2aff6cd4066506a3be0",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "ElEmamSagman_pdf",
+      "one_based_pdf_page": 1,
+      "temporary_image_path": "/tmp/paper2_source_audit/ElEmamSagman_pdf/images/pdf_page_001.png",
+      "sha256": "cbfca45893c27ff59a8557752aa064534ad2dac665b48dd40eaa2dd66f711014",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "ElEmamSagman_pdf",
+      "one_based_pdf_page": 9,
+      "temporary_image_path": "/tmp/paper2_source_audit/ElEmamSagman_pdf/images/pdf_page_009.png",
+      "sha256": "db1485c934d831fb797a70e5b5d38ffa3902650a095cf98b1ea425d799a14afd",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 1,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_001.png",
+      "sha256": "dc366d820f6ac9d821a4c57d064d6c11f55b612fa3ac3f88b338ac3d5184d058",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 16,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_016.png",
+      "sha256": "fed3726dea96a94335d9f9cd3234fcdab41c8ab0a14d9664978a15b9878dc188",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 18,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_018.png",
+      "sha256": "420e743d003bdf8320443850e37a205edcd1648bd2208f55dc54527a6251ba69",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 19,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_019.png",
+      "sha256": "8a460e15f952cd3394557ad27c3d7759dc2be8f96ba67aed86d3e724cc4a8b27",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 20,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_020.png",
+      "sha256": "39dd8da2c621c05ec6ece9d686c13bf24e1fbb339f32fe37264aaf0629f672f3",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 65,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_065.png",
+      "sha256": "6be196c71ec548af0c018462da87f5031f2a3e6d3beea871b550d8cf11851918",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 66,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_066.png",
+      "sha256": "54da2f0193b5bb146559b40e5fd6442603adb627ec41e61562b2ddb93647d544",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 67,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_067.png",
+      "sha256": "bf02456a1ba27e034e00339ab6275dc344a0ef92b04664d6363d067e738e1674",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 68,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_068.png",
+      "sha256": "f47261884e0c88597bc57c96b946b7b5431e5c2308f5d5faf78e9919f1f4579a",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 69,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_069.png",
+      "sha256": "9561d0743efc9a874428101e6d7d0d9da8e843736404882cc3904e443600cf30",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 75,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_075.png",
+      "sha256": "27fa9fe83d8dd418cd33db48bdb642eacd7e415613ac1b173bd14b959285c501",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 76,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_076.png",
+      "sha256": "4e85e454104087480fad6043acab092abcd4cb2b0a5b4edab9c33ef933c508d5",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 77,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_077.png",
+      "sha256": "f9b9a8ea2160c350bacd5bd295192c888db950d90b881edbe9c1171e7b3cb9a4",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 78,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_078.png",
+      "sha256": "f0f433163d09e7c47898fce38553e7df5f8d5cc4df92b8a0c2497e03ec6a45f7",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 79,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_079.png",
+      "sha256": "ea790d3278d3beb0ef780db102ac3ecd68875d4ce26d1e4871302945779959ad",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 80,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_080.png",
+      "sha256": "249c40f8c6518c5149808e5f1e9668efb144135bb49f1a4d3fcab1f2e2533b0e",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 81,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_081.png",
+      "sha256": "6e6bff90f9574b1d485fc8ad7d613b5c4bf62140886f4587d45fe62ab48f333f",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Grothendieck67",
+      "one_based_pdf_page": 82,
+      "temporary_image_path": "/tmp/paper2_source_audit/Grothendieck67/images/pdf_page_082.png",
+      "sha256": "e660180991016527329874b117bcfe9c2db8819b0b9171c03a4964262209e812",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Firat_published",
+      "one_based_pdf_page": 12,
+      "temporary_image_path": "/tmp/paper2_source_audit/Firat_published/images/pdf_page_012.png",
+      "sha256": "0feacd84bba9137508ad94d188b3f82ef765dad31fc313d0a015bae0071b9881",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Firat_published",
+      "one_based_pdf_page": 13,
+      "temporary_image_path": "/tmp/paper2_source_audit/Firat_published/images/pdf_page_013.png",
+      "sha256": "8e0d1a015b9a3ca0c2c04440a450d348c47a7f068c059da14c9e87ce1de6d58a",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Firat_published",
+      "one_based_pdf_page": 14,
+      "temporary_image_path": "/tmp/paper2_source_audit/Firat_published/images/pdf_page_014.png",
+      "sha256": "f83066ed42b85ddacdbc79184691753a3c7dafb8ce6f15fc14ef0d921f295a39",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Firat_published",
+      "one_based_pdf_page": 15,
+      "temporary_image_path": "/tmp/paper2_source_audit/Firat_published/images/pdf_page_015.png",
+      "sha256": "e0804e37baa18c36fccf7be5914da5e6f690a35ec2e6a36cd41f27f0a3121de4",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Firat_published",
+      "one_based_pdf_page": 50,
+      "temporary_image_path": "/tmp/paper2_source_audit/Firat_published/images/pdf_page_050.png",
+      "sha256": "89ec56913edc5250678215f3fb67461331d8c0ab1df1e09342432a57d029447a",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "HadaszJaskolski_pdf",
+      "one_based_pdf_page": 4,
+      "temporary_image_path": "/tmp/paper2_source_audit/HadaszJaskolski_pdf/images/pdf_page_004.png",
+      "sha256": "fa31b6c4c50eee326184955e341497fb12089c20e57c0a19a581bea925fefb11",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "HadaszJaskolski_pdf",
+      "one_based_pdf_page": 6,
+      "temporary_image_path": "/tmp/paper2_source_audit/HadaszJaskolski_pdf/images/pdf_page_006.png",
+      "sha256": "b68b9ce91b12440aca6b96c02c643b812dc4d991f87841e8ca634d519028b8b8",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "HadaszJaskolski_pdf",
+      "one_based_pdf_page": 7,
+      "temporary_image_path": "/tmp/paper2_source_audit/HadaszJaskolski_pdf/images/pdf_page_007.png",
+      "sha256": "dd78d566ebad65170721ea6c3d3015798abdae7906117b0e33d73a4ca950ecd1",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "CostelloZwiebach_pdf",
+      "one_based_pdf_page": 13,
+      "temporary_image_path": "/tmp/paper2_source_audit/CostelloZwiebach_pdf/images/pdf_page_013.png",
+      "sha256": "d71877951b5a53c3452a614c29f4e630f9d814c688ad1725b37f605656b5d98b",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "CostelloZwiebach_pdf",
+      "one_based_pdf_page": 14,
+      "temporary_image_path": "/tmp/paper2_source_audit/CostelloZwiebach_pdf/images/pdf_page_014.png",
+      "sha256": "5762a7087bff15fec6482b5a151cceb0a000e3759c8c15275663bf48444da839",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "CostelloZwiebach_pdf",
+      "one_based_pdf_page": 15,
+      "temporary_image_path": "/tmp/paper2_source_audit/CostelloZwiebach_pdf/images/pdf_page_015.png",
+      "sha256": "7d1fbd06d1c51f08d5b686c76de75ed22710051ea0c7dd60ec8a33ab1dc4ed07",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "CostelloZwiebach_pdf",
+      "one_based_pdf_page": 23,
+      "temporary_image_path": "/tmp/paper2_source_audit/CostelloZwiebach_pdf/images/pdf_page_023.png",
+      "sha256": "b3794235d001ff0172cc463aadcbe51b4001011021520200cedfd8e5c8ff93f7",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "FiratTadpole_pdf",
+      "one_based_pdf_page": 24,
+      "temporary_image_path": "/tmp/paper2_source_audit/FiratTadpole_pdf/images/pdf_page_024.png",
+      "sha256": "d6c1804774e3d1b51fcc17820b672c8e9f245ce1fc24312a44c1773c21dd75a0",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "FiratTadpole_pdf",
+      "one_based_pdf_page": 25,
+      "temporary_image_path": "/tmp/paper2_source_audit/FiratTadpole_pdf/images/pdf_page_025.png",
+      "sha256": "780532724f1b4317a784057ba6844231f52985e14306ad5e58ab4df05339da9c",
+      "actually_viewed": true
+    },
+    {
+      "source_key": "Liu",
+      "one_based_pdf_page": 13,
+      "temporary_image_path": "/tmp/paper2_source_audit/Liu/images/pdf_page_013.png",
+      "sha256": "9ce8f87074f35aea716d5ff7a6d5d2925edaaf8923b6253772a442542d26c98b",
+      "actually_viewed": true
+    }
+  ],
+  "finalized_utc": "2026-12-07T01:02:15.106426+00:00"
+}

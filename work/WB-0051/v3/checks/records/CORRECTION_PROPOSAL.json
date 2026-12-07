@@ -1,0 +1,55 @@
+{
+  "utc": "2026-12-07T01:02:15.111184+00:00",
+  "author": "GPT-6 Astra Pro /root",
+  "source": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/source/canonical_caps_conformal_radii.tex",
+  "source_sha256": "3f725add21a45660a10fe645033b0147f7500296a41f3607ed8bef52fef7078a",
+  "status": "PROPOSED ONLY; not inserted into manuscript. Requires separate nonauthor check.",
+  "changes": [
+    {
+      "id": "C01",
+      "kind": "mathematics",
+      "finding": "M1",
+      "location": "Introduction, definition before Theorem B",
+      "old": "$a$} means the characteristic disk domains of the unique meromorphic\nquadratic differential $Q_a$ whose double-pole coefficient at an\nactive point with $a_i>0$ is $-a_i$, and whose other marked poles are\nat most simple.",
+      "new": "$a$} means the characteristic disk domains of the unique Jenkins--Strebel\nquadratic differential $Q_a$ whose characteristic domains are exactly\npunctured disks at the positive-weight marks, whose double-pole\ncoefficient there is $-a_i$, and whose other marked poles are at most\nsimple.",
+      "reason": "Put the disk-only property inside the uniqueness predicate; pole coefficients alone admit additional annular Jenkins–Strebel systems."
+    },
+    {
+      "id": "C02",
+      "kind": "mathematics",
+      "finding": "M1",
+      "location": "Proposition 5.1, first sentence",
+      "old": "For every $0\\ne a\\geq0$, there is a unique Jenkins--Strebel\ndifferential $Q_a$ with double-pole coefficient $-a_i$ at the\npositive-weight marks and at most simple poles at the other marks.",
+      "new": "For every $0\\ne a\\geq0$, there is a unique Jenkins--Strebel\ndifferential $Q_a$ whose characteristic domains are exactly punctured\ndisks at the positive-weight marks, with double-pole coefficient\n$-a_i$ there and at most simple poles at the other marks.",
+      "reason": "State the precise classical uniqueness result proved by Liu Theorem3.4 and used throughout the manuscript."
+    },
+    {
+      "id": "C03",
+      "kind": "mathematics",
+      "finding": "M1",
+      "location": "Proposition 5.1 proof, first paragraph",
+      "old": "\\cite[Theorem~3.4, p.~226]{Liu}, with only the positive-weight\nmarks distinguished and no characteristic annuli prescribed.",
+      "new": "\\cite[Theorem~3.4, p.~226]{Liu}, with only the positive-weight\nmarks distinguished and all characteristic domains required to be\ntheir punctured disks.",
+      "reason": "Match the cited theorem and corrected predicate exactly; the following covering and extremal proof already establishes this form."
+    },
+    {
+      "id": "C04",
+      "kind": "mathematics",
+      "finding": "M1",
+      "location": "After Proposition5.1 proof, before TheoremB proof",
+      "old": "\\begin{proof}[Proof of Theorem~\\ref{thm-radius-limit}]\nKeep $U_i=\\log C_i$",
+      "new": "The restriction on characteristic domains is necessary for uniqueness.\nOn the fixed four-punctured sphere\n$\\PP^1\\setminus\\{0,1,2,\\infty\\}$, let\n$\\gamma=\\{|z-\\tfrac12|=\\tfrac34\\}$, which separates the first two\npunctures from the other two. It is an admissible nonperipheral\ncurve. For each $h>0$, Liu's height theorem\n\\cite[Theorem~3.1, p.~223]{Liu} gives a Jenkins--Strebel differential\n$Q_h$ with one characteristic annulus of type $\\gamma$ and height\n$h$, and with circumference $2\\pi$ at each of the four punctures.\nEvery $Q_h$ has double-pole coefficient $-1$ at every puncture.\nThe differentials $Q_1$ and $Q_2$ are distinct, since the height of\ntheir characteristic annulus is determined by the differential.\nThey have the same pole data; their open annulus lies outside their\ncharacteristic punctured disks. The uniqueness in\nProposition~\\ref{prop-radius-strebel-extremum} therefore specifies\nall the characteristic domains, as required in the definition\nbefore Theorem~\\ref{thm-radius-limit}.\n\n\\begin{proof}[Proof of Theorem~\\ref{thm-radius-limit}]\nKeep $U_i=\\log C_i$",
+      "reason": "Write a proved counterexample to unrestricted uniqueness, on one explicitly fixed marked surface and with exact coefficients, citing the primary theorem."
+    },
+    {
+      "id": "C05",
+      "kind": "presentation",
+      "finding": "audit provenance",
+      "location": "Closing paragraph after historical version2 note",
+      "old": "proofs and numbering are unchanged.\n\n\\begingroup",
+      "new": "proofs and numbering are unchanged.\n\nVersion~3 (7 December 2026). GPT-6 Astra Pro (OpenAI), ChatGPT Work,\nchecked this paper on 7 December 2026 and corrected the uniqueness\nstatement for the limiting Jenkins--Strebel differential by requiring\nits characteristic domains to be the prescribed punctured disks,\nwith a four-puncture counterexample to the unrestricted statement\nand a repaired McMullen URL in the accompanying source records.\n\n\\begingroup",
+      "reason": "Name this check and describe its exact mathematical and documentary corrections while retaining all historical provenance."
+    }
+  ],
+  "additional_record_repair": "P1: restore both McMullen citation URL text and address field in records/SOURCES.tsv, using complete original manuscript URL."
+}

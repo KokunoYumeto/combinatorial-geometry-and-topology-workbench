@@ -1,0 +1,9 @@
+# Canonical caps are determined by their conformal radii, which fill the strict support domain
+
+WB-0051, version 3: [hexagon:2612.00008v3](https://hexagonmath.org/2612.00008v3), deposited 7 December 2026. Earlier versions are in [`../v2`](../v2/README.md).
+
+Grothendieck's notes on conformal surgery ask how canonical caps depend on geodesic boundary lengths and which tangent data arise by gluing their boundary circles. Starting from Mondello's infinite-grafting theorem, we prove that the logarithms of the full cap radii are global analytic coordinates: their domain is exactly the intersection of the strict support inequalities for disjoint pointed conformal disks. A positive energy identity gives the symmetric positive definite Jacobian, and a uniform area estimate proves surjectivity. The same estimate identifies every diverging length limit with the weighted Jenkins-Strebel disks; the weights are squared lengths, including limits with zero weights. For every stable gluing graph we obtain the exact joint domain of edge tensors and external cap radii. The image is proper, its inclusion in the full nonzero tensor fiber is a homotopy equivalence, and the surgery map is not proper to that unrestricted fiber. Explicit three-puncture examples give sharp tensor bounds and the symmetric orange limit.
+
+Version 3 (7 December 2026): Proposition 5.1 and the definition before Theorem B now require the characteristic domains of the limiting Jenkins-Strebel differential to be the prescribed punctured disks; the pole-data-only uniqueness of version 2 is refuted by a four-punctured-sphere counterexample. The main theorems are unchanged.
+
+Files: the paper (`canonical_caps_conformal_radii.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

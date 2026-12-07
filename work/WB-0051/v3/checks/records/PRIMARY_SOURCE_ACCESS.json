@@ -1,0 +1,480 @@
+{
+  "reviewer": "/root/trace_source_audit",
+  "model": "GPT-6 Astra Pro",
+  "mode": "not separately exposed",
+  "effort": "not separately exposed",
+  "retrievals": [
+    {
+      "key": "CostelloZwiebach_pdf",
+      "requested_url": "https://arxiv.org/pdf/1909.00033v1",
+      "started_utc": "2026-12-07T00:50:08.314720+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/1909.00033v1",
+      "content_type": "application/pdf",
+      "path": "/tmp/paper2_source_audit/CostelloZwiebach_pdf/source.pdf",
+      "bytes": 378530,
+      "sha256": "8cb31b4c3dff3bcf1d9a90c9907a4235754d4f26f074fa9e4ae733ef829551d2",
+      "ended_utc": "2026-12-07T00:50:12.022007+00:00"
+    },
+    {
+      "key": "CostelloZwiebach_src",
+      "requested_url": "https://arxiv.org/src/1909.00033v1",
+      "started_utc": "2026-12-07T00:49:44.014148+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/src/1909.00033v1",
+      "content_type": "application/gzip",
+      "path": "/tmp/paper2_source_audit/CostelloZwiebach_src/source.bin",
+      "bytes": 80075,
+      "sha256": "012c81c801193ef599dd98f1bdba4c4de6288144a82fa9fb62de9cd68ff0c9f5",
+      "extracted_files": [
+        {
+          "path": "/tmp/paper2_source_audit/CostelloZwiebach_src/extracted/2hex.eps",
+          "bytes": 24229,
+          "sha256": "f120da239f32f789669559f91fb30c128f8413fd4da6e300825e5a866239445a"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/CostelloZwiebach_src/extracted/HVertex.eps",
+          "bytes": 44624,
+          "sha256": "3b4a9a769af067b1cab4d64631967c429558aad5d41012c08599559cd44ed12c"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/CostelloZwiebach_src/extracted/fdiag.eps",
+          "bytes": 7092,
+          "sha256": "c7ffca0be6dd2a9a0df8be03e1775c0f8c66cf782c69756446d32374c10ad211"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/CostelloZwiebach_src/extracted/fig2nhole.eps",
+          "bytes": 7019,
+          "sha256": "a1c7f2eb08c7f30aff2f61d48867eaf9286a2045bcc41e278a684e7e23d81c68"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/CostelloZwiebach_src/extracted/fig3coll.eps",
+          "bytes": 38086,
+          "sha256": "9ee1b4bdf57003b8a3298be081a6117d6892df631d3b8c35a7d86a9abd5388c8"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/CostelloZwiebach_src/extracted/fig3hole.eps",
+          "bytes": 16564,
+          "sha256": "0cee89fce52947c4ca11efb56d9cdb0a954f2519f5d8750179268a8c02fbde77"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/CostelloZwiebach_src/extracted/figsection.eps",
+          "bytes": 27766,
+          "sha256": "cbaa60004451c12f443c1a86e9368465864fe428df0d218fdc517e8741d95d7e"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/CostelloZwiebach_src/extracted/hyper_vertices.tex",
+          "bytes": 97281,
+          "sha256": "a7dacb47dc6cb55ef0e037447dd5f60039cf38ebd6f3555e729daccafb390e79"
+        }
+      ],
+      "ended_utc": "2026-12-07T00:49:48.857757+00:00"
+    },
+    {
+      "key": "ElEmamSagman_pdf",
+      "requested_url": "https://arxiv.org/pdf/2410.06175v2",
+      "started_utc": "2026-12-07T00:50:08.315440+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/2410.06175v2",
+      "content_type": "application/pdf",
+      "path": "/tmp/paper2_source_audit/ElEmamSagman_pdf/source.pdf",
+      "bytes": 456691,
+      "sha256": "bce4ff4e32fdd32b2e7b8eceed98204fd8df8d80d93758d8bd4fda211aef3b1f",
+      "ended_utc": "2026-12-07T00:50:12.014269+00:00"
+    },
+    {
+      "key": "ElEmamSagman_src",
+      "requested_url": "https://arxiv.org/src/2410.06175v2",
+      "started_utc": "2026-12-07T00:49:44.015001+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/src/2410.06175v2",
+      "content_type": "application/gzip",
+      "path": "/tmp/paper2_source_audit/ElEmamSagman_src/source.bin",
+      "bytes": 24811,
+      "sha256": "7e332b3f8ced083cc6d31450d776f3154766e6653de2f0a327c9113513665dab",
+      "extracted_files": [
+        {
+          "path": "/tmp/paper2_source_audit/ElEmamSagman_src/extracted/00README.json",
+          "bytes": 293,
+          "sha256": "25802e2f516e7b0149772c6606551c1c1f4688cf0dd87ddb734d012e914edb50"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/ElEmamSagman_src/extracted/bibliography.bib",
+          "bytes": 7744,
+          "sha256": "65ce8c6ab890351ee92fb2da99e8c83816ede83b1f7396608d57dfbb7acd2838"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/ElEmamSagman_src/extracted/main.bbl",
+          "bytes": 25207,
+          "sha256": "0922438dac273ad7b2e4adf4cb3776afda3ea432702d2d9a13448dd0351dd940"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/ElEmamSagman_src/extracted/main.tex",
+          "bytes": 64713,
+          "sha256": "acbc6173784fb5fe9c749244ddc3474f1996b89a3ee4f6a0002681071e94ff61"
+        }
+      ],
+      "ended_utc": "2026-12-07T00:49:48.608120+00:00"
+    },
+    {
+      "key": "FiratTadpole_src",
+      "requested_url": "https://arxiv.org/src/2306.08599v2",
+      "started_utc": "2026-12-07T00:55:39.654690+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/src/2306.08599v2",
+      "content_type": "application/gzip",
+      "path": "/tmp/paper2_source_audit/FiratTadpole_src/source.bin",
+      "bytes": 3620357,
+      "sha256": "5d95bbfcb76ec6cf3a47f08b9f4ef1350e8ded5c9785bbe227fe7e6c49c3af2b",
+      "extracted_files": [
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/Tir.jpg",
+          "bytes": 95738,
+          "sha256": "fda98b6cdcd2e13c9be55badef3ad7acd437c6efb14032fb6cfe09401f69bb80"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/Trn.jpg",
+          "bytes": 107676,
+          "sha256": "2ad31978edef8f42d379ee93587245e0231dc3097d9d0c6b0b222cb7c061868e"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/Trn.pdf",
+          "bytes": 901493,
+          "sha256": "728d0ba2fa3cee86d3cb72858947dce7eb4fa12844968ceb3d4366c4578c657a"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/Vwp.pdf",
+          "bytes": 56732,
+          "sha256": "c13adf7e47f29cbbeac12e36ca719f3ff3dcb346208596026b7a3d75fc9caa84"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/accplot0.pdf",
+          "bytes": 709829,
+          "sha256": "6d17360aa3b14464cf238337015608c89eab28acb94341e29a12fc003e4eb127"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/accplots.pdf",
+          "bytes": 821818,
+          "sha256": "4c30250a0389beb7297177306146e51190b294cbf0894edbe9be33cb37613ea1"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/conv_t0l0.pdf",
+          "bytes": 79526,
+          "sha256": "7a10059093e9678a26bac9aee244074754e825aa82d8552ab31d549cfc5312f5"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/conv_tel0.pdf",
+          "bytes": 100313,
+          "sha256": "26ad4f3c5602fc88b7c546ea95e3ced4d5643de82481f167095f1cc64864ed9c"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/conv_tels.pdf",
+          "bytes": 102257,
+          "sha256": "64cd642447a45cdcd2fe3420b2735069832c38a116e7b8850e5e22d1cf650090"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/hist0.pdf",
+          "bytes": 61320,
+          "sha256": "e060073ae68dc4f0638d39ffdfffbc6d2eecf4e1f055065289cace7a35fd2d93"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/histacc0.pdf",
+          "bytes": 63106,
+          "sha256": "18f5ff35d32347cc98b0571f992507c9d1a4519d159fa2b9c059dda14380b732"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/histaccs.pdf",
+          "bytes": 63608,
+          "sha256": "1f50f7dd543bdd63125bb4e01750a42370ec211ca79fb3f5f752bc7dec605c57"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/hists.pdf",
+          "bytes": 61559,
+          "sha256": "86b61c3c0f997f1e9ee20290b3019efb7817cf085bb3a33cd24a04712384483f"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/len_prog.pdf",
+          "bytes": 106498,
+          "sha256": "4cebb43b3112c447a71cfbecd59e7d96caa6ead1252a4e05fa61f8540ce0bea3"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/schwinger_circ.pdf",
+          "bytes": 181384,
+          "sha256": "5b5a8f2b64ae8265d37cc98ba09435f2111209619b571f31feffcc8afe69fa1a"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/schwinger_feyn.pdf",
+          "bytes": 164948,
+          "sha256": "3ec9d26b295304c15f7f0b817af0239724b78bd9dc161f11d9a350c73c003d4f"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/vertex.pdf",
+          "bytes": 95175,
+          "sha256": "6f63e45e09f33f984751142ee569600926b770b4a674072036b1470430c03ff8"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/figs/vertex_prog.pdf",
+          "bytes": 66101,
+          "sha256": "217c5b6c631e6549e4f1ed0a3ebc2b33ff14ee07a1a8c517fabf6abd40847026"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/lame.tex",
+          "bytes": 143976,
+          "sha256": "8ed8155ec7ff29ad7832c340997ac482ddb89aa18e308a98bd8d81716144bd6d"
+        }
+      ],
+      "ended_utc": "2026-12-07T00:55:52.414393+00:00"
+    },
+    {
+      "key": "Firat_pdf",
+      "requested_url": "https://arxiv.org/pdf/2302.12843v2",
+      "started_utc": "2026-12-07T00:50:08.315913+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/2302.12843v2",
+      "content_type": "application/pdf",
+      "path": "/tmp/paper2_source_audit/Firat_pdf/source.pdf",
+      "bytes": 1320305,
+      "sha256": "1519c09d84d5198fefc062c9499521b75938143e5f7579532ed1f98b653c2767",
+      "ended_utc": "2026-12-07T00:50:12.055405+00:00"
+    },
+    {
+      "key": "Firat_published",
+      "requested_url": "https://link.springer.com/content/pdf/10.1007/JHEP05(2023)186.pdf",
+      "started_utc": "2026-12-07T00:50:12.022393+00:00",
+      "status": 200,
+      "resolved_url": "https://link.springer.com/content/pdf/10.1007/JHEP05(2023)186.pdf?error=cookies_not_supported&code=13a823e7-a518-40a1-ae6d-442b086f1962",
+      "content_type": "application/pdf",
+      "path": "/tmp/paper2_source_audit/Firat_published/source.pdf",
+      "bytes": 947274,
+      "sha256": "b07db6df8d5c696e5cd0ab9376c0bf6d0a7e51f236674744d04c2ef8b612d11f",
+      "ended_utc": "2026-12-07T00:50:27.442631+00:00"
+    },
+    {
+      "key": "Firat_src",
+      "requested_url": "https://arxiv.org/src/2302.12843v2",
+      "started_utc": "2026-12-07T00:49:44.015639+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/src/2302.12843v2",
+      "content_type": "application/gzip",
+      "path": "/tmp/paper2_source_audit/Firat_src/source.bin",
+      "bytes": 386215,
+      "sha256": "6571fd63bb87d2a819890a5a38fdc6786fde6a5be94dce5060b4bd6ee47fff98",
+      "extracted_files": [
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/WKB-short.tex",
+          "bytes": 215996,
+          "sha256": "14d835e01bd96df518e3ecab18ae87d60a23c2ecde29cfed94bf4d90cf8dd5bf"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/images/a_errors_im.pdf",
+          "bytes": 14256,
+          "sha256": "e88f105696c8c7dce24e1c276ec2a91fe95be4447d6db63f5f028414949ff301"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/images/a_errors_re.pdf",
+          "bytes": 14462,
+          "sha256": "24bb9a3945c61d1309b2b1267b3527af37e945d65aea081ca83848376b119a7f"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/images/contours.pdf",
+          "bytes": 175811,
+          "sha256": "6f4d02a4421f6b5dcc1a0569e5ae4852984664b1cc14b2d909a40d384b6e5994"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/images/errors_im.pdf",
+          "bytes": 15817,
+          "sha256": "37110831fa92ab3ac74428e8c624b7b9b5bd007c2b262b98744b1b0636805fd7"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/images/errors_re.pdf",
+          "bytes": 15944,
+          "sha256": "83e1e31697902387fb36fe906ed5c6f521cc3a586f6318279502353308a3930a"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/images/len_sum_errors.pdf",
+          "bytes": 13457,
+          "sha256": "2749f95c1f140fb126f1fdd6afc93b645777cfaea770c4ecd7e0691ca4879a74"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/images/mod_errors.pdf",
+          "bytes": 17809,
+          "sha256": "b7af0acf2a889f23a39cc3264aebab4c945126e32b8dbd52704e64cb2368f661"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/images/mod_errors_st.pdf",
+          "bytes": 15784,
+          "sha256": "299a6abfffa58a752b3ab36cee2dc36a419271fc18e536e0f8da68c129a0214c"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/images/mod_errors_su.pdf",
+          "bytes": 15959,
+          "sha256": "64dfffed741863efae07e87a287953bc0525423023e77dcdd98b40f6d4018ac3"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/images/mod_errors_xi.pdf",
+          "bytes": 15815,
+          "sha256": "c810a4756d45ff413c7520ca29b5ce7e66efef7c92c8dcb6369c5869b626c9e4"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/images/vertex.pdf",
+          "bytes": 130475,
+          "sha256": "0477349b64e2ff8e84a984c8d96b511cf886146083e5f2f64b1712dfdb06eb6b"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/utphys.bst",
+          "bytes": 21544,
+          "sha256": "c17efe921a0c7b4ab5027fb0a8c9cb756d359e038517694508118788ac14a54a"
+        }
+      ],
+      "ended_utc": "2026-12-07T00:49:48.939190+00:00"
+    },
+    {
+      "key": "Grothendieck67",
+      "requested_url": "https://grothendieck.umontpellier.fr/67.pdf",
+      "started_utc": "2026-12-07T00:49:48.939436+00:00",
+      "status": 200,
+      "resolved_url": "https://grothendieck.umontpellier.fr/67.pdf",
+      "content_type": "application/pdf",
+      "path": "/tmp/paper2_source_audit/Grothendieck67/source.pdf",
+      "bytes": 54021657,
+      "sha256": "69be60f7fe3f3456992dd71a60bce03b99dbc7ebc4c0a9497183e605b33586b8",
+      "ended_utc": "2026-12-07T00:49:55.769895+00:00"
+    },
+    {
+      "key": "HadaszJaskolski_pdf",
+      "requested_url": "https://arxiv.org/pdf/hep-th/0309267v1",
+      "started_utc": "2026-12-07T00:50:08.316495+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/hep-th/0309267v1",
+      "content_type": "application/pdf",
+      "path": "/tmp/paper2_source_audit/HadaszJaskolski_pdf/source.pdf",
+      "bytes": 166810,
+      "sha256": "5fc493a725249c6509a5880e1b351006010a2672dace8d6aaae06a4ded192a8d",
+      "ended_utc": "2026-12-07T00:50:12.022093+00:00"
+    },
+    {
+      "key": "HadaszJaskolski_src",
+      "requested_url": "https://arxiv.org/src/hep-th/0309267v1",
+      "started_utc": "2026-12-07T00:49:44.016167+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/src/hep-th/0309267v1",
+      "content_type": "application/gzip",
+      "path": "/tmp/paper2_source_audit/HadaszJaskolski_src/source.bin",
+      "bytes": 56427,
+      "sha256": "d4577c6a8565b37ec6a72e836670eadd9f538f876798f0a43368f335305474c0",
+      "extracted_files": [
+        {
+          "path": "/tmp/paper2_source_audit/HadaszJaskolski_src/extracted/3Hfin.tex",
+          "bytes": 42019,
+          "sha256": "0937f3829323fa762a4774500c25ae6ba5706f020c8e7e5942e4588f48db632f"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/HadaszJaskolski_src/extracted/fig1.eps",
+          "bytes": 69161,
+          "sha256": "241219b48953e7e083d08d79240d10bd532fe0ecd03004183036eef77539c69b"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/HadaszJaskolski_src/extracted/fig2.eps",
+          "bytes": 79844,
+          "sha256": "13e110e4dd6eb9bbd23162b2b0a7f8a205a43326866cca86533280318b8d9b60"
+        }
+      ],
+      "ended_utc": "2026-12-07T00:49:48.844669+00:00"
+    },
+    {
+      "key": "Hua67_credit",
+      "requested_url": "https://raw.githubusercontent.com/Commutator-IO/grothendieck-project/fb5f002006fcb00bbdcf0b836ea97bd43ffbad24/transcripts/67/67.modern.tex",
+      "started_utc": "2026-12-07T00:55:39.655223+00:00",
+      "status": 200,
+      "resolved_url": "https://raw.githubusercontent.com/Commutator-IO/grothendieck-project/fb5f002006fcb00bbdcf0b836ea97bd43ffbad24/transcripts/67/67.modern.tex",
+      "content_type": "text/plain; charset=utf-8",
+      "path": "/tmp/paper2_source_audit/Hua67_credit/source.tex",
+      "bytes": 129599,
+      "sha256": "c78b1edd22db37ea7c8e96467dd9b9e5035770ef3cdc16d5fd4daabaf79860c3",
+      "ended_utc": "2026-12-07T00:55:47.861870+00:00"
+    },
+    {
+      "key": "Liu",
+      "requested_url": "https://ems.press/content/serial-article-files/43156",
+      "started_utc": "2026-12-07T00:49:48.857947+00:00",
+      "status": 200,
+      "resolved_url": "https://ems.press/content/serial-article-files/43156",
+      "content_type": "application/pdf",
+      "path": "/tmp/paper2_source_audit/Liu/source.pdf",
+      "bytes": 241118,
+      "sha256": "1198aee06fa702b6cc26def3192764d537af96dbb7c4bab6e42ea281d77bf99a",
+      "ended_utc": "2026-12-07T00:49:52.346058+00:00"
+    },
+    {
+      "key": "McMullen",
+      "requested_url": "https://abel.math.harvard.edu/~ctm/papersbook.pdf",
+      "started_utc": "2026-12-07T00:49:48.844865+00:00",
+      "status": 200,
+      "resolved_url": "https://abel.math.harvard.edu/~ctm/papersbook.pdf",
+      "content_type": "application/pdf",
+      "path": "/tmp/paper2_source_audit/McMullen/source.pdf",
+      "bytes": 1211489,
+      "sha256": "aee144d8363fec9f134883cfe39af684eb12adc306ac0ecbc3405be9fdf90423",
+      "ended_utc": "2026-12-07T00:49:52.891707+00:00"
+    },
+    {
+      "key": "Mondello_published",
+      "requested_url": "https://ems.press/content/serial-article-files/31778",
+      "started_utc": "2026-12-07T00:50:12.014595+00:00",
+      "status": 200,
+      "resolved_url": "https://ems.press/content/serial-article-files/31778",
+      "content_type": "application/pdf",
+      "path": "/tmp/paper2_source_audit/Mondello_published/source.pdf",
+      "bytes": 737488,
+      "sha256": "422704aaf610ea6838ef51588ead7640df9b150c8b18bad6316157acd07cd33f",
+      "ended_utc": "2026-12-07T00:50:17.426198+00:00"
+    },
+    {
+      "key": "Mondello_src",
+      "requested_url": "https://arxiv.org/src/0804.0605v2",
+      "started_utc": "2026-12-07T00:49:48.608277+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/src/0804.0605v2",
+      "content_type": "application/gzip",
+      "path": "/tmp/paper2_source_audit/Mondello_src/source.bin",
+      "bytes": 99839,
+      "sha256": "2903d7d47dda0264320d26f90ba6f8acb4fb422e21e3e68dc5d2c36fe9628154",
+      "extracted_files": [
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_src/extracted/Triang-submitted.bbl",
+          "bytes": 8297,
+          "sha256": "84b4b7627134661a65677353ba402bef0068f4260a8acc5ad176943b3dc6e597"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_src/extracted/Triang-submitted.tex",
+          "bytes": 170614,
+          "sha256": "ce1aa16781b87241b736a7dfc6e2e8b88d864a6fc548c4112f068630ce785aee"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_src/extracted/tri2.eps",
+          "bytes": 93857,
+          "sha256": "1e73deb3022f9914da80c8da3e4abce050d2f41d34e9d08ca4efa28fa39d13ec"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_src/extracted/width.eps",
+          "bytes": 14115,
+          "sha256": "cea2d80c54c0123f0ca00b4af5473bcd3b3d15e51d35812c2e25a7a61ff25b49"
+        }
+      ],
+      "ended_utc": "2026-12-07T00:49:52.282079+00:00"
+    },
+    {
+      "key": "FiratTadpole_pdf",
+      "requested_url": "https://arxiv.org/pdf/2306.08599v2",
+      "started_utc": "2026-12-07T01:00:01.966955+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/pdf/2306.08599v2",
+      "content_type": "application/pdf",
+      "path": "/tmp/paper2_source_audit/FiratTadpole_pdf/source.pdf",
+      "bytes": 3629076,
+      "sha256": "5002bf35775781a7b7dda1bb87015d6f98e0e03eb8b098e04929c9c11990e8a7",
+      "ended_utc": "2026-12-07T01:00:07.384591+00:00"
+    }
+  ],
+  "finalized_utc": "2026-12-07T01:02:15.106426+00:00"
+}

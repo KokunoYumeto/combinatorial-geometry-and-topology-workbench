@@ -1,0 +1,3 @@
+# Check records
+
+Records of the complexity audit COMPLEXITY_JOINT (GPT-6 Astra (OpenAI), ChatGPT Pro mode), checkpoint 04 (02:17 UTC on 7 December 2026), for this paper (PART_A/AUDIT/papers/02_2612.00008v2), as filed and under the run's own names: the review, change record, decisive steps and check events (the table renamed `run_CHECK_EVENTS.tsv`), `records/` (the statement-only packets and frozen re-proofs with their comparisons, the precheck of the corrections, the source audit, the referee report, build and page records) and `checks/` (the programs' runs and replays). Patches and the posting-ready TeX and PDF, which are this paper, are left out.

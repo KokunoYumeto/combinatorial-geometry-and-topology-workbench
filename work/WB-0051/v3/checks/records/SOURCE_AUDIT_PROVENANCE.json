@@ -1,0 +1,136 @@
+{
+  "reviewer": "/root/trace_source_audit",
+  "model": "GPT-6 Astra Pro",
+  "mode": "not separately exposed",
+  "effort": "not separately exposed",
+  "recorded_utc": "2026-12-07T01:02:41.803944+00:00",
+  "input_records": [
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/CHECK_HISTORY.md",
+      "relative_path": "CHECK_HISTORY.md",
+      "bytes": 2282,
+      "sha256": "5dd895e4eac94972a976a60594c7292613dceb18058e26ca5f39bb19170908d4",
+      "read_scope": "Full text or complete statement rows freshly read."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/prior_audit_20261201/CHANGES.md",
+      "relative_path": "prior_audit_20261201/CHANGES.md",
+      "bytes": 6321,
+      "sha256": "92003ec29c94f4b900d92c244ae5be9df0c38c1601813e38bd9fc24bcaf81200",
+      "read_scope": "Full prior document or all 183 event rows read; historical checks are not relabelled as fresh."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/prior_audit_20261201/CHECK_EVENTS.tsv",
+      "relative_path": "prior_audit_20261201/CHECK_EVENTS.tsv",
+      "bytes": 74868,
+      "sha256": "45af78bdc78393362221ed599a71cb89f6955ab05285c9b6c6ff27174707e955",
+      "read_scope": "Full prior document or all 183 event rows read; historical checks are not relabelled as fresh."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/prior_audit_20261201/REVIEW.md",
+      "relative_path": "prior_audit_20261201/REVIEW.md",
+      "bytes": 16350,
+      "sha256": "b6ff39086025f03136f1332c4dc458be6818b8fffcdbf241ac147940fc6b5159",
+      "read_scope": "Full prior document or all 183 event rows read; historical checks are not relabelled as fresh."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/prior_audit_20261201/next_version.diff",
+      "relative_path": "prior_audit_20261201/next_version.diff",
+      "bytes": 4635,
+      "sha256": "25f3a0add2ebf3b5b1d308103700c52da6d302732c64c3f1eaccb342ade58ae3",
+      "read_scope": "Full prior document or all 183 event rows read; historical checks are not relabelled as fresh."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/CHANGES.md",
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/CHANGES.md",
+      "bytes": 1617,
+      "sha256": "8fe77480586984d6638fecd80ae98bef081d5823a8ea29fdba1b1d4a36a1b4e3",
+      "read_scope": "Full relevant prior document or all table rows read; historical checks remain historical."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/CHECK_EVENTS.tsv",
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/CHECK_EVENTS.tsv",
+      "bytes": 12102,
+      "sha256": "06c58a9f1975af16c4caa31a0cc202a50f5172c8650b9e55a3f19b2aeff5702d",
+      "read_scope": "Full relevant prior document or all table rows read; historical checks remain historical."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/INPUT_SHA256.json",
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/INPUT_SHA256.json",
+      "bytes": 343,
+      "sha256": "93f4197ca7dadda0dfa0cf9d0c8269292b84e18df58e18b6ba9f56515b931921",
+      "read_scope": "Full relevant prior document or all table rows read; historical checks remain historical."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/POSTED_TO_MERGED.diff",
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/POSTED_TO_MERGED.diff",
+      "bytes": 185901,
+      "sha256": "7e348085f4eed82987928df4e1b594525e84f0f9abcf2657d3a33b4478660ebc",
+      "read_scope": "Relevant citation/radius/regularity hunks only: bounded lines 100–270 and 680–750 plus earlier targeted searches. Full merged-paper proofs not audited."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/REVIEW.md",
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/REVIEW.md",
+      "bytes": 9922,
+      "sha256": "dc73b53d5b428735d261e05b624b22e053dfcacb9f0a1260a476af0a94096b26",
+      "read_scope": "Full relevant prior document or all table rows read; historical checks remain historical."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/SOURCE_CHECKS.tsv",
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/SOURCE_CHECKS.tsv",
+      "bytes": 5928,
+      "sha256": "635b717489b110f9a7eef7da5d593f9dab5652a5a88d0dd041139aed31c8f970",
+      "read_scope": "Full relevant prior document or all table rows read; historical checks remain historical."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/VERDICTS.tsv",
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_RADIUS/VERDICTS.tsv",
+      "bytes": 7348,
+      "sha256": "f812dd988b46a3c98a61a88da6b0d3d15f5ef52d7973246ce184c9c81a8e9569",
+      "read_scope": "Full relevant prior document or all table rows read; historical checks remain historical."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/records/CHECK_EVENTS.tsv",
+      "relative_path": "records/CHECK_EVENTS.tsv",
+      "bytes": 20078,
+      "sha256": "9f247335e90bd42a02d47ddc65d3afbca945538686078e4b2f12027d3c94df02",
+      "read_scope": "All 37 outcome rows read; not every long metadata field is claimed freshly reread."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/records/PROVENANCE.md",
+      "relative_path": "records/PROVENANCE.md",
+      "bytes": 2963,
+      "sha256": "576db61a45000c2857dd45d47a9619929900927918e2270f82750b8c7b920b49",
+      "read_scope": "Full text or complete statement rows freshly read."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/records/README.md",
+      "relative_path": "records/README.md",
+      "bytes": 1604,
+      "sha256": "df048c7e07c42abc9b4de882e0ef459b50f259aaf9269000b31b23209fd3465c",
+      "read_scope": "Full text or complete statement rows freshly read."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/records/SOURCES.tsv",
+      "relative_path": "records/SOURCES.tsv",
+      "bytes": 1830,
+      "sha256": "d8e712e9cc7db4f2e154c7b539ee30e3b8e55b655d144b74ef2c66f028244001",
+      "read_scope": "Full text or complete statement rows freshly read."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/records/STATEMENTS.tsv",
+      "relative_path": "records/STATEMENTS.tsv",
+      "bytes": 15467,
+      "sha256": "4f142594b53a5a12d6b63fda604b6cba2c82308e9074700277027502fdde89b6",
+      "read_scope": "Full text or complete statement rows freshly read."
+    },
+    {
+      "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/source/canonical_caps_conformal_radii.tex",
+      "relative_path": "source/canonical_caps_conformal_radii.tex",
+      "bytes": 65369,
+      "sha256": "3f725add21a45660a10fe645033b0147f7500296a41f3607ed8bef52fef7078a",
+      "read_scope": "Full current source read in contiguous bounded chunks."
+    }
+  ],
+  "external_storage": "All unchanged external code, TeX, PDFs, extracts and rendered source images are under /tmp, excluded from deliverable output."
+}

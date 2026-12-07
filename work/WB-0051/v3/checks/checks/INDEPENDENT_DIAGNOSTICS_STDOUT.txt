@@ -1,0 +1,336 @@
+{
+  "scope": "Finite exact diagnostics; global proofs are in the audit records.",
+  "sympy_version": "1.14.0",
+  "checks": 46,
+  "false_controls_rejected": 5,
+  "all_passed": true,
+  "records": [
+    {
+      "name": "disk area normalization",
+      "kind": "exact identity",
+      "actual": "pi",
+      "expected": "pi",
+      "pass": true
+    },
+    {
+      "name": "linear harmonic energy",
+      "kind": "exact identity",
+      "actual": "pi",
+      "expected": "pi",
+      "pass": true
+    },
+    {
+      "name": "harmonic polynomial 0",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap h pairing 0,0",
+      "kind": "exact identity",
+      "actual": "13*pi",
+      "expected": "13*pi",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 0,0,lambda=1",
+      "kind": "exact identity",
+      "actual": "7*pi",
+      "expected": "7*pi",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 0,0,lambda=2",
+      "kind": "exact identity",
+      "actual": "28*pi",
+      "expected": "28*pi",
+      "pass": true
+    },
+    {
+      "name": "cap h pairing 0,1",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 0,1,lambda=1",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 0,1,lambda=2",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap h pairing 0,2",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 0,2,lambda=1",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 0,2,lambda=2",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "harmonic polynomial 1",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap h pairing 1,0",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 1,0,lambda=1",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 1,0,lambda=2",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap h pairing 1,1",
+      "kind": "exact identity",
+      "actual": "13*pi",
+      "expected": "13*pi",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 1,1,lambda=1",
+      "kind": "exact identity",
+      "actual": "7*pi",
+      "expected": "7*pi",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 1,1,lambda=2",
+      "kind": "exact identity",
+      "actual": "28*pi",
+      "expected": "28*pi",
+      "pass": true
+    },
+    {
+      "name": "cap h pairing 1,2",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 1,2,lambda=1",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 1,2,lambda=2",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "harmonic polynomial 2",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap h pairing 2,0",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 2,0,lambda=1",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 2,0,lambda=2",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap h pairing 2,1",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 2,1,lambda=1",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 2,1,lambda=2",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "cap h pairing 2,2",
+      "kind": "exact identity",
+      "actual": "27*pi",
+      "expected": "27*pi",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 2,2,lambda=1",
+      "kind": "exact identity",
+      "actual": "3*pi",
+      "expected": "3*pi",
+      "pass": true
+    },
+    {
+      "name": "cap shape pairing 2,2,lambda=2",
+      "kind": "exact identity",
+      "actual": "12*pi",
+      "expected": "12*pi",
+      "pass": true
+    },
+    {
+      "name": "first mode whole cap contribution",
+      "kind": "exact identity",
+      "actual": "5*pi",
+      "expected": "5*pi",
+      "pass": true
+    },
+    {
+      "name": "omitting shape energy",
+      "kind": "false control rejected",
+      "actual": "5*pi",
+      "false_value": "pi",
+      "difference": "4*pi",
+      "pass": true
+    },
+    {
+      "name": "reversing shape-energy sign",
+      "kind": "false control rejected",
+      "actual": "5*pi",
+      "false_value": "-3*pi",
+      "difference": "8*pi",
+      "pass": true
+    },
+    {
+      "name": "loop two-flag derivative",
+      "kind": "exact identity",
+      "actual": "7",
+      "expected": "7",
+      "pass": true
+    },
+    {
+      "name": "discarding second loop flag",
+      "kind": "false control rejected",
+      "actual": "7",
+      "false_value": "2",
+      "difference": "5",
+      "pass": true
+    },
+    {
+      "name": "separating-edge and leg Hessian 0,0",
+      "kind": "exact identity",
+      "actual": "5",
+      "expected": "5",
+      "pass": true
+    },
+    {
+      "name": "separating-edge and leg Hessian 0,1",
+      "kind": "exact identity",
+      "actual": "1",
+      "expected": "1",
+      "pass": true
+    },
+    {
+      "name": "separating-edge and leg Hessian 1,0",
+      "kind": "exact identity",
+      "actual": "1",
+      "expected": "1",
+      "pass": true
+    },
+    {
+      "name": "separating-edge and leg Hessian 1,1",
+      "kind": "exact identity",
+      "actual": "2",
+      "expected": "2",
+      "pass": true
+    },
+    {
+      "name": "positive graph determinant",
+      "kind": "exact identity",
+      "actual": "9",
+      "expected": "9",
+      "pass": true
+    },
+    {
+      "name": "noninjective incidence null energy",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "false positive-definiteness control",
+      "kind": "false control rejected",
+      "actual": "0",
+      "false_value": "1",
+      "difference": "-1",
+      "pass": true
+    },
+    {
+      "name": "constant radius weighted contribution",
+      "kind": "exact identity",
+      "actual": "0",
+      "expected": "0",
+      "pass": true
+    },
+    {
+      "name": "false collapse from scalar contribution",
+      "kind": "false control rejected",
+      "actual": "1",
+      "false_value": "0",
+      "difference": "1",
+      "pass": true
+    }
+  ]
+}

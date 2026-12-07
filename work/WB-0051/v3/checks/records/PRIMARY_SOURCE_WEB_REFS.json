@@ -1,0 +1,62 @@
+{
+  "reviewer": "/root/trace_source_audit",
+  "note": "References returned by this worker’s actual web retrievals. Local direct-download hashes and actual-read scope are authoritative in the accompanying access and audit records. Parent must open sources before using these web IDs in its own citations.",
+  "opened_web_sources": [
+    {
+      "ref": "turn726887643view2",
+      "url": "https://ems.press/content/serial-article-files/31778",
+      "source": "Mondello publisher PDF"
+    },
+    {
+      "ref": "turn726887643view3",
+      "url": "https://abel.math.harvard.edu/~ctm/papersbook.pdf",
+      "source": "McMullen author PDF"
+    },
+    {
+      "ref": "turn726887643view1",
+      "url": "https://ems.press/content/serial-article-files/43156",
+      "source": "Liu publisher PDF"
+    },
+    {
+      "ref": "turn747091703view2",
+      "url": "https://arxiv.org/abs/2410.06175",
+      "source": "El Emam–Sagman version metadata"
+    },
+    {
+      "ref": "turn200342486view1",
+      "url": "https://arxiv.org/abs/hep-th/0309267",
+      "source": "Hadasz–Jaskólski version/publisher metadata"
+    },
+    {
+      "ref": "turn200342486view2",
+      "url": "https://arxiv.org/abs/2302.12843",
+      "source": "Firat version metadata"
+    },
+    {
+      "ref": "turn747091703view1",
+      "url": "https://arxiv.org/abs/1909.00033",
+      "source": "Costello–Zwiebach version metadata"
+    },
+    {
+      "ref": "turn747091703view0",
+      "url": "https://arxiv.org/abs/0804.0605",
+      "source": "Mondello version metadata"
+    },
+    {
+      "ref": "turn463602646view0",
+      "url": "https://arxiv.org/abs/2306.08599",
+      "source": "Firat Hyperbolic string tadpole version metadata"
+    }
+  ],
+  "source_access_limits": [
+    {
+      "source": "Hadasz–Jaskolski publisher DOI",
+      "status": "Search-service open error; versioned primary arXiv TeX/PDF retrieved and exact section/equations checked. No publisher page-number check claimed."
+    },
+    {
+      "source": "Mondello DOI",
+      "status": "Initial search-service DOI open error superseded by successful primary publisher PDF download/open."
+    }
+  ],
+  "novelty_search_scope": "Seven query strings in two engine-1 batches, detailed in SOURCE_AUDIT.md; no exhaustive novelty or priority conclusion."
+}

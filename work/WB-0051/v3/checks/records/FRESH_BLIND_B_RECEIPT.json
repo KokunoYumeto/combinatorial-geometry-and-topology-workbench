@@ -1,0 +1,49 @@
+{
+  "record": "FRESH_BLIND_B.md",
+  "record_bytes": 23109,
+  "record_sha256": "569b80c311e1edc10260239fba61472cbf37c30a752637bc610153a0a1a16231",
+  "freeze_utc": "2026-12-07T01:14:51.185034+00:00",
+  "freeze_Europe_Berlin": "2026-12-07T02:14:51.185034+01:00",
+  "worker": "/root/prompt_requirements",
+  "model": "GPT-6 Astra Pro (session identity)",
+  "environment": "ChatGPT Work",
+  "mode": "not exposed",
+  "exact_reasoning_selector": "not exposed",
+  "target_input": "STATEMENT_ONLY_PACKET.md",
+  "target_input_sha256": "784723d096e1e57b21eb3269228a24ef4668d981cd8833160ff41a6834240440",
+  "target_manuscript_access_before_freeze": false,
+  "target_prior_review_access_before_freeze": false,
+  "other_paper2_worker_record_access_before_freeze": false,
+  "declared_dependency": "Theorem A from packet, separately re-proved elsewhere in this run; not re-proved here",
+  "defining_condition_supplied_by_parent": "All characteristic domains are punctured disks at the positive-weight marked points.",
+  "external_source": {
+    "url": "https://ems.press/content/serial-article-files/43156",
+    "pdf_bytes": 241118,
+    "pdf_sha256": "1198aee06fa702b6cc26def3192764d537af96dbb7c4bab6e42ea281d77bf99a",
+    "text_read_printed_pages": [
+      "212",
+      "215-219",
+      "223-228"
+    ],
+    "additional_read": "Title and metadata on p.211",
+    "directly_viewed_printed_pages": [
+      212,
+      215,
+      216,
+      217,
+      218,
+      219,
+      226
+    ],
+    "original_strebel_monograph_opened": false
+  },
+  "exact_controls": {
+    "total": 14,
+    "negative_controls": 2,
+    "sympy_version": "1.14.0",
+    "all_passed": true,
+    "output_sha256": "e867ca3f1f379f8f8454f3b9403fcc227626e5505b9f84b0ac49148c18bcf52a"
+  },
+  "result": "Every assertion of B proved from declared A and checked classical inputs, including zero weights and exceptional type(0,3).",
+  "next_action": "Notify parent of freeze; target-proof comparison requires parent authorization."
+}

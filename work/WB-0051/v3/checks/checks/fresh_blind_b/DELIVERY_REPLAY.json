@@ -1,0 +1,36 @@
+{
+  "required_gate": "Final delivered-program replay from an otherwise empty directory containing only the delivered script at launch.",
+  "started_utc": "2026-12-07T01:22:18.048011+00:00",
+  "completed_utc": "2026-12-07T01:22:18.590153+00:00",
+  "cwd": "/tmp/paper02_blind_b_delivery_xgc27nzd",
+  "files_before": [
+    "exact_algebra_checks.py"
+  ],
+  "files_after": [
+    "RESULT.json",
+    "exact_algebra_checks.py"
+  ],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "exact_algebra_checks.py"
+  ],
+  "python_version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "sympy_version": "1.14.0",
+  "exit_code": 0,
+  "script_sha256": "41d69a134218d889e21a8b18d933a1f6915e0f02cd3e4645a3b735783aa47315",
+  "script_matches_delivered": true,
+  "stdout_file": "REPLAY_STDOUT.txt",
+  "stdout_sha256": "351d5c599e176f4ba518fb6b032a54ac1732bc424eb09e110839ac4968fd708d",
+  "stderr_file": "REPLAY_STDERR.txt",
+  "stderr_bytes": 0,
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "result_file": "REPLAY_RESULT.json",
+  "result_bytes": 614,
+  "result_sha256": "e867ca3f1f379f8f8454f3b9403fcc227626e5505b9f84b0ac49148c18bcf52a",
+  "byte_identical_to_original_result": true,
+  "total_checks": 14,
+  "negative_controls": 2,
+  "all_checks_passed": true,
+  "extra_mathematical_tests_added": false,
+  "target_or_other_worker_input_read_by_replay": false
+}

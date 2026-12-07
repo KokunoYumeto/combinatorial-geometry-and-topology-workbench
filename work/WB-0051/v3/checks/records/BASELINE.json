@@ -1,0 +1,9 @@
+{
+  "identifier": "2612.00008",
+  "version": 2,
+  "source": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/02_2612.00008v2/source/canonical_caps_conformal_radii.tex",
+  "bytes": 65369,
+  "sha256": "3f725add21a45660a10fe645033b0147f7500296a41f3607ed8bef52fef7078a",
+  "audit_begun_utc": "2026-12-07T00:39:00Z",
+  "scope": "Entry2 begins only after entry1 PAPER_CLOSURE at00:38:57UTC; actual deposited v2 takes precedence over currently served v1."
+}

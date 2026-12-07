@@ -1,0 +1,21 @@
+{
+  "sympy_version": "1.14.0",
+  "checks": {
+    "base_coefficient_0": true,
+    "base_coefficient_1": true,
+    "base_coefficient_infinity": true,
+    "pullback_even": true,
+    "pullback_coefficient_0": true,
+    "pullback_coefficient_1": true,
+    "pullback_coefficient_minus1": true,
+    "one_positive_reduction": true,
+    "two_equal_reduction": true,
+    "zero_mark_regular_two_equal": true,
+    "slit_map_quadratic_pullback": true,
+    "slit_map_radius_four": true,
+    "negative_control_no_e_squared": true,
+    "negative_control_no_square_root_length": true
+  },
+  "total": 14,
+  "negative_controls": 2
+}

@@ -1,0 +1,43 @@
+{
+  "utc": "2026-12-07T01:04:16.492709+00:00",
+  "proposal_sha256": "78f676e2907de3b69c5b0bdbefd5cf07612e22df837ebbff735613aef6e8c64a",
+  "input_sha256": "3f725add21a45660a10fe645033b0147f7500296a41f3607ed8bef52fef7078a",
+  "literal_checks": [
+    {
+      "id": "C01",
+      "old_match_count": 1,
+      "old_bytes": 219,
+      "new_bytes": 285
+    },
+    {
+      "id": "C02",
+      "old_match_count": 1,
+      "old_bytes": 188,
+      "new_bytes": 252
+    },
+    {
+      "id": "C03",
+      "old_match_count": 1,
+      "old_bytes": 123,
+      "new_bytes": 151
+    },
+    {
+      "id": "C04",
+      "old_match_count": 1,
+      "old_bytes": 74,
+      "new_bytes": 1077
+    },
+    {
+      "id": "C05",
+      "old_match_count": 1,
+      "old_bytes": 48,
+      "new_bytes": 450
+    }
+  ],
+  "predicted_result_sha256": "dcb338322bbdaa79caf9971769015129542f56f82626d013c8f9075fc36706b0",
+  "predicted_result_bytes": 66932,
+  "manuscript_written": false,
+  "receipt_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/records/NONAUTHOR_CORRECTION_PRECHECK.md",
+  "receipt_sha256": "8a676c0d8c95b524191cfa5cd2053228fdac9112eae1cf261977e917a835e9e1",
+  "receipt_bytes": 6854
+}

@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-07T01:12:52.483310+00:00",
+  "run_dir": "/tmp/complexity-radius-final-replay-4pak46ac",
+  "initial_files": [
+    "independent_radius_diagnostics.py"
+  ],
+  "script_sha256": "3161614e3b87be61cb28b223e82a055849052434b9c47f530bb6b79c0e8b9ad9",
+  "exit_code": 0,
+  "stderr_bytes": 0,
+  "result_sha256": "7d312f96c7bfd2c3dff0aac59211c9c5621d729f029ec8cb30096510a8f245a8",
+  "matches_delivered_first_result": true,
+  "stdout_matches_result": true
+}

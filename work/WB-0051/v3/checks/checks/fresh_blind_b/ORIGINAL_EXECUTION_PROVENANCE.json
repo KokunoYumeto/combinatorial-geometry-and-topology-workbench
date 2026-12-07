@@ -1,0 +1,28 @@
+{
+  "worker": "/root/prompt_requirements",
+  "model": "GPT-6 Astra Pro (session identity)",
+  "environment": "ChatGPT Work",
+  "mode": "not exposed",
+  "exact_reasoning_selector": "not exposed",
+  "archived_utc": "2026-12-07T01:22:18.047443+00:00",
+  "original_execution": "Python stdin program executed before target-proof access in the same tool batch as UTC clock reading 2026-12-07 01:11:38. Exact subprocess start/end times were not separately recorded.",
+  "original_tool_exit_code": 0,
+  "original_tool_wall_time_seconds": 0.52245658,
+  "original_stderr": "Not separately captured by the original exec tool result; displayed combined output contained only JSON and hash lines.",
+  "original_stdin_source": "import sympy as s,json,hashlib\nfrom pathlib import Path\nz,t,u,a0,a1,ai,a=s.symbols('z t u a0 a1 ai a')\nq=-(ai*z*z+(a1-a0-ai)*z+a0)/(z*z*(z-1)**2)\nchecks={\n 'base_coefficient_0':s.simplify(s.limit(z*z*q,z,0)+a0)==0,\n 'base_coefficient_1':s.simplify(s.limit((z-1)**2*q,z,1)+a1)==0,\n 'base_coefficient_infinity':s.simplify(s.limit(u*u*q.subs(z,1/u)/u**4,u,0)+ai)==0,\n 'pullback_even':s.simplify((q.subs(z,t*t)*4*t*t).subs(t,-t)-q.subs(z,t*t)*4*t*t)==0,\n 'pullback_coefficient_0':s.simplify(s.limit(t*t*q.subs(z,t*t)*4*t*t,t,0)+4*a0)==0,\n 'pullback_coefficient_1':s.simplify(s.limit((t-1)**2*q.subs(z,t*t)*4*t*t,t,1)+a1)==0,\n 'pullback_coefficient_minus1':s.simplify(s.limit((t+1)**2*q.subs(z,t*t)*4*t*t,t,-1)+a1)==0,\n 'one_positive_reduction':s.simplify(q.subs({a0:0,a1:0,ai:a})+a/(z*(z-1)))==0,\n 'two_equal_reduction':s.simplify(q.subs({a0:a,a1:0,ai:a})+a/z**2)==0,\n 'zero_mark_regular_two_equal':s.simplify(q.subs({a0:a,a1:0,ai:a,z:1})+a)==0 if False else s.simplify(s.cancel(q.subs({a0:a,a1:0,ai:a})).subs(z,1)+a)==0,\n}\nf=(t+1)**2/(4*t)\nchecks['slit_map_quadratic_pullback']=s.simplify((-a/(z*(z-1))).subs(z,f)*s.diff(f,t)**2+a/t**2)==0\nchecks['slit_map_radius_four']=s.limit(s.diff(1/f,t),t,0)==4\nchecks['negative_control_no_e_squared']=s.simplify(s.limit(t*t*q.subs(z,t*t)*4*t*t,t,0)+a0)!=0\nchecks['negative_control_no_square_root_length']=s.Rational(4,5)!=s.Rational(2,3)\nassert all(checks.values())\np=Path('/tmp/paper02_blind_B_controls.json');p.write_text(json.dumps({'sympy_version':s.__version__,'checks':checks,'total':len(checks),'negative_controls':2},indent=2)+'\\n')\nprint(p.read_text());print('SHA256',hashlib.sha256(p.read_bytes()).hexdigest())\nprint('PACKET_SHA256',hashlib.sha256(Path('/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/records/STATEMENT_ONLY_PACKET.md').read_bytes()).hexdigest())\n",
+  "original_stdin_source_sha256": "1f70d6c49eaab9783a5bc27bd1e51a8df6633c5ea57ec1e5b216ce44d0bc757e",
+  "original_result_file": "ORIGINAL_RESULT.json",
+  "original_result_sha256": "e867ca3f1f379f8f8454f3b9403fcc227626e5505b9f84b0ac49148c18bcf52a",
+  "original_result_bytes": 614,
+  "delivered_program": "exact_algebra_checks.py",
+  "delivered_program_sha256": "41d69a134218d889e21a8b18d933a1f6915e0f02cd3e4645a3b735783aa47315",
+  "io_changes": [
+    "Output path changed from /tmp/paper02_blind_B_controls.json to RESULT.json in the current directory.",
+    "The final statement-packet hash metadata read/print was removed; it has no role in the 14 checks."
+  ],
+  "exact_mathematical_prefix_unchanged": true,
+  "exact_difference": "IO_ONLY.diff",
+  "mathematical_assertion_count": 14,
+  "negative_controls": 2,
+  "frozen_proof_and_receipt_modified": false
+}

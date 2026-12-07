@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "record_type": "post_freeze_source_aware_finite_cap_comparison",
+  "status": "pass",
+  "record_created_utc": "2026-12-07 09:42:24 UTC",
+  "report_prepared_utc": "2026-12-07 09:40:45 UTC",
+  "agent": "/root/paper88_fresh_finite_cap",
+  "model": "GPT-6 Astra Pro in ChatGPT Work",
+  "reasoning_effort_selector": "unexposed",
+  "independent_freeze_utc": "2026-12-07 09:24:25 UTC",
+  "first_target_source_exposure_utc": "2026-12-07 09:28:30 UTC",
+  "source_aware": true,
+  "new_independent_reproof_claim": false,
+  "artifacts": {
+    "source": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+      "sha256": "9feaa8e02cb6450e07dfb5521d25ccc9f96163dc4b29f08332c37429d9677587"
+    },
+    "pdf": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.pdf",
+      "sha256": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3"
+    },
+    "build_receipt": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/BUILD_RESULT.json",
+      "sha256": "742ab5ef5959fea40d78e2c87118e5fdce8034a0cb62bdc0cc5a575d05d0b59d",
+      "build_utc": "2026-12-07T09:32:26.022412+00:00",
+      "passes": [
+        {
+          "pass": 1,
+          "exit_code": 0
+        },
+        {
+          "pass": 2,
+          "exit_code": 0
+        },
+        {
+          "pass": 3,
+          "exit_code": 0
+        }
+      ],
+      "undefined_reference_warnings": [],
+      "overfull_hbox_pt": [],
+      "overfull_vbox_pt": [],
+      "pages": 26,
+      "build_gate_passed": true
+    },
+    "frozen_proof": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_REPROOF.md",
+      "sha256": "fa1c6df4228c20eabca6df22b2eec2da149ba1b92c8486fac4920b5c7db6196e",
+      "unchanged_before_and_after_comparison": true
+    },
+    "frozen_receipt": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_REPROOF.json",
+      "sha256": "a67df17786c49c3d57dd782b7ff68ac502924fdd086806c407efe8d14f80f956",
+      "unchanged_before_and_after_comparison": true
+    }
+  },
+  "report": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_SOURCE_COMPARISON.md",
+    "sha256": "9dc843594a6052b5790f9a8b958e3e3a82cda14f1b350674dde8c2155ec7e3b6"
+  },
+  "exact_scope": {
+    "theorem_A": {
+      "sha256": "90a03945e550be2d3d1b7117d41e02c70f9be992f1efef6180fcd1ba34b47c71",
+      "bytes": 1080,
+      "lines": 22,
+      "matches_statement_packet_exactly": true
+    },
+    "sections_3_to_5": {
+      "sha256": "2e945ece5c883cd65fb17105e01378304d1b2f23b382d6c391affb767904bba9",
+      "bytes": 20157,
+      "lines": 449,
+      "unchanged_across_final_phase_correction": true
+    }
+  },
+  "scope_extraction": {
+    "theorem_A": "UTF-8 text from begin{maintheorem}[Finite cap data] through the matching end{maintheorem}, plus one trailing newline",
+    "sections_3_to_5": "UTF-8 text from section{The projective structure of a capped core} to before part{One cut of a four-punctured sphere}, rstrip at the end plus one trailing newline"
+  },
+  "superseded_candidate": {
+    "source_sha256": "8e1b62d2ed8d88f56f642fd2ba32e02d0297b1d280b2c565dcc7e968eef24d35",
+    "pdf_sha256": "f1ad0ead1f9943dd10241ba45f495e0a80a613dc9e21f191e5e741c97944ec41",
+    "source_scope_read": true,
+    "pages_rendered": 0,
+    "pages_viewed": 0,
+    "pause_reason": "root corrected reduced/unreduced gamma-phase warning and closing provenance outside Theorem A and Sections 3–5",
+    "final_scoped_text_unchanged": true
+  },
+  "correspondences": [
+    {
+      "source": "Theorem A",
+      "frozen": "Sections 3–9",
+      "result": "exact theorem statement matches frozen packet byte-for-byte; all clauses proved"
+    },
+    {
+      "source": "Lemma 3.2 and equations (3.1)–(3.3)",
+      "frozen": "Sections 3.1–3.3",
+      "result": "same explicit collar continuation, power model, double-pole coefficient, and cusp value"
+    },
+    {
+      "source": "Lemma 4.1",
+      "frozen": "Section 5.1",
+      "result": "same square-root-primitive Schwarzian and globally defined sextic"
+    },
+    {
+      "source": "Lemma 4.2",
+      "frozen": "Section 5.2",
+      "result": "same zero/simple-pole local coefficients and stable divisor contradiction"
+    },
+    {
+      "source": "Theorem A equal-coefficient branch",
+      "frozen": "Sections 4,6,7",
+      "result": "same O(z^(N-2)) ordinary coefficient, zero of order N in K^2(2D), and N>2*kappa"
+    },
+    {
+      "source": "Theorem A unequal-coefficient branch",
+      "frozen": "Sections 5–7",
+      "result": "same argument under Q_source=Q_frozen/delta and R_frozen=delta^2*R_source"
+    },
+    {
+      "source": "Equation (4.4) and reconstruction proof",
+      "frozen": "Section 8",
+      "result": "same finite complex linear system and trivial kernel against arbitrary algebraic competing solutions"
+    },
+    {
+      "source": "All-length and marked-core/cap conclusion",
+      "frozen": "Section 9",
+      "result": "same residue inversion; complete marked identity supplied by explicit cylinder extension and trivial identity-isotopic automorphism"
+    },
+    {
+      "source": "Proposition 5.1",
+      "frozen": "Section 10.1",
+      "result": "same rational three-puncture connection and the same two Laurent coefficient equations"
+    },
+    {
+      "source": "Cusps in Section 5",
+      "frozen": "Section 10.6",
+      "result": "same formulas apply to zero lengths at unobserved ends"
+    }
+  ],
+  "exact_scalar_morphism": {
+    "delta": "A_2-A_1, nonzero in the unequal-coefficient branch",
+    "forward": "Q_source=Q_frozen/delta",
+    "inverse": "Q_frozen=delta*Q_source",
+    "sextic_identity": "R_frozen=delta^2*R_source",
+    "scalar_parameter_frozen": "(A_1-1/2)/delta",
+    "scalar_parameter_source": "A_1-1/2",
+    "preserves_poles_zeros_and_vanishing_orders": true
+  },
+  "abbreviated_bridges_verified": [
+    "Equal projective connection coefficients give identical projective atlases through ratios of bases of y''+(1/2)Pi*y=0.",
+    "A marked core isometry extends by zeta -> zeta+s0 on cylinders and w -> exp(2*pi*i*s0/ell)*w on caps.",
+    "The resulting identity-isotopic conformal self-map of fixed X has a lift centralizing a nonabelian Fuchsian deck group; the centralizer calculation forces the lift and self-map to be the identity."
+  ],
+  "additional_compared_mathematics": [
+    "Corollaries 4.4–4.6: scalar cancellation, pointed disk rotations, and changed labelled length",
+    "Example 4.3: exact unstable double-pole divisor, with zero-area Gauss–Bonnet obstruction to the excluded stable-core interpretation",
+    "Proposition 4.7: meromorphic continuation of the round-disk expression contradicts lattice periodicity; compact-torus Bergman metric is flat",
+    "Section 5: exact rational connection, normalized b and c coefficients, inverse series, fixed-circumference example, and concentric-subdisk scalar map"
+  ],
+  "genuine_gaps": [],
+  "outstanding_mathematical_findings": [],
+  "excluded_from_mathematical_verdict": [
+    "Independent verification of historical attributions and Fırat bibliographic claims",
+    "The mathematics of Parts II and III outside the specified finite-cap scope; those pages received the separate visual layout review"
+  ],
+  "source_exposures_after_freeze": [
+    {
+      "sequence_group": 1,
+      "source": "PDF skill and exact initial target artifact metadata",
+      "extent": "PDF workflow skill read concurrently with source/PDF/frozen-file hashing and a heading/label search restricted to the initial target TeX"
+    },
+    {
+      "sequence_group": 2,
+      "source": "exact initial target TeX and initial PDF metadata",
+      "extent": "source lines 105–137 and 308–758; pdfinfo only for the initial PDF, with no rendering or page view"
+    },
+    {
+      "sequence_group": 3,
+      "source": "target TeX scope",
+      "extent": "Theorem A and Sections 3–5 extracted for their scoped SHA256 values while page review was paused"
+    },
+    {
+      "sequence_group": 4,
+      "source": "final target TeX, isolated statement packet, exact BUILD_RESULT.json, and final PDF",
+      "extent": "final artifact hashes; exact scoped hash identity and byte-for-byte theorem comparison; entire build JSON read; final pdfinfo and PNG rendering"
+    },
+    {
+      "sequence_group": 5,
+      "source": "final PDF page PNGs",
+      "extent": "all 26 pages viewed individually through view_image"
+    }
+  ],
+  "new_numerical_or_symbolic_tests_run": false,
+  "existing_adverse_controls_referenced": "frozen independent proof Section 10",
+  "artifact_operations": [
+    "SHA256 checks",
+    "scoped UTF-8 identity check",
+    "PDF metadata",
+    "PNG rendering",
+    "individual image viewing",
+    "report writing"
+  ],
+  "target_source_or_pdf_edited": false,
+  "frozen_files_edited": false,
+  "shared_review_or_event_files_edited": false,
+  "written_files": [
+    "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_SOURCE_COMPARISON.md",
+    "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_SOURCE_COMPARISON.json",
+    "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FINAL_ALL_PAGE_REVIEW.md",
+    "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FINAL_ALL_PAGE_REVIEW.json"
+  ]
+}

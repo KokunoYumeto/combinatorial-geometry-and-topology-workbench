@@ -1,0 +1,19 @@
+{
+  "started_utc": "2026-12-07T09:11:49.153471+00:00",
+  "ended_utc": "2026-12-07T09:12:04.628632+00:00",
+  "seconds": 15.475124553995556,
+  "program": "/tmp/paper88_primary_sources/original_programs/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py",
+  "program_sha256_before": "f64897efe80f07364789ed5b0ed297b630178267bce6daa581f4eedbb8918f40",
+  "program_sha256_after": "f64897efe80f07364789ed5b0ed297b630178267bce6daa581f4eedbb8918f40",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/tmp/paper88_primary_sources/original_programs/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py"
+  ],
+  "cwd": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_finite_jets/empty_working_directory",
+  "working_directory_empty_before": true,
+  "files_after": [],
+  "exit_code": 0,
+  "stdout_sha256": "4cf7f681899bbdb04c28ce183dbc6421f319edbbb48d2d0553a6551ceceb891c",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "Recovered exact original program; root read complete code before this isolated run. Finite sample/identity checks do not substitute for the complete analytic proofs."
+}

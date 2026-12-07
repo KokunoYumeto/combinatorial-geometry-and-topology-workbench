@@ -1,0 +1,30 @@
+{
+  "precheck_completed_utc": "2026-12-07T09:09:05.038679+00:00",
+  "inserted_utc": "2026-12-07T09:09:05.053701+00:00",
+  "author": "/root/paper88_sources_history",
+  "separate_reviewer": "/root",
+  "proposal_sha256": "2a5c14d6bb08b3143442b264a0c0a50fc82125ab8ed381656ec05698f7993c7e",
+  "precheck_sha256": "ef04730bb85896d058b111c642d66884963bf9d91eed3b67fe84a22683aa5a02",
+  "edits": [
+    {
+      "paper": "88_2612.00005v3",
+      "source": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+      "before_sha256": "17a02a6797403d89100bf14d4d2af5491515c26eb9ab16dc371e125c2ad02253",
+      "after_sha256": "afd01665a768041a829a7eebc0482a05dd77c2adb2cf65e95e263524552d7278",
+      "change_id": "C03"
+    },
+    {
+      "paper": "05_2612.00028v2",
+      "source": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+      "before_sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+      "after_sha256": "5e904cc718790df9dc31eb31a42d423d84bd6083049bacce2f7761f4d66a6942",
+      "change_id": "C18"
+    }
+  ],
+  "paper5_original_closure_preserved": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/prior_external_cap_correction/records/PAPER_CLOSURE.json",
+  "new_math_ids": [
+    "2612.00005",
+    "2612.00028"
+  ],
+  "next_gate": "Immediate three-pass builds, then final delta/page verification; other work paused until insertion/build."
+}

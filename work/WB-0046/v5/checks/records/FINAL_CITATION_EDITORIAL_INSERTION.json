@@ -1,0 +1,23 @@
+{
+  "inserted_utc": "2026-12-07T09:22:51.968514+00:00",
+  "source_before_sha256": "afd01665a768041a829a7eebc0482a05dd77c2adb2cf65e95e263524552d7278",
+  "source_after_sha256": "8e1b62d2ed8d88f56f642fd2ba32e02d0297b1d280b2c565dcc7e968eef24d35",
+  "changes": [
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09"
+  ],
+  "precheck_hashes": {
+    "CITATION_CORRECTION_PROPOSALS.json": "9f175e1f5610698f6ad3b9c037e41864f30b1740212f7350d0d50f7f1a4b91e1",
+    "OWNCAP_VERSIONED_LOCATOR_PROPOSAL.json": "ad28c1d932859079f9d4455f8aefbf60f9523785011c18ef8d0cca5495be50a7",
+    "FINAL_TITLE_PROVENANCE_PROPOSAL.json": "db90136f5fb5b81002166e2ae1ec23c91fa44fc7db565f1f4949c9d8c18481b1",
+    "FINAL_TITLE_PROVENANCE_PRECHECK.md": "9d51cf031c3055e2de3fffe832cd250f2133b9769875c6655abbc968a009c431",
+    "FINAL_TITLE_PROVENANCE_PRECHECK.json": "0fa4c7026c8376febf7bf3b7132a996761437d0ff3d07f6736703e9358f4b001"
+  },
+  "root_acceptance_sha256": "184c2dbde5120d0330a98df331b92a04c6dab1ad5b90c551fe18862a92fb9a0a",
+  "working_title": "Finite cap jets determine all boundary lengths in Grothendieck's conformal surgery",
+  "Hua_proposal_applied": false
+}

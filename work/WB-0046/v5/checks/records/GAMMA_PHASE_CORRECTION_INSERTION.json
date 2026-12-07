@@ -1,0 +1,15 @@
+{
+  "inserted_utc": "2026-12-07T09:32:14.943165+00:00",
+  "source_before_sha256": "8e1b62d2ed8d88f56f642fd2ba32e02d0297b1d280b2c565dcc7e968eef24d35",
+  "source_after_C10_sha256": "be59c87a0ae83930ed5e10c0265132f998c52dfafe2edb5643d8175397ed8305",
+  "source_after_C10_C11_sha256": "9feaa8e02cb6450e07dfb5521d25ccc9f96163dc4b29f08332c37429d9677587",
+  "proposal_sha256": "cb4aa1fb9f208b0c14660f3fc8303a25aea4690992217c5e35168a7ebc358597",
+  "precheck_sha256": "bfe57304346229e3bb1fc435f9d1f98c98c817dd7e10c0c8cd7e33bf79e81947",
+  "changes": [
+    "C10",
+    "C11"
+  ],
+  "new_finding": "M2 explanatory mathematical overstatement; all main theorems/proofs unchanged",
+  "later_uses": "All phase formulas and original wrong-branch program already use correct lifts; no adjustment required",
+  "next_gate": "Immediate3passbuild; then resume final referee and page review on new artifact."
+}

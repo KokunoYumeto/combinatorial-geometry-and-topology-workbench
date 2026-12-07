@@ -1,0 +1,167 @@
+{
+  "accepted_utc": "2026-12-07T09:42:20.340828+00:00",
+  "report_hashes_verified": {
+    "FRESH_FINITE_CAP_REPROOF.md": "fa1c6df4228c20eabca6df22b2eec2da149ba1b92c8486fac4920b5c7db6196e",
+    "FRESH_FINITE_CAP_REPROOF.json": "a67df17786c49c3d57dd782b7ff68ac502924fdd086806c407efe8d14f80f956",
+    "PRIMARY_SOURCE_AND_HISTORY_REVIEW.md": "42960e85701ba9f7a2082645eb7d949773a735f461880b3dd295f93fcf157e66",
+    "PRIMARY_SOURCE_AND_HISTORY_REVIEW.json": "37934ef8a4875dc51b4c8b29f151c1aa3007edca5bbedcc867243ddee85223cb",
+    "POST_M2_FINAL_SOURCE_BINDING.json": "d8ff4beec4a38842fa06416a198c96e0185da7c48d9d5876e20bb40b687b46ad",
+    "POST_M2_FINAL_SOURCE_BINDING.md": "5c7c8b4ce5dbf5714f71d8f47f9127e56c758473d97b5c5ac3443e27b5dcf40f"
+  },
+  "primary_file_records_verified": [
+    {
+      "path": "/tmp/paper2_source_audit/Grothendieck67/source.pdf",
+      "bytes": 54021657,
+      "sha256": "69be60f7fe3f3456992dd71a60bce03b99dbc7ebc4c0a9497183e605b33586b8"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/radius_public_v3.tex",
+      "bytes": 66797,
+      "sha256": "4a7ef9430de5262f9f938ed21d49793a7d7109ce43f9b553bbc5bbf1e64d544c"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/radius_v3_page.html",
+      "bytes": 79735,
+      "sha256": "bd8dbbc461f9b56e5c858d1accea1179564e4ca93d9defc95a811c520d175b28"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/toric_public_v1.tex",
+      "bytes": 59449,
+      "sha256": "6bc141f71afe301695bbf92b40ff0beb391714ddc26355bf11bfdb6b73aab15e"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/collar_public_v1.tex",
+      "bytes": 35993,
+      "sha256": "0a03a3e58f7c55a176c41cb3b60c8821e456f952e3c40727a24335bf5c0fec6f"
+    },
+    {
+      "path": "/tmp/paper2_source_audit/Mondello_published/source.pdf",
+      "bytes": 737488,
+      "sha256": "422704aaf610ea6838ef51588ead7640df9b150c8b18bad6316157acd07cd33f"
+    },
+    {
+      "path": "/tmp/paper2_source_audit/Mondello_src/extracted/Triang-submitted.tex",
+      "bytes": 170614,
+      "sha256": "ce1aa16781b87241b736a7dfc6e2e8b88d864a6fc548c4112f068630ce785aee"
+    },
+    {
+      "path": "/tmp/paper2_source_audit/CostelloZwiebach_src/extracted/hyper_vertices.tex",
+      "bytes": 97281,
+      "sha256": "a7dacb47dc6cb55ef0e037447dd5f60039cf38ebd6f3555e729daccafb390e79"
+    },
+    {
+      "path": "/tmp/paper2_source_audit/CostelloZwiebach_pdf/source.pdf",
+      "bytes": 378530,
+      "sha256": "8cb31b4c3dff3bcf1d9a90c9907a4235754d4f26f074fa9e4ae733ef829551d2"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/Firat2021_published.pdf",
+      "bytes": 3485880,
+      "sha256": "f13552e566fca5da002f9402cb5707171a926467ebd9977a194ea2dd4bba2328"
+    },
+    {
+      "path": "/tmp/paper2_source_audit/Firat_published/source.pdf",
+      "bytes": 947274,
+      "sha256": "b07db6df8d5c696e5cd0ab9376c0bf6d0a7e51f236674744d04c2ef8b612d11f"
+    },
+    {
+      "path": "/tmp/paper2_source_audit/Firat_src/extracted/WKB-short.tex",
+      "bytes": 215996,
+      "sha256": "14d835e01bd96df518e3ecab18ae87d60a23c2ecde29cfed94bf4d90cf8dd5bf"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/Yu2026_v1.pdf",
+      "bytes": 571795,
+      "sha256": "39696a045ae8dfad4ba56bead44c680f2c8346c9776196904a68e99e874a5273"
+    },
+    {
+      "path": "/tmp/paper2_source_audit/HadaszJaskolski_src/extracted/3Hfin.tex",
+      "bytes": 42019,
+      "sha256": "0937f3829323fa762a4774500c25ae6ba5706f020c8e7e5942e4588f48db632f"
+    },
+    {
+      "path": "/tmp/paper2_source_audit/HadaszJaskolski_pdf/source.pdf",
+      "bytes": 166810,
+      "sha256": "5fc493a725249c6509a5880e1b351006010a2672dace8d6aaae06a4ded192a8d"
+    },
+    {
+      "path": "/tmp/paper5-root-literature/radnell_schippers/RadnellSchippers_Oct13.tex",
+      "bytes": 169181,
+      "sha256": "275ef820a28203f0776737ef225aeea9b5197dd32c41e93a7510a79fea146ce7"
+    },
+    {
+      "path": "/tmp/paper5-root-literature/radnell_schippers_pdf_2.pdf",
+      "bytes": 406822,
+      "sha256": "7006d9b615e106edc1bf0132fb8995189cfaa99a3075c55df357e41a09fb843e"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/GhoshGupta_published.pdf",
+      "bytes": 905945,
+      "sha256": "46ae5e8d03605cd3195b691d9f15e16e2fff4ea3e416bda1a2c944265910e953"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/GhoshGupta_v2.pdf",
+      "bytes": 912825,
+      "sha256": "8edc2b9a24dad96258ad564ff62d52a69bf0f024deecb367f6f137198524d338"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/Monti.pdf",
+      "bytes": 847981,
+      "sha256": "54b0104b672bbf337658c018dee580fd5784072e8a8c09cda17239294d3de71f"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/cap_public_v1.tex",
+      "bytes": 25495,
+      "sha256": "95900e73d36d7e237cb05aba60b3596b69a963cc038be24471fa728c188df170"
+    },
+    {
+      "path": "/tmp/paper2_source_audit/Hua67_credit/source.tex",
+      "bytes": 129599,
+      "sha256": "c78b1edd22db37ea7c8e96467dd9b9e5035770ef3cdc16d5fd4daabaf79860c3"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/Langley2014.pdf",
+      "bytes": 1391998,
+      "sha256": "032990304286b8d586661721bba6041222d5b3715d4394047890d68b096f7fc0"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/FiratTadpole_SciPost_via_INSPIRE.pdf",
+      "bytes": 3209150,
+      "sha256": "afc61d569ab1281de65c2b7f13c61b52eab1e8b3541e5e8b5ca466e0437e0e9d"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/FiratTadpole_inspire_metadata.json",
+      "bytes": 60556,
+      "sha256": "b1613649e0bb54b3636d7d8411f276caec55c2e0c758b605650621868344addb"
+    },
+    {
+      "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/lame.tex",
+      "bytes": 143976,
+      "sha256": "8ed8155ec7ff29ad7832c340997ac482ddb89aa18e308a98bd8d81716144bd6d"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/Wolpert_1983_On_the_Symplectic.pdf",
+      "bytes": 2396493,
+      "sha256": "9eecdc08a3276a74977e99004157cc60586bf37450f3c3b8c2b65f97b6b3559c"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/BrockMargalit_v1.pdf",
+      "bytes": 185760,
+      "sha256": "c84bc0f4eac14a6436f55e0cb00839884954df57e016fb782c959bab34e15123"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_dlmf_web.json",
+      "bytes": 21938,
+      "sha256": "24a698f219af86cb5c0503b779df212da9bd767642f8580a515147ca34d72398"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_dlmf_find.json",
+      "bytes": 23070,
+      "sha256": "421ebe667af2513466e4f7123274dd5a16657ea34b07cdf65a01819d57fbf7e8"
+    }
+  ],
+  "all_68_use_evidence_rows_read": true,
+  "review_complete_read": true,
+  "limits_preserved": true,
+  "md_sha256": "e2dc5a8f4a83e84edca96d151c35f476d1e28bd50d7145500fb546e9f22c994c"
+}

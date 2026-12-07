@@ -1,0 +1,617 @@
+{
+  "schema": "paper88.independent_reproof.v1",
+  "task": "finite normalized cap jets, strict support equality, external full-cap equivalence",
+  "checker": {
+    "model": "GPT-6 Astra Pro",
+    "mode": "ChatGPT Work",
+    "effort_selector": "not exposed",
+    "agent": "/root/paper88_blind_finite_cap"
+  },
+  "status": {
+    "mathematics": "complete proofs supplied; no unresolved step found",
+    "exposure": "independent derivation with recorded pre-freeze incidental target exposure; not a pristine statement-only certificate",
+    "formalization": "not proof-assistant verified",
+    "target_source_opened": false,
+    "target_result_opened": false,
+    "retroactive_pre_search_freeze": false
+  },
+  "statement_packet": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/STATEMENT_ONLY_FINITE_CAP_AND_ADDITIONS.md",
+    "sha256": "7451f2ab121f2ea9cc44576c0221ac57f7b9c5179bc031bdd55a8c6ad1234dec",
+    "read": "entire packet; first read"
+  },
+  "proof_record": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/BLIND_FINITE_CAP_AND_ADDITIONS_REPROOF.md",
+    "sha256": "759b1456b338df185fcdbca785400fcf014f44118d83208387643dd87db7925c",
+    "final_md_hash_clock_receipt_utc": "2026-12-07 09:03:13 UTC",
+    "freeze_utc": "2026-12-07 09:05:16 UTC"
+  },
+  "permitted_background": [
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex",
+      "sha256": "dcb338322bbdaa79caf9971769015129542f56f82626d013c8f9075fc36706b0",
+      "numbered_ranges_read": [
+        [
+          90,
+          180
+        ],
+        [
+          842,
+          907
+        ],
+        [
+          1412,
+          1417
+        ],
+        [
+          1424,
+          1430
+        ]
+      ],
+      "used_ranges": [
+        [
+          94,
+          143
+        ],
+        [
+          842,
+          904
+        ]
+      ],
+      "unused_displayed": "Large-length theorem and broad locator matches"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+      "sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+      "numbered_ranges_read": [
+        [
+          50,
+          69
+        ],
+        [
+          460,
+          470
+        ]
+      ],
+      "used_ranges": [
+        [
+          50,
+          68
+        ],
+        [
+          460,
+          467
+        ]
+      ],
+      "additional_heading_locator": "rg -n '^\\\\section|^\\\\begin\\{proposition\\}'",
+      "unused_displayed": "Broad locator matches including introductions and CapRigidity reference"
+    }
+  ],
+  "initial_locator": {
+    "command": "rg -n 'Theorem A|Theorem~A|Proposition|prop.*support|zero.weight|extrem|Q_a|Strebel|toric|full.cap|external|stable graph|Definition|geodesic|5\\.2' /workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex /workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+    "initial_tool_output_truncated": true,
+    "all_matching_line_numbers_conservative_exposure_superset": {
+      "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.tex": [
+        22,
+        26,
+        41,
+        46,
+        50,
+        53,
+        56,
+        58,
+        59,
+        60,
+        64,
+        67,
+        77,
+        82,
+        84,
+        85,
+        92,
+        95,
+        99,
+        105,
+        109,
+        115,
+        121,
+        126,
+        128,
+        135,
+        139,
+        140,
+        146,
+        147,
+        150,
+        154,
+        156,
+        158,
+        162,
+        164,
+        168,
+        172,
+        174,
+        181,
+        191,
+        202,
+        216,
+        219,
+        220,
+        225,
+        233,
+        248,
+        249,
+        254,
+        255,
+        262,
+        265,
+        267,
+        269,
+        270,
+        285,
+        286,
+        298,
+        304,
+        306,
+        316,
+        318,
+        321,
+        326,
+        338,
+        342,
+        349,
+        355,
+        359,
+        363,
+        365,
+        371,
+        374,
+        376,
+        377,
+        380,
+        382,
+        387,
+        390,
+        397,
+        402,
+        409,
+        412,
+        413,
+        415,
+        421,
+        423,
+        433,
+        434,
+        437,
+        439,
+        441,
+        442,
+        455,
+        458,
+        460,
+        461,
+        464,
+        466,
+        469,
+        471,
+        475,
+        485,
+        491,
+        527,
+        544,
+        549,
+        560,
+        569,
+        571,
+        573,
+        599
+      ],
+      "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex": [
+        24,
+        28,
+        43,
+        45,
+        50,
+        51,
+        53,
+        78,
+        80,
+        100,
+        151,
+        152,
+        153,
+        158,
+        170,
+        171,
+        188,
+        193,
+        205,
+        207,
+        215,
+        218,
+        270,
+        271,
+        274,
+        279,
+        288,
+        293,
+        294,
+        299,
+        327,
+        328,
+        364,
+        399,
+        572,
+        644,
+        698,
+        735,
+        779,
+        794,
+        805,
+        837,
+        839,
+        840,
+        842,
+        843,
+        844,
+        897,
+        901,
+        903,
+        912,
+        920,
+        929,
+        947,
+        953,
+        959,
+        965,
+        970,
+        981,
+        1006,
+        1031,
+        1072,
+        1085,
+        1087,
+        1088,
+        1091,
+        1092,
+        1096,
+        1098,
+        1114,
+        1128,
+        1155,
+        1191,
+        1221,
+        1228,
+        1237,
+        1238,
+        1302,
+        1304,
+        1309,
+        1310,
+        1311,
+        1312,
+        1328,
+        1330,
+        1362,
+        1365,
+        1374,
+        1392,
+        1414
+      ]
+    },
+    "repeated_locator_for_line_number_receipt": "The same permitted-file locator was repeated; JS extracted line numbers and did not display repeated full bodies.",
+    "target_derived_background_passages": "Includes toric lines 135,139,140,156,599 and overview material. No target proof file was opened, and these target-derived coefficient references are unused."
+  },
+  "derivation_chronology": [
+    {
+      "order": 1,
+      "event": "Read entire statement packet only."
+    },
+    {
+      "order": 2,
+      "event": "Independent analysis derived local Schwarzian coefficient, degree-2*kappa known-length bound, sixth-differential construction and local obstruction before the primary-source query."
+    },
+    {
+      "order": 3,
+      "event": "Sent parent: The finite-cap proof has closed algebraically: a global sixth differential built from a putative second connection has degree 6κ, while the cap jet forces order N; the resulting identity is contradicted by local pole orders and κ>0. I have not needed target lemmas.",
+      "timing": "Before primary-source query; exact UTC not sampled."
+    },
+    {
+      "order": 4,
+      "event": "Read permitted background ranges; clock receipt 2026-12-07 08:50:42 UTC."
+    },
+    {
+      "order": 5,
+      "event": "Sent parent: All three proof routes are now complete in substance. Finite jets: the sixth differential is q²P − ½qq″ + ⅝(q′)² − kq³; its forced vanishing contradicts either an ordinary zero of q or an end order above −2, with the cusp coefficient ½ covered. Strict support follows by applying the permitted extremal uniqueness to Q_{a+b} and identifying its disk-coordinate differential with Q_a on one positive disk, then analytic continuation. The external equivalence is being written with explicit arclength pairings, signed Fermi collars, both inverse functors and morphism maps.",
+      "timing": "Before primary-source query; exact UTC not sampled."
+    },
+    {
+      "order": 6,
+      "event": "Executed independent Mondello search; unsolicited target snippets returned. None opened."
+    },
+    {
+      "order": 7,
+      "event": "Notified parent of all exposure and transcribed exact target blocks; parent required qualified exposure status and a separate fresh finite-jet-only audit."
+    },
+    {
+      "order": 8,
+      "event": "Opened only already identified publisher URLs thereafter; wrote and self-reviewed full proof."
+    },
+    {
+      "order": 9,
+      "event": "Froze complete proof after all logged exposures, with final MD SHA-256 and UTC receipt."
+    }
+  ],
+  "web_search": {
+    "engine": "system1_search_query",
+    "exact_query": "Mondello \"Theorem 5.4\" \"660\" grafting",
+    "response_length": "long",
+    "target_identifier_or_title_in_query": false,
+    "raw_original_tool_response_saved": false,
+    "raw_original_tool_response_hash": null,
+    "transcription_label": "Visible-output transcription of the three unsolicited target blocks; this is not an original raw-byte tool-response archive.",
+    "unsolicited_target_blocks": [
+      {
+        "url": "https://hexagonmath.org/pdf/2612.00005v2#page=3",
+        "ref_id": "turn426907700search5",
+        "text": "Grothendieck's conformal surgery: finite cap data and the sewing domain (https://hexagonmath.org/pdf/2612.00005v2#page=3)\n【turn426907700search5】 [wordlim: 200] Published: 2 days ago; Crawled: 2 days ago; The starting point is Mondello’s theorem on infinite grafting (Mondello, 2011, Theorem 5.4, p. 660): for a fixed marked pointed Riemann surface and prescribed boundary lengths there is exactly one hyperbolic core, depending real-analytically on the lengths.\n\nThe radius domain, local cap data, and sewing fibers describe complementary information in the same canonical construction. Their proofs use, respectively, a positive variation identity, a divisor obstruction for projective connections, and convexity on fixed length-difference slices.\n\n## 1.1 What was known\n\nThe starting point is Mondello’s theorem on infinite grafting (Mondello, 2011, Theorem 5.4, p. 660): for a fixed marked pointed Riemann surface and prescribed boundary lengths there is exactly one hyperbolic core, depending real-analytically on the lengths. His Theorem 5.12 (p. 666; Theorem 5.13 in the arXiv version) treats lengths that diverge with a limiting ratio \\(p\\) on a fixed surface: the rescaled Schwarzian derivatives of the grafted projective structures converge to the Jenkins–Strebel differential with weights \\(p\\), and so do, in \\(L^1_{\\mathrm{loc}}\\), the rescaled Hopf differentials of the maps that collapse the flat cylinders onto the core. So the degeneration of the canonical caps to Jenkins–Strebel disks, in the form of these differentials, is Mondello’s. Theorem B adds to it the convergence of the pointed caps themselves and"
+      },
+      {
+        "url": "https://hexagonmath.org/pdf/2612.00005v1#page=2",
+        "ref_id": "turn426907700search6",
+        "text": "One cap determines every boundary length in Grothendieck's conformal surgery (https://hexagonmath.org/pdf/2612.00005v1#page=2)\n【turn426907700search6】 [wordlim: 200] Published: 6 days ago; Crawled: 6 days ago; For a fixed marked \\((X;p_1,\\ldots,p_n)\\) and prescribed nonnegative lengths, existence and uniqueness of the hyperbolic core are part of Mondello’s infinite-grafting theorem [4, Theorem 5.4, p. 660].\nFor a fixed marked \\((X;p_1,\\ldots,p_n)\\) and prescribed nonnegative lengths, existence and uniqueness of the hyperbolic core are part of Mondello’s infinite-grafting theorem [4, Theorem 5.4, p. 660]. Thus the caps can be regarded as functions of the length vector on a fixed marked conformal surface. We write \\(D_i(\\ell)\\) for the positive cap when \\(\\ell_i>0\\).\n\n**Theorem A (Rigidity of one full cap).** Let \\((X;p_1,\\ldots,p_n)\\) be a compact marked Riemann surface of genus \\(g\\), with distinct labelled points, \\(n\\geq 1\\), and \\(2g-2+n>0\\). Let \\(\\ell,\\tilde{\\ell}\\in[0,\\infty)^n\\) be two length vectors for its canonical infinite graftings. Suppose that, for some index \\(i\\), both \\(\\ell_i\\) and \\(\\tilde{\\ell}_i\\) are positive and\n\n\\[\nD_i(\\ell)=D_i(\\tilde{\\ell})\n\\]\n\nas pointed embedded open disks in \\(X\\). Then \\(\\ell_j=\\tilde{\\ell}_j\\) for every \\(j\\). The associated complex projective structures on \\(X\\setminus\\{p_1,\\ldots,p_n\\}\\) coincide. Consequently the marked hyperbolic cores and all their canonical caps coincide.\n\nThe theorem says that a complete canonical cap records global data. Even when its own circumference stays fixed, changing any other boundary length changes that embedded disk. The conclusion includes changes from a geodesic boundary to a cusp. Equality of a single conformal radius is not an assumption of the theorem; the argument uses the uniformizing coordinate on the entire cap.\n\n### Known ingredients and the conclusion here\n\nMondello’s theorem parametrizes the whole grafted surface together with its length vector. It does not assert that one of its cap domains determines that vector. The projective connection of a hyperbolic three-string vertex, including its dependence on all three lengths, is explicit in Firat’s work [1, equations (3.5)–(3.6), p. 12]. We use that formula as a known input in Section 5; its elementary coefficient comparison gives a concrete counterexample to the tentative independence claim. Ghosh and Gupta’s grafting theorem for signed meromorphic projective structures gives a wider setting for the local projective models at geodesic and cuspidal ends [2, Theorem 1.1 and Section 3.1]. Their parameters describe a complete projective structure. The issue here is the information carried by one embedded cap while that projective structure is not initially known.\n\nThe contribution of Theorem A is the implication from one full cap to equality of every peripheral length, for arbitrary genus and with cusps allowed. Its proof below includes the local projective calculation, so it does not require a general grafting classification theorem for projective structures. Mondello’s uniqueness is used only to pass from the recovered length vector to the final assertion about the hyperbolic core and the other caps."
+      },
+      {
+        "url": "https://hexagonmath.org/2612.00005",
+        "ref_id": "turn426907700search4",
+        "text": "One cap determines every boundary length in Grothendieck's conformal surgery (https://hexagonmath.org/2612.00005)\n【turn426907700search4】 [wordlim: 200] Published: 6 days ago; Crawled: 3 days ago; Author comments: Theorem A: on a fixed marked punctured surface with 2g-2+n > 0, if two hyperbolic cores with geodesic boundaries or cusps have the same canonical cap at one end of positive length (as a pointed embedded disk), then all boundary lengths agree, cusps included, and with Mondello's uniqueness the cores and all caps coincide. ... Corollary 5.3: no three fixed disks have concentric subdisks giving all cap triples, which answers the question of his 1984 letter to Lipman Bers (scans 019-020). ... The question is Grothendieck's (cote 67, scans 65-68); existence and uniqueness of infinite grafting are Mondello's; the three-puncture projective connection is in Firat's work.\nThe question is Grothendieck's (cote 67, scans 65-68); existence and uniqueness of infinite grafting are Mondello's; the three-puncture projective connection is in Firat's work. How it was checked. The writing run checked its proofs against the opened sources; a separate instance of the same model re-proved the theorem from its statement; a program checks the coefficient identities. Claude Opus 5.5 (Anthropic) at effort high checked the proof on 23 November 2026, and Claude Opus 5.5 at effort max read every proof and every page before posting. No human has checked it; nothing is formalized here. Where the records are. https://github.com/KokunoYumeto/combinatorial-geometry-and-topology-workbench The text and accompanying work are dedicated to the public domain under CC0 1.0.\n\n## Tools used\n\nOpenAI\n    GPT-6 Astra (ChatGPT Pro mode)\n\nAnthropic\n    Claude Opus 5.5 (effort max)\n\nAnthropic\n    Claude Opus 5.5 (effort high)\n\n## References\n\n  1. Atakan Hilmi F rat. Hyperbolic three-string vertex. Journal of High Energy Physics , 08:035, 2021. https://arxiv.org/abs/2102.03936.link"
+      }
+    ],
+    "other_returned_urls": [
+      "https://scoap3-prod-backend.s3.cern.ch/media/files/68019/10.1007/JHEP02%282022%29002_a.pdf#page=15",
+      "https://ems.press/journals/jems/articles/4116",
+      "https://hexagonmath.org/pdf/2612.00028v2#page=2",
+      "https://hexagonmath.org/2612.00008v3",
+      "https://iris.uniroma1.it/handle/11573/377212",
+      "https://www.researchgate.net/publication/253793593_Riemann_surfaces_arc_systems_and_Weil-Petersson_form"
+    ],
+    "other_results_opened": "Only the EMS publisher landing page and its PDF were opened."
+  },
+  "primary_sources": [
+    {
+      "author": "Gabriele Mondello",
+      "title": "Riemann surfaces with boundary and natural triangulations of the Teichmüller space",
+      "edition": "Published J. Eur. Math. Soc. 13 (2011), 635–684; DOI 10.4171/JEMS/263",
+      "landing_url": "https://ems.press/journals/jems/articles/4116",
+      "pdf_url": "https://ems.press/content/serial-article-files/31778?nt=1",
+      "landing_ref": "turn794528188view0",
+      "pdf_ref": "turn273247391view0",
+      "landing_lines_displayed": [
+        [
+          0,
+          68
+        ]
+      ],
+      "initial_pdf_lines_displayed": [
+        [
+          0,
+          340
+        ]
+      ],
+      "find_calls": [
+        {
+          "pattern": "Theorem 5.4.",
+          "ref": "turn883370567view0",
+          "displayed_ranges": [
+            [
+              94,
+              105
+            ],
+            [
+              155,
+              160
+            ],
+            [
+              1424,
+              1443
+            ],
+            [
+              1498,
+              1608
+            ],
+            [
+              1906,
+              1933
+            ],
+            [
+              1955,
+              1990
+            ],
+            [
+              2001,
+              2019
+            ]
+          ]
+        },
+        {
+          "pattern": "5.2. Infinite grafting",
+          "ref": "turn883370567view1",
+          "displayed_ranges": [
+            [
+              94,
+              97
+            ],
+            [
+              148,
+              181
+            ],
+            [
+              1372,
+              1378
+            ],
+            [
+              1424,
+              1443
+            ],
+            [
+              1532,
+              1541
+            ],
+            [
+              1595,
+              1600
+            ],
+            [
+              1966,
+              1985
+            ],
+            [
+              2787,
+              2791
+            ],
+            [
+              2838,
+              2846
+            ],
+            [
+              2951,
+              2960
+            ]
+          ]
+        }
+      ],
+      "actual_used_passages": [
+        {
+          "printed_page": 639,
+          "web_lines": [
+            195,
+            219
+          ],
+          "content": "Definition of complete finite-volume hyperbolic metric with geodesic boundary and conformal doubling."
+        },
+        {
+          "printed_page": 659,
+          "web_lines": [
+            1523,
+            1532
+          ],
+          "content": "Definition of infinite grafting by matching-circumference flat half-cylinders; cusps receive no cylinder."
+        },
+        {
+          "printed_page": 660,
+          "web_lines": [
+            1548,
+            1551
+          ],
+          "short_exact_quote": "The map (gr∞,L) is a 0(S)-equivariant homeomorphism that preserves the topological types",
+          "content": "Theorem 5.4 additionally gives real-analytic diffeomorphism on finite topological strata."
+        },
+        {
+          "printed_page": 661,
+          "web_lines": [
+            1597,
+            1608
+          ],
+          "content": "Reduction to bijectivity with some boundary lengths zero and the remaining lengths positive."
+        }
+      ],
+      "downloads_created": [],
+      "search_after_identification": "None; direct open/click/find on already identified publisher URLs only."
+    }
+  ],
+  "proof_map": [
+    {
+      "claim": "6*kappa+1 finite normalized jet rigidity",
+      "sections": "1,2,4,5,7",
+      "status": "proved",
+      "key_identity": "T(P,q,k)=q^2 P-(1/2)q q''+(5/8)(q')^2-k q^3",
+      "global_bundle": "K_X^6(6D)",
+      "degree": "6*kappa",
+      "forced_zero_order": "N"
+    },
+    {
+      "claim": "2*kappa+1 bound at known distinguished length",
+      "sections": "1,2,3,7",
+      "status": "proved",
+      "global_bundle": "K_X^2(2D)",
+      "degree": "2*kappa",
+      "forced_zero_order": "N"
+    },
+    {
+      "claim": "Full finite linear reconstruction",
+      "sections": "6",
+      "status": "proved over all complex solutions",
+      "unknowns": "m=3g-3+2n basis coefficients and one end coefficient c",
+      "equations": "r=-2,...,N-3; sum_j b_jr u_j-a_r c=s_r-p_0r",
+      "end_recovery": "ell_i=2*pi*sqrt(2*c_i-1), including c_i=1/2"
+    },
+    {
+      "claim": "Strict support equality",
+      "sections": "8",
+      "status": "proved",
+      "background": "Corrected permitted radius Proposition 5.1",
+      "zero_weight_handling": "Shrink positive disks and insert zero-weight disks; compare exact global double-pole coefficients."
+    },
+    {
+      "claim": "External full-cap equivalence",
+      "sections": "9",
+      "status": "proved",
+      "maps": "cut/cap and remove/sew; s'=-s+tau; signed Fermi metric dr^2+cosh(r)^2 ds^2",
+      "morphisms": "Explicit cylinder extension and quotient gluing; natural inverse isomorphisms."
+    }
+  ],
+  "adverse_controls": [
+    {
+      "section": "10.1",
+      "type": "actual canonical",
+      "data": "Three-marked sphere lengths (2*pi,2*pi,2*pi) and (2*pi,2*pi*sqrt(3),2*pi*sqrt(3)); same normalized 2-jet at first end and same first length.",
+      "exact_result": "a_2=1/2 for both; a_3=3/8 and 19/40. Thus known-length bound N=3 resolves actual N=2 ambiguity."
+    },
+    {
+      "section": "10.2",
+      "type": "excluded stability algebraic fixture",
+      "data": "P^1 with two marks, h=z and P_c=c dz^2/z^2.",
+      "exact_result": "kappa=0, no positive divisor degree; full germ does not select c in this class."
+    },
+    {
+      "section": "10.3",
+      "type": "excluded end-coefficient algebraic fixture",
+      "data": "q=dz^2/[z(z-1)], P_k=S(integral sqrt(q))+kq.",
+      "exact_result": "Other-end coefficients 3/8 allow identically zero sixth differential; distinguished normalized h=4(1-sqrt(1-t))/(1+sqrt(1-t))."
+    },
+    {
+      "section": "10.4",
+      "type": "zero weights and supports",
+      "exact_result": "Disjoint nonempty supports contradict exact double-pole comparison after analytic continuation; single-variable case gives homogeneity."
+    },
+    {
+      "section": "10.5",
+      "type": "sewing metric and full domains",
+      "exact_result": "Toric metric pullback agrees exactly at equal positive lengths; shortening |w|<rho leaves an explicit cylinder strip of width -(ell/(2*pi))log rho."
+    }
+  ],
+  "self_review": {
+    "checks": [
+      "Schwarzian sign and full normalization",
+      "Third-derivative and logarithmic-derivative jet losses",
+      "Global sixth-differential coordinate transformation",
+      "All local marked orders m>=-1, including cusp c=1/2",
+      "Divisor degrees and strict N inequalities",
+      "Unique solution of the full complex linear system",
+      "Double/simple/all Laurent end coefficients",
+      "Identity of completion automorphism in genus 0,1,>=2",
+      "Zero-weight supremum versus positive-support maximum",
+      "Identity theorem on same embedded characteristic disk",
+      "Exact coordinate product map and support recovery",
+      "Boundary isometry scale and signed Fermi metric",
+      "Completeness and finite area",
+      "Morphisms and both natural inverses",
+      "Loops, no edges, no active external flags, no active vertex flags"
+    ],
+    "unresolved_steps": [],
+    "mathematical_helper_created": false,
+    "mathematical_computation_run": false,
+    "helper_empty_directory_replay": "Not applicable: no mathematical computational helper was created. Shell operations only read files, write the two authorized records, and compute standard SHA-256 audit receipts."
+  },
+  "record_hash_policy": "The final SHA-256 of this JSON, which contains the complete visible-output transcription, is emitted in a separate tool/parent receipt; no self-referential hash is embedded."
+}

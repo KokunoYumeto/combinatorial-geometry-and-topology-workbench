@@ -1,0 +1,1235 @@
+{
+  "frozen_at_utc": "2026-12-07T09:46:12.668379+00:00",
+  "reviewer": {
+    "agent": "/root/paper88_blind_one_cut",
+    "model": "GPT-6 Astra Pro",
+    "mode": "ChatGPT Work",
+    "reasoning_effort": "selector not exposed"
+  },
+  "status": "ACCEPT_FINAL_MATHEMATICAL_SOURCE_AFTER_RECORDED_CORRECTIONS",
+  "unresolved_mathematical_gaps": [],
+  "source": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+    "sha256": "9feaa8e02cb6450e07dfb5521d25ccc9f96163dc4b29f08332c37429d9677587",
+    "actual_lines": 1430,
+    "final_newline": true,
+    "actual_read_ranges": [
+      [
+        1,
+        265
+      ],
+      [
+        265,
+        648
+      ],
+      [
+        648,
+        982
+      ],
+      [
+        982,
+        1224
+      ],
+      [
+        1224,
+        1430
+      ]
+    ],
+    "all_final_replacements_read_directly": true
+  },
+  "pdf": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.pdf",
+    "sha256": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3",
+    "pages": 26,
+    "bytes_hashed": true,
+    "personally_visually_inspected": false,
+    "visual_gate_owner": "separate finite-cap worker assigned by root"
+  },
+  "build_record": {
+    "sha256": "742ab5ef5959fea40d78e2c87118e5fdce8034a0cb62bdc0cc5a575d05d0b59d",
+    "read": true,
+    "three_passes_exit_zero": true,
+    "undefined_references": 0,
+    "overfull_boxes": 0,
+    "personally_built": false
+  },
+  "blind_freeze": {
+    "utc": "2026-12-07T09:06:08.817185Z",
+    "statement_packet_sha256": "a350527068aae568f0edffbe2f449e393122b3c7c02de3653d5b3993f9b054fc",
+    "md_sha256": "293df44ebe465bc5799483c81fe5eca9accbe15d5f1e8adf2ebe5001fa23b6f4",
+    "json_sha256": "47ed9a24bdd463cf69404b031bed79209665a2d5b400fad359440a03e853623f",
+    "unchanged": true,
+    "target_proof_exposure_before_freeze": false
+  },
+  "counts": {
+    "named_units": 27,
+    "labelled_equations": 36,
+    "total_units": 63,
+    "proof_environments": 20,
+    "bibliography_keys": 20,
+    "citation_commands": 66,
+    "citation_key_uses": 68
+  },
+  "units": [
+    {
+      "unit_id": "2612.00005v3:A",
+      "printed_number": "A",
+      "kind": "maintheorem",
+      "label": "thm-cap-finite-jets",
+      "title": "Finite cap data",
+      "final_source_range": [
+        109,
+        130
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The local connection identity, quadratic/sextic degree bounds and stable divisor obstruction prove both jet orders and unique complex linear reconstruction; inverse grafting identifies the cores and caps."
+    },
+    {
+      "unit_id": "2612.00005v3:(1.1)",
+      "printed_number": "(1.1)",
+      "kind": "equation",
+      "label": "eq-cap-radius-definition",
+      "title": "eq-cap-radius-definition",
+      "final_source_range": [
+        154,
+        156
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The actual unit-cap map has derivative r from w to z in the marked sphere coordinate."
+    },
+    {
+      "unit_id": "2612.00005v3:(1.2)",
+      "printed_number": "(1.2)",
+      "kind": "equation",
+      "label": "eq-cap-tensor-definition",
+      "title": "eq-cap-tensor-definition",
+      "final_source_range": [
+        162,
+        166
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Each unit tangent pushes forward to r times the marked tangent; their product carries the specified circle phase."
+    },
+    {
+      "unit_id": "2612.00005v3:(1.3)",
+      "printed_number": "(1.3)",
+      "kind": "equation",
+      "label": "eq-cap-gamma-phase",
+      "title": "eq-cap-gamma-phase",
+      "final_source_range": [
+        175,
+        179
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The analytic gamma logarithms on the right half-plane, real on the positive axis, define the specified continuous phase."
+    },
+    {
+      "unit_id": "2612.00005v3:B",
+      "printed_number": "B",
+      "kind": "maintheorem",
+      "label": "thm-cap-exact",
+      "title": "Exact radius and exact tensor image",
+      "final_source_range": [
+        182,
+        208
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The frozen independent B proof matches the seam, gamma lift, scale, strict derivative, endpoints, tensor image, inverse, determinant and positive generator."
+    },
+    {
+      "unit_id": "2612.00005v3:(1.4)",
+      "printed_number": "(1.4)",
+      "kind": "equation",
+      "label": "eq-cap-main-radius",
+      "title": "eq-cap-main-radius",
+      "final_source_range": [
+        184,
+        187
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Geometric log r=(2A−π/2)/λ and duplication A=λ log2+φ(λ/2) give the formula with ξ=λ/2."
+    },
+    {
+      "unit_id": "2612.00005v3:(1.5)",
+      "printed_number": "(1.5)",
+      "kind": "equation",
+      "label": "eq-cap-main-endpoints",
+      "title": "eq-cap-main-endpoints",
+      "final_source_range": [
+        190,
+        195
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The odd Taylor expansion φ=2 log2 ξ+O(ξ³) gives constant16 and O(ℓ²); the phase limit gives r→4."
+    },
+    {
+      "unit_id": "2612.00005v3:(1.6)",
+      "printed_number": "(1.6)",
+      "kind": "equation",
+      "label": "eq-cap-main-map",
+      "title": "eq-cap-main-map",
+      "final_source_range": [
+        197,
+        199
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The circle relation w+ w−=exp(iθ) and the two derivative pushforwards give q=r²exp(iθ)."
+    },
+    {
+      "unit_id": "2612.00005v3:(1.7)",
+      "printed_number": "(1.7)",
+      "kind": "equation",
+      "label": "eq-cap-complex-domain",
+      "title": "eq-cap-complex-domain",
+      "final_source_range": [
+        217,
+        219
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The selected Dehn twist acts freely and properly; its quotient inherits the stated natural complex structure."
+    },
+    {
+      "unit_id": "2612.00005v3:(1.8)",
+      "printed_number": "(1.8)",
+      "kind": "equation",
+      "label": "eq-cap-twist-period",
+      "title": "eq-cap-twist-period",
+      "final_source_range": [
+        221,
+        224
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "A positive full arclength twist changes τ by ℓ; θ=2πτ/ℓ consequently has period2π."
+    },
+    {
+      "unit_id": "2612.00005v3:C",
+      "printed_number": "C",
+      "kind": "maintheorem",
+      "label": "thm-cap-nonholomorphic",
+      "title": "Failure of holomorphicity",
+      "final_source_range": [
+        228,
+        237
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The global lifted-rotation proof applies to increasing or decreasing continuous strictly monotone h without differentiating h; actual S0,4 isometry countability supplies the contradiction."
+    },
+    {
+      "unit_id": "2612.00005v3:3.1",
+      "printed_number": "3.1",
+      "kind": "definition",
+      "label": "def-cap-projective",
+      "title": "Projective connection",
+      "final_source_range": [
+        319,
+        332
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The Schwarzian chain rule gives the transformation law; differences are quadratic differentials, with the corresponding development and holonomy."
+    },
+    {
+      "unit_id": "2612.00005v3:3.2",
+      "printed_number": "3.2",
+      "kind": "lemma",
+      "label": "lem-cap-local-model",
+      "title": "Local model at a capped end",
+      "final_source_range": [
+        334,
+        356
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The actual collar/cap exponent is ±iℓ/(2π), the signs related by f↦−1/f. Its Schwarzian, cusp limit and unchanged core holonomy give the lemma."
+    },
+    {
+      "unit_id": "2612.00005v3:(3.1)",
+      "printed_number": "(3.1)",
+      "kind": "equation",
+      "label": "eq-cap-power",
+      "title": "eq-cap-power",
+      "final_source_range": [
+        340,
+        344
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The arclength deck translation and cap exponential give f=i w^(−iℓ/(2π)) and its actual peripheral monodromy."
+    },
+    {
+      "unit_id": "2612.00005v3:(3.2)",
+      "printed_number": "(3.2)",
+      "kind": "equation",
+      "label": "eq-cap-residue",
+      "title": "eq-cap-residue",
+      "final_source_range": [
+        348,
+        350
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The power Schwarzian gives A_i=(1+(ℓ_i/(2π))²)/2; the logarithmic cusp gives A_i=1/2."
+    },
+    {
+      "unit_id": "2612.00005v3:(3.3)",
+      "printed_number": "(3.3)",
+      "kind": "equation",
+      "label": "eq-cap-connection",
+      "title": "eq-cap-connection",
+      "final_source_range": [
+        352,
+        354
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The Schwarzian chain rule gives the full local identity, including lower Laurent coefficients."
+    },
+    {
+      "unit_id": "2612.00005v3:4.1",
+      "printed_number": "4.1",
+      "kind": "lemma",
+      "label": "lem-cap-sextic",
+      "title": "A sextic differential from a projective connection",
+      "final_source_range": [
+        399,
+        414
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "A primitive of sqrt(q) gives S=q″/(2q)−5(q′/q)²/8; multiplication by Q² yields a sixth differential extending through zeros with poles at most6."
+    },
+    {
+      "unit_id": "2612.00005v3:(4.1)",
+      "printed_number": "(4.1)",
+      "kind": "equation",
+      "label": "eq-cap-sextic-connection",
+      "title": "eq-cap-sextic-connection",
+      "final_source_range": [
+        411,
+        413
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Direct differentiation fixes the coefficient5/8 and the exact projective relation."
+    },
+    {
+      "unit_id": "2612.00005v3:4.2",
+      "printed_number": "4.2",
+      "kind": "lemma",
+      "label": "lem-cap-divisor",
+      "title": "The stable divisor obstruction",
+      "final_source_range": [
+        432,
+        437
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Orders m≥−1 give coefficient−m(m+4)/8, incompatible with regularity or A_i≥1/2. Only double poles and no zeros remain, forcing κ=0."
+    },
+    {
+      "unit_id": "2612.00005v3:(4.2)",
+      "printed_number": "(4.2)",
+      "kind": "equation",
+      "label": "eq-cap-jet-model",
+      "title": "eq-cap-jet-model",
+      "final_source_range": [
+        463,
+        466
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Derivative normalization preserves both Schwarzian and squared logarithmic derivative while fixing derivative one."
+    },
+    {
+      "unit_id": "2612.00005v3:(4.3)",
+      "printed_number": "(4.3)",
+      "kind": "equation",
+      "label": "eq-cap-jet-orders",
+      "title": "eq-cap-jet-orders",
+      "final_source_range": [
+        470,
+        473
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "An O(z^(N+1)) germ difference yields O(z^(N−2)) in both differential expressions, exactly the required order."
+    },
+    {
+      "unit_id": "2612.00005v3:(4.4)",
+      "printed_number": "(4.4)",
+      "kind": "equation",
+      "label": "eq-cap-linear-recovery",
+      "title": "eq-cap-linear-recovery",
+      "final_source_range": [
+        518,
+        520
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Matching through z^(N−3) is linear in P and A; comparison with the actual canonical solution proves uniqueness among all complex solutions."
+    },
+    {
+      "unit_id": "2612.00005v3:4.3",
+      "printed_number": "4.3",
+      "kind": "example",
+      "label": "ex-cap-unstable-jets",
+      "title": "The unstable projective model",
+      "final_source_range": [
+        533,
+        542
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "P=A dz²/z² and h=z work for every A when κ=0; the text does not assert an unstable canonical hyperbolic core."
+    },
+    {
+      "unit_id": "2612.00005v3:4.4",
+      "printed_number": "4.4",
+      "kind": "corollary",
+      "label": "cor-cap-scalar-germ",
+      "title": "Rigidity of the scalar coordinate germ",
+      "final_source_range": [
+        544,
+        550
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Equal normalized germs give equal finite jets and therefore the same recovered lengths and connection."
+    },
+    {
+      "unit_id": "2612.00005v3:4.5",
+      "printed_number": "4.5",
+      "kind": "corollary",
+      "label": "thm-cap-rigidity",
+      "title": "Rigidity of one full cap",
+      "final_source_range": [
+        560,
+        574
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Pointed unit coordinates on the same embedded disk differ by rotation; derivative normalization removes it and reduces to A."
+    },
+    {
+      "unit_id": "2612.00005v3:4.6",
+      "printed_number": "4.6",
+      "kind": "corollary",
+      "label": "cor-cap-forgetting",
+      "title": "Forgetting a positive end",
+      "final_source_range": [
+        579,
+        585
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Changing a positive end to a cusp changes a recovered length; equality of any retained positive full cap contradicts A."
+    },
+    {
+      "unit_id": "2612.00005v3:4.7",
+      "printed_number": "4.7",
+      "kind": "proposition",
+      "label": "prop-cap-bergman-torus",
+      "title": "Bergman disks on a compact torus",
+      "final_source_range": [
+        606,
+        613
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "A round cap forces the lifted connection to equal A/(z−z0)² globally by meromorphic identity, contradicting nonzero lattice translation. Small Bergman balls are exactly those round disks."
+    },
+    {
+      "unit_id": "2612.00005v3:(5.1)",
+      "printed_number": "(5.1)",
+      "kind": "equation",
+      "label": "eq-cap-three-connection",
+      "title": "eq-cap-three-connection",
+      "final_source_range": [
+        650,
+        653
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The rational expression has the prescribed three double coefficients; a difference has at most three simple poles and must vanish."
+    },
+    {
+      "unit_id": "2612.00005v3:5.1",
+      "printed_number": "5.1",
+      "kind": "proposition",
+      "label": "prop-cap-coefficients",
+      "title": "The first two normalized cap coefficients",
+      "final_source_range": [
+        671,
+        688
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Expansion gives simple coefficient2A0b and constant(4A0+6)c−(A0+6)b²; comparison proves both formulas and inverse-map coefficients."
+    },
+    {
+      "unit_id": "2612.00005v3:(5.2)",
+      "printed_number": "(5.2)",
+      "kind": "equation",
+      "label": "eq-cap-b",
+      "title": "eq-cap-b",
+      "final_source_range": [
+        679,
+        684
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The simple-pole comparison gives (A0+A1−A∞)/(2A0), with nonzero denominator."
+    },
+    {
+      "unit_id": "2612.00005v3:(5.3)",
+      "printed_number": "(5.3)",
+      "kind": "equation",
+      "label": "eq-cap-c",
+      "title": "eq-cap-c",
+      "final_source_range": [
+        679,
+        684
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The constant comparison gives the stated numerator over4A0+6>0."
+    },
+    {
+      "unit_id": "2612.00005v3:5.2",
+      "printed_number": "5.2",
+      "kind": "example",
+      "label": "ex-cap-counterexample",
+      "title": "A fixed circumference with a changing cap",
+      "final_source_range": [
+        718,
+        731
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The two actual triples give A=(1,1,1) and(1,5/2,1), hence b=1/2 and5/4 at the same first circumference."
+    },
+    {
+      "unit_id": "2612.00005v3:5.3",
+      "printed_number": "5.3",
+      "kind": "corollary",
+      "label": "cor-cap-concentric",
+      "title": "No fixed concentric-disk model",
+      "final_source_range": [
+        733,
+        739
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Pointed concentric uniformizers are u/ρ; derivative normalization cancelsρ, forcing constant b contrary to the actual examples."
+    },
+    {
+      "unit_id": "2612.00005v3:6.1",
+      "printed_number": "6.1",
+      "kind": "definition",
+      "label": "def-cap-derivative",
+      "title": "Cap derivative",
+      "final_source_range": [
+        764,
+        771
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The derivative pushforward and pairing phase fix the tangent tensor; the dual coefficient is its explicit reciprocal."
+    },
+    {
+      "unit_id": "2612.00005v3:6.2",
+      "printed_number": "6.2",
+      "kind": "proposition",
+      "label": "prop-cap-koebe",
+      "title": "Koebe's obstruction in tangent normalization",
+      "final_source_range": [
+        773,
+        777
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The normalized univalent map omits1/h′(0); Koebe quarter gives cap radius≤4 and tensor modulus≤16. The exact canonical theorem proves strictness."
+    },
+    {
+      "unit_id": "2612.00005v3:(7.1)",
+      "printed_number": "(7.1)",
+      "kind": "equation",
+      "label": "eq-cap-lambda",
+      "title": "eq-cap-lambda",
+      "final_source_range": [
+        802,
+        804
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The seam circumference is2πλ; hence λ=ℓ/(2π), ξ=λ/2 with no hidden rescaling."
+    },
+    {
+      "unit_id": "2612.00005v3:7.1",
+      "printed_number": "7.1",
+      "kind": "proposition",
+      "label": "prop-cap-projective",
+      "title": "Known three-end uniformization",
+      "final_source_range": [
+        808,
+        829
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The unique rational Schwarzian and direct Gauss-equation substitution yield the independent solutions and ratio; the primary formulas specialize correctly."
+    },
+    {
+      "unit_id": "2612.00005v3:(7.2)",
+      "printed_number": "(7.2)",
+      "kind": "equation",
+      "label": "eq-cap-projective",
+      "title": "eq-cap-projective",
+      "final_source_range": [
+        810,
+        814
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The double coefficients are(1+λ²)/2,1/2,1/2 in the marked coordinate."
+    },
+    {
+      "unit_id": "2612.00005v3:(7.3)",
+      "printed_number": "(7.3)",
+      "kind": "equation",
+      "label": "eq-cap-solutions",
+      "title": "eq-cap-solutions",
+      "final_source_range": [
+        816,
+        821
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Substitution of z^a(1−z)^(1/2)F(a,a;2a;z) gives the displayed ODE and nonzero Wronskian."
+    },
+    {
+      "unit_id": "2612.00005v3:(7.4)",
+      "printed_number": "(7.4)",
+      "kind": "equation",
+      "label": "eq-cap-developing",
+      "title": "eq-cap-developing",
+      "final_source_range": [
+        823,
+        827
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The solution ratio has Schwarzian P and peripheral multiplier exp(−2πλ); the seam proof supplies its actual metric normalization."
+    },
+    {
+      "unit_id": "2612.00005v3:(7.5)",
+      "printed_number": "(7.5)",
+      "kind": "equation",
+      "label": "eq-cap-cusp-phase",
+      "title": "eq-cap-cusp-phase",
+      "final_source_range": [
+        840,
+        846
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The specified continuous logarithm defines the lift A of the unreduced coefficient; no principal phase is silently substituted."
+    },
+    {
+      "unit_id": "2612.00005v3:7.2",
+      "printed_number": "7.2",
+      "kind": "lemma",
+      "label": "lem-cap-phase",
+      "title": "Lifted phase along the seam",
+      "final_source_range": [
+        849,
+        859
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Conjugacy and Wronskian exclude zeros on(0,1); the positive ratio-phase derivative and locally uniform continuation fix the endpoint lift throughλ=0."
+    },
+    {
+      "unit_id": "2612.00005v3:(7.6)",
+      "printed_number": "(7.6)",
+      "kind": "equation",
+      "label": "eq-cap-phase-derivative",
+      "title": "eq-cap-phase-derivative",
+      "final_source_range": [
+        853,
+        857
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "For Θ=2arg y+, the Wronskian gives Θ′=λ/|y+|², with the exact factor."
+    },
+    {
+      "unit_id": "2612.00005v3:(7.7)",
+      "printed_number": "(7.7)",
+      "kind": "equation",
+      "label": "eq-cap-cusp-limit",
+      "title": "eq-cap-cusp-limit",
+      "final_source_range": [
+        873,
+        876
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The connection coefficient and continuation fromλ=0 give Θ→2A as a lifted real equality."
+    },
+    {
+      "unit_id": "2612.00005v3:7.3",
+      "printed_number": "7.3",
+      "kind": "lemma",
+      "label": "lem-cap-seam",
+      "title": "The unit-circle seam",
+      "final_source_range": [
+        890,
+        903
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Reflection and the cusp-adjacent segment fix the first axis intersection at phase2A−π/2; the actual w has unit seam and circumference2πλ."
+    },
+    {
+      "unit_id": "2612.00005v3:(7.8)",
+      "printed_number": "(7.8)",
+      "kind": "equation",
+      "label": "eq-cap-w-coordinate",
+      "title": "eq-cap-w-coordinate",
+      "final_source_range": [
+        894,
+        897
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The logarithmic power is single-valued, has seam modulus one and chosen foot w=1."
+    },
+    {
+      "unit_id": "2612.00005v3:(7.9)",
+      "printed_number": "(7.9)",
+      "kind": "equation",
+      "label": "eq-cap-phase-radius",
+      "title": "eq-cap-phase-radius",
+      "final_source_range": [
+        900,
+        902
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The pointed w derivative is exp(−(2A−π/2)/λ); its reciprocal is the requested r."
+    },
+    {
+      "unit_id": "2612.00005v3:(7.10)",
+      "printed_number": "(7.10)",
+      "kind": "equation",
+      "label": "eq-cap-cylinder-metric",
+      "title": "eq-cap-cylinder-metric",
+      "final_source_range": [
+        931,
+        934
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Direct pullback inρ gives the sine-squared metric; the adjacent band has its unique axis at radius exp(−π/(2λ))."
+    },
+    {
+      "unit_id": "2612.00005v3:7.4",
+      "printed_number": "7.4",
+      "kind": "proposition",
+      "label": "prop-cap-gamma",
+      "title": "F\\i rat's formula in the two-cusp normalization",
+      "final_source_range": [
+        948,
+        950
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Published43 specializes to the exact bracket with continuous logarithm−4iA; seam selection and duplication give precisely the requested formula."
+    },
+    {
+      "unit_id": "2612.00005v3:8.1",
+      "printed_number": "8.1",
+      "kind": "lemma",
+      "label": "lem-cap-positive-phase",
+      "title": "Positive phase derivative",
+      "final_source_range": [
+        986,
+        1000
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The digamma kernel and two integrations by parts, retaining endpoint terms, give strict positivity; analytic-log Stirling gives limitπ/4."
+    },
+    {
+      "unit_id": "2612.00005v3:(8.1)",
+      "printed_number": "(8.1)",
+      "kind": "equation",
+      "label": "eq-cap-phase-integral",
+      "title": "eq-cap-phase-integral",
+      "final_source_range": [
+        988,
+        991
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Subtracting the positive-real-part digamma integrals gives kernel1/(exp(t/2)+1)."
+    },
+    {
+      "unit_id": "2612.00005v3:(8.2)",
+      "printed_number": "(8.2)",
+      "kind": "equation",
+      "label": "eq-cap-positive-integral",
+      "title": "eq-cap-positive-integral",
+      "final_source_range": [
+        993,
+        997
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The second derivative kernel is positive and1−cos is positive on an interval; the endpoint term is retained."
+    },
+    {
+      "unit_id": "2612.00005v3:(8.3)",
+      "printed_number": "(8.3)",
+      "kind": "equation",
+      "label": "eq-cap-stirling",
+      "title": "eq-cap-stirling",
+      "final_source_range": [
+        1040,
+        1044
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The analytic logarithms use the fixed sector containing the positive imaginary ray, giving(1/2)log(iξ)+O(1/ξ)."
+    },
+    {
+      "unit_id": "2612.00005v3:8.2",
+      "printed_number": "8.2",
+      "kind": "remark",
+      "label": "rem-cap-sine",
+      "title": "A second positivity argument",
+      "final_source_range": [
+        1049,
+        1064
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Pair consecutive sine half-periods against the strictly decreasing sech² kernel; exponential decay justifies summation and strict positivity."
+    },
+    {
+      "unit_id": "2612.00005v3:8.3",
+      "printed_number": "8.3",
+      "kind": "proposition",
+      "label": "prop-cap-range",
+      "title": "The radius is a global increasing coordinate",
+      "final_source_range": [
+        1066,
+        1069
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The derivative numerator ξφ′+π/4−φ is positive; endpoints and the real-analytic inverse theorem give exactly(0,4)."
+    },
+    {
+      "unit_id": "2612.00005v3:(8.4)",
+      "printed_number": "(8.4)",
+      "kind": "equation",
+      "label": "eq-cap-radius-derivative",
+      "title": "eq-cap-radius-derivative",
+      "final_source_range": [
+        1076,
+        1079
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Differentiation gives the exact numerator and denominator ξ²; dξ/dℓ=1/(4π)>0."
+    },
+    {
+      "unit_id": "2612.00005v3:(9.1)",
+      "printed_number": "(9.1)",
+      "kind": "equation",
+      "label": "eq-cap-inverse",
+      "title": "eq-cap-inverse",
+      "final_source_range": [
+        1119,
+        1122
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "On0<|q|<16, r inverse of sqrt|q| and the circle-valued argument give the unique real-analytic inverse."
+    },
+    {
+      "unit_id": "2612.00005v3:10.1",
+      "printed_number": "10.1",
+      "kind": "proposition",
+      "label": "prop-cap-wp-inputs",
+      "title": "Known Weil--Petersson inputs",
+      "final_source_range": [
+        1156,
+        1164
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Actual Wolpert pp215,228–229 give sign/factor; actual Brock–Margalit pp1–2 include punctured S0,4 and kernel Z2⊕Z2."
+    },
+    {
+      "unit_id": "2612.00005v3:(10.1)",
+      "printed_number": "(10.1)",
+      "kind": "equation",
+      "label": "eq-cap-wolpert",
+      "title": "eq-cap-wolpert",
+      "final_source_range": [
+        1159,
+        1161
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The primary equality is ω(tα,·)=−dℓα for unit arclength twist and ω=g(J·,·)."
+    },
+    {
+      "unit_id": "2612.00005v3:(10.2)",
+      "printed_number": "(10.2)",
+      "kind": "equation",
+      "label": "eq-cap-lifted-flow",
+      "title": "eq-cap-lifted-flow",
+      "final_source_range": [
+        1182,
+        1184
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Rotations lift continuously from identity to τ↦τ+sℓ/(2π); distinct real s give distinct global upstairs maps."
+    },
+    {
+      "unit_id": "2612.00005v3:(10.3)",
+      "printed_number": "(10.3)",
+      "kind": "equation",
+      "label": "eq-cap-flow-hamiltonian",
+      "title": "eq-cap-flow-hamiltonian",
+      "final_source_range": [
+        1197,
+        1201
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Contraction with V=(ℓ/(2π))∂τ gives−d(ℓ²/(4π)); Cartan and the global flow prove symplectic invariance."
+    },
+    {
+      "unit_id": "2612.00005v3:11.1",
+      "printed_number": "11.1",
+      "kind": "proposition",
+      "label": "prop-radius-strict-support",
+      "title": "Strict coupling of cap radii",
+      "final_source_range": [
+        1255,
+        1263
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "The corrected positive-weight extremum supplies a common actual pointed disk; proportionality extends globally and handles zero weights. Coordinate suprema prove the nonproduct conclusion."
+    },
+    {
+      "unit_id": "2612.00005v3:11.2",
+      "printed_number": "11.2",
+      "kind": "proposition",
+      "label": "prop-toric-full-cap-equivalence",
+      "title": "The full-cap geodesic equivalence",
+      "final_source_range": [
+        1312,
+        1314
+      ],
+      "status": "PASS_SOURCE_AWARE",
+      "own_check": "Cut/cap and remove/sew are inverse on objects and Hom sets; even Fermi collars, complete cusps, finite area and doubling handle retained external boundary."
+    }
+  ],
+  "actual_proof_ranges": [
+    [
+      358,
+      393
+    ],
+    [
+      416,
+      430
+    ],
+    [
+      439,
+      457
+    ],
+    [
+      459,
+      531
+    ],
+    [
+      552,
+      557
+    ],
+    [
+      575,
+      577
+    ],
+    [
+      587,
+      591
+    ],
+    [
+      615,
+      638
+    ],
+    [
+      690,
+      707
+    ],
+    [
+      741,
+      747
+    ],
+    [
+      779,
+      789
+    ],
+    [
+      861,
+      886
+    ],
+    [
+      905,
+      946
+    ],
+    [
+      952,
+      979
+    ],
+    [
+      1002,
+      1047
+    ],
+    [
+      1071,
+      1096
+    ],
+    [
+      1102,
+      1140
+    ],
+    [
+      1170,
+      1222
+    ],
+    [
+      1275,
+      1305
+    ],
+    [
+      1315,
+      1319
+    ]
+  ],
+  "corrections": {
+    "known_K1": "disk-only Jenkins–Strebel predicate and actual Radiusv3 edition",
+    "new_M1": "full caps reconstructed from complete marked numerical data by s(y,0), including Hom maps",
+    "new_M2": "Arg of reduced quotient equalsφ; unreduced phase change scalesr byexp(4πm/λ)",
+    "new_citation_repairs": [
+      "Firat2021 printed page range",
+      "OwnCap fixed-v1 locator"
+    ],
+    "Hua_edit_applied": false,
+    "all_corrected_in_bound_source": true
+  },
+  "exact_delta": {
+    "accepted_edit_count": 11,
+    "reverse_receipts": [
+      {
+        "reverse_id": "C11",
+        "after_reverse_sha256": "be59c87a0ae83930ed5e10c0265132f998c52dfafe2edb5643d8175397ed8305"
+      },
+      {
+        "reverse_id": "C10",
+        "after_reverse_sha256": "8e1b62d2ed8d88f56f642fd2ba32e02d0297b1d280b2c565dcc7e968eef24d35"
+      },
+      {
+        "reverse_id": "CLOSING",
+        "after_reverse_sha256": "457ecb4005ae1027064d71807a715c443776579785e9da1916e7d19fe4de125a"
+      },
+      {
+        "reverse_id": "DATE",
+        "after_reverse_sha256": "55ae5180e2bdc436b27b9c10d880b82b29eb24c5a66ba7e28bd290b2a84c62be"
+      },
+      {
+        "reverse_id": "PDF_TITLE",
+        "after_reverse_sha256": "b365161f72d756cfb4c12d9c1dcbf38324a86faa2c49c8cf04cf6a51cdcfb615"
+      },
+      {
+        "reverse_id": "TITLE",
+        "after_reverse_sha256": "d717ce1d0a7dbc9691c5e8081738e9cec3eaab98936f1cfc1ea857a13caac5f7"
+      },
+      {
+        "reverse_id": "OWNCAP_VERSIONED_URL",
+        "after_reverse_sha256": "de3c02485b2b93fe4f1b0d92de613f204e26aac586c504f1a341161373bccf85"
+      },
+      {
+        "reverse_id": "FIRAT2021_PUBLISHED_LOCATOR",
+        "after_reverse_sha256": "afd01665a768041a829a7eebc0482a05dd77c2adb2cf65e95e263524552d7278"
+      },
+      {
+        "reverse_id": "paper88",
+        "after_reverse_sha256": "17a02a6797403d89100bf14d4d2af5491515c26eb9ab16dc371e125c2ad02253"
+      },
+      {
+        "reverse_id": "C02",
+        "after_reverse_sha256": "07700a794ef545405f9f330ce6de615b5141907910ce9b7410c4eb39b1f90878"
+      },
+      {
+        "reverse_id": "C01",
+        "after_reverse_sha256": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f"
+      }
+    ],
+    "reconstructed_original_sha256": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f",
+    "actual_original_path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/88_2612.00005v3/source/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+    "actual_original_bytes_equal": true,
+    "unlisted_source_edits": false
+  },
+  "direct_primary_readings": [
+    {
+      "key": "Wolpert",
+      "path": "/tmp/paper88_primary_sources/Wolpert_1983_On_the_Symplectic.pdf",
+      "sha256": "9eecdc08a3276a74977e99004157cc60586bf37450f3c3b8c2b65f97b6b3559c",
+      "url": "https://math.umd.edu/~swolpert/preprints/On_the_Symplectic.pdf",
+      "version": "Annals117(2)(1983),207–234",
+      "actual_reading": "Actual rendered printed207–209,212–218 in blind stage;228–229 in source-aware stage."
+    },
+    {
+      "key": "BrockMargalit",
+      "path": "/tmp/paper88_primary_sources/BrockMargalit_v1.pdf",
+      "sha256": "c84bc0f4eac14a6436f55e0cb00839884954df57e016fb782c959bab34e15123",
+      "url": "https://arxiv.org/abs/math/0412499v1",
+      "version": "arXivmath/0412499v1",
+      "actual_reading": "Actual PDF text pp1–4; Main Theorem p2 and puncture convention."
+    },
+    {
+      "key": "Firat2021",
+      "path": "/tmp/paper88_primary_sources/Firat2021_published.pdf",
+      "sha256": "f13552e566fca5da002f9402cb5707171a926467ebd9977a194ea2dd4bba2328",
+      "url": "https://link.springer.com/content/pdf/10.1007/JHEP08(2021)035.pdf",
+      "version": "Published JHEP08(2021)035",
+      "actual_reading": "Direct rendered physical15,17,23,24,25; printed14,16,22,23,24; equations3.11,3.13,3.14a,3.23,3.30–3.34."
+    },
+    {
+      "key": "FiratTadpole",
+      "path": "/tmp/paper88_primary_sources/FiratTadpole_SciPost_via_INSPIRE.pdf",
+      "sha256": "afc61d569ab1281de65c2b7f13c61b52eab1e8b3541e5e8b5ca466e0437e0e9d",
+      "url": "https://doi.org/10.21468/SciPostPhys.15.6.237",
+      "version": "Published SciPost15(2023)237; publisher-origin INSPIRE PDF",
+      "actual_reading": "Direct rendered actual pp11,22,23,24;43,86,90,93–94 and u=exp(2πiz)."
+    },
+    {
+      "key": "Mondello",
+      "path": "/tmp/paper2_source_audit/Mondello_src/extracted/Triang-submitted.tex",
+      "sha256": "ce1aa16781b87241b736a7dfc6e2e8b88d864a6fc548c4112f068630ce785aee",
+      "url": "https://doi.org/10.4171/JEMS/263",
+      "version": "Actual arXiv0804.0605v2 source; published theorem identification by source worker",
+      "actual_reading": "Actual source3465–3565 and4437–4506; inverse grafting3535–3542."
+    },
+    {
+      "key": "OwnRadius",
+      "path": "/tmp/paper88_primary_sources/radius_public_v3.tex",
+      "sha256": "4a7ef9430de5262f9f938ed21d49793a7d7109ce43f9b553bbc5bbf1e64d544c",
+      "url": "https://hexagonmath.org/api/v1/works/2612.00008v3/source?path=canonical_caps_conformal_radii.tex",
+      "version": "Actual public2612.00008v3",
+      "actual_reading": "Actual1–45,122–237,830–923; relevant external passages during bounded paper5 check."
+    },
+    {
+      "key": "OwnToric",
+      "path": "/tmp/paper88_primary_sources/toric_public_v1.tex",
+      "sha256": "6bc141f71afe301695bbf92b40ff0beb391714ddc26355bf11bfdb6b73aab15e",
+      "url": "https://hexagonmath.org/api/v1/works/2612.00028v1/source?path=toric_sewing_and_isotopy_in_grothendiecks_conformal_surgery.tex",
+      "version": "Actual public2612.00028v1",
+      "actual_reading": "Actual46–144,232–270; actual current corrected paper5 source/relevant inverse passages and exact C18/C19 delta in prior supplementary task."
+    },
+    {
+      "key": "OwnCap",
+      "path": "/tmp/paper88_primary_sources/cap_public_v1.tex",
+      "sha256": "95900e73d36d7e237cb05aba60b3596b69a963cc038be24471fa728c188df170",
+      "url": "https://hexagonmath.org/api/v1/works/2612.00005v1/source?path=one_cap_determines_every_boundary_length.tex",
+      "version": "Actual public2612.00005v1",
+      "actual_reading": "Actual80–108 including full-cap TheoremA90–104; actual title."
+    }
+  ],
+  "direct_primary_images": [
+    {
+      "path": "/tmp/paper88_primary_sources/referee_Firat2021_physical15.png",
+      "sha256": "02ec9131ce9f949df72cbdf5322d6a60cc01d180bdd05fc9304d3f3e2fc32f39",
+      "directly_viewed": true
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/referee_Firat2021_physical17.png",
+      "sha256": "b63da88f4a4e990fa32fb1630237a2c3fd29c5e15ad7ddb9371fc15126f908a0",
+      "directly_viewed": true
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/referee_Firat2021_physical23.png",
+      "sha256": "3d496c12233da955af8af1cb28f85818779b3ebd38a757b0237e9b3c0c011a19",
+      "directly_viewed": true
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/referee_Firat2021_physical24.png",
+      "sha256": "b2fd4560498acffe96e12a3492c10462ce5ff2a0ccac249d4bcf900af6820e78",
+      "directly_viewed": true
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/referee_Firat2021_physical25.png",
+      "sha256": "9ab9aeaf0e5f4576da41f193418983b2949c752ea5d6586f51233ab03ea178ab",
+      "directly_viewed": true
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/referee_Tadpole_physical11.png",
+      "sha256": "b00d707d911de665f9a672ba1945764d38d4b2a33a7b5a5ff7ca22300ae2ce7b",
+      "directly_viewed": true
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/referee_Tadpole_physical22.png",
+      "sha256": "d1eb44fefe709b3ac49387fcaa0f3d8fbfbaad4299024b3bfadb4093a3349de7",
+      "directly_viewed": true
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/referee_Tadpole_physical23.png",
+      "sha256": "df7bac7ac59f74afbf2145ca5d34a73f52fb385f7d810a8741ab38ddeba748d0",
+      "directly_viewed": true
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/referee_Tadpole_physical24.png",
+      "sha256": "5c4d2d7bff126fb2394fcfee41bac9e29243b198d7d069a099c92bd53e4ebf37",
+      "directly_viewed": true
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/Wolpert_1983_p228.png",
+      "sha256": "c365ff503535764d8038b223fe930ece1d0a9807549ca6bc2c57ae079501d9c8",
+      "directly_viewed": true
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/Wolpert_1983_p229.png",
+      "sha256": "7581608759cb01f785c7f6ef3d8963b1b73f58dc863df035709072fb1603132d",
+      "directly_viewed": true
+    }
+  ],
+  "source_aware_web_access": {
+    "new_search_queries": [],
+    "direct_open_urls": [
+      "https://dlmf.nist.gov/15.4.E21",
+      "https://dlmf.nist.gov/5.9.E16",
+      "https://dlmf.nist.gov/5.11.E1",
+      "https://dlmf.nist.gov/5.11.E13"
+    ],
+    "actual_formula_refs": [
+      "turn402144336view0",
+      "turn402144336view1",
+      "turn452078349view2",
+      "turn402144336view2"
+    ],
+    "actual_formula_lines": {
+      "15.4.21": [
+        318,
+        329
+      ],
+      "5.9.16": [
+        372,
+        383
+      ],
+      "5.11.1": [
+        50,
+        65
+      ],
+      "5.11.13": [
+        293,
+        320
+      ]
+    }
+  },
+  "record_bindings": {
+    "BLIND_ONE_CUT_REPROOF.md": "293df44ebe465bc5799483c81fe5eca9accbe15d5f1e8adf2ebe5001fa23b6f4",
+    "BLIND_ONE_CUT_REPROOF.json": "47ed9a24bdd463cf69404b031bed79209665a2d5b400fad359440a03e853623f",
+    "FINAL_TITLE_PROVENANCE_PRECHECK.md": "9d51cf031c3055e2de3fffe832cd250f2133b9769875c6655abbc968a009c431",
+    "FINAL_TITLE_PROVENANCE_PRECHECK.json": "0fa4c7026c8376febf7bf3b7132a996761437d0ff3d07f6736703e9358f4b001",
+    "PRIMARY_SOURCE_AND_HISTORY_REVIEW.md": "42960e85701ba9f7a2082645eb7d949773a735f461880b3dd295f93fcf157e66",
+    "PRIMARY_SOURCE_AND_HISTORY_REVIEW.json": "37934ef8a4875dc51b4c8b29f151c1aa3007edca5bbedcc867243ddee85223cb",
+    "SOURCE_USE_VERIFICATION.tsv": "ffb8755768a17b9059ecb489603621d68efb26a9d104830039eae32ffa074ae3",
+    "BIBLIOGRAPHY_SOURCE_VERIFICATION.tsv": "a629337ac224561abcabc482c225063e71baa96825ee02f010e28b1da285a37d",
+    "STATEMENT_INVENTORY.tsv": "29385254a9a41cadf5114e28ac9ffedb8b675fea6e6d5def98e2598277368879",
+    "BUILD_RESULT.json": "742ab5ef5959fea40d78e2c87118e5fdce8034a0cb62bdc0cc5a575d05d0b59d",
+    "EXTERNAL_CAP_RECONSTRUCTION_PROPOSAL.json": "2a5c14d6bb08b3143442b264a0c0a50fc82125ab8ed381656ec05698f7993c7e",
+    "ROOT_EXTERNAL_CAP_CORRECTION_PRECHECK.md": "ef04730bb85896d058b111c642d66884963bf9d91eed3b67fe84a22683aa5a02",
+    "EXTERNAL_CAP_NUMERICAL_DATA_ANALYSIS.md": "658326c3a430d7ddc9401b5af28496b833078615ee8fa77a54f883b259f248b2",
+    "GAMMA_PHASE_SCOPE_CORRECTION_PROPOSAL.json": "cb4aa1fb9f208b0c14660f3fc8303a25aea4690992217c5e35168a7ebc358597",
+    "GAMMA_PHASE_SCOPE_CORRECTION_ANALYSIS.md": "4267344cc32f35bc8c3256524fd5c69f97e8b8ca6d98aca890f883dd9edd7c32",
+    "ROOT_GAMMA_PHASE_CORRECTION_PRECHECK.md": "bfe57304346229e3bb1fc435f9d1f98c98c817dd7e10c0c8cd7e33bf79e81947",
+    "GAMMA_PHASE_CORRECTION_INSERTION.json": "7e82b3e9a207a6fd32031570cfbf5abbac1fab966ba1376664fa825031d8577a",
+    "FINAL_CITATION_EDITORIAL_INSERTION.json": "48544d7641cf80d80f3172a6d0143a6e348aa11d22c755310683fb2e072a3446"
+  },
+  "paper5_supplement": {
+    "md_sha256": "c0a3b5628f9bf9b1d7714099eec9536d0e7cafae02ebd3c9e35af81d14236d17",
+    "json_sha256": "51c9263e959623b646ff9d364b2afb78068cf1321b7d93e1d5e25dc98744cddd",
+    "all18_actual_final_pages_personally_viewed": true,
+    "original_closure_preserved": true
+  },
+  "limits": [
+    "Source-aware after immutable B/C freeze; A/additions not relabelled blind.",
+    "Historical/metadata all-key primary coverage is owned by the separately frozen source/history reviewer.",
+    "Root replayed original programs; this reviewer created no mathematical helper.",
+    "No exhaustive priority, numerical stability or formal verification claim.",
+    "This reviewer has not viewed current88 final PDF; assigned worker and root own that separate gate."
+  ],
+  "shared_edits": false,
+  "markdown": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/REFEREE_2612.00005v4.md",
+    "sha256": "e0f37285e8f17203bf04dcfc26e13586045a6401498d0167d83d2145e5e7999b",
+    "bytes": 33260
+  }
+}

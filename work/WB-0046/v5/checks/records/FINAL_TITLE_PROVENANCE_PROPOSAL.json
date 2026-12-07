@@ -1,0 +1,34 @@
+{
+  "authored_utc": "2026-12-07T09:19:23.052996+00:00",
+  "author": "/root",
+  "base_source": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+  "base_sha256": "afd01665a768041a829a7eebc0482a05dd77c2adb2cf65e95e263524552d7278",
+  "working_title": "Finite cap jets determine all boundary lengths in Grothendieck's conformal surgery",
+  "changes": [
+    {
+      "id": "TITLE",
+      "kind": "required telegram004 finding-stating title",
+      "old": "\\title{Grothendieck's conformal surgery:\\ finite cap data and one cut of a four-punctured sphere\\thanks{",
+      "new": "\\title{Finite cap jets determine all boundary lengths in Grothendieck's conformal surgery\\thanks{"
+    },
+    {
+      "id": "PDF_TITLE",
+      "kind": "metadata matching title",
+      "old": "\\hypersetup{pdftitle={Grothendieck's conformal surgery: finite cap data and one cut of a four-punctured sphere},pdfauthor={}}",
+      "new": "\\hypersetup{pdftitle={Finite cap jets determine all boundary lengths in Grothendieck's conformal surgery},pdfauthor={}}"
+    },
+    {
+      "id": "DATE",
+      "kind": "next-version date",
+      "old": "\\date{5 December 2026}",
+      "new": "\\date{7 December 2026}"
+    },
+    {
+      "id": "CLOSING",
+      "kind": "required single check-provenance sentence",
+      "old": "These checks are not formal verification. No human has checked this paper. Our text and original programs are dedicated to the public domain under CC0~1.0.",
+      "new": "These checks are not formal verification. No human has checked this paper. A check by GPT-6 Astra Pro (OpenAI, ChatGPT Work) on 7 December 2026 specified the disk-only Jenkins--Strebel uniqueness condition, corrected the reconstruction of external caps from numerical data and the F\\i rat page range, and updated the radius-paper and original cap-rigidity version locators. Our text and original programs are dedicated to the public domain under CC0~1.0."
+    }
+  ],
+  "reason": "Telegram004 requires a title stating a finding. TheoremA proves this exact finite-jet determination on the stated stable marked surface. Abstract and theorem hypotheses remain explicit; disclosure footnote/CC0/series/links remain literal. Date and closing sentence record this check. Citation corrections mentioned in closing are verified/proposed separately and will be inserted before the closing sentence."
+}

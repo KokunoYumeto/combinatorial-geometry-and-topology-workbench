@@ -1,0 +1,112 @@
+{
+  "started_utc": "2026-12-07T08:48:15.555511+00:00",
+  "preceding_closure_utc": "2026-12-07T08:43:35.223681+00:00",
+  "original_position": 88,
+  "identifier": "2612.00005",
+  "version_checked": 3,
+  "prepared_version": 4,
+  "main_source": "grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+  "input_source": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/88_2612.00005v3/source/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+  "input_bytes": 88241,
+  "input_sha256": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f",
+  "newline_delimited_lines": 1423,
+  "known_request": "Telegram006: disk-only Q_a predicate, every Q_a/Q_c later use, cite2612.00008v3; known, not new",
+  "input_files": [
+    {
+      "relative_path": "CHECK_HISTORY.md",
+      "bytes": 1928,
+      "sha256": "0f522e541bb3d4021e9f0e8daaa3b8672b77cac63dcdcd8e693727205c64b8df"
+    },
+    {
+      "relative_path": "prior_audit_20261201/CHANGES.md",
+      "bytes": 4235,
+      "sha256": "0e2b944a68a5dca8027cf21429b3ec54b875281b4e8bb8a37e07bc122a231e8c"
+    },
+    {
+      "relative_path": "prior_audit_20261201/CHECK_EVENTS.tsv",
+      "bytes": 20874,
+      "sha256": "9055b183507862a118b4787f6af97240a8f94b969d2f62822c4dfca7210d76ec"
+    },
+    {
+      "relative_path": "prior_audit_20261201/REVIEW.md",
+      "bytes": 9408,
+      "sha256": "e29298791edfada82cb5b4c1ea87cd7cf98552603a65275ad6b5e2946de2c6d1"
+    },
+    {
+      "relative_path": "prior_audit_20261201/next_version/one_cap_determines_every_boundary_length.tex",
+      "bytes": 26042,
+      "sha256": "14621c95423604ff64d3255026c38e86b6fa3a4d899629367767507d6b9f47f5"
+    },
+    {
+      "relative_path": "prior_audit_20261201/next_version.diff",
+      "bytes": 2463,
+      "sha256": "1f2a1ff48a25dd3fe2001ed9945c4602d70bf6bc7924af61e64bdd801ba3f767"
+    },
+    {
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_CAP/CHANGES.md",
+      "bytes": 1617,
+      "sha256": "bc14d7f1ee01797503560331599323f3628bc05152cb4bd319f85107d05f82f3"
+    },
+    {
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_CAP/CHECK_EVENTS.tsv",
+      "bytes": 7378,
+      "sha256": "192960c324c6453053260265742c7fdc1654f475d9c13890076e61ccb4c4b925"
+    },
+    {
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_CAP/INPUT_SHA256.json",
+      "bytes": 343,
+      "sha256": "ef14566bd65e6d0c0de041a5380963315b7c8dae2434b5e9aaeefc4f924d69f6"
+    },
+    {
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_CAP/POSTED_TO_MERGED.diff",
+      "bytes": 229752,
+      "sha256": "674cfb77d559be3a42e1d617dc897a75969774fcf1d479d0503088f32423a383"
+    },
+    {
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_CAP/REVIEW.md",
+      "bytes": 8073,
+      "sha256": "611b3b02c702a1d123c2f298dbca2c4275a303de3e8a0708f122aa8b24870a09"
+    },
+    {
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_CAP/SOURCE_CHECKS.tsv",
+      "bytes": 2153,
+      "sha256": "f5ec17e08dfc9de4bcf074415b8866cbd0ca4a82e7098516fba2c933ee55677e"
+    },
+    {
+      "relative_path": "prior_review_VOL_IV_B_COMBINATORIAL_papers__E_IVB_CAP/VERDICTS.tsv",
+      "bytes": 3692,
+      "sha256": "835d612a95c6a030ec1d1054fc928ee7fbf0905e2452a2ccb6c1e36d1a71102f"
+    },
+    {
+      "relative_path": "records/CHECK_EVENTS.tsv",
+      "bytes": 242977,
+      "sha256": "3ed459c485f514cc1dd14f763fe29c41bf40e00da8ee378bc137e34c9dbc8006"
+    },
+    {
+      "relative_path": "records/PROVENANCE.md",
+      "bytes": 1673,
+      "sha256": "b06ccb30c36a1b7824f1ce61c958a2b0f820163b90df5bfca6f116502dc03a52"
+    },
+    {
+      "relative_path": "records/README.md",
+      "bytes": 2153,
+      "sha256": "6122746fa7c8cc898c6c503c2b82d05b4f8e97fabb59dd73ee5d89ccbe6d64f0"
+    },
+    {
+      "relative_path": "records/SOURCES.tsv",
+      "bytes": 5591,
+      "sha256": "9ffd2b2c381b432bd696bf76c7e142c2c4424deadec9b3c8a36b9cc73704a5f0"
+    },
+    {
+      "relative_path": "records/STATEMENTS.tsv",
+      "bytes": 20175,
+      "sha256": "92efa0bcef19e57fb82d287aa94ff1ac199035868a6f80fb93c68fdae37efdef"
+    },
+    {
+      "relative_path": "source/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+      "bytes": 88241,
+      "sha256": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f"
+    }
+  ],
+  "reading_at_intake": "Root source1–380 and1225–1423, complete CHECK_HISTORY/PROVENANCE/README, FORMAT; remaining381–1224 and prior reviews pending."
+}

@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "record_type": "final_all_page_visual_review",
+  "status": "pass",
+  "record_created_utc": "2026-12-07 09:42:24 UTC",
+  "report_prepared_utc": "2026-12-07 09:40:45 UTC",
+  "review_completed_utc": "2026-12-07 09:37:06 UTC",
+  "agent": "/root/paper88_fresh_finite_cap",
+  "model": "GPT-6 Astra Pro in ChatGPT Work",
+  "reasoning_effort_selector": "unexposed",
+  "report": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FINAL_ALL_PAGE_REVIEW.md",
+    "sha256": "b6e861ad0b810ae71f54c387a39ee150308a4b38cd4eba4ca8af6059273c775b"
+  },
+  "artifacts": {
+    "source": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+      "sha256": "9feaa8e02cb6450e07dfb5521d25ccc9f96163dc4b29f08332c37429d9677587"
+    },
+    "pdf": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.pdf",
+      "sha256": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3"
+    },
+    "build_receipt": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/BUILD_RESULT.json",
+      "sha256": "742ab5ef5959fea40d78e2c87118e5fdce8034a0cb62bdc0cc5a575d05d0b59d",
+      "build_utc": "2026-12-07T09:32:26.022412+00:00",
+      "passes": [
+        {
+          "pass": 1,
+          "exit_code": 0
+        },
+        {
+          "pass": 2,
+          "exit_code": 0
+        },
+        {
+          "pass": 3,
+          "exit_code": 0
+        }
+      ],
+      "undefined_reference_warnings": [],
+      "overfull_hbox_pt": [],
+      "overfull_vbox_pt": [],
+      "pages": 26,
+      "build_gate_passed": true
+    },
+    "frozen_proof": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_REPROOF.md",
+      "sha256": "fa1c6df4228c20eabca6df22b2eec2da149ba1b92c8486fac4920b5c7db6196e",
+      "unchanged_before_and_after_comparison": true
+    },
+    "frozen_receipt": {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_REPROOF.json",
+      "sha256": "a67df17786c49c3d57dd782b7ff68ac502924fdd086806c407efe8d14f80f956",
+      "unchanged_before_and_after_comparison": true
+    }
+  },
+  "pdf_metadata": {
+    "pages": 26,
+    "bytes": 463702,
+    "version": "1.7",
+    "page_size_points": [
+      595.276,
+      841.89
+    ],
+    "page_format": "A4",
+    "page_rotation_degrees": 0
+  },
+  "render": {
+    "fresh_directory": "/tmp/paper88_final_pdf_view_3yo1ivm6",
+    "renderer_version": "pdftoppm version 26.05.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+    "dpi": 150,
+    "image_format": "PNG",
+    "command": [
+      "pdftoppm",
+      "-r",
+      "150",
+      "-png",
+      "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.pdf",
+      "/tmp/paper88_final_pdf_view_3yo1ivm6/page"
+    ],
+    "started_utc": "2026-12-07T09:34:12.003623+00:00",
+    "completed_utc": "2026-12-07T09:34:23.498392+00:00",
+    "pdf_sha256_before": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3",
+    "pdf_sha256_after": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3",
+    "source_pdf_build_hashes_unchanged_after_all_views": true
+  },
+  "viewing_method": {
+    "actual_tool": "tools.view_image",
+    "individual_view_image_calls": 26,
+    "pages_viewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "view_batches": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        21,
+        22
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        25,
+        26
+      ]
+    ],
+    "each_page_viewed_individually": true,
+    "contact_sheets_used": false,
+    "extracted_text_substituted_for_layout_view": false
+  },
+  "final_candidate_boundary": {
+    "superseded_pdf_sha256": "f1ad0ead1f9943dd10241ba45f495e0a80a613dc9e21f191e5e741c97944ec41",
+    "superseded_pdf_pages_rendered": 0,
+    "superseded_pdf_pages_viewed": 0,
+    "reviewed_pdf_sha256": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3",
+    "corrected_warning_visible_page": 5,
+    "corrected_provenance_note_visible_page": 25
+  },
+  "pages": [
+    {
+      "page": 1,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-01.png",
+      "sha256": "f0d1c7a09af863429a7bf11de88892ca64245723d86f41096feff089466b2bd5",
+      "bytes": 237769,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 1,
+      "visual_status": "pass",
+      "observations": "Title, date, abstract, first contents entries, and authorship footnote are legible. The contents continues onto page 2; the footnote rule and page number are clear, with no collision or clipping."
+    },
+    {
+      "page": 2,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-02.png",
+      "sha256": "b9837865a9e4a73b9bf88729165033c4a0588376df35b09133604b5a4565cfba",
+      "bytes": 312038,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 2,
+      "visual_status": "pass",
+      "observations": "Contents continuation and Section 1 heading fit cleanly. The three-column question/answer/location table has readable wrapped entries and consistent column alignment; its continuation runs to page 3 without clipped text."
+    },
+    {
+      "page": 3,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-03.png",
+      "sha256": "ccb3eb8a106ce6373e43a3dbbc5750a2ad1b3aeca048054faaa2b813a970b791",
+      "bytes": 336974,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 3,
+      "visual_status": "pass",
+      "observations": "The continued question/answer table repeats its header, closes with a rule, and keeps references inside the third column. The following prose and Section 1.1 transition are legible, with an unobstructed page number."
+    },
+    {
+      "page": 4,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-04.png",
+      "sha256": "08bc91c355ad266722361c84ff05988f584ae8d52a4bb54719b39cd797802ac9",
+      "bytes": 484706,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 4,
+      "visual_status": "pass",
+      "observations": "Literature discussion and Section 1.2 are cleanly set. Theorem A, its main display, both jet orders, and the linear-recovery clause all fit on the page with clear symbols and no clipped bottom lines."
+    },
+    {
+      "page": 5,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-05.png",
+      "sha256": "e7b97a8b494887092b45a35f9669c72eaad729b1de6172c7c3d9144eb93ee544",
+      "bytes": 357341,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 5,
+      "visual_status": "pass",
+      "observations": "Section 1.3, the cap/tensor definitions, and equations (1.1)–(1.4) are legible. The corrected reduced-quotient versus unreduced-phase paragraph is present and fits within the margins. Theorem B starts with its defining display and continues normally on page 6."
+    },
+    {
+      "page": 6,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-06.png",
+      "sha256": "3e0bced1847eedc43ddbd33df82e0c184f184d98ebd9436253d9662846e50a60",
+      "bytes": 370744,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 6,
+      "visual_status": "pass",
+      "observations": "Theorem B continuation, endpoint formulas, tensor map, and Theorem C are clear. Long displayed domains and Fenchel–Nielsen formulas fit without overlap; Section 1.3.2 begins with accompanying text."
+    },
+    {
+      "page": 7,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-07.png",
+      "sha256": "67dc0cdf04640cb311fc5c9ca4797c84c8817ddf14a2f52015b98178567f8019",
+      "bytes": 450110,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 7,
+      "visual_status": "pass",
+      "observations": "Attribution paragraphs, Section 1.4, and the finite-data proof overview are legible with consistent text width. Section and subsection headings have sufficient following text; no citation or formula crosses the margins."
+    },
+    {
+      "page": 8,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-08.png",
+      "sha256": "e176d163fc0a6178ffcb332913c5e6513f206e4916c107a017c7984b82561337",
+      "bytes": 405393,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 8,
+      "visual_status": "pass",
+      "observations": "The four-puncture overview, Part I divider, Section 3, and Definition 3.1 have clear hierarchy. The Schwarzian and local power-model displays render correctly; Lemma 3.2 continues onto page 9 without loss."
+    },
+    {
+      "page": 9,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-09.png",
+      "sha256": "592f4295340f5d1f2c723b3c1aafefc3918afd5a7ae0d6fb2b29a565798fc2f7",
+      "bytes": 316511,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 9,
+      "visual_status": "pass",
+      "observations": "Lemma 3.2 continuation, end-residue formula, seam-coordinate proof, and the opening of Section 4 are clearly rendered. The sextic display and equation (4.1) fit within the page; proof-ending squares are visible."
+    },
+    {
+      "page": 10,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-10.png",
+      "sha256": "a42b90c1a855cf720eac756a7415a4c61bf0845d947f608e77140613fa7f245c",
+      "bytes": 368662,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 10,
+      "visual_status": "pass",
+      "observations": "The sextic proof, stable divisor obstruction, and opening of Theorem A's proof have readable fractions, derivatives, bundle powers, and inequalities. Dense mathematical text and the last display remain within the margins."
+    },
+    {
+      "page": 11,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-11.png",
+      "sha256": "67e720578240b77574239f3f2633e88b709b1a359ad190ef535f487347667510",
+      "bytes": 449188,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 11,
+      "visual_status": "pass",
+      "observations": "The unknown-length proof and linear reconstruction equation (4.4) are legible, followed by the unstable example and cap-rigidity corollaries. The final corollary statement fits before its proof continues on page 12; no text is cut off."
+    },
+    {
+      "page": 12,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-12.png",
+      "sha256": "f23f336e853ebb801b031bc4a3f2820208e73ee5af259af2772cdb798d9556f7",
+      "bytes": 389838,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 12,
+      "visual_status": "pass",
+      "observations": "The forgetting-end proof and interpretation, Proposition 4.7 with its affine-periodicity display, and Section 5 with equation (5.1) are readable. The lower-page prose continuation is intentional and stays clear of the footer."
+    },
+    {
+      "page": 13,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-13.png",
+      "sha256": "82dde1f2ceff307386a72a40b9f66a5b79f7e0c91e335382b1047942446756a2",
+      "bytes": 304581,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 13,
+      "visual_status": "pass",
+      "observations": "Proposition 5.1 and the aligned formulas for b and c are clear, as are the two coefficient expansions and inverse series. The fixed-circumference example is readable; Corollary 5.3's statement ends cleanly before its proof on page 14."
+    },
+    {
+      "page": 14,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-14.png",
+      "sha256": "fecdb94e4755e8250bf5a9fd2d27182548bc7d7d68a6d7d0e95839318b98e08a",
+      "bytes": 375872,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 14,
+      "visual_status": "pass",
+      "observations": "Corollary 5.3's proof, the Part II title, and Section 6 transition are well separated. The cap-map display and Koebe/tensor proposition fit, with legible derivative-vector and dual-coordinate notation."
+    },
+    {
+      "page": 15,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-15.png",
+      "sha256": "028db730fe59e6c81e2e1f3b5c455d4c19c8b6779908606fda810329c036bde8",
+      "bytes": 277272,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 15,
+      "visual_status": "pass",
+      "observations": "Section 7, Proposition 7.1, the hypergeometric solution pair, quotient, and gamma-phase definition all render clearly. The long equation (7.5) and Lemma 7.2's phase derivative remain inside the text block."
+    },
+    {
+      "page": 16,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-16.png",
+      "sha256": "70e7329b73f159fa0a720d55f55560b32fa14b2105c2787b976c78e82d88f740",
+      "bytes": 404286,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 16,
+      "visual_status": "pass",
+      "observations": "Wronskian and cusp-limit arguments are legible, with readable special-function notation and citations. Section 7.3 and the exponential seam/radius formulas have clear fraction bars and parentheses; the proof continues normally."
+    },
+    {
+      "page": 17,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-17.png",
+      "sha256": "1e9f27cba76d0bdd12861c24cfc9104e1389637e8eedd0bc5f1537851768e3d6",
+      "bytes": 285939,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 17,
+      "visual_status": "pass",
+      "observations": "The metric pullback, radius expansion, Fırat specialization, duplication formula, and continuous-phase equality are fully visible. Nested gamma-function fractions and exponents are clear; proof-end markers and footer do not overlap content."
+    },
+    {
+      "page": 18,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-18.png",
+      "sha256": "2729ac6d1adbc09140454b7c130fb28987b4fce1efa9dd17595e4d58633766d3",
+      "bytes": 273801,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 18,
+      "visual_status": "pass",
+      "observations": "Section 8 and Lemma 8.1 render cleanly. The cosine integral, positive-kernel formula, integration-by-parts displays, and Stirling expression have readable limits and superscripts and fit within the margins."
+    },
+    {
+      "page": 19,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-19.png",
+      "sha256": "bd35c12f7b19805e3317a8a9d7ec7731d4e344cb927bef93e1691f59c6ae3351",
+      "bytes": 336602,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 19,
+      "visual_status": "pass",
+      "observations": "The second positivity argument and Proposition 8.3 have clearly rendered integrals and endpoint expansions. Section 9 begins with sufficient proof text; no heading, equation number, or bottom line is clipped."
+    },
+    {
+      "page": 20,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-20.png",
+      "sha256": "bca7c47ff4c7ba9c081eb721749965c8fb988e5a5d5b3abe8d9a9a66e1192664",
+      "bytes": 352892,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 20,
+      "visual_status": "pass",
+      "observations": "The tensor inverse, Jacobian matrix, fundamental-group paragraph, and small-length display are readable. The long Section 10 title and Weil–Petersson input proposition fit cleanly, including equation (10.1)."
+    },
+    {
+      "page": 21,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-21.png",
+      "sha256": "f2815866789e942f13e94c5f4269116a81aa065a1327dbf3a22f5f2c7a6de50d",
+      "bytes": 329268,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 21,
+      "visual_status": "pass",
+      "observations": "Theorem C's proof is legible throughout, including the lifted twist flow, contraction, Lie derivative, and pullback identities. Part III and Section 11 start with clear spacing and following text."
+    },
+    {
+      "page": 22,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-22.png",
+      "sha256": "ab362bd7dd7cef42b834fa795294d3540677b4dbab026a391638c351472bd34f",
+      "bytes": 441356,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 22,
+      "visual_status": "pass",
+      "observations": "The active-mark setup, radius-domain display, Proposition 11.1, and its proof are readable. The inline sums, tensor powers, and support-function formulas are not clipped; the final paragraph continues on page 23."
+    },
+    {
+      "page": 23,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-23.png",
+      "sha256": "46bc9273ae6121735a84f97d65cf7d0b51d20e6dca385caf457f8007aef2ae1b",
+      "bytes": 441585,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 23,
+      "visual_status": "pass",
+      "observations": "Proposition 11.1 closes cleanly, and Section 11.2 with Proposition 11.2 is readable. The long equivalence statement, morphism discussion, and numerical-data display stay within the text block; the final sentence continues on page 24."
+    },
+    {
+      "page": 24,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-24.png",
+      "sha256": "6614756132a708f80b747a2dd27bf00f72f4fd72c12ce8219886426c7061c4c6",
+      "bytes": 398668,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 24,
+      "visual_status": "pass",
+      "observations": "The continuation of Section 11.2, Scope divider, Sections 12.1–12.2, and Method/checks heading are clearly separated. Long prose lines, mathematical intervals, and references are legible, with no footer collision."
+    },
+    {
+      "page": 25,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-25.png",
+      "sha256": "f994e84246ca74470534de4f67024c5ed215615e32953b570a09d839db2c6ed6",
+      "bytes": 485462,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 25,
+      "visual_status": "pass",
+      "observations": "The provenance continuation includes the new reduced/unreduced gamma-phase correction note. The workbench URL wraps visibly within the line width, and the first reference entries and DOI/arXiv links are legible, with no overflow."
+    },
+    {
+      "page": 26,
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-26.png",
+      "sha256": "e12cd458e26d1685620c6f769b185c804e25fff625fe609840e891d3b4152a57",
+      "bytes": 425166,
+      "width_px": 1241,
+      "height_px": 1754,
+      "actual_view_image_call": true,
+      "view_sequence": 26,
+      "visual_status": "pass",
+      "observations": "The final bibliography is readable from the first to last entry. Long archive/GitHub/DOI URLs wrap within the margins, the Mondello JEMS title is correctly rendered, and the final page number is clear; no clipped or missing glyphs are visible."
+    }
+  ],
+  "observed_visual_defects": [],
+  "outstanding_visual_findings": [],
+  "undefined_reference_warnings_from_verified_build": 0,
+  "overfull_hboxes_from_verified_build": 0,
+  "overfull_vboxes_from_verified_build": 0,
+  "skill_used": "pdf (e0/builtins/pdf)",
+  "rebuild_performed": false,
+  "target_or_frozen_files_modified": false,
+  "temporary_generated_files": "26 page PNGs in the fresh render directory",
+  "persistent_written_files": [
+    "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_SOURCE_COMPARISON.md",
+    "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_SOURCE_COMPARISON.json",
+    "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FINAL_ALL_PAGE_REVIEW.md",
+    "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FINAL_ALL_PAGE_REVIEW.json"
+  ]
+}

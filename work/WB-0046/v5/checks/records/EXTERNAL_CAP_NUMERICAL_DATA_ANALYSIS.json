@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-12-07T08:58:42.550685+00:00",
+  "model": "GPT-6 Astra Pro",
+  "mode": "ChatGPT Work",
+  "effort": "not exposed",
+  "status": "bounded analysis for root decision; no source mutation; no finding entered",
+  "target_sha256": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f",
+  "public_toric_v1_sha256": "6bc141f71afe301695bbf92b40ff0beb391714ddc26355bf11bfdb6b73aab15e",
+  "public_radius_v3_sha256": "4a7ef9430de5262f9f938ed21d49793a7d7109ce43f9b553bbc5bbf1e64d544c",
+  "proof_blocks_exact_match_public_v1_to_closed_v3": [
+    "Theorem A entire statement",
+    "Corollary 2.3 statement and proof",
+    "Proposition 5.2 statement and proof"
+  ],
+  "map": "U:(X,D(s),c)->(X,q=c r_h r_hprime,r_l); R:(X,q,r_l)->(X,D(s(y,0)),c)",
+  "morphisms": "same underlying conformal component maps; cap/core uniqueness and equivariance give inverse Hom maps",
+  "report_sha256": "658326c3a430d7ddc9401b5af28496b833078615ee8fa77a54f883b259f248b2"
+}

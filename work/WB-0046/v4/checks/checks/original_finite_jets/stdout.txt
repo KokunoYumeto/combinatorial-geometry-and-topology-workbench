@@ -1,0 +1,12 @@
+PASS: logarithmic cap Schwarzian gives the sextic identity
+PASS: sextic covariance under the non-Mobius map z=t+t^2
+PASS negative control: replacing 5/8 by 3/8 breaks covariance
+PASS: zero and simple-pole obstruction coefficients
+PASS: order-7 recovery from Frobenius jets, lambda = (1, 0, 0)
+PASS: order-7 recovery from Frobenius jets, lambda = (1, 1, 1)
+PASS: order-7 recovery from Frobenius jets, lambda = (1, 2, 1)
+PASS: order-7 recovery from Frobenius jets, lambda = (2, 0, 3)
+PASS: order-7 recovery from Frobenius jets, lambda = (3, 2, 4)
+PASS negative control: two normalized coefficients do not recover all three lengths
+PASS negative control: the unstable two-punctured cylinder has h=z at every circumference
+All exact finite-jet checks passed; the genus-dependent theorem is proved in the manuscript.

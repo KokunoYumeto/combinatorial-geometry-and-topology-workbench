@@ -1,0 +1,70 @@
+{
+  "record": "SOURCE_USE_C065_SCOPE_CLARIFICATION",
+  "created_utc": "2026-12-07T09:54:24.709665+00:00",
+  "author": {
+    "model": "GPT-6 Astra Pro (OpenAI)",
+    "mode": "ChatGPT Work",
+    "effort_selector": "not exposed",
+    "scope": "post-freeze source-aware audit-record clarification"
+  },
+  "classification": "audit-record scope wording clarification; not a manuscript finding",
+  "frozen_source_inventory": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/SOURCE_USE_VERIFICATION.tsv",
+    "sha256": "ffb8755768a17b9059ecb489603621d68efb26a9d104830039eae32ffa074ae3",
+    "row_id": "C065",
+    "original_row": {
+      "use_id": "C065",
+      "line": "1307",
+      "key": "OwnToric",
+      "command": "citep",
+      "locator": "",
+      "literal": "\\citep{OwnToric}",
+      "verified_version": "Actual public2612.00028v1, compared with already closed corrected paper5v3",
+      "primary_url": "https://hexagonmath.org/2612.00028v1",
+      "actual_evidence": "ToricProp5.2withunpairedactiveexternalcaps; numericalpresentationcorrectedbyexact s(y,0)reconstruction.",
+      "verdict": "PASS_WITH_CORRECTED_RECONSTRUCTION_PARAGRAPH",
+      "scope_limit": "Publicv1 still has the overstatement at459. Parent corrected both target88 and closed paper5 as a new postclosure erratum while preserving paper5’s original closure history."
+    },
+    "original_row_tsv": "C065\t1307\tOwnToric\tcitep\t\t\\citep{OwnToric}\tActual public2612.00028v1, compared with already closed corrected paper5v3\thttps://hexagonmath.org/2612.00028v1\tToricProp5.2withunpairedactiveexternalcaps; numericalpresentationcorrectedbyexact s(y,0)reconstruction.\tPASS_WITH_CORRECTED_RECONSTRUCTION_PARAGRAPH\tPublicv1 still has the overstatement at459. Parent corrected both target88 and closed paper5 as a new postclosure erratum while preserving paper5’s original closure history.",
+    "modified": false
+  },
+  "primary": {
+    "path": "/tmp/paper88_primary_sources/toric_public_v1.tex",
+    "public_url": "https://hexagonmath.org/2612.00028v1",
+    "sha256": "6bc141f71afe301695bbf92b40ff0beb391714ddc26355bf11bfdb6b73aab15e",
+    "locator": "Proposition 5.2, source lines 450–457",
+    "scope": "fixed stable graph without active external boundary"
+  },
+  "target": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+    "sha256": "9feaa8e02cb6450e07dfb5521d25ccc9f96163dc4b29f08332c37429d9677587",
+    "locator": "Introduction to Proposition 11.2 and its statement/proof, source lines 1308–1319",
+    "pdf_sha256": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3",
+    "attribution": "Toric Proposition 5.2 is the case without active external flags; target Proposition 11.2 supplies and proves the extension allowing labelled active external flags."
+  },
+  "clarified_evidence": "Actual public Toric v1 Proposition 5.2 treats the fixed stable graph without active external boundary. The target explicitly attributes that restricted case to Toric Proposition 5.2 and then proves Proposition 11.2 with labelled active external flags: external caps remain unpaired, external boundaries remain geodesic, and completeness is on the surface including its boundary. The separate M1 numerical reconstruction is by Toric Theorem A inverse s(y,0).",
+  "checks": [
+    "Reread actual public Toric source lines 450–457.",
+    "Reread target source introduction, statement and proof at lines 1308–1319.",
+    "Checked exact source and PDF hashes.",
+    "Preserved the frozen SOURCE_USE_VERIFICATION.tsv byte for byte.",
+    "No manuscript, program, ledger, event, or REVIEW changes."
+  ],
+  "decisive_steps_amendment": {
+    "frozen_original_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/DECISIVE_STEPS.md",
+    "frozen_original_sha256": "4c20a7c987e202c25e9c087615bc760a40d3c12fceacd0ff3cb7da316946cc05",
+    "final_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/DECISIVE_STEPS_FINAL.md",
+    "final_sha256": "afd6d75745086e38dd2e747d11cf6780205090c0c8e499b4ef2871c70b1a7d4d",
+    "literal_replacements": [
+      {
+        "old": "Put \\(V=H^0(X,K_X^2(2D))\\), of degree \\(2\\kappa\\).",
+        "new": "Put \\(L=K_X^2(2D)\\), so \\(\\deg L=2\\kappa\\), and \\(V=H^0(X,L)\\)."
+      },
+      {
+        "old": "Its hypergeometric solutions have \\(a_\\pm=(1\\pm i\\lambda)/2\\) and Wronskian \\(-i\\lambda\\), so they do not vanish on the real interval used for continuation.",
+        "new": "Its hypergeometric solutions have \\(a_\\pm=(1\\pm i\\lambda)/2\\). On the real interval \\(0<x<1\\), they satisfy \\(\\psi_-(x)=\\overline{\\psi_+(x)}\\), while their Wronskian is \\(-i\\lambda\\ne0\\). A zero of either solution there would therefore be a common zero and would make the Wronskian vanish. Thus neither solution vanishes on the interval used for continuation."
+      }
+    ],
+    "explanation": "Degree belongs to L, not H^0(X,L). Exclusion of solution zeros uses real-interval conjugacy together with the nonzero Wronskian."
+  }
+}

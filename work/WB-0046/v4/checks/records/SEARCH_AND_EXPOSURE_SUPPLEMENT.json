@@ -1,0 +1,40 @@
+{
+  "frozen_at_utc": "2026-12-07T09:30:57.658107+00:00",
+  "agent": "/root/paper88_sources_history",
+  "model": "GPT-6 Astra Pro",
+  "mode": "ChatGPT Work",
+  "effort": "selector not exposed",
+  "exposure_class": "Source-aware throughout; no claim of blind proof reconstruction",
+  "actual_exposures": [
+    "Supplied target source, its prior reviews, exact historical patches, public v1/v2/v3 and earlier closed Radius/Toric dependency sources.",
+    "Actual primary papers, archived scans, Hua annotation, repository program code/manifests/outputs and root new program receipts.",
+    "Parent messages explaining the external-cap numerical reconstruction concern, later independent acceptance and insertions.",
+    "One-cut worker source-only normalization message after its proof froze09:06:08UTC; no worker proof file was opened.",
+    "Parent09:30UTC notification of the reduced-versus-unreduced gamma-phase overstatement (M2). This source-aware agent then read actual target173–185 and948–978 and independently checked the duplication/phase/radius maps."
+  ],
+  "current_worker_proof_files_read": [],
+  "unpersisted_search_response": {
+    "queries": [
+      "\"finite jet\" \"grafting\" Schwarzian cap",
+      "\"strict convexity\" \"extremal disks\" Strebel conformal radii",
+      "\"Firat\" \"mapping radius\" monotonicity gamma",
+      "\"capping\" \"Weil-Petersson\" holomorphic"
+    ],
+    "known_observed_leads": [
+      "Own Hexagon versions2/3 (source comparisons subsequently performed).",
+      "Erbin–Firat arXiv2211.09129 machine-learning lead appeared through a ResearchGate preview; no underlying paper was opened or relied on.",
+      "Public Radiusv2 author comment about Hua’s working-file citation, later directly verified on actual public Radiusv3 page."
+    ],
+    "limit": "The full raw response from this four-query call was not persisted as a separate file. Its queries and observed leads are retained here and the tool interaction remains in the session transcript. It is not represented as a complete external-source read."
+  },
+  "source_retrieval_after_main_freeze": {
+    "public_v2": {
+      "source": "Actual public GitHub immutable blob0a2afc61fc6e85000720745401fa07c3f921e5ca",
+      "local_path": "/tmp/paper88_primary_sources/cap_public_v2.tex",
+      "sha256": "01d91163f40bb99265ca398f5da0c97077bec223d0799460ebc5464ecf8560fb",
+      "receipt": "/tmp/paper88_primary_sources/cap_public_v2.receipt.json",
+      "failure_then_recovery": "Direct fixed-v2 Hexagon endpoint403; actual public repository blob successfully recovered and byte-matched."
+    }
+  },
+  "postfreeze_status": "Main review frozen09:26:41; initial final-source binding is to8e1b62d2… beforeM2. Root has requested a new binding after the exact M2 correction; that supplement is pending. No new searches are planned."
+}

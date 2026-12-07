@@ -1,0 +1,172 @@
+{
+  "accepted_utc": "2026-12-07T09:43:13.119041+00:00",
+  "all_markdown_reports_read": true,
+  "recorded_artifact_instances_verified": [
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+      "sha256": "9feaa8e02cb6450e07dfb5521d25ccc9f96163dc4b29f08332c37429d9677587"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.pdf",
+      "sha256": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/BUILD_RESULT.json",
+      "sha256": "742ab5ef5959fea40d78e2c87118e5fdce8034a0cb62bdc0cc5a575d05d0b59d"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_REPROOF.md",
+      "sha256": "fa1c6df4228c20eabca6df22b2eec2da149ba1b92c8486fac4920b5c7db6196e"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_REPROOF.json",
+      "sha256": "a67df17786c49c3d57dd782b7ff68ac502924fdd086806c407efe8d14f80f956"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_SOURCE_COMPARISON.md",
+      "sha256": "9dc843594a6052b5790f9a8b958e3e3a82cda14f1b350674dde8c2155ec7e3b6"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FINAL_ALL_PAGE_REVIEW.md",
+      "sha256": "b6e861ad0b810ae71f54c387a39ee150308a4b38cd4eba4ca8af6059273c775b"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+      "sha256": "9feaa8e02cb6450e07dfb5521d25ccc9f96163dc4b29f08332c37429d9677587"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.pdf",
+      "sha256": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/BUILD_RESULT.json",
+      "sha256": "742ab5ef5959fea40d78e2c87118e5fdce8034a0cb62bdc0cc5a575d05d0b59d"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_REPROOF.md",
+      "sha256": "fa1c6df4228c20eabca6df22b2eec2da149ba1b92c8486fac4920b5c7db6196e"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_REPROOF.json",
+      "sha256": "a67df17786c49c3d57dd782b7ff68ac502924fdd086806c407efe8d14f80f956"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-01.png",
+      "sha256": "f0d1c7a09af863429a7bf11de88892ca64245723d86f41096feff089466b2bd5"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-02.png",
+      "sha256": "b9837865a9e4a73b9bf88729165033c4a0588376df35b09133604b5a4565cfba"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-03.png",
+      "sha256": "ccb3eb8a106ce6373e43a3dbbc5750a2ad1b3aeca048054faaa2b813a970b791"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-04.png",
+      "sha256": "08bc91c355ad266722361c84ff05988f584ae8d52a4bb54719b39cd797802ac9"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-05.png",
+      "sha256": "e7b97a8b494887092b45a35f9669c72eaad729b1de6172c7c3d9144eb93ee544"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-06.png",
+      "sha256": "3e0bced1847eedc43ddbd33df82e0c184f184d98ebd9436253d9662846e50a60"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-07.png",
+      "sha256": "67dc0cdf04640cb311fc5c9ca4797c84c8817ddf14a2f52015b98178567f8019"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-08.png",
+      "sha256": "e176d163fc0a6178ffcb332913c5e6513f206e4916c107a017c7984b82561337"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-09.png",
+      "sha256": "592f4295340f5d1f2c723b3c1aafefc3918afd5a7ae0d6fb2b29a565798fc2f7"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-10.png",
+      "sha256": "a42b90c1a855cf720eac756a7415a4c61bf0845d947f608e77140613fa7f245c"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-11.png",
+      "sha256": "67e720578240b77574239f3f2633e88b709b1a359ad190ef535f487347667510"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-12.png",
+      "sha256": "f23f336e853ebb801b031bc4a3f2820208e73ee5af259af2772cdb798d9556f7"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-13.png",
+      "sha256": "82dde1f2ceff307386a72a40b9f66a5b79f7e0c91e335382b1047942446756a2"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-14.png",
+      "sha256": "fecdb94e4755e8250bf5a9fd2d27182548bc7d7d68a6d7d0e95839318b98e08a"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-15.png",
+      "sha256": "028db730fe59e6c81e2e1f3b5c455d4c19c8b6779908606fda810329c036bde8"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-16.png",
+      "sha256": "70e7329b73f159fa0a720d55f55560b32fa14b2105c2787b976c78e82d88f740"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-17.png",
+      "sha256": "1e9f27cba76d0bdd12861c24cfc9104e1389637e8eedd0bc5f1537851768e3d6"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-18.png",
+      "sha256": "2729ac6d1adbc09140454b7c130fb28987b4fce1efa9dd17595e4d58633766d3"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-19.png",
+      "sha256": "bd35c12f7b19805e3317a8a9d7ec7731d4e344cb927bef93e1691f59c6ae3351"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-20.png",
+      "sha256": "bca7c47ff4c7ba9c081eb721749965c8fb988e5a5d5b3abe8d9a9a66e1192664"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-21.png",
+      "sha256": "f2815866789e942f13e94c5f4269116a81aa065a1327dbf3a22f5f2c7a6de50d"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-22.png",
+      "sha256": "ab362bd7dd7cef42b834fa795294d3540677b4dbab026a391638c351472bd34f"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-23.png",
+      "sha256": "46bc9273ae6121735a84f97d65cf7d0b51d20e6dca385caf457f8007aef2ae1b"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-24.png",
+      "sha256": "6614756132a708f80b747a2dd27bf00f72f4fd72c12ce8219886426c7061c4c6"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-25.png",
+      "sha256": "f994e84246ca74470534de4f67024c5ed215615e32953b570a09d839db2c6ed6"
+    },
+    {
+      "path": "/tmp/paper88_final_pdf_view_3yo1ivm6/page-26.png",
+      "sha256": "e12cd458e26d1685620c6f769b185c804e25fff625fe609840e891d3b4152a57"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+      "sha256": "9feaa8e02cb6450e07dfb5521d25ccc9f96163dc4b29f08332c37429d9677587"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.pdf",
+      "sha256": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3"
+    }
+  ],
+  "comparison": "pass",
+  "layout": "pass",
+  "pages": 26,
+  "root_personally_viewed_all_pages": false,
+  "adopted_named_reviewer_page_inspections": true,
+  "md_sha256": "a8e1f988250a1811fd745dd8c870db01575c3124cfb0dad249c44da504b841aa"
+}

@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "record_type": "fresh_statement_only_finite_cap_reproof_freeze",
+  "status": "complete_written_self_checked_and_frozen_before_target_comparison",
+  "freeze_utc": "2026-12-07 09:24:25 UTC",
+  "freeze_time_source": "clock__curr_time immediately after final proof readback and SHA256",
+  "agent": "/root/paper88_fresh_finite_cap",
+  "model": "GPT-6 Astra Pro in ChatGPT Work",
+  "reasoning_effort_selector": "unexposed",
+  "proof": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_REPROOF.md",
+    "sha256": "fa1c6df4228c20eabca6df22b2eec2da149ba1b92c8486fac4920b5c7db6196e",
+    "bytes": 37430,
+    "complete_before_freeze": true,
+    "full_document_readback_before_freeze": true,
+    "final_changes_read_back_before_freeze": true
+  },
+  "statement": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FRESH_FINITE_CAP_STATEMENT_ONLY.md",
+    "sha256": "3d2d290b79bf7b961e2ba1032aa7dec6198d6ff75f4050be609a4f8eb8661734",
+    "complete_packet_read": true,
+    "modified": false
+  },
+  "permitted_primary_source": {
+    "author": "Gabriele Mondello",
+    "actual_title": "Riemann surfaces with boundary and natural triangulations of the Teichmüller space",
+    "journal": "Journal of the European Mathematical Society",
+    "volume": "13",
+    "year": 2011,
+    "pages": "635–684",
+    "doi": "10.4171/JEMS/263",
+    "primary_result": "Theorem 5.4, printed page 660",
+    "pdf_path": "/tmp/paper2_source_audit/Mondello_published/source.pdf",
+    "pdf_sha256": "422704aaf610ea6838ef51588ead7640df9b150c8b18bad6316157acd07cd33f",
+    "extracted_text_path": "/tmp/paper2_source_audit/Mondello_published/extracted.txt",
+    "extracted_text_sha256": "b57133f1bdad3e7fef4435945eeebdd20728a6d3e21f97120f940e136f1194fc",
+    "pdf_operation": "SHA256 only",
+    "mathematics_read_via": "permitted extracted text",
+    "packet_title_discrepancy": "Packet names Triangulated Riemann surfaces with boundary and the Weil–Petersson Poisson structure; actual permitted PDF is the JEMS paper identified here."
+  },
+  "source_exposures_in_order": [
+    {
+      "sequence": 1,
+      "source": "statement packet",
+      "operation": "sha256sum and complete cat",
+      "extent": "entire exact packet"
+    },
+    {
+      "sequence": 2,
+      "source": "permitted Mondello PDF and extracted text",
+      "operation": "sha256sum of both exact files; rg -n -C 18 'Theorem 5\\.4|infinite graft|grafting|graft|hyperbolic surface' on extracted.txt",
+      "extent": "returned published-text snippets, with tool truncation from reported original 17428 tokens; included title, abstract, introduction, section 2.2, parts of section 5, appendices, symbol table, references",
+      "concurrent_clock_utc": "2026-12-07 09:10:32 UTC"
+    },
+    {
+      "sequence": 3,
+      "source": "permitted Mondello extracted text",
+      "operation": "sed -n '1090,1210p'; sed -n '1240,1310p'",
+      "extent": "exact named line ranges"
+    },
+    {
+      "sequence": 4,
+      "source": "permitted Mondello extracted text",
+      "operation": "sed -n '999,1090p'; sed -n '1214,1254p'",
+      "extent": "exact named line ranges"
+    },
+    {
+      "sequence": 5,
+      "source": "root bibliographic clarification",
+      "operation": "received collaboration message",
+      "content": "Use the actual permitted PDF identity you verified: Mondello, Riemann surfaces with boundary and natural triangulations of the Teichmüller space, JEMS13 (2011)635–684, DOI10.4171/JEMS/263, Theorem5.4 p660. The root packet label was mistaken; its exact permitted PDF path/bytes and theorem locator are correct. Preserve the packet's original hash and log this bibliographic clarification as a separate exposure. No theorem/definition or proof hint has changed.",
+      "mathematical_hint_received": false
+    }
+  ],
+  "independence": {
+    "target_source_read_before_freeze": false,
+    "target_proof_read_before_freeze": false,
+    "other_audit_proof_read_before_freeze": false,
+    "other_agents_mathematical_records_read_before_freeze": false,
+    "review_or_history_read_before_freeze": false,
+    "internet_search_performed": false,
+    "other_mathematical_primary_source_read": false,
+    "accidental_exposures": [],
+    "no_retroactive_freeze_claim": true,
+    "target_comparison_status": "not begun; awaiting root instruction"
+  },
+  "classical_inputs": [
+    "Finite-area hyperbolic uniformization for the specified negative-Euler-characteristic pointed surface",
+    "Schwarz lemma and removable-singularity theorem",
+    "Schwarzian chain rule, derived by differentiation",
+    "Divisor-degree formula for line bundles",
+    "Riemann–Roch and Serre duality for a line bundle",
+    "Local analytic second-order linear ODEs and constant Wronskians",
+    "Covering theory and the free fundamental group of a punctured compact surface",
+    "Elementary centralizer computation in PSL(2,R)"
+  ],
+  "proved_clauses": {
+    "compatible_global_grafting_projective_structure": "Section 3.1",
+    "exact_positive_cap_and_cusp_local_models": "Sections 3.2–3.3",
+    "general_jet_order_6kappa_plus_1": "Sections 5–7",
+    "known_observed_length_order_2kappa_plus_1": "Sections 6–7",
+    "finite_linear_connection_recovery_with_unknown_observed_length": "Section 8, system (8.3), consistency and full complex-column-rank proof",
+    "all_boundary_lengths_including_cusps": "Section 9.1, ell_i = 2*pi*sqrt(2*rho_i - 1)",
+    "projective_atlas_developing_map_holonomy_identity": "Section 9.2",
+    "marked_core_and_embedded_cap_identity_on_fixed_X": "Section 9.3"
+  },
+  "genuine_adverse_controls": [
+    {
+      "section": "10.1",
+      "type": "actual canonical grafting family",
+      "surface": "P1 marked at 0,1,infinity",
+      "lengths": "(2*pi, 2*pi*sqrt(1+2*s), 2*pi*sqrt(1+2*s)), s >= 0",
+      "observed_germ": "h_s(z)=z+(1/2)z^2+(3/8+s/10)z^3+O(z^4)",
+      "verified_failure": "known observed length and equal normalized 2-jets do not determine the complete length vector when kappa=1"
+    },
+    {
+      "section": "10.2",
+      "type": "explicit nonzero global section at the sixth-degree threshold",
+      "expression": "(dz)^6/(z-1)^6",
+      "verified_failure": "a section zero of order exactly 6*kappa need not be the zero section"
+    },
+    {
+      "section": "10.3",
+      "type": "global projective-connection family with identical full normalized local germ",
+      "expression": "q=1/(z*(z-1)); P_b=S(integral sqrt(q))+b*q",
+      "verified_failure": "observed positive local coefficient and allowed pole orders alone do not ensure rigidity",
+      "exact_obstruction": "double-pole coefficient 3/8 at the two other marks violates the derived canonical lower bound 1/2"
+    },
+    {
+      "section": "10.4",
+      "type": "explicit local derivative-order control",
+      "expression": "h=z, hhat=z+epsilon*z^(N+1)",
+      "verified_failure": "the induced connection difference generally starts at order N-2"
+    },
+    {
+      "section": "10.5",
+      "type": "explicit distinct embedded disk domains with identical normalized germs",
+      "expression": "D_r and D_s with w_r=z/r and w_s=z/s",
+      "exact_obstruction": "canonical cap formula would force P=c/z^2 and hence forbidden coefficient zero at mark 1"
+    },
+    {
+      "section": "10.6",
+      "type": "actual mixed positive-and-cusp grafting",
+      "lengths": "(2*pi,0,0)",
+      "verified_result": "recovery returns the exact vector including both cusp entries"
+    }
+  ],
+  "mathematical_helpers": [],
+  "document_maintenance": {
+    "created_files": [
+      "FRESH_FINITE_CAP_REPROOF.md",
+      "FRESH_FINITE_CAP_REPROOF.json"
+    ],
+    "created_helper_files": [],
+    "before_freeze_executed_one_shot_python_text_maintenance_commands": 3,
+    "before_freeze_failed_orchestration_calls": 1,
+    "failed_call_effect": "JavaScript syntax error before its shell command executed",
+    "mathematical_computation_in_text_maintenance": false,
+    "proof_validation": "analytic calculations written out in the document; full readback and final changed-passage readback"
+  }
+}

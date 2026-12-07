@@ -1,0 +1,56 @@
+{
+  "frozen_at_utc": "2026-12-07T09:14:28.673257+00:00",
+  "author_agent": "/root/paper88_sources_history",
+  "model": "GPT-6 Astra Pro",
+  "mode": "ChatGPT Work",
+  "effort": "selector not exposed",
+  "status": "AUTHOR_PROPOSAL_FROZEN; root nonauthor check required before insertion",
+  "base_path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/88_2612.00005v3/source/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+  "base_sha256": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f",
+  "changes": [
+    {
+      "id": "FIRAT2021_PUBLISHED_LOCATOR",
+      "old": "His equations (3.11), (3.13), (3.14a), (3.23) and (3.30)--(3.34), pp.~14--17 and 24--25, give the projective connection, hypergeometric solutions, connection coefficients and local mapping-radius construction for general boundary data.",
+      "new": "His equations (3.11), (3.13), (3.14a), (3.23) and (3.30)--(3.34), pp.~14--17 and 22--24, give the projective connection, hypergeometric solutions, connection coefficients and local mapping-radius construction for general boundary data.",
+      "type": "Published page locator correction",
+      "proof": "Publisher JHEP08(2021)035: (3.11),(3.13),(3.14a) printed p14; (3.23) p16; (3.30),(3.31) p22; (3.32) p23; (3.33),(3.34) p24. Thus pp14–17 and22–24 contain every cited equation; 24–25 omits equations3.30–3.32.",
+      "old_literal_occurrences_in_input": 1
+    },
+    {
+      "id": "HUA_PUBLIC_PROOF_CREDIT",
+      "old": "The annotations of Hua's edition of cote~67 \\citep{Hua67} contain an extremal-length objection to the orange picture at finite length; it is credited in our paper on the radius domain \\citep[Section~7]{OwnRadius}.",
+      "new": "Hua's extremal-length objection to the orange picture at finite length is credited and proved in full in our paper on the radius domain \\citep[Section~7, Proposition~7.4]{OwnRadius}.",
+      "type": "Source/credit revision proposed at parent request",
+      "proof": "Actual archived Hua annotation at immutable fb5f002006fcb00bbdcf0b836ea97bd43ffbad24 lines734–788 contains the extremal-length objection. Public Radius v3 Section7 Proposition7.4 explicitly credits Hua and gives a full proof. Public Radius author comments report removal of the working-file citation at Hua’s request. This is public-history context, not a received instruction to remove the target citation; the replacement preserves his mathematical credit and cites the self-contained public proof.",
+      "old_literal_occurrences_in_input": 1
+    },
+    {
+      "id": "HUA_UNCITED_BIB_REMOVAL",
+      "old": "\\bibitem[Hua(n.d.)]{Hua67}\nHua, M. (n.d.). \\emph{Annotations to Grothendieck's conformal-surgery notes, cote~67} [Editorial mathematical commentary]. Grothendieck project. \\url{https://github.com/Commutator-IO/grothendieck-project/blob/main/transcripts/67/67.modern.tex}.\n\n",
+      "new": "",
+      "type": "Companion removal of now-uncited working-file bibliography entry",
+      "proof": "With HUA_PUBLIC_PROOF_CREDIT accepted, no target citation uses Hua67. Retain the immutable historical original locator and byte hash in this record and the source/history report.",
+      "old_literal_occurrences_in_input": 1
+    }
+  ],
+  "primary_evidence": [
+    {
+      "path": "/tmp/paper88_primary_sources/Firat2021_published.pdf",
+      "sha256": "f13552e566fca5da002f9402cb5707171a926467ebd9977a194ea2dd4bba2328",
+      "url": "https://link.springer.com/content/pdf/10.1007/JHEP08(2021)035.pdf",
+      "actual_pages_read": "Physical15–18 and23–26; printed14–17 and22–25"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/radius_public_v3.tex",
+      "sha256": "4a7ef9430de5262f9f938ed21d49793a7d7109ce43f9b553bbc5bbf1e64d544c",
+      "url": "https://hexagonmath.org/api/v1/works/2612.00008v3/source?path=canonical_caps_conformal_radii.tex",
+      "locator": "Section7 Proposition7.4, source1218ff"
+    },
+    {
+      "url": "https://github.com/Commutator-IO/grothendieck-project/blob/fb5f002006fcb00bbdcf0b836ea97bd43ffbad24/transcripts/67/67.modern.tex",
+      "sha256": "c78b1edd22db37ea7c8e96467dd9b9e5035770ef3cdc16d5fd4daabaf79860c3",
+      "locator": "actual annotation lines734–788"
+    }
+  ],
+  "original_program_replay": "Parent reports both originals read completely and run successfully in isolated empty working directories at09:12UTC. Source-history final report will bind actual RUN.json/stdout/stderr hashes."
+}

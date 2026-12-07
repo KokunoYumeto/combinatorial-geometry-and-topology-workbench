@@ -1,0 +1,9 @@
+# Finite cap jets determine all boundary lengths in Grothendieck's conformal surgery
+
+WB-0046, version 4: [hexagon:2612.00005v4](https://hexagonmath.org/2612.00005v4), deposited 7 December 2026. Earlier versions are in [`../v3`](../v3/README.md).
+
+For Grothendieck's canonical caps on a stable surface of genus $g$ with $n$ marked points, a normalized jet of order $6(2g-2+n)+1$ of one cap determines every boundary length by a finite linear system. The caps exist and are unique by Mondello's infinite-grafting theorem. On a four-punctured sphere, F\i rat's radius formula gives a real-analytic capping coordinate on the punctured disk of radius sixteen that is not holomorphic. Two results sharpen our earlier papers: the support function of the cap radii is additive only on rays, so the radius domain is not a product across any nontrivial partition of the active marks, and the full-cap geodesic equivalence extends to active external flags. The radius domain, geodesic gluing, toric sewing and the collar question, which the second version reproduced, are cited from our papers on them. The mathematics and text are AI-produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus~5.5 (Anthropic) at effort max cut the third version down and checked it and the fourth; no human has checked them.
+
+Version 4 (7 December 2026): the reconstruction of full external caps from numerical data corrected, the gamma-phase warning narrowed (with a credit to Firat and Valdes-Meller), the disk-only Jenkins-Strebel condition stated, citations updated; every statement unchanged.
+
+Files: the paper (`grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex` and its PDF); `STATEMENTS.tsv`, `CHECK_EVENTS.tsv` (every check, with model, effort and date), `SOURCES.tsv`; `PROVENANCE.md` (every contributor and the state of every citation); records of the writing run for the paper in `checks/`.

@@ -1,0 +1,15 @@
+{
+  "frozen_at_utc": "2026-12-07T09:19:11.357167+00:00",
+  "author": "/root/paper88_sources_history",
+  "model": "GPT-6 Astra Pro",
+  "mode": "ChatGPT Work",
+  "effort": "selector not exposed",
+  "id": "OWNCAP_VERSIONED_URL",
+  "status": "exact source-locator proposal; no source edit; root check required",
+  "old": "\\emph{One cap determines every boundary length in Grothendieck's conformal surgery}. (2026). Hexagon, 2612.00005, version~1. \\url{https://hexagonmath.org/2612.00005}.",
+  "new": "\\emph{One cap determines every boundary length in Grothendieck's conformal surgery}. (2026). Hexagon, 2612.00005, version~1. \\url{https://hexagonmath.org/2612.00005v1}.",
+  "old_literal_occurrences": 1,
+  "proof": "The bibliography specifies version1 and targetline101 cites its TheoremA (full-cap rigidity). The unversioned page now serves version3, whose TheoremA is finite-jet rigidity. Fixed version1 page/source correctly identifies the cited historical theorem. Actual publicv1 source matches the supplied originalv1 SHA95900e73d36d7e237cb05aba60b3596b69a963cc038be24471fa728c188df170 byte for byte. Its TheoremA source90\u2013104 is the full-cap rigidity theorem. This changes only the URL, with no mathematical statement change.",
+  "actual_public_source_url": "https://hexagonmath.org/api/v1/works/2612.00005v1/source?path=one_cap_determines_every_boundary_length.tex",
+  "actual_public_source_path": "/tmp/paper88_primary_sources/cap_public_v1.tex"
+}

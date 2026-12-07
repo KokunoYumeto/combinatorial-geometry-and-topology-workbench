@@ -1,0 +1,102 @@
+{
+  "status": "accepted exact four replacements before insertion",
+  "completed_at_utc": "2026-12-07T09:21:34.563919Z",
+  "reviewer": {
+    "model": "GPT-6 Astra Pro",
+    "environment": "ChatGPT Work",
+    "effort_selector": "not exposed",
+    "authored_proposal": false
+  },
+  "proposal_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FINAL_TITLE_PROVENANCE_PROPOSAL.json",
+  "proposal_sha256": "db90136f5fb5b81002166e2ae1ec23c91fa44fc7db565f1f4949c9d8c18481b1",
+  "base_source": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+  "base_sha256": "afd01665a768041a829a7eebc0482a05dd77c2adb2cf65e95e263524552d7278",
+  "projected_source_sha256": "6d4083b00d665ad80b7a5d079853d74e89b16ce39db1b9b5a8015844d5584639",
+  "literal_checks": [
+    {
+      "id": "TITLE",
+      "old_occurrences": 1,
+      "new_occurrences_after_replay": 1
+    },
+    {
+      "id": "PDF_TITLE",
+      "old_occurrences": 1,
+      "new_occurrences_after_replay": 1
+    },
+    {
+      "id": "DATE",
+      "old_occurrences": 1,
+      "new_occurrences_after_replay": 1
+    },
+    {
+      "id": "CLOSING",
+      "old_occurrences": 1,
+      "new_occurrences_after_replay": 1
+    }
+  ],
+  "delta_blocks": [
+    {
+      "tag": "replace",
+      "old_lines": [
+        9,
+        9
+      ],
+      "new_lines": [
+        9,
+        9
+      ]
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        45,
+        45
+      ],
+      "new_lines": [
+        45,
+        45
+      ]
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        47,
+        47
+      ],
+      "new_lines": [
+        47,
+        47
+      ]
+    },
+    {
+      "tag": "replace",
+      "old_lines": [
+        1363,
+        1363
+      ],
+      "new_lines": [
+        1363,
+        1363
+      ]
+    }
+  ],
+  "working_title": "Finite cap jets determine all boundary lengths in Grothendieck's conformal surgery",
+  "telegram004_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/records/telegrams/COMPLEXITY_JOINT_in_004.md",
+  "telegram004_sha256": "42a0480a397db72103d829b7c617ed37a0eff69a00031b14679e907abf5c9164",
+  "theorem_A_actual_source_read": true,
+  "preservation": {
+    "complete_thanks_payload_identical": true,
+    "thanks_sha256": "fa9b3c55f9542df4da843b26571494074a82272801029cc9f154adfcfd9be765",
+    "abstract_identical": true,
+    "series_identical": true,
+    "CC0_occurrences_preserved": 2,
+    "ordered_url_href_arguments_identical": true,
+    "url_href_argument_count": 27,
+    "workbench_and_record_macros_identical": true,
+    "no_human_and_no_formal_verification_sentences_retained": true
+  },
+  "citation_provenance_note": "Firat/radius/original-cap citation edits are separate frozen proposals and are to be inserted before the closing sentence, then checked against the final source. This precheck does not describe them as already present in the base.",
+  "source_modified_by_reviewer": false,
+  "markdown_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/FINAL_TITLE_PROVENANCE_PRECHECK.md",
+  "markdown_sha256": "9d51cf031c3055e2de3fffe832cd250f2133b9769875c6655abbc968a009c431"
+}

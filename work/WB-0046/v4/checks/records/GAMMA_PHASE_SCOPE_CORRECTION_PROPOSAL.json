@@ -1,0 +1,38 @@
+{
+  "frozen_at_utc": "2026-12-07T09:30:48.691564+00:00",
+  "author_agent": "/root/paper88_blind_one_cut",
+  "model": "GPT-6 Astra Pro",
+  "mode": "ChatGPT Work",
+  "reasoning_effort": "selector not exposed",
+  "id": "M2_GAMMA_PHASE_SCOPE",
+  "status": "AUTHOR_PROPOSAL_FROZEN; root nonauthor check required before insertion",
+  "base_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+  "base_sha256": "8e1b62d2ed8d88f56f642fd2ba32e02d0297b1d280b2c565dcc7e968eef24d35",
+  "base_line": 180,
+  "old": "Specifying this logarithm is necessary: replacing a continuous phase by the principal argument of a quotient would leave a spurious exponential ambiguity in the radius.",
+  "new": "These logarithms fix the phase before its range is proved. Lemma~\\ref{lem-cap-positive-phase} gives \\(0<\\phi(\\xi)<\\pi/4\\), so the principal argument of \\(\\Gamma(1+i\\xi)/\\Gamma(1/2+i\\xi)\\) equals \\(\\phi(\\xi)\\) for every \\(\\xi>0\\). For the unreduced coefficient \\(g_\\lambda=\\Gamma(1+i\\lambda)/\\Gamma((1+i\\lambda)/2)^2\\), where \\(\\lambda=2\\xi\\), the continuous phase is \\(A(\\lambda)=\\lambda\\log2+\\phi(\\lambda/2)\\) and is unbounded. Replacing \\(A\\) by \\(A+2\\pi m\\), \\(m\\in\\Z\\), multiplies the radius in \\eqref{eq-cap-phase-radius} by \\(\\exp(4\\pi m/\\lambda)\\); using the principal argument of \\(g_\\lambda\\) can therefore change the geodesic branch.",
+  "old_literal_occurrences": 1,
+  "projected_source_sha256": "be59c87a0ae83930ed5e10c0265132f998c52dfafe2edb5643d8175397ed8305",
+  "finding": "The necessity warning immediately follows the reduced quotient, whose proved lifted phase lies in (0,pi/4), so its principal argument agrees exactly. The actual branch failure belongs to the unreduced coefficient g_lambda. No theorem or proof formula is changed.",
+  "exact_maps": {
+    "reduced": "G(xi)=Gamma(1+i xi)/Gamma(1/2+i xi); G=|G| exp(i phi), 0<phi<pi/4 implies Arg(G)=phi",
+    "unreduced": "g_lambda=2^(i lambda) G(lambda/2)/sqrt(pi); A(lambda)=lambda log2+phi(lambda/2)",
+    "radius": "r=exp((2A-pi/2)/lambda)",
+    "phase_change": "A -> A+2pi m gives r -> exp(4pi m/lambda) r",
+    "adverse_control": "lambda0=2pi/log2 gives A=2pi+phi(lambda0/2), Arg(g)=phi(lambda0/2), hence principal replacement gives r_wrong/r=exp(-4pi/lambda0)=1/4"
+  },
+  "evidence": {
+    "frozen_blind_markdown_sha256": "293df44ebe465bc5799483c81fe5eca9accbe15d5f1e8adf2ebe5001fa23b6f4",
+    "frozen_blind_json_sha256": "47ed9a24bdd463cf69404b031bed79209665a2d5b400fad359440a03e853623f",
+    "source_lines": [
+      "173-180",
+      "900-902",
+      "952-978",
+      "986-1047",
+      "1071-1095"
+    ]
+  },
+  "changes_scope": "One explanatory paragraph only. Radius, tensor map, main statements, all proof steps, attribution, title/date/disclosures and links unchanged.",
+  "controls_origin": "Root suggested the exact lambda0 control after receiving this reviewer's phase-scope precision; this reviewer separately verified its symbolic algebra. It is not labelled blind independence.",
+  "new_mathematical_program_created": false
+}

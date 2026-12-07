@@ -1,0 +1,38 @@
+{
+  "recorded_utc": "2026-12-07T09:26:52.398636+00:00",
+  "source_path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/88_2612.00005v3/source/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+  "source_sha256": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f",
+  "source_lines": 1424,
+  "root_actual_read_ranges": [
+    [
+      1,
+      380
+    ],
+    [
+      381,
+      641
+    ],
+    [
+      642,
+      981
+    ],
+    [
+      982,
+      1224
+    ],
+    [
+      1225,
+      1423
+    ]
+  ],
+  "read_completed_before_checkpoint13": true,
+  "named_units": 27,
+  "numbered_equation_rows": 36,
+  "total_units": 63,
+  "proof_environments": 20,
+  "numbering_aux_sha256": "0597acbf4effeafdc30f2d4012655bcb43d78415dfe54e935cb54809a5936e44",
+  "original_numbering_build_sha256": "86ea41f7cc0ecafa20a7418aa8b707ca3ea16823ec78cb344f11d88c581fc950",
+  "unit_inventory_sha256": "29385254a9a41cadf5114e28ac9ffedb8b675fea6e6d5def98e2598277368879",
+  "root_proof_report_sha256": "aebd1703f3e1b54d66eb8a924ab14cbe0f85be8c4f1dc539a3e4d903f32b7fc9",
+  "status": "Complete original analytical source pass; external and final gates tracked separately; M1/K1 corrections inserted."
+}

@@ -1,0 +1,69 @@
+use_id	line	key	command	locator	literal
+C001	60	Grothendieck67	citep		\citep{Grothendieck67}
+C002	71	OwnRadius	citet	[Theorems~A and~C]	\citet[Theorems~A and~C]{OwnRadius}
+C003	72	OwnRadius	citet	[Theorem~A, Example~7.2]	\citet[Theorem~A, Example~7.2]{OwnRadius}
+C004	74	OwnRadius	citet	[Theorem~B, Section~7]	\citet[Theorem~B, Section~7]{OwnRadius}
+C005	77	OwnRadius	citet	[Theorem~C]	\citet[Theorem~C]{OwnRadius}
+C006	78	OwnToric	citet	[Theorem~C, with Theorems~A and~B]	\citet[Theorem~C, with Theorems~A and~B]{OwnToric}
+C007	79	OwnToric	citet	[Section~6]	\citet[Section~6]{OwnToric}
+C008	80	OwnCollar	citet	[Proposition~3.2, Theorems~A and~B]	\citet[Proposition~3.2, Theorems~A and~B]{OwnCollar}
+C009	85	OwnRadius	citep		\citep{OwnRadius,OwnToric}
+C010	85	OwnToric	citep		\citep{OwnRadius,OwnToric}
+C011	85	OwnCollar	citep		\citep{OwnCollar}
+C012	89	Mondello	citep	[Theorem~5.4, p.~660]	\citep[Theorem~5.4, p.~660]{Mondello}
+C013	92	OwnRadius	citep	[Theorem~B]	\citep[Theorem~B]{OwnRadius}
+C014	94	CostelloZwiebach	citet		\citet{CostelloZwiebach}
+C015	94	Firat2021	citet		\citet{Firat2021}
+C016	95	Firat2023	citet		\citet{Firat2023}
+C017	95	Yu2026	citet		\citet{Yu2026}
+C018	96	HadaszJaskolski	citet		\citet{HadaszJaskolski}
+C019	96	OwnRadius	citep		\citep{OwnRadius,OwnToric}
+C020	96	OwnToric	citep		\citep{OwnRadius,OwnToric}
+C021	97	RadnellSchippers	citet		\citet{RadnellSchippers}
+C022	99	GhoshGupta	citet	[Theorem~1.1]	\citet[Theorem~1.1]{GhoshGupta}
+C023	99	Monti	citet	[Theorems~A and~B]	\citet[Theorems~A and~B]{Monti}
+C024	101	OwnCap	citep	[Theorem~A]	\citep[Theorem~A]{OwnCap}
+C025	101	OwnRadius	citep		\citep{OwnRadius}
+C026	101	OwnToric	citep		\citep{OwnToric}
+C027	101	OwnCollar	citep		\citep{OwnCollar}
+C028	103	Hua67	citep		\citep{Hua67}
+C029	103	OwnRadius	citep	[Section~7]	\citep[Section~7]{OwnRadius}
+C030	135	OwnRadius	citep	[Theorem~A]	\citep[Theorem~A]{OwnRadius}
+C031	146	Mondello	citet	[\S2.2, p.~640]	\citet[\S2.2, p.~640]{Mondello}
+C032	149	Mondello	citet	[\S5.4, pp.~659--660]	\citet[\S5.4, pp.~659--660]{Mondello}
+C033	245	Grothendieck67	cite	[scans~74--78]	\cite[scans~74--78]{Grothendieck67}
+C034	246	Langley	citet	[\S\S7.1.2--7.1.4, pp.~142--143]	\citet[\S\S7.1.2--7.1.4, pp.~142--143]{Langley}
+C035	247	Mondello	citep	[Theorem 5.4, p.~660]	\citep[Theorem 5.4, p.~660]{Mondello}
+C036	250	Firat2021	citet		\citet{Firat2021}
+C037	252	FiratTadpole	citet	[equation (43), p.~11]	\citet[equation (43), p.~11]{FiratTadpole}
+C038	258	OwnRadius	citep	[Theorems~A and~C]	\citep[Theorems~A and~C]{OwnRadius}
+C039	260	Wolpert	citet	[Lemma 4.1, p.~229]	\citet[Lemma 4.1, p.~229]{Wolpert}
+C040	260	BrockMargalit	citet	[Main Theorem; arXiv version p.~2]	\citet[Main Theorem; arXiv version p.~2]{BrockMargalit}
+C041	268	OwnRadius	citep	[Theorem~A]	\citep[Theorem~A]{OwnRadius}
+C042	273	OwnToric	citep	[Proposition~5.2]	\citep[Proposition~5.2]{OwnToric}
+C043	315	Mondello	citep	[Theorem~5.4, p.~660]	\citep[Theorem~5.4, p.~660]{Mondello}
+C044	599	Grothendieck67	citep	[cote~67, scans~75--81]	\citep[cote~67, scans~75--81]{Grothendieck67}
+C045	640	Grothendieck67	citep	[scans~64--66]	\citep[scans~64--66]{Grothendieck67}
+C046	655	Firat2021	citep	[equation~(3.11), p.~14]	\citep[equation~(3.11), p.~14]{Firat2021}
+C047	668	Firat2021	cite	[equation~(1.3a), p.~4]	\cite[equation~(1.3a), p.~4]{Firat2021}
+C048	754	Grothendieck67	citep	[cote~67, scans~19--20]	\citep[cote~67, scans~19--20]{Grothendieck67}
+C049	780	Langley	citep	[\S7.1.4, p.~143]	\citep[\S7.1.4, p.~143]{Langley}
+C050	793	Grothendieck67	citep	[scan~78]	\citep[scan~78]{Grothendieck67}
+C051	831	Firat2021	citet	[equations (3.11), (3.13) and (3.14a), pp.~14--17]	\citet[equations (3.11), (3.13) and (3.14a), pp.~14--17]{Firat2021}
+C052	877	DLMF	citet	[equation 15.4.21]	\citet[equation 15.4.21]{DLMF}
+C053	949	FiratTadpole	citet	[equation (43), p.~11]	\citet[equation (43), p.~11]{FiratTadpole}
+C054	964	DLMF	citep	[equation 5.5.5]	\citep[equation 5.5.5]{DLMF}
+C055	1004	DLMF	citep	[equation 5.9.16]	\citep[equation 5.9.16]{DLMF}
+C056	1045	DLMF	citep	[equations 5.11.1 and 5.11.13]	\citep[equations 5.11.1 and 5.11.13]{DLMF}
+C057	1166	Wolpert	citet	[Lemma 4.1, p.~229; finite-area setting in \S1, pp.~208--209]	\citet[Lemma 4.1, p.~229; finite-area setting in \S1, pp.~208--209]{Wolpert}
+C058	1166	BrockMargalit	citet	[Main Theorem; arXiv version p.~2]	\citet[Main Theorem; arXiv version p.~2]{BrockMargalit}
+C059	1228	OwnRadius	citep		\citep{OwnRadius}
+C060	1229	OwnToric	citep		\citep{OwnToric}
+C061	1246	OwnRadius	citep	[Theorem~A]	\citep[Theorem~A]{OwnRadius}
+C062	1249	OwnRadius	citep	[Proposition~5.1]	\citep[Proposition~5.1]{OwnRadius}
+C063	1278	OwnRadius	citep	[Proposition~5.1]	\citep[Proposition~5.1]{OwnRadius}
+C064	1296	OwnRadius	citep	[Theorem~A, proved in its Section~4]	\citep[Theorem~A, proved in its Section~4]{OwnRadius}
+C065	1307	OwnToric	citep		\citep{OwnToric}
+C066	1327	OwnRadius	citep	[Theorem~A]	\citep[Theorem~A]{OwnRadius}
+C067	1347	OwnRadius	citep	[Theorem~C]	\citep[Theorem~C]{OwnRadius}
+C068	1356	OwnRadius	citep	[Proposition~5.1]	\citep[Proposition~5.1]{OwnRadius}

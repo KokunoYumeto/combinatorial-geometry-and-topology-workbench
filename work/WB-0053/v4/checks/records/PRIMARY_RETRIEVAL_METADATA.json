@@ -1,0 +1,620 @@
+[
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/Bishop1990/receipt.json",
+    "receipt_sha256": "21d8de14f38563cc7eed04513cfa917ae6fe568acac2e27d888b53156c437708",
+    "receipt": [
+      {
+        "source": "Bishop1990",
+        "representation": "pdf",
+        "url": "https://journals.msp.org/mscand/article/download/1359/1358",
+        "status": 200,
+        "final_url": "https://journals.msp.org/mscand/article/download/1359/1358",
+        "content_type": "application/pdf",
+        "bytes": 1033812,
+        "sha256": "b8a9641195afd4dca4bdd49d26a096ef3b7bb0039b3b8fe7c82d1e39bf82196e",
+        "path": "/tmp/paper5_source_audit/primary/Bishop1990/source.pdf",
+        "header": "255044462d312e320a25c7ec8fa20a"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/Bishop2007/receipt.json",
+    "receipt_sha256": "6ef501cf3e35727540a7c0571c390afe50454ef62d8c5a544eaf24f9afe7e2e2",
+    "receipt": [
+      {
+        "source": "Bishop2007",
+        "representation": "pdf",
+        "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v166-n2-p09.pdf",
+        "error": "<HTTPError 404: 'Not Found'>"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/Bishop2007/receipt_extra.json",
+    "receipt_sha256": "e9f3b855cb6b729928021329d190df9689e405812d8bfd4554ca0be95a1ed863",
+    "receipt": {
+      "source": "Bishop2007",
+      "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v166-n3-p01.pdf",
+      "status": 200,
+      "final_url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v166-n3-p01.pdf",
+      "bytes": 2035033,
+      "sha256": "6b9eb26e1baaf3e2de3712c5d96d68f6b7e5d17b05d4d64f20842845281badd1",
+      "path": "/tmp/paper5_source_audit/primary/Bishop2007/source.pdf",
+      "pages": 44
+    }
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/CapRigidity/receipt_extra.json",
+    "receipt_sha256": "4be8b6db3b5e92546300673a6bb73338c26f35d751ca9513b427e9278761abd9",
+    "receipt": {
+      "source": "CapRigidity",
+      "url": "https://hexagonmath.org/api/v1/works/2612.00005v1/source?path=one_cap_determines_every_boundary_length.tex",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    }
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/ErbinNovelty/receipt.json",
+    "receipt_sha256": "20cf4df66d8f6722e8531e5ae8a6d1847298a8b7f717db233e384379f5a3be0d",
+    "receipt": {
+      "key": "ErbinNovelty",
+      "url": "https://arxiv.org/src/2611.14670v1",
+      "started_utc": "2026-12-07T03:19:07.349308+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/src/2611.14670v1",
+      "content_type": "application/gzip",
+      "bytes": 213510,
+      "sha256": "43ee8c92a297aad77155f3f613cfe0e79251845caf94e474e39a68e249164269",
+      "path": "/tmp/paper5_source_audit/primary/ErbinNovelty/source.bin",
+      "header": "1f8b08008063f66a",
+      "extracted_tex_files": [
+        "cubic-closed-sft.bib",
+        "cubic-closed-sft.tex",
+        "sections/01-introduction.tex",
+        "sections/02-1-action.tex",
+        "sections/02-2-quartic.tex",
+        "sections/02-3-quintic.tex",
+        "sections/02-4-sextic.tex",
+        "sections/02-5-septic.tex",
+        "sections/02-hs-order-by-order.tex",
+        "sections/03-all-orders.tex",
+        "sections/06-worldsheet.tex",
+        "sections/07-ibl.tex",
+        "sections/07b-further-results.tex",
+        "sections/08-bar-cobar.tex",
+        "sections/09-discussion.tex",
+        "sections/A-conventions.tex",
+        "sections/B-exchange-sign-reality.tex",
+        "sections/E-wrong-sign-partner.tex",
+        "sections/F-scalar-hs.tex"
+      ],
+      "ended_utc": "2026-12-07T03:19:14.457119+00:00"
+    }
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/FarbMargalit/receipt_extra.json",
+    "receipt_sha256": "0616216305369e3b1e38960a2bd674a3c0ad676b3b7e840a244ec8e1da0159e9",
+    "receipt": {
+      "source": "FarbMargalit",
+      "url": "https://pagine.dm.unipi.it/~a019210/Farb%20Magalit_Primer%20on%20Teichmuller%20theory.pdf",
+      "status": 200,
+      "final_url": "https://pagine.dm.unipi.it/~a019210/Farb%20Magalit_Primer%20on%20Teichmuller%20theory.pdf",
+      "bytes": 3609750,
+      "sha256": "46c4cc848134ba38d6e7fe15462aac3069796db23b0e34a50a9018773d7fc7f2",
+      "path": "/tmp/paper5_source_audit/primary/FarbMargalit/source.pdf",
+      "pages": 509
+    }
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/FarbMargalitPublished/receipt.json",
+    "receipt_sha256": "0203ff4f958b33d90232a052f19909a704aecd13ebf5e871552e107e36576015",
+    "receipt": {
+      "key": "FarbMargalitPublished",
+      "url": "https://euclid.nmu.edu/~joshthom/teaching/ma589/farbmarg.pdf",
+      "started_utc": "2026-12-07T03:19:07.347893+00:00",
+      "status": 200,
+      "resolved_url": "https://euclid.nmu.edu/~joshthom/teaching/ma589/farbmarg.pdf",
+      "content_type": "application/pdf",
+      "bytes": 2799621,
+      "sha256": "c1d20309290cdcb3f8c0d22edc511b3abe0b8e6bb648d72e316e02a57fed0d93",
+      "path": "/tmp/paper5_source_audit/primary/FarbMargalitPublished/source.pdf",
+      "header": "255044462d312e36",
+      "ended_utc": "2026-12-07T03:19:15.941194+00:00"
+    }
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/FarbMargalitPublished/render_receipt.json",
+    "receipt_sha256": "ce9343ea9e29fec467dc11dd816fd97750f564299037a52343a1199e037c118b",
+    "receipt": [
+      {
+        "pdf_page": 72,
+        "printed_page": 55,
+        "path": "/tmp/paper5_source_audit/primary/FarbMargalitPublished/pdf_page_072.png",
+        "sha256": "b8e99025f06bb468f3ce4d65fcb2047d87725dbeb0f0c4b5a3235f0c4a7c00c4"
+      },
+      {
+        "pdf_page": 73,
+        "printed_page": 56,
+        "path": "/tmp/paper5_source_audit/primary/FarbMargalitPublished/pdf_page_073.png",
+        "sha256": "0c6cd381dc2f7aff3387efacf732a34fd0ea6a3e9cf8420462e3ac1fa5487c71"
+      },
+      {
+        "pdf_page": 74,
+        "printed_page": 57,
+        "path": "/tmp/paper5_source_audit/primary/FarbMargalitPublished/pdf_page_074.png",
+        "sha256": "af626343d5fc4f91fed98399fae16de6d34f149696d84a251e43abbadc23b777"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/Grauert/receipt.json",
+    "receipt_sha256": "5ee288f192eaa2ea124db0d736a7076cdb5030ff264620b938da1789f5e8fbaa",
+    "receipt": [
+      {
+        "source": "Grauert",
+        "representation": "pdf",
+        "url": "https://www.numdam.org/item/PMIHES_1960__5__5_0.pdf",
+        "status": 200,
+        "final_url": "https://www.numdam.org/item/PMIHES_1960__5__5_0.pdf",
+        "content_type": "application/pdf",
+        "bytes": 7632181,
+        "sha256": "0559856be254902e7dd116725732117606912ab7d72b0f0fe88b600566829cde",
+        "path": "/tmp/paper5_source_audit/primary/Grauert/source.pdf",
+        "header": "255044462d312e340a25bff7a2fe0a"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/GrauertCorrection/receipt.json",
+    "receipt_sha256": "15c92c22b50e2b86edf6b84cfc40f785a13ad240c8704a20586d6a0748ef6205",
+    "receipt": [
+      {
+        "source": "GrauertCorrection",
+        "representation": "pdf",
+        "url": "https://www.numdam.org/item/PMIHES_1963__16__35_0.pdf",
+        "status": 200,
+        "final_url": "https://www.numdam.org/item/PMIHES_1963__16__35_0.pdf",
+        "content_type": "application/pdf",
+        "bytes": 229804,
+        "sha256": "04b24590e8c56e1a05c0cb520843e8160447ebb560d9ca2394b0682d83ed489c",
+        "path": "/tmp/paper5_source_audit/primary/GrauertCorrection/source.pdf",
+        "header": "255044462d312e340a25bff7a2fe0a"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/Grothendieck67/receipt.json",
+    "receipt_sha256": "08bbd5d58c343c8dcee8e1556da10911ea6ef64130818541fc279c9dec9bed74",
+    "receipt": {
+      "reused_pdf": "/tmp/paper2_source_audit/Grothendieck67/source.pdf",
+      "url": "https://grothendieck.umontpellier.fr/67.pdf",
+      "sha256": "69be60f7fe3f3456992dd71a60bce03b99dbc7ebc4c0a9497183e605b33586b8",
+      "bytes": 54021657,
+      "pages": 101,
+      "rendered_pages": [
+        {
+          "pdf_page": 55,
+          "archive_footer": 54,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_055.png",
+          "sha256": "c41cdf1dd70f4b3a0998c6122d89867e7fed8fa0616e7bbf18486b996b12c654"
+        },
+        {
+          "pdf_page": 56,
+          "archive_footer": 55,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_056.png",
+          "sha256": "df42879f3728a83690b1a7d9c30567c4dd43b010bb6e267c8cba18f201d8ec43"
+        },
+        {
+          "pdf_page": 57,
+          "archive_footer": 56,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_057.png",
+          "sha256": "d6b36ff9cc376d461b56bdb90c6472d346ebe4de9872a39b83c6fd82e283692d"
+        },
+        {
+          "pdf_page": 58,
+          "archive_footer": 57,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_058.png",
+          "sha256": "6d6a25706bf58c274286829bfc5fcfb2a7c79e4854f13b480fd012af5becb323"
+        },
+        {
+          "pdf_page": 59,
+          "archive_footer": 58,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_059.png",
+          "sha256": "87f230d15cacf9c36c63be8836e3c8b926c863bb518bf7c8db9eb2f554d2ae70"
+        },
+        {
+          "pdf_page": 60,
+          "archive_footer": 59,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_060.png",
+          "sha256": "6038a2fe833d03c82440519e4305be262560b2b1d4ad43adc6823f813c5fe6f5"
+        },
+        {
+          "pdf_page": 61,
+          "archive_footer": 60,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_061.png",
+          "sha256": "204c17f78d5d3b2057b1ce34739fcfecaf70f318707d567a6cefd15c3388a699"
+        },
+        {
+          "pdf_page": 65,
+          "archive_footer": 64,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_065.png",
+          "sha256": "6be196c71ec548af0c018462da87f5031f2a3e6d3beea871b550d8cf11851918"
+        },
+        {
+          "pdf_page": 66,
+          "archive_footer": 65,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_066.png",
+          "sha256": "54da2f0193b5bb146559b40e5fd6442603adb627ec41e61562b2ddb93647d544"
+        },
+        {
+          "pdf_page": 67,
+          "archive_footer": 66,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_067.png",
+          "sha256": "bf02456a1ba27e034e00339ab6275dc344a0ef92b04664d6363d067e738e1674"
+        },
+        {
+          "pdf_page": 68,
+          "archive_footer": 67,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_068.png",
+          "sha256": "f47261884e0c88597bc57c96b946b7b5431e5c2308f5d5faf78e9919f1f4579a"
+        },
+        {
+          "pdf_page": 71,
+          "archive_footer": 70,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_071.png",
+          "sha256": "d9bf8754d80d95a03c57dfbcb6ee577ced35b3efe52fef827f72bb25bf79f582"
+        },
+        {
+          "pdf_page": 72,
+          "archive_footer": 71,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_072.png",
+          "sha256": "0dd09143e1ad5350f507573213609a0de149cd93fd918a84ed8db3a27a2d6691"
+        },
+        {
+          "pdf_page": 73,
+          "archive_footer": 72,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_073.png",
+          "sha256": "b2cdcf163f93c176613fe78529f72fdb2a6100662f5af50a96843a0267852de9"
+        },
+        {
+          "pdf_page": 74,
+          "archive_footer": 73,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_074.png",
+          "sha256": "4aae9eeb78f8e92f91548da03a035afded3233e662b74299b5faf2502fe1e39c"
+        },
+        {
+          "pdf_page": 75,
+          "archive_footer": 74,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_075.png",
+          "sha256": "27fa9fe83d8dd418cd33db48bdb642eacd7e415613ac1b173bd14b959285c501"
+        },
+        {
+          "pdf_page": 76,
+          "archive_footer": 75,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_076.png",
+          "sha256": "4e85e454104087480fad6043acab092abcd4cb2b0a5b4edab9c33ef933c508d5"
+        },
+        {
+          "pdf_page": 77,
+          "archive_footer": 76,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_077.png",
+          "sha256": "f9b9a8ea2160c350bacd5bd295192c888db950d90b881edbe9c1171e7b3cb9a4"
+        },
+        {
+          "pdf_page": 78,
+          "archive_footer": 77,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_078.png",
+          "sha256": "f0f433163d09e7c47898fce38553e7df5f8d5cc4df92b8a0c2497e03ec6a45f7"
+        },
+        {
+          "pdf_page": 79,
+          "archive_footer": 78,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_079.png",
+          "sha256": "ea790d3278d3beb0ef780db102ac3ecd68875d4ce26d1e4871302945779959ad"
+        },
+        {
+          "pdf_page": 80,
+          "archive_footer": 79,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_080.png",
+          "sha256": "249c40f8c6518c5149808e5f1e9668efb144135bb49f1a4d3fcab1f2e2533b0e"
+        },
+        {
+          "pdf_page": 81,
+          "archive_footer": 80,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_081.png",
+          "sha256": "6e6bff90f9574b1d485fc8ad7d613b5c4bf62140886f4587d45fe62ab48f333f"
+        },
+        {
+          "pdf_page": 82,
+          "archive_footer": 81,
+          "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_082.png",
+          "sha256": "e660180991016527329874b117bcfe9c2db8819b0b9171c03a4964262209e812"
+        }
+      ]
+    }
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/Hamilton/receipt.json",
+    "receipt_sha256": "4fbcb1d0a60f3e308711e225a22104db12434fc21cf66312abc6da0d396d3322",
+    "receipt": [
+      {
+        "source": "Hamilton",
+        "representation": "pdf",
+        "url": "https://www.math.stonybrook.edu/~bishop/classes/math627.S25/Hamilton_ConfWeld.pdf",
+        "status": 200,
+        "final_url": "https://www.math.stonybrook.edu/~bishop/classes/math627.S25/Hamilton_ConfWeld.pdf",
+        "content_type": "application/pdf",
+        "bytes": 862180,
+        "sha256": "accb0a04170e18c079b09ba192dbf634e78ba9b15c454296032cfaf5405d8313",
+        "path": "/tmp/paper5_source_audit/primary/Hamilton/source.pdf",
+        "header": "255044462d312e350a25d0d4c5d80a"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/Hinich/receipt.json",
+    "receipt_sha256": "53d6f109de74377bd432e5aeea91c64e1683f0cf9c3a83270163d273ce708a31",
+    "receipt": [
+      {
+        "source": "Hinich",
+        "representation": "tex",
+        "url": "https://arxiv.org/src/math/0606240v2",
+        "status": 200,
+        "final_url": "https://arxiv.org/src/math/0606240v2",
+        "content_type": "application/gzip",
+        "bytes": 6029,
+        "sha256": "e8655da55a4ea3c358c7ae873565fb3f721fdec428823bcbc515e9f49908bd1d",
+        "path": "/tmp/paper5_source_audit/primary/Hinich/source.bin",
+        "header": "1f8b0808f2337a480203706c756d62",
+        "extracted_files": [
+          "source.tex"
+        ]
+      },
+      {
+        "source": "Hinich",
+        "representation": "pdf",
+        "url": "https://arxiv.org/pdf/math/0606240v2",
+        "status": 200,
+        "final_url": "https://arxiv.org/pdf/math/0606240v2",
+        "content_type": "application/pdf",
+        "bytes": 108268,
+        "sha256": "fa882d8f2f2529e9cbee8daf4ce1f139911b65feeacc2893741d00c7bf942e6c",
+        "path": "/tmp/paper5_source_audit/primary/Hinich/source.pdf",
+        "header": "255044462d312e340a25c7ec8fa20a"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/HubbardKoch/receipt.json",
+    "receipt_sha256": "b8d3ddd7cd19456fa67d03142968a5dc2b26444a3d3e58f0d80c81c0df5c0987",
+    "receipt": [
+      {
+        "source": "HubbardKoch",
+        "representation": "tex",
+        "url": "https://arxiv.org/src/1301.0062v1",
+        "status": 200,
+        "final_url": "https://arxiv.org/src/1301.0062v1",
+        "content_type": "application/gzip",
+        "bytes": 503787,
+        "sha256": "5f215b2750b72ca325d974e2a08deb758ab39fc5c386ee7fe6588cd90f956d56",
+        "path": "/tmp/paper5_source_audit/primary/HubbardKoch/source.bin",
+        "header": "1f8b080043d8e4500003ec5bfb93db",
+        "extracted_files": [
+          "squish.jpg",
+          "plumb.jpg",
+          "mono.jpg",
+          "littleteich.jpg",
+          "lattice1.jpg",
+          "jester.jpg",
+          "genus.jpg",
+          "DMCarXiv.tex",
+          "DMCarXiv.bbl"
+        ]
+      },
+      {
+        "source": "HubbardKoch",
+        "representation": "pdf",
+        "url": "https://arxiv.org/pdf/1301.0062v1",
+        "status": 200,
+        "final_url": "https://arxiv.org/pdf/1301.0062v1",
+        "content_type": "application/pdf",
+        "bytes": 1164062,
+        "sha256": "85c87d1f92c1dd9ccf3cb088b8b4111156e57b7b1143e44c191da5ec03e3928a",
+        "path": "/tmp/paper5_source_audit/primary/HubbardKoch/source.pdf",
+        "header": "255044462d312e350a258f0a322030"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/Kra/receipt_extra.json",
+    "receipt_sha256": "2895bdd2b7c88091227d30b8d6caf585fad44f23335c6b1ad95fea4e542d45ad",
+    "receipt": {
+      "source": "Kra",
+      "url": "https://www.researchgate.net/profile/Irwin-Kra/publication/275415921_Horocyclic_coordinates_for_Riemann_surfaces_and_moduli_spaces_I_Teichmuller_and_Riemann_spaces_of_Kleinian_groups/links/579a6c9908ae425e49183f03/Horocyclic-coordinates-for-Riemann-surfaces-and-moduli-spaces-I-Teichmueller-and-Riemann-spaces-of-Kleinian-groups.pdf",
+      "error": "<HTTPError 403: 'Forbidden'>"
+    }
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/Lind/receipt.json",
+    "receipt_sha256": "7c3d729beb5a93e47022f9b32eca66e869949cdef83c0619df956239059df296",
+    "receipt": [
+      {
+        "source": "Lind",
+        "representation": "pdf",
+        "url": "https://www.kurims.kyoto-u.ac.jp/EMIS/journals/AASF/Vol30/lind.pdf",
+        "error": "<HTTPError 403: 'Forbidden'>"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/Lind/receipt_extra.json",
+    "receipt_sha256": "9ecab96c0c5c6b4d77be99054e099a096b7b7091001b3ee82997443df89b21bd",
+    "receipt": {
+      "source": "Lind",
+      "url": "https://acadsci.fi/mathematica/Vol30/lind.pdf",
+      "status": 200,
+      "final_url": "https://acadsci.fi/mathematica/Vol30/lind.pdf",
+      "content_type": "application/pdf",
+      "bytes": 151602,
+      "sha256": "f6581e6c032748fd5925862505b29b497ecc1a3d4a504a613d84ea524b82fb8e",
+      "path": "/tmp/paper5_source_audit/primary/Lind/source.pdf",
+      "pages": 16
+    }
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/LiontouNestoridis/receipt.json",
+    "receipt_sha256": "46bb785d5c3f6c4f97d77273b845e0d56edbfa8d1a0f3a41e1ca92d877def25f",
+    "receipt": [
+      {
+        "source": "LiontouNestoridis",
+        "representation": "tex",
+        "url": "https://arxiv.org/src/1705.02254v4",
+        "status": 200,
+        "final_url": "https://arxiv.org/src/1705.02254v4",
+        "content_type": "application/gzip",
+        "bytes": 7945,
+        "sha256": "abc0da1537067642b3a6903293e2e6107eec6fe0ca37ccff1b11233170309311",
+        "path": "/tmp/paper5_source_audit/primary/LiontouNestoridis/source.bin",
+        "header": "1f8b0808ce7f605b02035265637441",
+        "extracted_files": [
+          "source.tex"
+        ]
+      },
+      {
+        "source": "LiontouNestoridis",
+        "representation": "pdf",
+        "url": "https://arxiv.org/pdf/1705.02254v4",
+        "status": 200,
+        "final_url": "https://arxiv.org/pdf/1705.02254v4",
+        "content_type": "application/pdf",
+        "bytes": 129308,
+        "sha256": "40c7b99869b1d2cdc4d24bf23e9f2f39c3852625a58ca6312c64d956f551fcb5",
+        "path": "/tmp/paper5_source_audit/primary/LiontouNestoridis/source.pdf",
+        "header": "255044462d312e340a25c7ec8fa20a"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/MarshallRohde/receipt.json",
+    "receipt_sha256": "0584eb61503ad06fe251c4dc1e435a347ee890b004b89956a06ea4b882dd6dab",
+    "receipt": [
+      {
+        "source": "MarshallRohde",
+        "representation": "pdf",
+        "url": "https://sites.math.washington.edu/~marshall/preprints/loewner/loewner9.pdf",
+        "status": 200,
+        "final_url": "https://sites.math.washington.edu/~marshall/preprints/loewner/loewner9.pdf",
+        "content_type": "application/pdf",
+        "bytes": 322877,
+        "sha256": "9ac0c5591bb325dd973ba9189bd53023b08263f64b700ddc99645d7f057af2c2",
+        "path": "/tmp/paper5_source_audit/primary/MarshallRohde/source.pdf",
+        "header": "255044462d312e320a25c7ec8fa20a"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/MarshallRohdePublished/receipt.json",
+    "receipt_sha256": "7dd0d5042f49fe8b4a47e0ef5203f7335d5fa81c655cc8bc8a037c04bc4ac069",
+    "receipt": {
+      "key": "MarshallRohdePublished",
+      "url": "https://citeseerx.ist.psu.edu/document?doi=3e32b1d3a4777b518cdca8dec50714d66737c8d2&repid=rep1&type=pdf",
+      "started_utc": "2026-12-07T03:19:07.348750+00:00",
+      "error": "HTTP Error 404: Not Found",
+      "ended_utc": "2026-12-07T03:19:19.112525+00:00"
+    }
+  },
+  {
+    "receipt_path": "/tmp/paper5_source_audit/primary/Younsi/receipt.json",
+    "receipt_sha256": "38f9967585cc0db0980c93e65720ababec3c07d60e49f54de7b9ee77b6a8b981",
+    "receipt": [
+      {
+        "source": "Younsi",
+        "representation": "tex",
+        "url": "https://arxiv.org/src/1703.00974v1",
+        "status": 200,
+        "final_url": "https://arxiv.org/src/1703.00974v1",
+        "content_type": "application/gzip",
+        "bytes": 11792,
+        "sha256": "b44da7c78be2baca5c0772fe5ed99f5911e68da9d0308c2dc294291ff656b325",
+        "path": "/tmp/paper5_source_audit/primary/Younsi/source.bin",
+        "header": "1f8b0808cf9db8580403436f6e6657",
+        "extracted_files": [
+          "source.tex"
+        ]
+      },
+      {
+        "source": "Younsi",
+        "representation": "pdf",
+        "url": "https://www.acadsci.fi/mathematica/Vol43/vol43pp0463-0473.pdf",
+        "status": 200,
+        "final_url": "https://www.acadsci.fi/mathematica/Vol43/vol43pp0463-0473.pdf",
+        "content_type": "application/pdf",
+        "bytes": 166397,
+        "sha256": "8bb2ab943fcd89ba7e5e7abeb2bb8be544eb8be1f1df166cb6a9fe8aca0d165c",
+        "path": "/tmp/paper5_source_audit/primary/Younsi/source.pdf",
+        "header": "255044462d312e340a25c7ec8fa20a"
+      }
+    ]
+  },
+  {
+    "receipt_path": "/tmp/paper2_source_audit/Mondello_src/receipt.json",
+    "receipt_sha256": "088c702ac8dda7bc9e7d22a748cea40f8b9eaf47572554eae2b5b8b6830d6e20",
+    "receipt": {
+      "key": "Mondello_src",
+      "requested_url": "https://arxiv.org/src/0804.0605v2",
+      "started_utc": "2026-12-07T00:49:48.608277+00:00",
+      "status": 200,
+      "resolved_url": "https://arxiv.org/src/0804.0605v2",
+      "content_type": "application/gzip",
+      "path": "/tmp/paper2_source_audit/Mondello_src/source.bin",
+      "bytes": 99839,
+      "sha256": "2903d7d47dda0264320d26f90ba6f8acb4fb422e21e3e68dc5d2c36fe9628154",
+      "extracted_files": [
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_src/extracted/Triang-submitted.bbl",
+          "bytes": 8297,
+          "sha256": "84b4b7627134661a65677353ba402bef0068f4260a8acc5ad176943b3dc6e597"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_src/extracted/Triang-submitted.tex",
+          "bytes": 170614,
+          "sha256": "ce1aa16781b87241b736a7dfc6e2e8b88d864a6fc548c4112f068630ce785aee"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_src/extracted/tri2.eps",
+          "bytes": 93857,
+          "sha256": "1e73deb3022f9914da80c8da3e4abce050d2f41d34e9d08ca4efa28fa39d13ec"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_src/extracted/width.eps",
+          "bytes": 14115,
+          "sha256": "cea2d80c54c0123f0ca00b4af5473bcd3b3d15e51d35812c2e25a7a61ff25b49"
+        }
+      ],
+      "ended_utc": "2026-12-07T00:49:52.282079+00:00"
+    }
+  },
+  {
+    "receipt_path": "/tmp/paper2_source_audit/Mondello_published/receipt.json",
+    "receipt_sha256": "fc4a93ce92522c241df078cf3f1adc76822523fd04a85e8e5c87035d6106fd00",
+    "receipt": {
+      "key": "Mondello_published",
+      "requested_url": "https://ems.press/content/serial-article-files/31778",
+      "started_utc": "2026-12-07T00:50:12.014595+00:00",
+      "status": 200,
+      "resolved_url": "https://ems.press/content/serial-article-files/31778",
+      "content_type": "application/pdf",
+      "path": "/tmp/paper2_source_audit/Mondello_published/source.pdf",
+      "bytes": 737488,
+      "sha256": "422704aaf610ea6838ef51588ead7640df9b150c8b18bad6316157acd07cd33f",
+      "ended_utc": "2026-12-07T00:50:17.426198+00:00"
+    }
+  },
+  {
+    "attempt": "https://euclid.nmu.edu/~joshthom/Teaching/MA589/farbmarg.pdf",
+    "outcome": "HTTP404; case-correct path later succeeded"
+  },
+  {
+    "attempt": "https://citeseerx.ist.psu.edu/document?doi=3e32b1d3a4777b518cdca8dec50714d66737c8d2&repid=rep1&type=pdf",
+    "outcome": "web inaccessible; directHTTP404"
+  }
+]

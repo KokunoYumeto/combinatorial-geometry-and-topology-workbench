@@ -1,0 +1,389 @@
+{
+  "record": "EXTERNAL_CAP_SUPPLEMENT_FINAL_CHECK",
+  "completed_at_utc": "2026-12-07T09:17:33.231292Z",
+  "reviewer": {
+    "model": "GPT-6 Astra Pro",
+    "environment": "ChatGPT Work",
+    "effort_selector": "not exposed",
+    "authored_replacement": false,
+    "review_mode": "source-aware targeted supplementary delta/referee and all-page visual check"
+  },
+  "decision": "accept C18 and C19 as inserted; actual final PDF all 18 pages passed",
+  "markdown": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/EXTERNAL_CAP_SUPPLEMENT_FINAL_CHECK.md",
+    "sha256": "c0a3b5628f9bf9b1d7714099eec9536d0e7cafae02ebd3c9e35af81d14236d17",
+    "bytes": 18327
+  },
+  "current_source": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+    "sha256": "5e904cc718790df9dc31eb31a42d423d84bd6083049bacce2f7761f4d66a6942",
+    "lines": 731
+  },
+  "current_pdf": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.pdf",
+    "sha256": "8d2877772d404fe0bed56e0cc2462cdd8cb8946be6b9a0c9161177d228ed04fc",
+    "bytes": 425884,
+    "pages": 18
+  },
+  "input_records": [
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/EXTERNAL_CAP_NUMERICAL_DATA_ANALYSIS.md",
+      "sha256": "658326c3a430d7ddc9401b5af28496b833078615ee8fa77a54f883b259f248b2"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/EXTERNAL_CAP_RECONSTRUCTION_PROPOSAL.json",
+      "sha256": "2a5c14d6bb08b3143442b264a0c0a50fc82125ab8ed381656ec05698f7993c7e"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/ROOT_EXTERNAL_CAP_CORRECTION_PRECHECK.md",
+      "sha256": "ef04730bb85896d058b111c642d66884963bf9d91eed3b67fe84a22683aa5a02"
+    }
+  ],
+  "exact_delta": {
+    "checked_at_utc": "2026-12-07T09:14:33.775665+00:00",
+    "exact_proposal_C18_plus_C19_replay_matches": true,
+    "changed_line_blocks": [
+      {
+        "operation": "replace",
+        "old_lines": [
+          469,
+          469
+        ],
+        "new_lines": [
+          469,
+          473
+        ]
+      },
+      {
+        "operation": "replace",
+        "old_lines": [
+          579,
+          579
+        ],
+        "new_lines": [
+          583,
+          583
+        ]
+      }
+    ],
+    "old_source_sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+    "current_source_sha256": "5e904cc718790df9dc31eb31a42d423d84bd6083049bacce2f7761f4d66a6942",
+    "original_closure": {
+      "closed_utc": "2026-12-07T04:05:57.259299+00:00",
+      "status": "corrected: next version ready",
+      "source_sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+      "pdf_sha256": "fa021c379db5691cac603df6fca96d8d7dee695edd135f2df6f54247ceeeb36b",
+      "new_findings": {
+        "mathematics": 0,
+        "credit and citation": 4,
+        "presentation": 0
+      }
+    },
+    "archive_hashes": {
+      "next_version/isotopic_cuts_canonical_tangent_tensors.tex": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+      "next_version/isotopic_cuts_canonical_tangent_tensors.pdf": "fa021c379db5691cac603df6fca96d8d7dee695edd135f2df6f54247ceeeb36b",
+      "REVIEW.md": "6f73d576ccfbe89a47025d1cdb6c16a0a850f7369418b0fed98c03af52b04ce5",
+      "CHANGES.md": "48e04b63f167f5d2af12954e3e44f441d48f6b373a21d10254094ee0d1145cce",
+      "DECISIVE_STEPS.md": "edc0412315af0492eda5303f2b5efc6b346ead93fe1d28fb898af51eaed3d187",
+      "next_version.diff": "8c2604e46d5aec319b8c721d8958c3e076afe761e0ddf691300d20d314aa4013",
+      "records/PAPER_CLOSURE.json": "2fbee609241ad62011c889f64cb843346cc694c523edff536ac68c4256ef516a",
+      "records/BUILD_RESULT.json": "295e380d89051126667399849b4da6a305cd848958ffcbd4522f9ee6169a23d4"
+    },
+    "original_source_pdf_review_changes_hashes_match_closure": true,
+    "later_source_unchanged_except_C19": true
+  },
+  "mathematical_checks": {
+    "full_admissible_numerical_tuple_retains_normalization_and_frames": true,
+    "squared_length_definition_and_2pi_square_root_recovery": true,
+    "inverse_restricted_to_d_zero": true,
+    "object_inverse_identities_RU_UR": true,
+    "frame_change_radius_coordinate_tensor_and_phase_maps": true,
+    "conformal_morphism_transport_and_inverse_Hom_maps": true,
+    "identities_and_composition_preserved": true,
+    "loops_empty_edges_and_no_active_flag_components": true,
+    "prescribed_domain_equations_match_corollary_scope": true,
+    "no_silent_extension_of_proposition_5_2_surface_category": true,
+    "later_uses_checked_and_unchanged": true,
+    "C19_provenance_matches_actual_mathematical_correction": true
+  },
+  "build_record": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/BUILD_RESULT.json",
+    "sha256": "74ed5d0737b359553056d98a972c0920cb0dd383919df4943b53f43f8a3158fc",
+    "build_utc": "2026-12-07T09:09:19.437692+00:00",
+    "passes": [
+      {
+        "pass": 1,
+        "exit_code": 0
+      },
+      {
+        "pass": 2,
+        "exit_code": 0
+      },
+      {
+        "pass": 3,
+        "exit_code": 0
+      }
+    ],
+    "overfull_hbox_pt": [
+      1.46649
+    ],
+    "overfull_vbox_pt": [],
+    "undefined_reference_warnings": [],
+    "build_gate_passed": true,
+    "reviewer_reran_build": false,
+    "recorded_hashes_match_actual_artifacts": true
+  },
+  "visual_review": {
+    "rendered_at_utc": "2026-12-07T09:12:49.293619+00:00",
+    "command": [
+      "pdftoppm",
+      "-r",
+      "150",
+      "-png",
+      "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.pdf",
+      "/tmp/paper5_external_cap_final_visual_cuyww0k9/page"
+    ],
+    "tool_version": "pdftoppm version 26.05.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+    "render_exit_code": 0,
+    "render_stderr": "",
+    "render_directory_started_empty": true,
+    "render_passes": 1,
+    "all_pages_directly_viewed": true,
+    "page_count": 18,
+    "text_only_or_contact_sheet_substitution": false,
+    "blocking_visual_findings": [],
+    "pages": [
+      {
+        "page": 1,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-01.png",
+        "sha256": "18f543efeb9b5fa7ed8e6e3057c33aa7d4d524c5312067b8e9ef29d211f9cc1c",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Title, date, abstract, Section 1, equation (1), and disclosure footnote are readable and separated; no clipping."
+      },
+      {
+        "page": 2,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-02.png",
+        "sha256": "6f774600852647cc40bc6d549c9bddb39cd4da5717a57f15f18687b63925ff0b",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Cap definition, toric pairing/tensor, support domain, and Theorem A start are legible; displays (2)-(7) fit above footer."
+      },
+      {
+        "page": 3,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-03.png",
+        "sha256": "d468116b61b7e94a16148de888967f468a0bf5ff3f1c7035c90ea8c1095b8fbf",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Theorem A continuation and Theorems B/C have clear headings and intact cubic fractions, subscripts, and equation labels."
+      },
+      {
+        "page": 4,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-04.png",
+        "sha256": "294e8e7c198dd5c6845c685a111509988260d7a099a28d9d22175b110e76f770",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Credits, source comparisons, inline formulas, and proof overview render clearly; normal continuation onto page 5."
+      },
+      {
+        "page": 5,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-05.png",
+        "sha256": "275669c6cbeb063e508aae6b309f4b1825b2d2782a231fb885ec9118e076f1d6",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Radius inputs, Lemma 2.1, and Proposition 2.2 are legible; matrix expressions and bottom equation (12) fit."
+      },
+      {
+        "page": 6,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-06.png",
+        "sha256": "b353e9b5fc8fa5bed048a381fe857e0be8df9203811bce882825eef68f196f47",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Difference-slice proof and Theorem A proof are dense but clear; inequalities and boundary derivative are unclipped."
+      },
+      {
+        "page": 7,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-07.png",
+        "sha256": "290fb20be3d67b4ec78c17224bb71940449d2b77bfb2f1618315fe497d6f8da1",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Corollary 2.3 and Section 3 render clearly; full tangent-tensor transformation fits; theorem/proof boundaries are distinct."
+      },
+      {
+        "page": 8,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-08.png",
+        "sha256": "b24ab7eceda173436b51a354901c87e6e849e54202b25880000f75a08a2f3b5f",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Analytic family and pole-order proof are legible; equations (14)-(15) have intact alignment and no label collision."
+      },
+      {
+        "page": 9,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-09.png",
+        "sha256": "07d7f4410b40c90860da98377be8e92820125ea5ad99d7f7875af37bd37397a1",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Cubic matching equations (16)-(19), triangular system, and final coefficient are readable and aligned."
+      },
+      {
+        "page": 10,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-10.png",
+        "sha256": "c92ba6ee336b7b9e9eba5b198212e7c802f85fab9efce5fdbe765cbbb78f6502",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Canonical coefficient, Section 4, radius inverse, balanced/unbalanced values, and gap inequality are clear."
+      },
+      {
+        "page": 11,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-11.png",
+        "sha256": "feae5e42486844be52047eb5d47cc8e1a1ba51c0522579d5cd8bfa99acbef701",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Theorem C proof, Fermi metric, Example 4.2, and Section 5 opening have intact displays and consistent separation."
+      },
+      {
+        "page": 12,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-12.png",
+        "sha256": "6477e576447c311845de70ad25dd4ec5df2b02036c9b600a030afcd464a40e63",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Proposition 5.2 scope is visible; C18 begins cleanly and y_e,y_l,c_e display fits above footer."
+      },
+      {
+        "page": 13,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-13.png",
+        "sha256": "a08b9b34fc97afbcd633d38563acefa1f7df43fd0aca4218be6b2dafd7f55b44",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "C18 inverse s(y,0), recovered length 2 pi sqrt(s_h), pairings, morphism statement, and domain equations render correctly; later transition is clear."
+      },
+      {
+        "page": 14,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-14.png",
+        "sha256": "1e8bbf28ee3cc7900309c17c64c747c0a7604a0746ff3c74207e74147e89b549",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Proposition 6.1 localization, integrals, inverse absolute continuity, and compositions are legible without collisions."
+      },
+      {
+        "page": 15,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-15.png",
+        "sha256": "5eb180c1a9e206cb07445bcd369021b94b5c5ca915096deeb1030542203cf239",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Cantor fractions, piecewise fold, and Proposition 6.4 statement render correctly; clean continuation to page 16."
+      },
+      {
+        "page": 16,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-16.png",
+        "sha256": "285dbeab4f051f0f6f2c6d96e2b5376ea4602c49003dd05e3dd259113d0aa7cd",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Welding proof, Section 7, method statements, and workbench URL remain legible and unclipped."
+      },
+      {
+        "page": 17,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-17.png",
+        "sha256": "5a61ccf452551c4e7f489ff0a6416ecc00a0271b3fc4f4e7ef9b50d52c98ab9f",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "Historical version-two text and C19 version-three reconstruction correction are readable; references 1-13 and URLs fit."
+      },
+      {
+        "page": 18,
+        "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-18.png",
+        "sha256": "f388913e92cea0c96af7a20b7e247917000ceead96e1dcd2774c7dac629e2e97",
+        "size": [
+          1241,
+          1754
+        ],
+        "direct_view_image_inspection": true,
+        "visual_result": "pass",
+        "observation": "References 14-22, accented names, radius-domain entry, and URLs are legible; normal trailing whitespace and clear final page number."
+      }
+    ]
+  },
+  "findings": {
+    "existing_demonstrated_mathematical_finding": "C18 external-cap numerical reconstruction, discovered during paper88 after original paper5 closure",
+    "additional_findings": [],
+    "unresolved_replacement_proof_gaps": [],
+    "outstanding_visual_defects": []
+  },
+  "preservation": {
+    "original_closure_retained": true,
+    "original_zero_mathematical_finding_count_treated_as_superseded_historical_claim": true,
+    "source_shared_review_changes_events_ledgers_modified_by_reviewer": false,
+    "frozen_blind_one_cut_markdown_sha256": "293df44ebe465bc5799483c81fe5eca9accbe15d5f1e8adf2ebe5001fa23b6f4",
+    "frozen_blind_one_cut_unchanged": true
+  },
+  "scope_limit": "This supplementary check verifies the correction and later uses. It does not restart the entire paper5 audit or remove limits recorded in its preserved original review.",
+  "mathematical_helpers_created": []
+}

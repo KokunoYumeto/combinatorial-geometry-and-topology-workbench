@@ -1,0 +1,191 @@
+{
+  "task": "Final Hu–Norton candidate direct visual inspection, pages 1–9",
+  "agent": "/root/paper5_blind_plumbing",
+  "started_utc": "2026-12-07T04:02:02Z",
+  "completed_utc": "2026-12-07T04:03:31.456333+00:00",
+  "status": "PASS",
+  "pdf": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.pdf",
+    "sha256": "fa021c379db5691cac603df6fca96d8d7dee695edd135f2df6f54247ceeeb36b",
+    "bytes": 424394,
+    "page_count_from_manifest": 18,
+    "hash_verified_from_bytes": true
+  },
+  "source": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+    "sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+    "hash_verified_from_bytes": true,
+    "contents_not_reread_for_this_visual_pass": true,
+    "edited_by_this_agent": false
+  },
+  "render_manifest": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/RENDER_MANIFEST_FINAL.json",
+    "sha256": "87c1d37f4ebf0d14bbbece2a766f0b6f8108dd010c6ef9780ecfd4d8532ef673",
+    "manifest_utc": "2026-12-07T04:01:43.025714+00:00",
+    "render_scale": 1.35
+  },
+  "method": "Every final candidate PNG for pages 1–9 was directly opened with view_image in a separate call. File hashes were independently recomputed and matched to the final render manifest. No observations were substituted from the earlier visual pass.",
+  "scope": "Visual layout, readability, mathematical glyphs, and rendering of the final Hu–Norton citation. No mathematical test, source edit, or new literature check was performed.",
+  "pages": [
+    {
+      "page": 1,
+      "image_path": "/tmp/paper5_final_hn_pages/page_01.png",
+      "image_sha256": "804aef87d6f20aa6ed632de77fddcc075dacff70d045234b42ff1f87dcc1d0d7",
+      "image_bytes": 167202,
+      "image_dimensions_pixels": [
+        804,
+        1137
+      ],
+      "hash_matches_final_manifest": true,
+      "directly_visually_inspected": true,
+      "topic": "Title, abstract, introductory definitions, equation (1), attribution footnote",
+      "observation": "The title and date are centered and readable. The abstract, section heading, body text, boundary-length formula, and attribution footnote are fully visible. The footnote rule, mathematical subscripts, and page number have clear separation. No substantive clipping, overlap, or glyph issue is visible.",
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 2,
+      "image_path": "/tmp/paper5_final_hn_pages/page_02.png",
+      "image_sha256": "d7e206c5b0617360c60a2aa2f23034b7053171778e97741a4cee9ca67c777253",
+      "image_bytes": 142923,
+      "image_dimensions_pixels": [
+        804,
+        1137
+      ],
+      "hash_matches_final_manifest": true,
+      "directly_visually_inspected": true,
+      "topic": "Canonical coordinates, Definition 1.1, radius image, Theorem A opening",
+      "observation": "Equations (2)–(7) are readable, including the wide support-function display and product notation. Equation numbers remain separate from formula content. The opening statement of Theorem A fits above the footer and continues on page 3. No substantive layout or glyph issue is visible.",
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 3,
+      "image_path": "/tmp/paper5_final_hn_pages/page_03.png",
+      "image_sha256": "593f82f84a1e58722cf2a01d0f90dc7804d8b67dec4442de03ac32de3cdd6430",
+      "image_bytes": 171417,
+      "image_dimensions_pixels": [
+        804,
+        1137
+      ],
+      "hash_matches_final_manifest": true,
+      "directly_visually_inspected": true,
+      "topic": "Theorem A continuation and Theorems B/C",
+      "observation": "The product/intersection display, cubic coefficient in (9), canonical cap coefficient, and formula (10) render clearly. The theorem labels, italic statements, superscripts, fractions, and square brackets are readable. Theorem C and its explanatory paragraph are complete above the footer. No clipping or overlap is visible.",
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 4,
+      "image_path": "/tmp/paper5_final_hn_pages/page_04.png",
+      "image_sha256": "5891eeee750018ae9b68dbe7f5099185d167c2f4f260de1b02060fda97ef516a",
+      "image_bytes": 224859,
+      "image_dimensions_pixels": [
+        804,
+        1137
+      ],
+      "hash_matches_final_manifest": true,
+      "directly_visually_inspected": true,
+      "topic": "Credits, including final Hu–Norton insertion; proof overview",
+      "observation": "The exact Hu–Norton sentence renders clearly: “Hu and Norton give a convergent recursive construction of normalized Abelian differentials under simultaneous plumbing”. Its citation is visibly [11, Theorem 3.3, equations (3.3) and (3.9); Remark 3.5; §5.3]. The adjoining Yamada credit and Erbin formula/coordinate attribution are also readable. Greek ξ, β and Λ, the section sign, equation locators, and citation brackets render correctly. The expanded credit paragraph fits within the text block. The proof overview continues naturally on page 5; no substantive issue is visible.",
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 5,
+      "image_path": "/tmp/paper5_final_hn_pages/page_05.png",
+      "image_sha256": "736969b0072a14faa9611baf7f7a88f692f495dbdc1f7f4a39a48124e2b32265",
+      "image_bytes": 152462,
+      "image_dimensions_pixels": [
+        804,
+        1137
+      ],
+      "hash_matches_final_manifest": true,
+      "directly_visually_inspected": true,
+      "topic": "Proof-overview conclusion; Section 2; Lemma 2.1 and Proposition 2.2 opening",
+      "observation": "The continuation from page 4 reads normally into Section 2. The section heading, recession formula (11), radius references, lemma and proposition headings, and affine-slice formulas are readable. Equation (12) fits above the footer. No missing glyph, overlapping text, or clipping is visible.",
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 6,
+      "image_path": "/tmp/paper5_final_hn_pages/page_06.png",
+      "image_sha256": "cef9b9684e4ca4d4fbc1aa23183d0c426f102d9eada42db60b1b200a3091468f",
+      "image_bytes": 191414,
+      "image_dimensions_pixels": [
+        804,
+        1137
+      ],
+      "hash_matches_final_manifest": true,
+      "directly_visually_inspected": true,
+      "topic": "Proposition 2.2 proof and proof of Theorem A",
+      "observation": "Formula (13), the normalized sequence, derivative display, and Hessian symbols render clearly. Long proof paragraphs and the final quotient discussion stay within the page’s text block. Proof-ending squares and the footer are separate from the text. No substantive layout issue is visible.",
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 7,
+      "image_path": "/tmp/paper5_final_hn_pages/page_07.png",
+      "image_sha256": "11056eb8983d53b3b11d05b6b8c1afef0a8b224fea16579c39ca40d56dea38df",
+      "image_bytes": 194946,
+      "image_dimensions_pixels": [
+        804,
+        1137
+      ],
+      "hash_matches_final_manifest": true,
+      "directly_visually_inspected": true,
+      "topic": "Corollary 2.3; Section 3; Proposition 3.1 and Lemma 3.2",
+      "observation": "The dimension display and section heading are clear. The tensor-transformation display has readable derivative, prime, subscript, and tensor-product symbols. Proposition 3.1 and the complete Lemma 3.2 statement are visible, with the latter’s proof beginning on page 8. No substantive clipping, spacing, or glyph issue is visible.",
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 8,
+      "image_path": "/tmp/paper5_final_hn_pages/page_08.png",
+      "image_sha256": "310b840b979f1a5fe0cfc68de1aa2a897ac197873c05e0720d20ec2755c89658",
+      "image_bytes": 195366,
+      "image_dimensions_pixels": [
+        804,
+        1137
+      ],
+      "hash_matches_final_manifest": true,
+      "directly_visually_inspected": true,
+      "topic": "Lemma 3.2 proof; Lemma 3.3 and pole-order proof",
+      "observation": "The node-coordinate formulas, cohomology notation, normalized-coordinate ratio (14), and Laurent expansion block (15) are readable. The order estimates and equation number beside (15) have adequate separation. Greek node coordinates and negative powers are visible. The proof continues on page 9 without a cut-off display.",
+      "issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 9,
+      "image_path": "/tmp/paper5_final_hn_pages/page_09.png",
+      "image_sha256": "adb170d5756b162f02788d5033facc64f43625d3713ac8b54165e45e1cb65880",
+      "image_bytes": 133051,
+      "image_dimensions_pixels": [
+        804,
+        1137
+      ],
+      "hash_matches_final_manifest": true,
+      "directly_visually_inspected": true,
+      "topic": "Lemma 3.3 conclusion and Theorem B cubic calculation",
+      "observation": "The inverse-jet block (16), matching equations (17), solved coefficients (18), and evaluation block (19) are legible and aligned. The long polynomial terms fit within the visible text block; their equation numbers remain separate. The final cubic coefficient and proof-ending square are visible above the footer. No substantive layout or glyph issue is visible.",
+      "issues": [],
+      "verdict": "PASS"
+    }
+  ],
+  "issues": [],
+  "earlier_visual_reports_preserved": [
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/FINAL_VISUAL_PAGES_01_09.md",
+      "sha256": "c23ce6cbf65a3c3fc8ba11564dccc9df68003b585ab8babfdbc731b0b55adbad",
+      "unchanged": true
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/FINAL_VISUAL_PAGES_01_09.json",
+      "sha256": "67851ef11cf346cb41fb85f9e265b48188bbf18a4b6f80bc3fe7ce3aa7440578",
+      "unchanged": true
+    }
+  ],
+  "remaining_page_assignment": "Root directly inspects pages 10–18.",
+  "no_manuscript_or_layout_edits": true,
+  "no_additional_math_testing": true
+}

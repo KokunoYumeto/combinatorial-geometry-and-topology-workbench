@@ -1,0 +1,112 @@
+{
+  "schema": "final-hu-norton-candidate-referee/v1",
+  "reviewer_agent": "/root/paper5_blind_fibers",
+  "model": "GPT-6 Astra Pro",
+  "decision": "APPROVED_SOURCE_DELTA_MATHEMATICAL_PRESERVATION_AND_DIFF",
+  "required_fixes": [],
+  "started_at_utc": "2026-12-07T04:00:39Z",
+  "diff_replay_verified_by_utc": "2026-12-07T04:01:59Z",
+  "final_hash_recheck_utc": "2026-12-07T04:02:53Z",
+  "report": {
+    "filename": "FINAL_HU_NORTON_CANDIDATE_REFEREE.md",
+    "sha256": "bbc37d45c69920535e1834b1023a2856051e272e0782729cb81a0f860b3bdf93"
+  },
+  "candidate": {
+    "path": "next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+    "sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+    "bytes": 62765,
+    "lines": 727,
+    "independently_recomputed": true
+  },
+  "prior_approved_candidate": {
+    "retained_path": "/tmp/paper5_final_diff_check_7AbUQj/isotopic_cuts_canonical_tangent_tensors.tex",
+    "sha256": "cb034b44c836cf7c56cbd07dd67797431f9ab36dbfa2e33fe350d02465fbe4ac",
+    "hash_reverified": true,
+    "previous_full_candidate_report": "FINAL_CANDIDATE_REFEREE.md/json"
+  },
+  "deposited_source": {
+    "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/source/isotopic_cuts_canonical_tangent_tensors.tex",
+    "sha256": "1c3a949058d3e527989d4dea9a7b2c11389f452ee982964af44511a460c9434f",
+    "hash_reverified": true
+  },
+  "reading_coverage": {
+    "complete_prior_to_final_delta_read": true,
+    "prior_to_final_changed_hunks": 3,
+    "all_changed_source_contexts_read": true,
+    "complete_deposited_to_final_generated_diff_read": true,
+    "complete_updated_stored_diff_read": true,
+    "another_full_727_line_rereading_claimed": false,
+    "continuity_basis": "Earlier complete candidate reading, complete three-change delta from its retained hash-verified source, and complete original-to-final diff."
+  },
+  "approved_delta": [
+    {
+      "location": "Credit, known inputs, and scope; existing Yamada paragraph",
+      "exact_added_tex": "Hu and Norton give a convergent recursive construction of normalized Abelian differentials under simultaneous plumbing \\cite[Theorem~3.3, equations~(3.3) and~(3.9); Remark~3.5; \\S5.3]{HuNorton}.",
+      "decision": "approved exact match to independently checked wording",
+      "primary_check": "NONAUTHOR_HU_NORTON_CHECK.md/json",
+      "primary_check_md_sha256": "b3a684186c62f18ebe7df5f6290968be2f5225c334f52e367ac7c9a68e4f9379"
+    },
+    {
+      "location": "Bibliography; HuNorton entry",
+      "authors": ["Xuntao Hu", "Chaya Norton"],
+      "title": "General variational formulas for Abelian differentials",
+      "year": 2018,
+      "arxiv": "1706.05366v2",
+      "source_version_date": "2018-05-16",
+      "url": "https://arxiv.org/abs/1706.05366v2",
+      "locators": ["Theorem 3.3", "equations (3.3) and (3.9)", "Remark 3.5", "section 5.3"],
+      "decision": "approved against actual primary PDF and TeX already read"
+    },
+    {
+      "location": "Single closing version-3 sentence",
+      "exact_final_tex": "Version~3 (7 December 2026): GPT-6 Astra Pro (OpenAI, ChatGPT Work) checked this paper, added the Radnell--Schippers, Yamada, Hu--Norton and Erbin credits, and corrected the title and version of the radius-paper citation.",
+      "decision": "approved accurate addition of Hu-Norton to the checked-credit list"
+    }
+  ],
+  "unchanged_mathematics": {
+    "original_named_statement_blocks": 19,
+    "candidate_named_statement_blocks": 19,
+    "original_proof_environments": 17,
+    "candidate_proof_environments": 17,
+    "original_numbered_equations": 22,
+    "candidate_numbered_equations": 22,
+    "numbered_equation_structure": "18 equation environments and four align environments with one numbered line each",
+    "all_existing_statement_blocks_byte_identical": true,
+    "all_existing_proof_blocks_byte_identical": true,
+    "all_existing_numbered_equations_byte_identical": true,
+    "all_existing_labels_and_order_retained": true,
+    "verification": "Exhaustive original-to-final diff has no changed line inside an original mathematical statement, proof, equation or aligned display; independent rg counts confirm 19/17/22.",
+    "previous_full_source_referee": "SOURCE_COMPARISON_AND_REFEREE.md/json"
+  },
+  "stored_diff_replay": {
+    "path": "next_version.diff",
+    "sha256": "8c2604e46d5aec319b8c721d8958c3e076afe761e0ddf691300d20d314aa4013",
+    "fresh_directory": "/tmp/paper5_final_hn_diff_check_gLZfxC",
+    "initially_empty_verified": true,
+    "initial_empty_check": {"command": "ls -A /tmp/paper5_final_hn_diff_check_gLZfxC", "exit_code": 0, "stdout": ""},
+    "input": "fresh copy of exact deposited source",
+    "command": "patch --batch -p1 < /workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version.diff",
+    "working_directory": "/tmp/paper5_final_hn_diff_check_gLZfxC",
+    "exit_code": 0,
+    "stdout": "patching file isotopic_cuts_canonical_tangent_tensors.tex\n",
+    "rejected_or_failed_hunks": 0,
+    "result_sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+    "matches_final_candidate": true,
+    "direct_cmp_exit_code": 0,
+    "direct_cmp_stdout": ""
+  },
+  "tool_and_program_scope": {
+    "bespoke_program_written_or_run": false,
+    "new_mathematical_program_written_or_run": false,
+    "standard_utilities": ["diff", "rg", "wc", "sha256sum", "mktemp", "ls", "cp", "patch", "cmp"],
+    "manuscript_edits_by_this_reviewer": []
+  },
+  "preservation": {
+    "earlier_frozen_blind_proof_modified": false,
+    "earlier_referee_reports_modified": false,
+    "independent_hu_norton_source_report_modified": false,
+    "historical_manuscript_check_paragraphs_changed": false
+  },
+  "pdf_build_or_rendered_page_inspection_claimed_here": false,
+  "separate_root_scope": "Final build and complete rendered-page inspection"
+}

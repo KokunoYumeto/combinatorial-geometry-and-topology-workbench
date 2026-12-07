@@ -1,0 +1,153 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,microtype}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{bookmark}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/combinatorial-geometry-and-topology-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\D}{\mathbb D}
+\newcommand{\HH}{\mathbb H}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\grad}{\nabla}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\supp}{\operatorname{supp}}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title{Isotopic cuts with different canonical tangent tensors\\ in Grothendieck's conformal surgery}
+\author{}
+\date{6 December 2026}
+\begin{document}
+\maketitle
+% the disclosure, unmarked (6 Dec 2026)
+{\renewcommand\thefootnote{}\footnotetext{AI-produced. The results were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro
+mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; see the closing paragraph for
+who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
+they are dedicated to the public domain under CC0~1.0.}}
+\begin{abstract}
+Grothendieck's conformal-surgery notes ask whether the tangent tensor obtained by capping a cut surface depends only on the isotopy class of its cuts. We describe the full source of toric sewing over its tensor and radius image: the signed differences of squared boundary lengths give a global real-analytic product with one real coordinate per seam. Equal-length geodesic sewing is its zero section and an equivariant deformation retract. We then compute the cubic cross-ratio coefficient of an actual analytic plumbing family. For canonical caps this coefficient varies along a fixed tensor fiber. The variation gives two isotopic cuts of one fixed labelled four-punctured sphere whose canonical tangent tensors differ. We also distinguish arbitrary analytic sewing from toric sewing and give precise limits to the notes' rectifiable-welding proposal, using classical boundary theory. The radius theorem, known plumbing constructions, and known welding results are stated with their separate roles.
+\end{abstract}
+
+\section{The cut, the tensor, and the three results}
+
+This paper belongs to \emph{Shapes and stratifications, II: combinatorial geometry and topology, conformal surgery, and his teaching}. In cote~67, scans~74--80, Grothendieck assigns a nonzero tangent tensor to a boundary pairing by comparing the canonical caps of the cut components. He asks whether the tensor can be recovered from the uncut surface and the isotopy class of the seam, and whether replacing the seam by its hyperbolic geodesic representative changes the construction \cite{Grothendieck67}. The distinction matters: local plumbing starts with chosen coordinate germs, whereas canonical capping determines those germs from the entire bordered component.
+
+Scan numbers in references to cote~67 mean physical PDF page numbers; the archive's printed page labels are one lower.
+
+We first specify the finite-dimensional data. Let $\Gamma$ be a connected labelled stable graph, with internal edge set $E$ and active external leg set $L$. At each vertex $v$ fix a compact marked Riemann surface $X_v$. Its marked points are the incident flags and any additional cuspidal points; write their total number as $n_v$ and require $2g_v-2+n_v>0$. A loop has two distinct flags. Let $\mathcal H$ be the set of active flags, so $|\mathcal H|=2|E|+|L|$. Fix nonzero tangent frames at those points. Unless a statement concerns variation of the normalization, the $X_v$ and these frames remain fixed.
+
+For a vector $s=(s_h)_{h\in\mathcal H}>0$, the hyperbolic boundary length at flag $h$ is
+\begin{equation}\label{eq-toric-length}
+                  \ell_h=2\pi\sqrt{s_h}.
+\end{equation}
+Infinite grafting attaches a flat half-cylinder of that circumference to the geodesic boundary. Filling its infinite end gives a full pointed cap $D_h(s)\subset X_v$. Mondello's theorem gives the unique marked core for every positive length vector \cite[Theorem~5.4, p.~660]{Mondello}. The adjective \emph{full} excludes arbitrarily shortened cylinders. Write $r_h(s)>0$ for the cap's conformal radius in the chosen frame and $w_h$ for its pointed unit-disk coordinate, with derivative $1/r_h$ at its centre.
+
+\begin{definition}[Toric boundary pairing]\label{def-toric-pairing}
+A pairing of the two boundary circles at an edge $e=\{h,h'\}$ is toric if, in their pointed disk coordinates, it has the form
+\begin{equation}\label{eq-toric-pairing}
+                   w_hw_{h'}=c_e,\qquad c_e\in S^1.
+\end{equation}
+It is the boundary value of a pointed antiholomorphic disk isomorphism. Its tangent tensor is represented in the fixed frames by
+\begin{equation}\label{eq-toric-tensor}
+                       q_e=c_e r_h(s)r_{h'}(s).
+\end{equation}
+The toric source consists of the length vector and the actual circle pairings, hence of $(s,c)\in(0,\infty)^{\mathcal H}\times(S^1)^E$.
+\end{definition}
+
+A real marked twist contains more information than a phase $c_e$. We use circle pairings, or equivalently divide full marked twists by integral twists on both sides. This convention is retained throughout.
+
+For each component let
+\[
+ F_v(s|_v)=(\log r_h(s))_{h\text{ at }v}.
+\]
+The radius theorem \cite[Theorems~A--C]{RadiusDomain} identifies $F_v$ with the gradient of a strictly convex real-analytic potential $S_v$, with positive definite Hessian. Its image is the open convex downward domain
+\begin{equation}\label{eq-toric-component-domain}
+ K_v=\{z:a\cdot z<H_v(a)\text{ for all }0\ne a\geq0\},
+ \qquad
+ H_v(a)=\sup_{(\Omega_h)}\sum_h a_h\log R(\Omega_h),
+\end{equation}
+where the $\Omega_h$ are disjoint pointed embedded disks avoiding the other marked points. We set $H_v(0)=0$ and allow zero weights. Components with no active flags contribute no variables.
+
+Let $P:\R^{\mathcal H}\to\R^{E\sqcup L}$ add the two entries of an edge and retain each external entry. Put
+\begin{equation}\label{eq-toric-target}
+ \begin{split}
+ H_\Gamma(a)&=\sum_v H_v((P^{\mathsf T}a)|_v),\\
+ V_{\rm rad}&=\{y:a\cdot y<H_\Gamma(a)\text{ for every }0\ne a\geq0\},\\
+ V&=V_{\rm rad}\times(S^1)^E.
+ \end{split}
+\end{equation}
+Here $y_e=\log|q_e|$ and $y_l=\log r_l$. The word \emph{radius} in this target records a number, not a complete embedded external disk.
+
+Choose an orientation of each edge and let $D:\R^{\mathcal H}\to\R^E$ take the difference of its plus and minus entries. Thus
+\begin{equation}\label{eq-toric-difference}
+                     d_e=s_{e,+}-s_{e,-}.
+\end{equation}
+
+\begin{maintheorem}[All toric fibers]\label{thm-toric-fibers}
+The map
+\[
+ (s,c)\longmapsto(PF(s),c,Ds),\qquad F=\prod_v F_v,
+\]
+is a real-analytic diffeomorphism
+\begin{equation}\label{eq-toric-product}
+ (0,\infty)^{\mathcal H}\times(S^1)^E
+       \ \simeq\ V\times\R^E.
+\end{equation}
+Its first two coordinates are exactly the tensor and external-radius map. In cap-logarithm coordinates each radial fiber is the nonempty relatively open convex set
+\[
+          \left(\prod_vK_v\right)\cap P^{-1}(y)
+\]
+of dimension $|E|$. In squared-length coordinates every signed difference vector $d\in\R^E$ occurs exactly once in each fiber.
+
+The zero section $d=0$ is simultaneous equal-length geodesic sewing. Multiplication of $d$ by $1-u$, $0\leq u\leq1$, gives a fiber-preserving strong deformation retraction onto that section. These assertions vary real analytically in local marked normalization parameters. They commute with changes of edge orientations, graph relabellings and tangent frames. After a finite stabilizer quotient they describe a vector orbibundle; a coarse fiber need not be a vector space.
+\end{maintheorem}
+
+The theorem compares two sources with the same numerical target. It does not say that unequal-length sewings in a fiber give the same uncut Riemann surface. The next two results show that this generally fails.
+
+Take two copies of $\PP^1$, with coordinates $z,w$ and markings $0,1,\infty$ on each. At their zero markings choose holomorphic coordinate germs
+\begin{equation}\label{eq-toric-general-germs}
+ g_i(z)=z+\tfrac12z^2+\beta_i z^3+O(z^4),\qquad i=1,2.
+\end{equation}
+Plumb by $g_1(z)g_2(w)=t$. On the resulting four-marked sphere normalize the first infinity to $\infty$, the first point $1$ to $1$, and the second infinity to $0$. Denote the coordinate of the second point $1$ by $\Lambda(t)$.
+
+\begin{maintheorem}[The cubic sewing coefficient]\label{thm-toric-cubic}
+The normalized coordinate is holomorphic at $t=0$ and satisfies
+\begin{equation}\label{eq-toric-cubic-general}
+ \Lambda(t)=t-\frac12t^2+
+ \left[\frac9{16}-\frac54(\beta_1+\beta_2)+4\beta_1\beta_2\right]t^3
+ +O(t^4).
+\end{equation}
+This is the Taylor expansion of the actual analytic plumbing family. No fourth or higher coefficient of either germ contributes to the displayed cubic coefficient.
+
+For the canonical caps of two pairs of pants, each with one geodesic boundary of length $2\pi\lambda_i$ and two cusps, in the marked normalization $0,1,\infty$, the derivative-one coordinate at the cap has
+\[
+ \beta_i=\frac5{16}+\frac1{16(\lambda_i^2+4)}.
+\]
+Consequently the cubic coefficient in \eqref{eq-toric-cubic-general} is
+\begin{equation}\label{eq-toric-cubic-cap}
+            \frac{11}{64}
+              +\frac1{64(\lambda_1^2+4)(\lambda_2^2+4)}.
+\end{equation}
+\end{maintheorem}
+
+\begin{maintheorem}[Failure of isotopy descent]\label{thm-toric-isotopy}
+There is a fixed labelled four-punctured Riemann sphere $X$ with an analytic separating circle $C$ for which the canonical pairing after cutting is toric. Let $C_{\rm geo}$ be its complete-hyperbolic geodesic representative. The circles are isotopic, and the canonical pairing for $C_{\rm geo}$ is also toric, but their nonzero tangent tensors differ after the two labelled capped normalizations are identified with the same two three-marked spheres. Thus the raw canonical tensor does not descend to the isotopy class of the cut, even within the torically compatible class.
+\end{maintheorem}
+
+Theorem~\ref{thm-toric-isotopy} concerns two cuts on one fixed surface. Distinct cut surfaces with a common tensor would not by themselves establish it.
+
+\subsection*{Credit, known inputs, and scope}
+

@@ -1,0 +1,20 @@
+{
+  "identifier": "2612.00028",
+  "version": 2,
+  "position": 5,
+  "registered_utc": "2026-12-07T03:02:00.592036+00:00",
+  "preceding_closure_utc": "2026-12-07T02:57:26.332280+00:00",
+  "source": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/source/isotopic_cuts_canonical_tangent_tensors.tex",
+  "bytes": 60181,
+  "sha256": "1c3a949058d3e527989d4dea9a7b2c11389f452ee982964af44511a460c9434f",
+  "lines": 692,
+  "read_so_far": [
+    "CHECK_HISTORY.md",
+    "records/STATEMENTS.tsv",
+    "records/README.md",
+    "file inventory"
+  ],
+  "source_read_status": "Initial source-display call truncated without visible source; source proof reading has not yet been claimed.",
+  "working_title": "Isotopic cuts with different canonical tangent tensors in Grothendieck\u2019s conformal surgery",
+  "known_prior_findings": "v1 citation locators and missing credit were reportedly corrected in v2; actual comparison pending."
+}

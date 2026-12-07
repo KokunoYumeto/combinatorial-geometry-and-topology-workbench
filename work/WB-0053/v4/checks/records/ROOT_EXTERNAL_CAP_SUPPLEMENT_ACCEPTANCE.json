@@ -1,0 +1,149 @@
+{
+  "accepted_utc": "2026-12-07T09:21:26.371930+00:00",
+  "reviewer": "GPT-6 Astra Pro; /root; ChatGPT Work; exact effort selector unexposed",
+  "scope": "Root read full supplementary proof/referee Markdown, all18 per-page observations, JSON mathematical/build/visual/archive fields and verified every path/hash pair plus archive hashes. Root did not claim to view all18images personally; separate reviewer did. Original all-paper proof/source/computation gates carried at their exact preserved scope.",
+  "source_sha256": "5e904cc718790df9dc31eb31a42d423d84bd6083049bacce2f7761f4d66a6942",
+  "pdf_sha256": "8d2877772d404fe0bed56e0cc2462cdd8cb8946be6b9a0c9161177d228ed04fc",
+  "verified_file_instances": [
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/EXTERNAL_CAP_SUPPLEMENT_FINAL_CHECK.md",
+      "sha256": "c0a3b5628f9bf9b1d7714099eec9536d0e7cafae02ebd3c9e35af81d14236d17"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+      "sha256": "5e904cc718790df9dc31eb31a42d423d84bd6083049bacce2f7761f4d66a6942"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.pdf",
+      "sha256": "8d2877772d404fe0bed56e0cc2462cdd8cb8946be6b9a0c9161177d228ed04fc"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/EXTERNAL_CAP_NUMERICAL_DATA_ANALYSIS.md",
+      "sha256": "658326c3a430d7ddc9401b5af28496b833078615ee8fa77a54f883b259f248b2"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/EXTERNAL_CAP_RECONSTRUCTION_PROPOSAL.json",
+      "sha256": "2a5c14d6bb08b3143442b264a0c0a50fc82125ab8ed381656ec05698f7993c7e"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/ROOT_EXTERNAL_CAP_CORRECTION_PRECHECK.md",
+      "sha256": "ef04730bb85896d058b111c642d66884963bf9d91eed3b67fe84a22683aa5a02"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/BUILD_RESULT.json",
+      "sha256": "74ed5d0737b359553056d98a972c0920cb0dd383919df4943b53f43f8a3158fc"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-01.png",
+      "sha256": "18f543efeb9b5fa7ed8e6e3057c33aa7d4d524c5312067b8e9ef29d211f9cc1c"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-02.png",
+      "sha256": "6f774600852647cc40bc6d549c9bddb39cd4da5717a57f15f18687b63925ff0b"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-03.png",
+      "sha256": "d468116b61b7e94a16148de888967f468a0bf5ff3f1c7035c90ea8c1095b8fbf"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-04.png",
+      "sha256": "294e8e7c198dd5c6845c685a111509988260d7a099a28d9d22175b110e76f770"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-05.png",
+      "sha256": "275669c6cbeb063e508aae6b309f4b1825b2d2782a231fb885ec9118e076f1d6"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-06.png",
+      "sha256": "b353e9b5fc8fa5bed048a381fe857e0be8df9203811bce882825eef68f196f47"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-07.png",
+      "sha256": "290fb20be3d67b4ec78c17224bb71940449d2b77bfb2f1618315fe497d6f8da1"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-08.png",
+      "sha256": "b24ab7eceda173436b51a354901c87e6e849e54202b25880000f75a08a2f3b5f"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-09.png",
+      "sha256": "07d7f4410b40c90860da98377be8e92820125ea5ad99d7f7875af37bd37397a1"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-10.png",
+      "sha256": "c92ba6ee336b7b9e9eba5b198212e7c802f85fab9efce5fdbe765cbbb78f6502"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-11.png",
+      "sha256": "feae5e42486844be52047eb5d47cc8e1a1ba51c0522579d5cd8bfa99acbef701"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-12.png",
+      "sha256": "6477e576447c311845de70ad25dd4ec5df2b02036c9b600a030afcd464a40e63"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-13.png",
+      "sha256": "a08b9b34fc97afbcd633d38563acefa1f7df43fd0aca4218be6b2dafd7f55b44"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-14.png",
+      "sha256": "1e8bbf28ee3cc7900309c17c64c747c0a7604a0746ff3c74207e74147e89b549"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-15.png",
+      "sha256": "5eb180c1a9e206cb07445bcd369021b94b5c5ca915096deeb1030542203cf239"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-16.png",
+      "sha256": "285dbeab4f051f0f6f2c6d96e2b5376ea4602c49003dd05e3dd259113d0aa7cd"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-17.png",
+      "sha256": "5a61ccf452551c4e7f489ff0a6416ecc00a0271b3fc4f4e7ef9b50d52c98ab9f"
+    },
+    {
+      "path": "/tmp/paper5_external_cap_final_visual_cuyww0k9/page-18.png",
+      "sha256": "f388913e92cea0c96af7a20b7e247917000ceead96e1dcd2774c7dac629e2e97"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/prior_external_cap_correction/next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+      "sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/prior_external_cap_correction/next_version/isotopic_cuts_canonical_tangent_tensors.pdf",
+      "sha256": "fa021c379db5691cac603df6fca96d8d7dee695edd135f2df6f54247ceeeb36b"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/prior_external_cap_correction/REVIEW.md",
+      "sha256": "6f73d576ccfbe89a47025d1cdb6c16a0a850f7369418b0fed98c03af52b04ce5"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/prior_external_cap_correction/CHANGES.md",
+      "sha256": "48e04b63f167f5d2af12954e3e44f441d48f6b373a21d10254094ee0d1145cce"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/prior_external_cap_correction/DECISIVE_STEPS.md",
+      "sha256": "edc0412315af0492eda5303f2b5efc6b346ead93fe1d28fb898af51eaed3d187"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/prior_external_cap_correction/next_version.diff",
+      "sha256": "8c2604e46d5aec319b8c721d8958c3e076afe761e0ddf691300d20d314aa4013"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/prior_external_cap_correction/records/PAPER_CLOSURE.json",
+      "sha256": "2fbee609241ad62011c889f64cb843346cc694c523edff536ac68c4256ef516a"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/prior_external_cap_correction/records/BUILD_RESULT.json",
+      "sha256": "295e380d89051126667399849b4da6a305cd848958ffcbd4522f9ee6169a23d4"
+    }
+  ],
+  "original_closure_utc": "2026-12-07T04:05:57.259299+00:00",
+  "original_closure_preserved": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/prior_external_cap_correction/records/PAPER_CLOSURE.json",
+  "new_mathematics_finding": "M1 discovered during paper88; supersedes original zero-finding conclusion",
+  "new_change_records": [
+    "C18",
+    "C19"
+  ],
+  "program_reruns": "None needed: no mathematical computation or source program changed in this supplement; original accepted program gates remain bound by original closure."
+}

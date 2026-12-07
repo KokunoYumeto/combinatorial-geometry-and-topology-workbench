@@ -1,0 +1,135 @@
+{
+  "schema": "paper5-nonauthor-literature-check-v1",
+  "agent": "/root/paper5_blind_fibers",
+  "phase": "post-freeze source-aware independent nonauthor credit check",
+  "decision": "APPROVE_EXACT_SHORT_CREDIT",
+  "first_recorded_check_time_utc": "2026-12-07T03:49:24Z",
+  "report_completion_checkpoint_utc": "2026-12-07T03:57:44Z",
+  "report": {
+    "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/NONAUTHOR_HU_NORTON_CHECK.md",
+    "sha256": "b3a684186c62f18ebe7df5f6290968be2f5225c334f52e367ac7c9a68e4f9379"
+  },
+  "approved_tex_sentence": "Hu and Norton give a convergent recursive construction of normalized Abelian differentials under simultaneous plumbing \\cite[Theorem~3.3, equations~(3.3) and~(3.9); Remark~3.5; \\S5.3]{HuNorton}.",
+  "bibliographic_identity": {
+    "authors": ["Xuntao Hu", "Chaya Norton"],
+    "title": "General Variational Formulas for Abelian Differentials",
+    "arxiv": "1706.05366v2",
+    "year": 2018,
+    "version_date": "2018-05-16",
+    "verification": "actual versioned PDF first-page extracted text, corroborated by PDF page headers"
+  },
+  "primary_sources": [
+    {
+      "kind": "versioned PDF",
+      "path": "/tmp/paper5_hu_norton/hu_norton_1706.05366v2.pdf",
+      "url": "https://arxiv.org/pdf/1706.05366v2",
+      "sha256": "451f60c0530bb4dd82bc2791b4280b1a595168ded7b8966755b751ed1b911b31",
+      "hash_independently_verified": true,
+      "image_pages_directly_viewed": [18, 27, 33, 34]
+    },
+    {
+      "kind": "versioned source archive",
+      "path": "/tmp/paper5_hu_norton/hu_norton_1706.05366v2_source.bin",
+      "url": "https://arxiv.org/src/1706.05366v2",
+      "sha256": "a480b90fd217fee72df9c3198ef75e6adf79aa6d598fe356291d3bcda19befe1",
+      "hash_independently_verified": true
+    },
+    {
+      "kind": "extracted primary TeX",
+      "path": "/tmp/paper5_hu_norton/source/hu_norton.tex",
+      "sha256": "df6791a0f163560d9083e2f6eb7bddf19adb6a4389296c18da83d8f044a64daa",
+      "hash_independently_verified": true,
+      "line_ranges_read": [[389, 440], [450, 745], [745, 835], [895, 965], [1090, 1168]],
+      "adaptive_rereads": [[488, 535], [568, 585], [584, 643], [915, 950]]
+    }
+  ],
+  "exposure": {
+    "new_web_searches_by_this_agent": [],
+    "new_downloads_by_this_agent": [],
+    "primary_files_supplied_by": "/root/paper5_blind_plumbing",
+    "full_hu_norton_paper_read": false,
+    "root_supplied_cautions_independently_verified": ["complex logarithm", "arithmetic genus phrase", "prefatory kernel normalization"],
+    "other_report_read_after_primary_check_and_sentence_approval": "records/HU_NORTON_LEAD_DISPOSITION.md",
+    "truncated_tool_request_counted_as_read": false,
+    "failed_combined_read_replaced_by_successful_separate_reads": true
+  },
+  "exact_relation": {
+    "original_plumbing_map": "z_e=g_1(z), z_-e=g_2(w), s_e=t; identity maps on component pieces descend through identical transition equations",
+    "stable_auxiliary_central_curve": "two rational components, three nodes, arithmetic genus 2",
+    "three_products": ["g_1(z)g_2(w)=t", "(1/z)(1/w)=sigma_1", "(z-1)(w-1)=sigma_2"],
+    "first_stable_differential": ["dz/z", "-dw/w"],
+    "first_A_periods": ["2*pi*i", "0"],
+    "fixed_t_branch_pairs": [["q_1", "C", "0"], ["q_-1", "A", "infinity"], ["q_2", "D", "Lambda(t)"], ["q_-2", "B", "1"]],
+    "B2_orientation": "q_-2 to q_2, hence 1 to Lambda",
+    "limiting_differential": "dU/U",
+    "source_period_convention": "tau_hk=integral_B_h v_k with integral_A_j v_k=2*pi*i*delta_jk",
+    "identity": "lim_(sigma_1,sigma_2)->0 exp(tau_21(t,sigma_1,sigma_2))=Lambda(t), for each fixed sufficiently small nonzero t",
+    "unit_A_period_conversion": "v_hat=v/(2*pi*i), tau_hat=tau/(2*pi*i), exp(2*pi*i*tau_hat_21)=exp(tau_21)",
+    "finite_coordinate_map": "zeta=U/(U-2), inverse U=2*zeta/(zeta-1)",
+    "finite_coordinate_domain": "original punctured parameter disk shrunk so |Lambda(t)|<1/2",
+    "finite_ordered_points": ["0", "1", "Lambda/(Lambda-2)", "-1"],
+    "source_differential_pullback": "(1/zeta-1/(zeta-1))*d(zeta)=dU/U",
+    "ordered_ratio": "((q_2-q_1)*(q_-2-q_-1))/((q_2-q_-1)*(q_-2-q_1))=Lambda",
+    "germ_independence_proof": "sum local SP_fml identity at residue-zero node, use holomorphic primitives and positive Laurent projections on fixed circles to prove the exact endpoint-integral limit",
+    "general_period_formula_4_2_or_4_6_used": false,
+    "equality_of_complete_auxiliary_families_under_changed_germs_asserted": false
+  },
+  "adversarial_checks": [
+    "Reversing B_2 gives reciprocal Lambda, confirming orientation matters.",
+    "Changing a path winding adds 2*pi*i times an integer; exponential removes it.",
+    "The A-period normalization is 2*pi*i, so the source tau uses exp(tau), not exp(2*pi*i*tau).",
+    "At the auxiliary one node the residues are zero; the differentials are regular and nonvanishing there.",
+    "The finite Mobius map is used only after explicit restriction excluding Lambda=2.",
+    "The original three-node and sequential auxiliary plumbings are identified by their exact common quotient relations.",
+    "No complex logarithm period formula is required for the residue-zero collar limit.",
+    "Proposition 3.4 leading summands alone are not substituted for the full Taylor recursion."
+  ],
+  "v2_source_cautions": [
+    {
+      "locator": "TeX 568, Lemma 3.2 proof",
+      "finding": "Printed |s|<2/M1 is insufficient for the claimed geometric bound.",
+      "exact_resolution_used": "shrink to |s|*M1<1/2; preceding geometric estimate proves the required convergence"
+    },
+    {
+      "locator": "TeX 757-835 and 923-936, general-period and period-matrix formulas",
+      "finding": "ln|s| omits the phase and monodromy of the complex residue integral; adjacent remarks do not restore them.",
+      "exact_resolution_used": "those formulas are unused; direct residue-zero primitive proof supplies the required limit"
+    },
+    {
+      "locator": "TeX 928 and 942, extra seam-product assertion",
+      "finding": "For the three-edge auxiliary graph gamma_w0=-A1-A2, hence N_0,1*N_0,2=1 with distinct indices.",
+      "exact_resolution_used": "the extra asserted off-diagonal vanishing is unused"
+    },
+    {
+      "locator": "TeX 1096, prefatory arithmetic genus wording",
+      "finding": "The subsequent sphere with g pairs identified has arithmetic genus g by the normalization exact sequence.",
+      "exact_resolution_used": "use the explicit model with its computed genus 2"
+    },
+    {
+      "locator": "TeX 431, prefatory genus-zero Cauchy kernel",
+      "finding": "The informal kernel is -2*pi*i times the formal normalized kernel.",
+      "exact_resolution_used": "use K=dz/(2*pi*i*(z-w)) from the formal normalization and section 5.3"
+    }
+  ],
+  "additional_hand_checked_dictionary": {
+    "inverse_germ": "h(x)=x-a*x^2+(2*a^2-b)*x^3+O(x^4)",
+    "regular_bidifferential_coefficient": "kappa=a^2-b",
+    "target_specialization": "kappa_i=1/4-beta_i",
+    "target_cubic": "C=3/16+(kappa_1+kappa_2)/4+4*kappa_1*kappa_2",
+    "regular_log_coefficient": "C-1/8=1/16+(kappa_1+kappa_2)/4+4*kappa_1*kappa_2",
+    "full_cubic_extracted_independently_from_HN_recursion": false
+  },
+  "programs": {
+    "mathematical_programs_written": [],
+    "mathematical_programs_run": [],
+    "other_agents_program_code_review_claimed": false,
+    "new_mathematical_program_replay_required": false,
+    "verification_method": "primary-source reading and explicit hand algebra; shell reads and hashes only"
+  },
+  "preservation": {
+    "manuscript_edits": [],
+    "frozen_blind_proof_sha256_verified_unchanged": "0cd126d3b96181cab32ae648d8032b608ef37e6213193f83d60a3e4130a6be2e",
+    "frozen_blind_receipt_sha256_verified_unchanged": "0b0f34e13dcc58a56a405446b35dfa9274f843dc383f0ce9ca35705d357416eb",
+    "target_mathematical_changes_required": []
+  }
+}

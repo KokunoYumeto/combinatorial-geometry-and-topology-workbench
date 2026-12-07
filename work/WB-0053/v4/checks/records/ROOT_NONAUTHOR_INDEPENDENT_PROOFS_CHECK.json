@@ -1,0 +1,26 @@
+{
+  "accepted_utc": "2026-12-07T03:24:33.064981+00:00",
+  "reader": "/root, GPT-6 Astra Pro, ChatGPT Work; exact effort selector not exposed",
+  "entire_proofs_read": {
+    "A": 626,
+    "B/C": 431
+  },
+  "independence": "Authors frozen before target-proof comparison; precise permitted background and original-source limits retained in their immutable receipts. Root is a source-aware nonauthor.",
+  "verdicts": {
+    "A": "PASS",
+    "B": "PASS",
+    "C": "PASS",
+    "B/C exact source comparison": "PASS",
+    "listed program checks": "PASS in recorded finite scope"
+  },
+  "record_sha256": {
+    "BLIND_FIBERS_REPROOF.md": "0cd126d3b96181cab32ae648d8032b608ef37e6213193f83d60a3e4130a6be2e",
+    "BLIND_PLUMBING_ISOTOPY_REPROOF.md": "7973cf69022baf5f37dc3a8e68c4bb8eb4f4511e22ceb1975d5267426163e5bd",
+    "SOURCE_PLUMBING_ISOTOPY_COMPARISON.md": "81e82010a12d4eb81dd5079815390308563ff075278a204c00a637e17058f3ec",
+    "ROOT_NONAUTHOR_INDEPENDENT_PROOFS_CHECK.md": "fdded9d7f27835b129980cf944eaf0cacdf1e5b3bc3805833072747f14e27a4c",
+    "ROOT_EPSTEIN_SOURCE_SUPPLEMENT.md": "6b8672e5271221478899a6508cdd57663347418f68ce9aaa0aae00318410cab7",
+    "ROOT_PROGRAM_REVIEW.md": "a145eaae758dce212f8a935bde1b283635f914d7dcc15c3dd935901d59bf0580",
+    "SOURCE_PLUMBING_ISOTOPY_COMPARISON.json": "1305c8dc1b4078e549df2ae2a87f22f8b1eb002b4e5adfdab0107b519838d96d",
+    "BLIND_FIBERS_PROGRAM_SUPPLEMENT_RECEIPT.json": "3e56f64f27483e3516d01c60a1712999df1535d4eb5a5c2d052e96f66d1f661c"
+  }
+}

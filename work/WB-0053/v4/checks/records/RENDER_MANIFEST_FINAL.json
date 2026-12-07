@@ -1,0 +1,99 @@
+{
+  "utc": "2026-12-07T04:01:43.025714+00:00",
+  "source_sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+  "pdf_sha256": "fa021c379db5691cac603df6fca96d8d7dee695edd135f2df6f54247ceeeb36b",
+  "page_count": 18,
+  "render_scale": 1.35,
+  "pages": [
+    {
+      "page": 1,
+      "path": "/tmp/paper5_final_hn_pages/page_01.png",
+      "sha256": "804aef87d6f20aa6ed632de77fddcc075dacff70d045234b42ff1f87dcc1d0d7"
+    },
+    {
+      "page": 2,
+      "path": "/tmp/paper5_final_hn_pages/page_02.png",
+      "sha256": "d7e206c5b0617360c60a2aa2f23034b7053171778e97741a4cee9ca67c777253"
+    },
+    {
+      "page": 3,
+      "path": "/tmp/paper5_final_hn_pages/page_03.png",
+      "sha256": "593f82f84a1e58722cf2a01d0f90dc7804d8b67dec4442de03ac32de3cdd6430"
+    },
+    {
+      "page": 4,
+      "path": "/tmp/paper5_final_hn_pages/page_04.png",
+      "sha256": "5891eeee750018ae9b68dbe7f5099185d167c2f4f260de1b02060fda97ef516a"
+    },
+    {
+      "page": 5,
+      "path": "/tmp/paper5_final_hn_pages/page_05.png",
+      "sha256": "736969b0072a14faa9611baf7f7a88f692f495dbdc1f7f4a39a48124e2b32265"
+    },
+    {
+      "page": 6,
+      "path": "/tmp/paper5_final_hn_pages/page_06.png",
+      "sha256": "cef9b9684e4ca4d4fbc1aa23183d0c426f102d9eada42db60b1b200a3091468f"
+    },
+    {
+      "page": 7,
+      "path": "/tmp/paper5_final_hn_pages/page_07.png",
+      "sha256": "11056eb8983d53b3b11d05b6b8c1afef0a8b224fea16579c39ca40d56dea38df"
+    },
+    {
+      "page": 8,
+      "path": "/tmp/paper5_final_hn_pages/page_08.png",
+      "sha256": "310b840b979f1a5fe0cfc68de1aa2a897ac197873c05e0720d20ec2755c89658"
+    },
+    {
+      "page": 9,
+      "path": "/tmp/paper5_final_hn_pages/page_09.png",
+      "sha256": "adb170d5756b162f02788d5033facc64f43625d3713ac8b54165e45e1cb65880"
+    },
+    {
+      "page": 10,
+      "path": "/tmp/paper5_final_hn_pages/page_10.png",
+      "sha256": "872de568218cc0cada02cab6cc72dfb00763c66d0417e8c5cb22e6d158651185"
+    },
+    {
+      "page": 11,
+      "path": "/tmp/paper5_final_hn_pages/page_11.png",
+      "sha256": "00d4b4e333fd58ad3bce7ad1fb4df28e9d4a885c37603b05632e07aaa0ddc3f5"
+    },
+    {
+      "page": 12,
+      "path": "/tmp/paper5_final_hn_pages/page_12.png",
+      "sha256": "8123315ea47fb78d2566f8ab2077f99b5e630d184f390c2de7cdd32fb7ae1b47"
+    },
+    {
+      "page": 13,
+      "path": "/tmp/paper5_final_hn_pages/page_13.png",
+      "sha256": "c8ffec898232cfb9dd54efb67ee07bbdbeba878949b477350832cbf872025517"
+    },
+    {
+      "page": 14,
+      "path": "/tmp/paper5_final_hn_pages/page_14.png",
+      "sha256": "1c801a7340b6bdb61beb60735954273212c41fc6c38def62cd60eabeb526e27d"
+    },
+    {
+      "page": 15,
+      "path": "/tmp/paper5_final_hn_pages/page_15.png",
+      "sha256": "491e73abf576ce6bc9670c25e07c092ba174e96e6f478d1ffcb52c616aaa4cc3"
+    },
+    {
+      "page": 16,
+      "path": "/tmp/paper5_final_hn_pages/page_16.png",
+      "sha256": "94f1e6a8047fa91383b97236d9641f2981cfaa90f5d10a1df25273f692d70cc8"
+    },
+    {
+      "page": 17,
+      "path": "/tmp/paper5_final_hn_pages/page_17.png",
+      "sha256": "2027bf5ac9d8742602be74ac4ad16b7583ba9587b6bdb6a53760d42905c9ca09"
+    },
+    {
+      "page": 18,
+      "path": "/tmp/paper5_final_hn_pages/page_18.png",
+      "sha256": "2221469cdaf836970d72c43fddb7b476fae48fbd10b8480304ea81cc03368497"
+    }
+  ]
+}

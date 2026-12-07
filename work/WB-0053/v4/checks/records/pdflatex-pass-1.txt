@@ -1,0 +1,416 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./isotopic_cuts_canonical_tangent_tensors.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texmf/tex/latex/lm/lmodern.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/bookmark/bookmark.sty
+(/usr/share/texlive/texmf-dist/tex/latex/bookmark/bkm-pdftex.def))
+(/usr/share/texmf/tex/latex/lm/t1lmr.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file isotopic_cuts_canonical_tangent_tensors.aux.
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texmf/tex/latex/lm/ot1lmr.fd)
+(/usr/share/texmf/tex/latex/lm/omllmm.fd)
+(/usr/share/texmf/tex/latex/lm/omslmsy.fd)
+(/usr/share/texmf/tex/latex/lm/omxlmex.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+Package hyperref Warning: Ignoring empty anchor on input line 39.
+
+
+LaTeX Warning: Citation `Grothendieck67' on page 1 undefined on input line 46.
+
+
+LaTeX Warning: Citation `Mondello' on page 1 undefined on input line 56.
+
+
+[1{/tmp/complexity_texmf/fonts/map/pdftex/pdftex.map}{/usr/share/texmf/fonts/en
+c/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-rm.enc}{/usr/share
+/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm
+-mathsy.enc}]
+
+LaTeX Warning: Citation `RadiusDomain' on page 2 undefined on input line 76.
+
+(/usr/share/texmf/tex/latex/lm/ot1lmss.fd)
+[2{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}]
+
+LaTeX Warning: Reference `eq-toric-cubic-general' on page 3 undefined on input 
+line 139.
+
+
+LaTeX Warning: Reference `thm-toric-isotopy' on page 3 undefined on input line 
+150.
+
+
+[3]
+
+LaTeX Warning: Citation `RadiusDomain' on page 4 undefined on input line 156.
+
+
+LaTeX Warning: Citation `CapRigidity' on page 4 undefined on input line 156.
+
+
+LaTeX Warning: Reference `sec-toric-fibers' on page 4 undefined on input line 1
+56.
+
+
+LaTeX Warning: Citation `HubbardKoch' on page 4 undefined on input line 158.
+
+
+LaTeX Warning: Citation `Grauert' on page 4 undefined on input line 158.
+
+
+LaTeX Warning: Citation `GrauertCorrection' on page 4 undefined on input line 1
+58.
+
+
+LaTeX Warning: Citation `Kra' on page 4 undefined on input line 158.
+
+
+LaTeX Warning: Citation `Hinich' on page 4 undefined on input line 158.
+
+
+LaTeX Warning: Citation `Yamada' on page 4 undefined on input line 160.
+
+
+LaTeX Warning: Citation `HuNorton' on page 4 undefined on input line 160.
+
+
+LaTeX Warning: Citation `Erbin' on page 4 undefined on input line 162.
+
+
+LaTeX Warning: Reference `thm-toric-cubic' on page 4 undefined on input line 16
+2.
+
+
+LaTeX Warning: Reference `thm-toric-fibers' on page 4 undefined on input line 1
+68.
+
+
+[4]
+
+LaTeX Warning: Citation `RadiusDomain' on page 5 undefined on input line 185.
+
+
+LaTeX Warning: Citation `RadiusDomain' on page 5 undefined on input line 185.
+
+
+LaTeX Warning: Citation `RadiusDomain' on page 5 undefined on input line 189.
+
+
+LaTeX Warning: Citation `RadiusDomain' on page 5 undefined on input line 189.
+
+
+LaTeX Warning: Reference `eq-toric-recession-input' on page 5 undefined on inpu
+t line 219.
+
+
+[5]
+
+LaTeX Warning: Reference `eq-toric-recession-input' on page 6 undefined on inpu
+t line 225.
+
+
+LaTeX Warning: Reference `eq-toric-positive-recession' on page 6 undefined on i
+nput line 233.
+
+
+LaTeX Warning: Reference `thm-toric-fibers' on page 6 undefined on input line 2
+48.
+
+
+LaTeX Warning: Reference `prop-toric-difference-slice' on page 6 undefined on i
+nput line 249.
+
+
+LaTeX Warning: Reference `lem-toric-common-image' on page 6 undefined on input 
+line 249.
+
+
+LaTeX Warning: Reference `thm-toric-fibers' on page 6 undefined on input line 2
+55.
+
+
+[6]
+
+LaTeX Warning: Reference `eq-toric-tensor' on page 7 undefined on input line 27
+0.
+
+
+LaTeX Warning: Citation `Kra' on page 7 undefined on input line 282.
+
+
+LaTeX Warning: Reference `thm-toric-cubic' on page 7 undefined on input line 28
+6.
+
+
+LaTeX Warning: Citation `HubbardKoch' on page 7 undefined on input line 293.
+
+
+[7]
+
+LaTeX Warning: Citation `Grauert' on page 8 undefined on input line 297.
+
+
+LaTeX Warning: Reference `eq-toric-laurent' on page 8 undefined on input line 3
+16.
+
+
+LaTeX Warning: Reference `lem-toric-analytic-coordinate' on page 8 undefined on
+ input line 318.
+
+
+[8]
+
+LaTeX Warning: Reference `thm-toric-cubic' on page 9 undefined on input line 32
+1.
+
+
+LaTeX Warning: Reference `lem-toric-pole-orders' on page 9 undefined on input l
+ine 342.
+
+
+LaTeX Warning: Reference `eq-toric-crossratio-coordinate' on page 9 undefined o
+n input line 359.
+
+
+LaTeX Warning: Reference `eq-toric-cubic-general' on page 9 undefined on input 
+line 363.
+
+
+LaTeX Warning: Citation `CapRigidity' on page 9 undefined on input line 365.
+
+
+LaTeX Warning: Reference `eq-toric-cubic-general' on page 9 undefined on input 
+line 371.
+
+
+LaTeX Warning: Reference `eq-toric-cubic-cap' on page 9 undefined on input line
+ 371.
+
+
+[9]
+
+LaTeX Warning: Citation `RadiusDomain' on page 10 undefined on input line 380.
+
+
+LaTeX Warning: Citation `RadiusDomain' on page 10 undefined on input line 380.
+
+
+LaTeX Warning: Reference `thm-toric-cubic' on page 10 undefined on input line 3
+90.
+
+
+LaTeX Warning: Reference `lem-toric-analytic-coordinate' on page 10 undefined o
+n input line 402.
+
+
+LaTeX Warning: Reference `prop-toric-exact-plumbing' on page 10 undefined on in
+put line 409.
+
+
+[10]
+
+LaTeX Warning: Reference `thm-toric-isotopy' on page 11 undefined on input line
+ 412.
+
+
+LaTeX Warning: Reference `lem-toric-different-surfaces' on page 11 undefined on
+ input line 413.
+
+
+LaTeX Warning: Citation `FarbMargalit' on page 11 undefined on input line 415.
+
+
+LaTeX Warning: Reference `lem-toric-different-surfaces' on page 11 undefined on
+ input line 421.
+
+
+LaTeX Warning: Reference `eq-toric-radius-range' on page 11 undefined on input 
+line 434.
+
+
+LaTeX Warning: Reference `thm-toric-isotopy' on page 11 undefined on input line
+ 434.
+
+
+LaTeX Warning: Reference `def-toric-pairing' on page 11 undefined on input line
+ 442.
+
+
+[11]
+
+LaTeX Warning: Citation `RadnellSchippers' on page 12 undefined on input line 4
+58.
+
+
+LaTeX Warning: Reference `thm-toric-isotopy' on page 12 undefined on input line
+ 466.
+
+
+LaTeX Warning: Reference `thm-toric-fibers' on page 12 undefined on input line 
+473.
+
+
+LaTeX Warning: Reference `cor-toric-dimensions-disks' on page 12 undefined on i
+nput line 473.
+
+
+LaTeX Warning: Reference `thm-toric-isotopy' on page 12 undefined on input line
+ 473.
+
+
+[12]
+
+LaTeX Warning: Citation `FarbMargalit' on page 13 undefined on input line 479.
+
+
+LaTeX Warning: Citation `Stacks' on page 13 undefined on input line 486.
+
+
+[13]
+
+LaTeX Warning: Citation `LiontouNestoridis' on page 14 undefined on input line 
+519.
+
+
+[14]
+
+LaTeX Warning: Reference `prop-toric-slit-biAC' on page 15 undefined on input l
+ine 548.
+
+
+LaTeX Warning: Citation `Hamilton' on page 15 undefined on input line 551.
+
+
+LaTeX Warning: Citation `MarshallRohde' on page 15 undefined on input line 561.
+
+
+
+LaTeX Warning: Citation `Lind' on page 15 undefined on input line 561.
+
+
+LaTeX Warning: Citation `Bishop1990' on page 15 undefined on input line 568.
+
+
+LaTeX Warning: Citation `Younsi' on page 15 undefined on input line 568.
+
+
+[15]
+
+LaTeX Warning: Citation `Bishop2007' on page 16 undefined on input line 571.
+
+
+LaTeX Warning: Reference `ex-toric-cantor' on page 16 undefined on input line 5
+75.
+
+
+LaTeX Warning: Reference `thm-toric-fibers' on page 16 undefined on input line 
+577.
+
+
+LaTeX Warning: Reference `thm-toric-isotopy' on page 16 undefined on input line
+ 577.
+
+
+LaTeX Warning: Reference `prop-toric-slit-biAC' on page 16 undefined on input l
+ine 577.
+
+
+LaTeX Warning: Reference `ex-toric-cantor' on page 16 undefined on input line 5
+77.
+
+(/usr/share/texmf/tex/latex/lm/t1lmtt.fd)
+[16]
+[17]
+[18] (./isotopic_cuts_canonical_tangent_tensors.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )</usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/ty
+pe1/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/lm/lmex10.pfb></u
+sr/share/texmf/fonts/type1/public/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/p
+ublic/lm/lmmi6.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi8.pfb></usr/shar
+e/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm
+/lmr12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr17.pfb></usr/share/texmf/
+fonts/type1/public/lm/lmr6.pfb></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb
+></usr/share/texmf/fonts/type1/public/lm/lmr9.pfb></usr/share/texmf/fonts/type1
+/public/lm/lmri10.pfb></usr/share/texmf/fonts/type1/public/lm/lmss8.pfb></usr/s
+hare/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/publi
+c/lm/lmsy6.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy8.pfb></usr/share/te
+xmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/symbols/msbm10.pfb>
+Output written on isotopic_cuts_canonical_tangent_tensors.pdf (18 pages, 422884
+ bytes).
+Transcript written on isotopic_cuts_canonical_tangent_tensors.log.

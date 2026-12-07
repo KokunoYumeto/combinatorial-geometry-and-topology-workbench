@@ -1,0 +1,157 @@
+{
+  "reused_pdf": "/tmp/paper2_source_audit/Grothendieck67/source.pdf",
+  "url": "https://grothendieck.umontpellier.fr/67.pdf",
+  "sha256": "69be60f7fe3f3456992dd71a60bce03b99dbc7ebc4c0a9497183e605b33586b8",
+  "bytes": 54021657,
+  "pages": 101,
+  "rendered_pages": [
+    {
+      "pdf_page": 55,
+      "archive_footer": 54,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_055.png",
+      "sha256": "c41cdf1dd70f4b3a0998c6122d89867e7fed8fa0616e7bbf18486b996b12c654"
+    },
+    {
+      "pdf_page": 56,
+      "archive_footer": 55,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_056.png",
+      "sha256": "df42879f3728a83690b1a7d9c30567c4dd43b010bb6e267c8cba18f201d8ec43"
+    },
+    {
+      "pdf_page": 57,
+      "archive_footer": 56,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_057.png",
+      "sha256": "d6b36ff9cc376d461b56bdb90c6472d346ebe4de9872a39b83c6fd82e283692d"
+    },
+    {
+      "pdf_page": 58,
+      "archive_footer": 57,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_058.png",
+      "sha256": "6d6a25706bf58c274286829bfc5fcfb2a7c79e4854f13b480fd012af5becb323"
+    },
+    {
+      "pdf_page": 59,
+      "archive_footer": 58,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_059.png",
+      "sha256": "87f230d15cacf9c36c63be8836e3c8b926c863bb518bf7c8db9eb2f554d2ae70"
+    },
+    {
+      "pdf_page": 60,
+      "archive_footer": 59,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_060.png",
+      "sha256": "6038a2fe833d03c82440519e4305be262560b2b1d4ad43adc6823f813c5fe6f5"
+    },
+    {
+      "pdf_page": 61,
+      "archive_footer": 60,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_061.png",
+      "sha256": "204c17f78d5d3b2057b1ce34739fcfecaf70f318707d567a6cefd15c3388a699"
+    },
+    {
+      "pdf_page": 65,
+      "archive_footer": 64,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_065.png",
+      "sha256": "6be196c71ec548af0c018462da87f5031f2a3e6d3beea871b550d8cf11851918"
+    },
+    {
+      "pdf_page": 66,
+      "archive_footer": 65,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_066.png",
+      "sha256": "54da2f0193b5bb146559b40e5fd6442603adb627ec41e61562b2ddb93647d544"
+    },
+    {
+      "pdf_page": 67,
+      "archive_footer": 66,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_067.png",
+      "sha256": "bf02456a1ba27e034e00339ab6275dc344a0ef92b04664d6363d067e738e1674"
+    },
+    {
+      "pdf_page": 68,
+      "archive_footer": 67,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_068.png",
+      "sha256": "f47261884e0c88597bc57c96b946b7b5431e5c2308f5d5faf78e9919f1f4579a"
+    },
+    {
+      "pdf_page": 71,
+      "archive_footer": 70,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_071.png",
+      "sha256": "d9bf8754d80d95a03c57dfbcb6ee577ced35b3efe52fef827f72bb25bf79f582"
+    },
+    {
+      "pdf_page": 72,
+      "archive_footer": 71,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_072.png",
+      "sha256": "0dd09143e1ad5350f507573213609a0de149cd93fd918a84ed8db3a27a2d6691"
+    },
+    {
+      "pdf_page": 73,
+      "archive_footer": 72,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_073.png",
+      "sha256": "b2cdcf163f93c176613fe78529f72fdb2a6100662f5af50a96843a0267852de9"
+    },
+    {
+      "pdf_page": 74,
+      "archive_footer": 73,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_074.png",
+      "sha256": "4aae9eeb78f8e92f91548da03a035afded3233e662b74299b5faf2502fe1e39c"
+    },
+    {
+      "pdf_page": 75,
+      "archive_footer": 74,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_075.png",
+      "sha256": "27fa9fe83d8dd418cd33db48bdb642eacd7e415613ac1b173bd14b959285c501"
+    },
+    {
+      "pdf_page": 76,
+      "archive_footer": 75,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_076.png",
+      "sha256": "4e85e454104087480fad6043acab092abcd4cb2b0a5b4edab9c33ef933c508d5"
+    },
+    {
+      "pdf_page": 77,
+      "archive_footer": 76,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_077.png",
+      "sha256": "f9b9a8ea2160c350bacd5bd295192c888db950d90b881edbe9c1171e7b3cb9a4"
+    },
+    {
+      "pdf_page": 78,
+      "archive_footer": 77,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_078.png",
+      "sha256": "f0f433163d09e7c47898fce38553e7df5f8d5cc4df92b8a0c2497e03ec6a45f7"
+    },
+    {
+      "pdf_page": 79,
+      "archive_footer": 78,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_079.png",
+      "sha256": "ea790d3278d3beb0ef780db102ac3ecd68875d4ce26d1e4871302945779959ad"
+    },
+    {
+      "pdf_page": 80,
+      "archive_footer": 79,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_080.png",
+      "sha256": "249c40f8c6518c5149808e5f1e9668efb144135bb49f1a4d3fcab1f2e2533b0e"
+    },
+    {
+      "pdf_page": 81,
+      "archive_footer": 80,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_081.png",
+      "sha256": "6e6bff90f9574b1d485fc8ad7d613b5c4bf62140886f4587d45fe62ab48f333f"
+    },
+    {
+      "pdf_page": 82,
+      "archive_footer": 81,
+      "image": "/tmp/paper5_source_audit/primary/Grothendieck67/pdf_page_082.png",
+      "sha256": "e660180991016527329874b117bcfe9c2db8819b0b9171c03a4964262209e812"
+    }
+  ],
+  "reviewer": "/root/trace_source_audit",
+  "all_23_rendered_pages_directly_viewed": true,
+  "reviewed_utc": "2026-12-07T03:10:24.971278+00:00",
+  "notes": {
+    "55-61": "Holomorphic away from seam, reflection, bank regularity and tentative cutting/welding category; revised hypotheses and crossed-out formulations are visible. No unrestricted welding theorem is being sourced.",
+    "65-68": "Canonical metric/boundary circle-action matching, admissibility question, proposed projection and cap dependence; physical68 has a conjecture.",
+    "71-73": "Slit prime-end bank parametrization and converse for rectifiable homeomorphism, with no supplied definition of that adjective; target limits its obstruction to graph rectifiability.",
+    "74-78": "Compact capped normalization, nonzero tangent tensor, moduli diagram, questioned isomorphism and reciprocal conormal; physical77 has a handwritten dimension expression whose doubtful digit is not used by target.",
+    "79-82": "Seam versus geodesic representative and radius variation question; proposed Teichmuller behavior remains a question/conjectural discussion."
+  }
+}

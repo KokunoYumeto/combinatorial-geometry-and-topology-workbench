@@ -1,0 +1,194 @@
+{
+  "task": "Final direct visual inspection of paper 5, pages 1–9",
+  "observer": "/root/paper5_blind_plumbing",
+  "inspection_started_utc": "2026-12-07T03:40:14Z",
+  "inspection_completed_utc": "2026-12-07T03:42:16.532136+00:00",
+  "status": "PASS",
+  "pdf": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.pdf",
+    "sha256": "5693159a58aa18937951123f7cf01a89ca4f79c7867f3f8241a30ed21c3596a3",
+    "bytes": 423973,
+    "pages_reported_by_parent": 18,
+    "hash_verified_from_bytes": true
+  },
+  "source": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+    "sha256": "cb034b44c836cf7c56cbd07dd67797431f9ab36dbfa2e33fe350d02465fbe4ac",
+    "hash_verified_from_bytes": true,
+    "content_not_reread_for_this_visual_pass": true,
+    "edited": false
+  },
+  "render_manifest": {
+    "path": "/tmp/paper5_final_pages_v3/manifest.json",
+    "sha256": "76a7b36be88c5877f4fb202e3c8877103e10923d5846ec71cbe3df8fb6df5418",
+    "pdf_hash_matches": true
+  },
+  "inspection_method": "Each supplied replacement PNG was opened directly with view_image in a separate call and visually inspected. All nine image hashes were then recomputed from bytes and matched to the replacement manifest. The PDF hash was independently recomputed from bytes.",
+  "superseded_render_handling": "The earlier manifest at /tmp/paper5_final_pages/manifest.json was read before the parent paused inspection. Its attempted image batch had truncated output and supplied no usable observations; no observations from it were transferred into this review.",
+  "scope": "Direct visual layout, readability, and mathematical-glyph inspection of pages 1–9 of the replacement final PDF. The parent is inspecting pages 10–18. This record does not rerun or replace the separate mathematical proof audit.",
+  "build_status_reported_by_parent": {
+    "successful_passes": 3,
+    "undefined_references": 0,
+    "max_overfull_hbox_pt": 1.46649,
+    "independently_reread_build_log_in_this_pass": false
+  },
+  "pages": [
+    {
+      "page": 1,
+      "image_path": "/tmp/paper5_final_pages_v3/page_01.png",
+      "image_sha256": "43d92edd942918dd153228686ba445179763eb7dd171fd2f77fad5457eade0b9",
+      "manifest_hash_matches": true,
+      "image_bytes": 211839,
+      "image_dimensions_pixels": [
+        953,
+        1348
+      ],
+      "directly_visually_inspected": true,
+      "topic": "Title, abstract, Section 1 opening, equation (1), attribution footnote",
+      "observation": "The two-line title, date, and abstract are readable and separated cleanly. The opening section, square-root boundary-length formula, numbered equation, reference marker, footnote rule, full footnote text, and page number are visible. No clipping, overlap, missing glyph, or substantive spacing issue is visible.",
+      "substantive_layout_or_glyph_issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 2,
+      "image_path": "/tmp/paper5_final_pages_v3/page_02.png",
+      "image_sha256": "9d2e4c281c19705d7ef0ff426e6e518bad6b3d0927435d77bdfff4112c343075",
+      "manifest_hash_matches": true,
+      "image_bytes": 178036,
+      "image_dimensions_pixels": [
+        953,
+        1348
+      ],
+      "directly_visually_inspected": true,
+      "topic": "Canonical coordinates, Definition 1.1, radius image, Theorem A opening",
+      "observation": "Equations (2)–(7), superscripts, subscripts, product and supremum symbols, and the wide support-function display render clearly. Equation numbers remain separate from the formulas. Theorem A begins with its map and displayed isomorphism; its continuation on page 3 is readable. No substantive layout or glyph issue is visible.",
+      "substantive_layout_or_glyph_issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 3,
+      "image_path": "/tmp/paper5_final_pages_v3/page_03.png",
+      "image_sha256": "0c9c7ecc35b43fa01901a86b3ca1bde9f8ff6bac5f64687ff06154ec44ad3a4d",
+      "manifest_hash_matches": true,
+      "image_bytes": 214608,
+      "image_dimensions_pixels": [
+        953,
+        1348
+      ],
+      "directly_visually_inspected": true,
+      "topic": "Theorem A continuation and Theorems B/C",
+      "observation": "The product/intersection display and italic theorem text are readable. The cubic formula (9), canonical cap coefficient, and formula (10) have clear brackets, fractions, powers, and indices. Theorem C and its explanatory paragraph fit above the footer. No clipping or collision is visible.",
+      "substantive_layout_or_glyph_issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 4,
+      "image_path": "/tmp/paper5_final_pages_v3/page_04.png",
+      "image_sha256": "b0ea0bc55eb66810f7a62cf8baa739eaa433afcfa857b744ecfbd8956fb1d13f",
+      "manifest_hash_matches": true,
+      "image_bytes": 277591,
+      "image_dimensions_pixels": [
+        953,
+        1348
+      ],
+      "directly_visually_inspected": true,
+      "topic": "Credit, known inputs, and scope; proof overview",
+      "observation": "The Yamada credit and the complete revised Erbin sentence are directly readable. The sentence explicitly names ξ as Erbin’s component coordinate, then displays z=1−ξ, t=q/b², β₁=β₂=1/4, and Λ=1/Z=t/(1+t/4)². The preceding exact formula Z(q)=(q+4b²)²/(16b²q) renders correctly. Citation markers, quotation marks, Greek letters, and superscripts are clear. The proof overview continues naturally on page 5; no substantive layout issue is visible.",
+      "substantive_layout_or_glyph_issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 5,
+      "image_path": "/tmp/paper5_final_pages_v3/page_05.png",
+      "image_sha256": "3a82b743a8e939c51db8d6872cc332db101c6a45fa88d4c3d4602a955734bb06",
+      "manifest_hash_matches": true,
+      "image_bytes": 175697,
+      "image_dimensions_pixels": [
+        953,
+        1348
+      ],
+      "directly_visually_inspected": true,
+      "topic": "Section 2, radius inputs, Lemma 2.1, Proposition 2.2 opening",
+      "observation": "The section heading, recession-limit formula (11), lemma and proposition headings, proof endings, and affine-slice formulas are readable. Transposes, set indices, inequalities, and equation (12) render clearly. Equation (12) and the page number have separate space at the bottom. No substantive issue is visible.",
+      "substantive_layout_or_glyph_issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 6,
+      "image_path": "/tmp/paper5_final_pages_v3/page_06.png",
+      "image_sha256": "9aad7b8704c611ee56eb60990adfe0edf58e693371a1bff8082b652cdbfa856b",
+      "manifest_hash_matches": true,
+      "image_bytes": 237760,
+      "image_dimensions_pixels": [
+        953,
+        1348
+      ],
+      "directly_visually_inspected": true,
+      "topic": "Proposition 2.2 proof and proof of Theorem A",
+      "observation": "The recession formula (13), normalized sequence display, derivative formula, and Hessian symbols render clearly. The longer proof paragraphs, displayed sums, and proof-ending squares remain within the text block. The final quotient discussion fits above the footer without clipping or overlap.",
+      "substantive_layout_or_glyph_issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 7,
+      "image_path": "/tmp/paper5_final_pages_v3/page_07.png",
+      "image_sha256": "0c4ecf0e9da13799bc85773b0d6f5bafc037eac6083d3806ad5dc913f50e8637",
+      "manifest_hash_matches": true,
+      "image_bytes": 245781,
+      "image_dimensions_pixels": [
+        953,
+        1348
+      ],
+      "directly_visually_inspected": true,
+      "topic": "Corollary 2.3, Section 3, Proposition 3.1, Lemma 3.2 statement",
+      "observation": "The dimension display, section heading, exact-plumbing proposition, and complete lemma statement are readable. The tensor-transformation display is clearly spaced and its prime, derivative, tensor-product, and subscript glyphs are visible. Lemma 3.2 has a complete statement at the page bottom, with the proof beginning on page 8. No substantive issue is visible.",
+      "substantive_layout_or_glyph_issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 8,
+      "image_path": "/tmp/paper5_final_pages_v3/page_08.png",
+      "image_sha256": "9208714dcdf5ff4b4f12d40c8cc17faa7671d9f69181bf50c6ada93bc0755423",
+      "manifest_hash_matches": true,
+      "image_bytes": 242331,
+      "image_dimensions_pixels": [
+        953,
+        1348
+      ],
+      "directly_visually_inspected": true,
+      "topic": "Lemma 3.2 proof; Lemma 3.3 and pole-order proof",
+      "observation": "The node-coordinate display, cohomology notation, normalized-coordinate ratio (14), and two-line Laurent expansion (15) render clearly. The order estimates beside (15) and its number do not collide. Greek ζ and η, inverse powers, and subscripts are readable. The final proof paragraph continues on page 9; no clipping or missing glyph is visible.",
+      "substantive_layout_or_glyph_issues": [],
+      "verdict": "PASS"
+    },
+    {
+      "page": 9,
+      "image_path": "/tmp/paper5_final_pages_v3/page_09.png",
+      "image_sha256": "a999fdad74a559c9f9b0c043ad198491c49a1463483f1c8b8fa39c63f02c95db",
+      "manifest_hash_matches": true,
+      "image_bytes": 166103,
+      "image_dimensions_pixels": [
+        953,
+        1348
+      ],
+      "directly_visually_inspected": true,
+      "topic": "Lemma 3.3 conclusion and cubic calculation for Theorem B",
+      "observation": "The inverse-jet block (16), matching equations (17), solved coefficients (18), and marked-point evaluations (19) are legible, with coherent alignment and separated equation numbers. Long polynomial expressions stay within the visible text block. The final cubic coefficient and proof-ending square render clearly above the footer. No substantive layout or glyph issue is visible.",
+      "substantive_layout_or_glyph_issues": [],
+      "verdict": "PASS"
+    }
+  ],
+  "issues": [],
+  "source_or_layout_edits_made": false,
+  "uninspected_pages_by_this_agent": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ]
+}

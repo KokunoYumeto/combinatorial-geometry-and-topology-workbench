@@ -1,0 +1,107 @@
+{
+  "time_utc": "2026-12-07T03:07:41.046234+00:00",
+  "model": "GPT-6 Astra (OpenAI); reasoning effort not exposed by runtime",
+  "scope": "source-informed exact identities; not a convergence or isotopy proof",
+  "python": "3.12.16",
+  "sympy": "1.14.0",
+  "generic_cubic": "(64*beta_1*beta_2 - 20*beta_1 - 20*beta_2 + 9)/16",
+  "cap_cubic": "(11*lambda_1**2*lambda_2**2 + 44*lambda_1**2 + 44*lambda_2**2 + 177)/(64*(lambda_1**2 + 4)*(lambda_2**2 + 4))",
+  "D_coefficients": {
+    "1": "t*(64*beta_1*beta_2*t**2 - 28*beta_1*t**2 - 28*beta_2*t**2 + 13*t**2 + 8*t + 16)/16",
+    "2": "t**2*(6*beta_1*t - 3*t - 2)/4",
+    "3": "-t**3*(2*beta_1 - 1)/2"
+  },
+  "chart_one_at_one": "t**2*(1/4 - beta_2/2) + t/2 + 1",
+  "chart_two_at_one": "4*beta_1*beta_2*t**3 - 5*beta_1*t**3/4 - 7*beta_2*t**3/4 + 9*t**3/16 + t",
+  "examples": {
+    "polish": {
+      "epsilon": "1/10",
+      "t0": "9/11",
+      "crossratio": "1120*(154*t - 1707)*(220*t + 1707)/(323761*(11*t - 120)*(11*t + 84))",
+      "derivative": "1995840*(11*t - 9)*(11*t + 1138)/(323761*(11*t - 120)**2*(11*t + 84)**2)",
+      "second_derivative_at_t0": "271040/371353867",
+      "derivative_at_zero": "-99/159320",
+      "roots": {
+        "zero": [
+          "-1707/220",
+          "1707/154"
+        ],
+        "pole": [
+          "-84/11",
+          "120/11"
+        ],
+        "one": [
+          "0",
+          "20484/12419"
+        ],
+        "critical": [
+          "-1138/11",
+          "9/11"
+        ]
+      }
+    },
+    "run2": {
+      "epsilon": "1/100",
+      "t0": "99/101",
+      "crossratio": "1120*(1414*t - 18777)*(2020*t + 18777)/(323761*(101*t - 1320)*(101*t + 924))",
+      "derivative": "201579840*(101*t - 99)*(101*t + 12518)/(323761*(101*t - 1320)**2*(101*t + 924)**2)",
+      "second_derivative_at_t0": "22850240/44933817907",
+      "derivative_at_zero": "-909/1752520",
+      "roots": {
+        "zero": [
+          "-18777/2020",
+          "18777/1414"
+        ],
+        "pole": [
+          "-924/101",
+          "1320/101"
+        ],
+        "one": [
+          "0",
+          "225324/114029"
+        ],
+        "critical": [
+          "-12518/101",
+          "99/101"
+        ]
+      }
+    }
+  },
+  "checks": {
+    "generic_linear": true,
+    "generic_quadratic": true,
+    "generic_cubic": true,
+    "higher_germs_absent": true,
+    "first_laurent_coefficient": true,
+    "second_laurent_coefficient": true,
+    "third_laurent_coefficient": true,
+    "first_chart_constant": true,
+    "cap_specialization": true,
+    "strict_coefficient_gap": true,
+    "polish_nonzero_parameter": true,
+    "polish_phi_injective_radius": true,
+    "polish_marks_in_retained_first_piece": true,
+    "polish_external_mark_outside": true,
+    "polish_critical": true,
+    "polish_simple": true,
+    "polish_smoothing_unramified": true,
+    "polish_zeros_outside": true,
+    "polish_poles_outside": true,
+    "polish_one_only_at_zero": true,
+    "run2_nonzero_parameter": true,
+    "run2_phi_injective_radius": true,
+    "run2_marks_in_retained_first_piece": true,
+    "run2_external_mark_outside": true,
+    "run2_critical": true,
+    "run2_simple": true,
+    "run2_smoothing_unramified": true,
+    "run2_zeros_outside": true,
+    "run2_poles_outside": true,
+    "run2_one_only_at_zero": true,
+    "polish_second_derivative": true,
+    "run2_second_derivative": true
+  },
+  "check_count": 32,
+  "seconds": 0.5183854360002442,
+  "program_sha256": "863da2a00cc2a67fee2d880ad552ac858f5a1c089aae0a9abc731888df440bc2"
+}

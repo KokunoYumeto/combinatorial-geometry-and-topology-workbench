@@ -1,0 +1,244 @@
+{
+  "schema": "blind-mathematical-reproof-receipt/v1",
+  "agent": "/root/paper5_blind_fibers",
+  "theorem": "Paper 05_2612.00028v2, Theorem A (All toric fibers)",
+  "status": "complete independent reconstruction frozen before target-proof comparison",
+  "frozen_at_utc": "2026-12-07T03:13:23.577402+00:00",
+  "first_recorded_clock_utc": "2026-12-07T03:03:33Z",
+  "timestamp_precision_note": "The first packet and background reads preceded the first recorded clock. Exact earlier tool-call timestamps were not exposed and are not invented.",
+  "proof": {
+    "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/BLIND_FIBERS_REPROOF.md",
+    "sha256": "0cd126d3b96181cab32ae648d8032b608ef37e6213193f83d60a3e4130a6be2e",
+    "bytes": 32550,
+    "lines": 626
+  },
+  "statement_packet": {
+    "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/STATEMENT_ONLY_PACKET.tex",
+    "sha256": "be52ace724c296ab1a5d72f5b07e15ee613b3cf3b24d50801995e1c12e2a3c08",
+    "read_scope": "entire statement-only packet; definitions and Theorems A/B/C, no target proofs"
+  },
+  "permitted_background": [
+    {
+      "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex",
+      "sha256": "dcb338322bbdaa79caf9971769015129542f56f82626d013c8f9075fc36706b0",
+      "source_role": "previously audited distinct paper; expressly authorized by parent",
+      "read_scope": "whole file requested once with truncated tool output, then named statements and ranges read",
+      "graph_discussion_exposed": true,
+      "graph_theorem_used_as_premise": false
+    }
+  ],
+  "background_statements_used": [
+    {
+      "source": "R2",
+      "locator": "thm-radius-domain (Theorem A)",
+      "statement": "H is finite and continuous on the closed nonnegative cone. K is nonempty, open, convex, and downward closed. F maps the positive orthant real analytically and diffeomorphically to K; DF is symmetric positive definite and F is the gradient of a strictly convex real-analytic potential. K is exactly the logarithmic radius set of systems of pairwise disjoint closed analytic disks avoiding the other marked points."
+    },
+    {
+      "source": "R2",
+      "locator": "lem-radius-support-continuity",
+      "statement": "H is finite, convex, positively homogeneous, and continuous on the entire closed nonnegative cone, with H(0)=0."
+    },
+    {
+      "source": "R2",
+      "locator": "lem-radius-cover; lem-radius-collar",
+      "statement": "There are finite upper logarithmic-radius bounds U_h, and F_h(s) <= U_h - arctan(csch(pi*sqrt(s_h)))/sqrt(s_h). Thus F_h tends to minus infinity as its own s_h tends to zero, uniformly in all other coordinates."
+    },
+    {
+      "source": "R2",
+      "locator": "prop-radius-defect; thm-radius-domain",
+      "statement": "For each active vertex, 0 < H_v(s_v) - s_v dot F_v(s_v) <= kappa_v."
+    },
+    {
+      "source": "R2",
+      "locator": "lem-radius-regularity; marked-normalization extension in graph proof, source lines 1056-1060",
+      "statement": "The cap coordinates, cap radii, and analytic boundaries vary real analytically on the active stratum, and the same local analytic construction varies with the marked Teichmueller parameters."
+    }
+  ],
+  "jenkins_strebel_scope": {
+    "used": false,
+    "corrected_background_scope_acknowledged": "Unique differential whose characteristic domains are exactly the prescribed punctured disks at positive-weight marks; no unrestricted uniqueness invoked."
+  },
+  "exposure_log": [
+    {
+      "ordinal": 1,
+      "kind": "textual file read",
+      "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/STATEMENT_ONLY_PACKET.tex",
+      "command": "cat the statement-only packet",
+      "time_bound": "before 2026-12-07T03:03:33Z",
+      "target_proof_exposed": false
+    },
+    {
+      "ordinal": 2,
+      "kind": "textual file read",
+      "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex",
+      "command": "cat the expressly allowed R2 manuscript; output truncated",
+      "time_bound": "before 2026-12-07T03:03:33Z",
+      "target_proof_exposed": false
+    },
+    {
+      "ordinal": 3,
+      "kind": "restricted search",
+      "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex",
+      "command": "rg -n for named component lemmas and support/defect/collar labels, restricted to this one allowed file",
+      "time_bound": "at or before first recorded clock 2026-12-07T03:03:33Z",
+      "target_proof_exposed": false
+    },
+    {
+      "ordinal": 4,
+      "kind": "restricted range read",
+      "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex",
+      "command": "sed -n '349,405p;591,600p;644,719p;723,733p;834,857p'",
+      "time_bound": "after 2026-12-07T03:03:33Z and before 2026-12-07T03:06:14.699262+00:00",
+      "target_proof_exposed": false
+    },
+    {
+      "ordinal": 5,
+      "kind": "restricted range read",
+      "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex",
+      "command": "sed -n '1055,1064p'",
+      "time_bound": "at or before 2026-12-07T03:06:14.699262+00:00",
+      "target_proof_exposed": false
+    },
+    {
+      "ordinal": 6,
+      "kind": "source-hash read",
+      "paths": [
+        "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/STATEMENT_ONLY_PACKET.tex",
+        "COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex"
+      ],
+      "recorded_at_utc": "2026-12-07T03:06:14.699262+00:00",
+      "target_proof_exposed": false
+    },
+    {
+      "ordinal": 7,
+      "kind": "parent coordination message",
+      "content": "Request to cover empty sets, loop flags, exact frame transitions, and an actual finite signed-action quotient; no target-proof details supplied.",
+      "timestamp": "not separately captured",
+      "target_proof_exposed": false
+    },
+    {
+      "ordinal": 8,
+      "kind": "own-draft review and exact rational algebra check",
+      "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/BLIND_FIBERS_REPROOF.md",
+      "recorded_at_utc": "2026-12-07T03:12:44.196954+00:00",
+      "target_proof_exposed": false
+    },
+    {
+      "ordinal": 9,
+      "kind": "freeze hash read",
+      "paths": [
+        "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/BLIND_FIBERS_REPROOF.md",
+        "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/STATEMENT_ONLY_PACKET.tex",
+        "COMPLEXITY_JOINT/PART_A/AUDIT/papers/02_2612.00008v2/next_version/canonical_caps_conformal_radii.tex"
+      ],
+      "recorded_at_utc": "2026-12-07T03:13:23.577402+00:00",
+      "target_proof_exposed": false
+    }
+  ],
+  "external_searches": [],
+  "target_proof_access_before_freeze": false,
+  "prior_target_review_access_before_freeze": false,
+  "other_agent_proof_access_before_freeze": false,
+  "target_manuscript_edits": [],
+  "proof_obligations": [
+    {
+      "claim": "finite-dimensional linear algebra and all empty/loop cases",
+      "proof_sections": [
+        2
+      ]
+    },
+    {
+      "claim": "exact support and PK=V_rad",
+      "proof_sections": [
+        3
+      ]
+    },
+    {
+      "claim": "existence and uniqueness for every prescribed d",
+      "proof_sections": [
+        4
+      ]
+    },
+    {
+      "claim": "global real-analytic product and numerical tensor/radius target",
+      "proof_sections": [
+        5
+      ]
+    },
+    {
+      "claim": "nonempty relatively open convex cap-logarithm fibers, dimension |E|, exact conversion to squared-length differences",
+      "proof_sections": [
+        5
+      ]
+    },
+    {
+      "claim": "zero section equals simultaneous equal-length geodesic sewing",
+      "proof_sections": [
+        6
+      ]
+    },
+    {
+      "claim": "fiber-preserving strong deformation retraction",
+      "proof_sections": [
+        7
+      ]
+    },
+    {
+      "claim": "real-analytic local normalization variation",
+      "proof_sections": [
+        8
+      ]
+    },
+    {
+      "claim": "exact tangent-frame transitions",
+      "proof_sections": [
+        9
+      ]
+    },
+    {
+      "claim": "orientation and relabelling equivariance; finite-stabilizer vector orbibundle and actual coarse-fiber quotient",
+      "proof_sections": [
+        10
+      ]
+    }
+  ],
+  "adversarial_checks": {
+    "proof_section": 11,
+    "count": 18,
+    "result": "all resolved in the written proof; no additional unproved geometric premise introduced"
+  },
+  "supplementary_computation": {
+    "checked_at_utc": "2026-12-07T03:12:44.196954+00:00",
+    "arithmetic": "exact fractions from Python standard library",
+    "edge_counts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "leg_counts": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "configurations": 35,
+    "vectors": 245,
+    "checks": [
+      "s=P^T x+(1/2)D^T d",
+      "z=J y+(1/2)D^T Dz",
+      "branch exchange fixes P and negates D",
+      "empty coordinate arrays"
+    ],
+    "role": "finite algebra corroboration; the written argument proves arbitrary cardinalities"
+  },
+  "comparison_phase": {
+    "status": "awaiting root instruction after freeze",
+    "target_proof_read": false,
+    "must_preserve_frozen_proof_and_receipt": true
+  }
+}

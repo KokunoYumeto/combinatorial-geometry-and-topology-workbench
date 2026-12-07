@@ -1,0 +1,190 @@
+{
+  "agent": "/root/paper5_blind_plumbing",
+  "cap_source_check": {
+    "additional_local_version_extent": "Coefficient-location keyword scan and lines 640-710",
+    "additional_local_version_read": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/88_2612.00005v3/source/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+    "additional_local_version_sha256": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f",
+    "exact_cited_version_url": "https://hexagonmath.org/pdf/2612.00005v1",
+    "locator": "Proposition 5.1, PDF page 6, printed page 6",
+    "version_page_metadata_note": "Version page overview contains later title/abstract; exact v1 PDF contains the cited original title and proposition",
+    "web_reference": "turn922874114view0"
+  },
+  "comparison_authorized_by_parent": true,
+  "comparison_exposure": [
+    "Target source keyword-location scan, then lines 261-428 and 587-620",
+    "All three checks/original programs",
+    "Target lines 428-479 and later statement lines 119-150",
+    "Filename-only source inventory to locate the CapRigidity input",
+    "Grauert-correction search returned primary correction and an incidental target metadata snippet, all after freeze",
+    "CapRigidity version page, exact v1 PDF, and specified local v3 coefficient range",
+    "Original replay receipt and all three actual stdout files",
+    "Parent comments on code scope and its own read of this frozen proof; no other agent mathematical reconstruction was read"
+  ],
+  "comparison_report": {
+    "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/SOURCE_PLUMBING_ISOTOPY_COMPARISON.md",
+    "sha256": "81e82010a12d4eb81dd5079815390308563ff075278a204c00a637e17058f3ec"
+  },
+  "comparison_start_clock_utc": "2026-12-07T03:14:55Z",
+  "completed_utc": "2026-12-07T03:21:28.828561+00:00",
+  "exact_gap": {
+    "difference": "(8*b^2+7)/(12800*(b^2+4))",
+    "difference_above_source_bound": "25*b^2/(51200*(b^2+4))",
+    "source_bound": "7/51200"
+  },
+  "exact_mappings": {
+    "A0": "A_0(t) = sum_{k>=1} a_{k,0} t^k",
+    "Am": "A_m(t) = sum_{k>=m+1} a_{k,m} t^k for m>=1",
+    "Bm": "B_m(t) = sum_{n>=m} b_{n,m} t^n for m>=1",
+    "cap_germ": "g=w/kappa=r*w; a=b_cap and beta=c_cap",
+    "cap_projective_parameters": "(A0,A1,Ainfinity)=(A,1/2,1/2), A=(1+lambda^2)/2",
+    "component_swap": "Swap component charts and (x,y)->(y,x), accompanied by exchanging the two marking pairs; normalized coordinate changes by u->Lambda/u, preserving the fourth cross-ratio",
+    "fixed_surface_map": "Core identifications after geodesic tensor equality preserve w_plus*w_minus=t_star/rho and descend, with descending inverse maps, to the excluded labelled biholomorphism",
+    "meromorphic_section": "Z_t = F_t by identical two independent normalizations",
+    "phase_choice_relation": "Both phase rules choose from U={c in S1: H(rho*c)!=0}; equality of their selected phases is not asserted",
+    "unequal_length_parameter": "source b equals frozen alpha"
+  },
+  "frozen_files_preserved": {
+    "BLIND_PLUMBING_ISOTOPY_CHECK.py": "7fa3ff3a4d3782c4c09195f0401d7dc2c63a095497239ac1a923d746c73d841d",
+    "BLIND_PLUMBING_ISOTOPY_CHECK.stdout.txt": "4bc903cda1d3bf5afe2b8e424add06aec9c7163089978eeb34f55922ac117426",
+    "BLIND_PLUMBING_ISOTOPY_FREEZE.sha256": "8eca653ca2ca19b191d38a8ec5c56a3064102f40a26f4656c84650153b469d59",
+    "BLIND_PLUMBING_ISOTOPY_RECEIPT.json": "e0e3d3853e4d0dfd4481625a34f939b136f2187b7bf6a4a86c922ffc52a69b16",
+    "BLIND_PLUMBING_ISOTOPY_REPROOF.md": "7973cf69022baf5f37dc3a8e68c4bb8eb4f4511e22ceb1975d5267426163e5bd"
+  },
+  "frozen_hashes_reverified_unchanged": true,
+  "grauert_correction_check": {
+    "applied_theorem": "Section 7 subsection 6, Satz 5, p.64, constant cohomology",
+    "read_extent": "Full three-page PDF including cover",
+    "specific_section_7_correction": "Satz 2 exceptional base-change nonisomorphism locus need not be closed",
+    "url": "https://www.numdam.org/item/PMIHES_1963__16__35_0.pdf",
+    "verdict": "Source and frozen proof use the constant-cohomology theorem and make no corrected Satz 2 exceptional-locus assertion",
+    "web_reference": "turn810425984view1"
+  },
+  "independent_freeze_utc": "2026-12-07T03:14:26.514197Z",
+  "manuscript_changes": [],
+  "mathematical_faults": [],
+  "original_replay_receipt": {
+    "path": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/ORIGINAL_COMPUTATION_REPLAY.json",
+    "read_after_independent_freeze": true,
+    "sha256": "adbfc45b8405a6d3cbf4482ef2d9d51fbf0f5887b513a752532ab747fb0bb6b0"
+  },
+  "overall_verdict": "PASS for Theorems B/C and specified supporting results; no mathematical fault found",
+  "own_new_program_scope_clarification": {
+    "all_higher_jets": "Established mathematically by the complete finite coefficient-dependency argument",
+    "frozen_program_modified": false,
+    "last_program_execution": "The final initially empty-folder replay recorded in BLIND_PLUMBING_ISOTOPY_RECEIPT.json; no code change occurred afterwards",
+    "quartic_germ_control": "Retained fourth-germ symbols have zero derivative in cubic and nonzero polynomial derivatives in quartic",
+    "quintic_germ_control": "inverse_jet is called with order 4; fifth symbols are omitted by the proved order bound before the solve. Their printed zero derivatives are consequences of that truncation, not a separate retained-fifth cancellation experiment."
+  },
+  "paper": "05_2612.00028v2",
+  "programs": [
+    {
+      "modified": false,
+      "program": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/original/fork2_toric_check.py",
+      "program_sha256": "2dfb03d59e2baa593a168735de6ac8dd5e3643b0d19b124aca3b5e87cbde0dd5",
+      "rerun_during_comparison": false,
+      "scope": {
+        "cubic_relevant_dependency_indices": "parameter index n <= 2 and pole index m <= 3",
+        "has_final_residual_assertions": false,
+        "inspected_final_residuals": {
+          "canonical_substitution": "0",
+          "generic_cubic": "0"
+        },
+        "mechanism": "Recursive exact Laurent matching with both fourth and fifth germ symbols retained",
+        "verification": "Actual stdout inspected; zero exit status alone is not used as the residual test"
+      },
+      "stdout": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/fork2_toric_check.stdout.txt",
+      "stdout_sha256": "e94ccaab769937f59a1748c011e02a6932c6e5aad664c8c68373b0d7c1ed1425"
+    },
+    {
+      "modified": false,
+      "program": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/original/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic.py",
+      "program_sha256": "42722f5e8b20227aabb2325168502945ed1709696d955224a038c734a81611e3",
+      "rerun_during_comparison": false,
+      "scope": {
+        "current_lemma_4_1_gap": "7/51200",
+        "has_final_residual_assertions": true,
+        "mechanism": "Verified inverse jets through degree five, nine exact coefficient slots, unique symbolic solution, asserted absence of retained fourth/fifth symbols on both germs",
+        "verification": "All executable assertions passed in the unchanged recorded replay; actual stdout solution inspected"
+      },
+      "stdout": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/VOL_IV_B_COMBINATORIAL_independent_plumbing_cubic.stdout.txt",
+      "stdout_sha256": "d040241873fa2cd8d62602fc15593c070b6ddd0261a65f780b27d5f95bd89b04"
+    },
+    {
+      "modified": false,
+      "program": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/original/VOL_IV_B_COMBINATORIAL_plumbing_coefficients.py",
+      "program_sha256": "863da2a00cc2a67fee2d880ad552ac858f5a1c089aae0a9abc731888df440bc2",
+      "rerun_during_comparison": false,
+      "scope": {
+        "check_count": 32,
+        "has_final_residual_assertions": true,
+        "higher_germ_symbol_scope": "Fourth/fifth symbols of second germ only; first higher germ terms are omitted by the mathematical pole bound",
+        "mechanism": "Source-informed selected first-chart ansatz and expansion of second-germ inverse powers",
+        "named_gap_check": "31/369920 = (16/289-1/20)/64, a true arithmetic identity other than the current 7/51200 bound",
+        "other_checks": "Two explicit rational-function examples at parameters 9/11 and 99/101",
+        "output_directory_requirement": "Expected audits/conformal directory was prepared in the recorded unchanged replay",
+        "verification": "All 32 Boolean checks true; actual stdout inspected"
+      },
+      "stdout": "COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/checks/VOL_IV_B_COMBINATORIAL_plumbing_coefficients.stdout.txt",
+      "stdout_sha256": "6a9f6793522bcc9eb402d13beed9d30634a7eaa07ca981759d0653da7468e279"
+    }
+  ],
+  "schema": "post-freeze-source-comparison-v1",
+  "scope_limits": [
+    "This comparison does not assess Theorem A, the historical-credit claims, or the boundary-welding section",
+    "Finite program outputs establish listed algebraic identities after the analytic proof identifies their applicability"
+  ],
+  "source": {
+    "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/source/isotopic_cuts_canonical_tangent_tensors.tex",
+    "sha256": "1c3a949058d3e527989d4dea9a7b2c11389f452ee982964af44511a460c9434f"
+  },
+  "targeted_verdicts": [
+    {
+      "source_lines": "265-279",
+      "statement": "Proposition 3.1",
+      "status": "PASS",
+      "verification": "Explicit quotient identifications and exact tangent-frame pushforward; fixed-germ annulus maps have inverse maps"
+    },
+    {
+      "source_lines": "281-298",
+      "statement": "Lemma 3.2",
+      "status": "PASS",
+      "verification": "Proper xy=t family, flatness, central normalization sequence, constant h0=2/h1=0, Grauert base change, unique actual meromorphic section, nonzero denominator"
+    },
+    {
+      "source_lines": "300-315",
+      "statement": "Lemma 3.3",
+      "status": "PASS",
+      "verification": "Node function divisible by x; exact pole bounds and direct exponent count for omitted first-chart negative powers"
+    },
+    {
+      "source_lines": "317-359",
+      "statement": "Theorem B generic cubic",
+      "status": "PASS",
+      "verification": "All nine coefficients and all five printed triangular matching equations agree under the exact coefficient-index conversion"
+    },
+    {
+      "source_lines": "361-367",
+      "statement": "Theorem B canonical beta",
+      "status": "PASS",
+      "verification": "Exact relation to CapRigidity v1 Proposition 5.1 via g=w/kappa, A0=A, A1=Ainf=1/2, b_cap=1/2, c_cap=beta"
+    },
+    {
+      "source_lines": "378-406",
+      "statement": "Lemma 4.1",
+      "status": "PASS",
+      "verification": "Same radius-product choice, exact strictly positive coefficient gap, common analytic disk beyond the full circle, existent exact dyadic phase, actual toric fiber"
+    },
+    {
+      "source_lines": "408-426",
+      "statement": "Theorem C",
+      "status": "PASS",
+      "verification": "Two cuts on one fixed unequal fiber; geodesic toricity; equality of tensors forces explicit descended labelled biholomorphism to balanced fiber; contradiction"
+    },
+    {
+      "source_lines": "429-431",
+      "statement": "Example 4.2",
+      "status": "PASS",
+      "verification": "Radius pairs realized by r inverse; same tensor 1 and distinct labelled cut objects; no uncut-surface identity asserted"
+    }
+  ]
+}

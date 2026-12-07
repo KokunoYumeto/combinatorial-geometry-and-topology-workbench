@@ -1,0 +1,12 @@
+Python: 3.12.16
+SymPy: 1.14.0
+inverse_coordinate_residual: 0
+ordered_cross_ratio_residual: 0
+dlog_pullback_residual: 0
+swapped_pair_reciprocal_residual: 0
+adverse_swapped_pair_minus_target: -(L - 1)*(L + 1)/L
+kernel_regular_coefficient_residual: 0
+cubic_coefficient_dictionary_residual: 0
+regular_period_second_coefficient_residual: 0
+mobius_special_case_residual: 0
+PASS: all exact map identities; swapped-mark adverse control is nonzero.

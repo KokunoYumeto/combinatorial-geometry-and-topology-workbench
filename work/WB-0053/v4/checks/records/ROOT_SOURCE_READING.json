@@ -1,0 +1,27 @@
+{
+  "completed_utc": "2026-12-07T03:07:35.000996+00:00",
+  "source_sha256": "1c3a949058d3e527989d4dea9a7b2c11389f452ee982964af44511a460c9434f",
+  "lines": 692,
+  "actually_displayed_ranges": [
+    [
+      1,
+      155
+    ],
+    [
+      154,
+      320
+    ],
+    [
+      320,
+      500
+    ],
+    [
+      500,
+      692
+    ]
+  ],
+  "units": 41,
+  "named": 19,
+  "equations": 22,
+  "current_status": "Source-aware root proof check complete; independent reconstructions, citations and programs remain open."
+}

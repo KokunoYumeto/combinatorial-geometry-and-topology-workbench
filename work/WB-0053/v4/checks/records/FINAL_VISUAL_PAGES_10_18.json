@@ -1,0 +1,91 @@
+{
+  "reviewed_utc": "2026-12-07T03:41:58.939724+00:00",
+  "observer": "/root, GPT-6 Astra Pro, ChatGPT Work; exact effort selector not exposed",
+  "pdf_sha256": "5693159a58aa18937951123f7cf01a89ca4f79c7867f3f8241a30ed21c3596a3",
+  "source_sha256": "cb034b44c836cf7c56cbd07dd67797431f9ab36dbfa2e33fe350d02465fbe4ac",
+  "pages": [
+    {
+      "page": 10,
+      "path": "/tmp/paper5_final_pages_v3/page_10.png",
+      "sha256": "eed1f5610614abbbcf72be6737a3b630b238de9ff37c899bd9cef0ed1f543976",
+      "observer": "/root",
+      "observation": "Canonical coefficient substitution and all formulas20\u201322 readable; Section4, inverse-radius choice and positive gap fit with no collision.",
+      "verdict": "PASS: no substantive layout or glyph issue",
+      "directly_viewed": true
+    },
+    {
+      "page": 11,
+      "path": "/tmp/paper5_final_pages_v3/page_11.png",
+      "sha256": "d2db5d124b9bd6846f36df368dc47b33b75e6d938281fb56943116cf34f63a82",
+      "observer": "/root",
+      "observation": "Fixed-surface proof, Fermi metric and tensor inequality readable; Example4.2 and start of Section5/Proposition5.1 remain legible across the page break.",
+      "verdict": "PASS: no substantive layout or glyph issue",
+      "directly_viewed": true
+    },
+    {
+      "page": 12,
+      "path": "/tmp/paper5_final_pages_v3/page_12.png",
+      "sha256": "89ad614e2f304d0ae0f662b0b2243d96942ce5010b21552a76b2e3b4b6fa433a",
+      "observer": "/root",
+      "observation": "Analytic annulus formulas, new Radnell\u2013Schippers credit, full-cap equivalence and its complete proof render correctly; no clipping or unresolved citation.",
+      "verdict": "PASS: no substantive layout or glyph issue",
+      "directly_viewed": true
+    },
+    {
+      "page": 13,
+      "path": "/tmp/paper5_final_pages_v3/page_13.png",
+      "sha256": "61534083946fe14bb3812910925cc42d5514647ec8b775c32a34ded4404c6973",
+      "observer": "/root",
+      "observation": "Slope stabilizer matrix and punctured-disk quotient, compactification proof and Section6 start fit; integral at foot is complete.",
+      "verdict": "PASS: no substantive layout or glyph issue",
+      "directly_viewed": true
+    },
+    {
+      "page": 14,
+      "path": "/tmp/paper5_final_pages_v3/page_14.png",
+      "sha256": "59b009c9a5ed7876b3b7097224f2040e75ca1e0f35dc8f571911d137a1a8d17b",
+      "observer": "/root",
+      "observation": "Fubini/Cauchy\u2013Schwarz bound, inverse-AC inequalities and Cantor example render correctly; last C values continue coherently on next page.",
+      "verdict": "PASS: no substantive layout or glyph issue",
+      "directly_viewed": true
+    },
+    {
+      "page": 15,
+      "path": "/tmp/paper5_final_pages_v3/page_15.png",
+      "sha256": "9a71171b1d055cecc34a7fe447bc448cc83bf2eaf6fcf9e4d71b3bfca1789c70",
+      "observer": "/root",
+      "observation": "Interior Cantor discrepancy, folded power-map cases, Bishop/removability proof and section conclusion are legible, with complete symbols and references.",
+      "verdict": "PASS: no substantive layout or glyph issue",
+      "directly_viewed": true
+    },
+    {
+      "page": 16,
+      "path": "/tmp/paper5_final_pages_v3/page_16.png",
+      "sha256": "c9d7fbe83f21020fdcfa7fe59d03dd2fb2ab8070f29525cc19cde38946f78847",
+      "observer": "/root",
+      "observation": "Closing historical provenance and one new Version3 check sentence fit; CC0/records URL retained and legible; bibliography starts cleanly.",
+      "verdict": "PASS: no substantive layout or glyph issue",
+      "directly_viewed": true
+    },
+    {
+      "page": 17,
+      "path": "/tmp/paper5_final_pages_v3/page_17.png",
+      "sha256": "a09a530b4a5ec55973a885ea05bbbeef28d689e9d1062e1836ec6bc736412c91",
+      "observer": "/root",
+      "observation": "Erbin/Radnell\u2013Schippers entries and corrected RadiusDomain title/version URL render as intended; intervening bibliography and Stacks link have no clipping.",
+      "verdict": "PASS: no substantive layout or glyph issue",
+      "directly_viewed": true
+    },
+    {
+      "page": 18,
+      "path": "/tmp/paper5_final_pages_v3/page_18.png",
+      "sha256": "c6770015fe03c0632a84b9adc75df653df7ced7c1cf54d59c8ed5033fe64f3a4",
+      "observer": "/root",
+      "observation": "Yamada journal/DOI and locators and final Younsi entry render fully; remaining whitespace is ordinary final-bibliography pagination.",
+      "verdict": "PASS: no substantive layout or glyph issue",
+      "directly_viewed": true
+    }
+  ],
+  "coverage": "All final pages10\u201318 directly viewed. Pages1\u20139 assigned to the separate reader; not claimed here.",
+  "render_scale": 1.6
+}

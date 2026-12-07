@@ -1,0 +1,39 @@
+{
+  "utc": "2026-12-07T03:37:53.860223+00:00",
+  "source_sha256": "8858b2854762a8bc3986928d5e49184da201d35ebf156f3d88ff607d6af55bda",
+  "passes": [
+    {
+      "pass": 1,
+      "exit_code": 0
+    },
+    {
+      "pass": 2,
+      "exit_code": 0
+    },
+    {
+      "pass": 3,
+      "exit_code": 0
+    }
+  ],
+  "overfull_hbox_pt": [
+    1.46649
+  ],
+  "overfull_vbox_pt": [],
+  "undefined_reference_warnings": [],
+  "build_dir": "/tmp/complexity-paper-build-3aldb1l9",
+  "tex_environment": {
+    "recovery_used": true,
+    "cache": "/tmp/complexity_texmf",
+    "map_inputs": [
+      "/usr/share/texmf/fonts/map/dvips/lm/lm.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/cm.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/cmextra.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/latxfont.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/symbols.map"
+    ],
+    "recovery_note": "Existing format/database files were unavailable. Installed TeX sources are used directly.\n"
+  },
+  "build_gate_passed": true,
+  "pdf_sha256": "ee0437f0d75d06b107ba115d44bdb6b62ce89d58cccec77ab282ad402439b3ad",
+  "pdfinfo": "Title:           \nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.26\nCreationDate:    Mon Dec  7 04:37:50 2026 CET\nModDate:         Mon Dec  7 04:37:50 2026 CET\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           18\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       423622 bytes\nOptimized:       no\nPDF version:     1.7\n"
+}

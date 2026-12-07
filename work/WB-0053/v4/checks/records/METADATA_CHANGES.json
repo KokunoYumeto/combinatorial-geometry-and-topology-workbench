@@ -1,0 +1,199 @@
+{
+  "paper": "hexagon:2612.00028 prepared v3",
+  "candidate_source_sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+  "reviewer": "/root/trace_source_audit",
+  "created_utc": "2026-12-07T03:43:27.756190+00:00",
+  "original": {
+    "path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/05_2612.00028v2/records/SOURCES.tsv",
+    "bytes": 4524,
+    "sha256": "f51dae2c28cf681db444f942bb2f2881c50f35918819b7d7f5ce47e064f79e24",
+    "rows": 18
+  },
+  "updated": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/SOURCES.tsv",
+    "bytes": 6407,
+    "sha256": "afc9293488a716ae223e43d8b47ee1fad0b9abb55f48e5b8e39e54f6dced0560",
+    "rows": 22
+  },
+  "exact_changes": [
+    {
+      "id": "M01",
+      "kind": "credit and citation",
+      "action": "replace row fields",
+      "key": "RadiusDomain",
+      "changed_fields": [
+        "citation",
+        "address"
+      ],
+      "old": {
+        "key": "RadiusDomain",
+        "citation": "The radius domain and geodesic-gluing image in {Grothendieck}'s conformal surgery. Shapes and stratifications, II: combinatorial geometry and topology, conformal surgery, and his teaching, 2026. AI-produced paper, hexagon:2612.00008, Theorems A--C, Lemmas 3.1 and 4.3, Section 6 and Example 7.1. https://hexagonmath.org/2612.00008.",
+        "address": "https://hexagonmath.org/2612.00008",
+        "used": "cited in the paper",
+        "how_read": "see PROVENANCE.md, Citations"
+      },
+      "new": {
+        "key": "RadiusDomain",
+        "citation": "Canonical caps are determined by their conformal radii, which fill the strict support domain. Shapes and stratifications, II: combinatorial geometry and topology, conformal surgery, and his teaching, 2026. AI-produced paper, hexagon:2612.00008v2, Theorems A--C, Lemmas 3.1 and 4.3, Section 6 and Example 7.1. https://hexagonmath.org/2612.00008v2.",
+        "address": "https://hexagonmath.org/2612.00008v2",
+        "used": "cited in the paper",
+        "how_read": "see PROVENANCE.md, Citations"
+      },
+      "old_literal_row": "RadiusDomain\tThe radius domain and geodesic-gluing image in {Grothendieck}'s conformal surgery. Shapes and stratifications, II: combinatorial geometry and topology, conformal surgery, and his teaching, 2026. AI-produced paper, hexagon:2612.00008, Theorems A--C, Lemmas 3.1 and 4.3, Section 6 and Example 7.1. https://hexagonmath.org/2612.00008.\thttps://hexagonmath.org/2612.00008\tcited in the paper\tsee PROVENANCE.md, Citations\n",
+      "new_literal_row": "RadiusDomain\tCanonical caps are determined by their conformal radii, which fill the strict support domain. Shapes and stratifications, II: combinatorial geometry and topology, conformal surgery, and his teaching, 2026. AI-produced paper, hexagon:2612.00008v2, Theorems A--C, Lemmas 3.1 and 4.3, Section 6 and Example 7.1. https://hexagonmath.org/2612.00008v2.\thttps://hexagonmath.org/2612.00008v2\tcited in the paper\tsee PROVENANCE.md, Citations\n",
+      "reason": "S01: actual v2 title, identifier and URL; unchanged mathematical locators and original historical how_read field",
+      "basis": [
+        "SOURCE_AUDIT.md",
+        "FINAL_SOURCE_AND_HISTORY_CHECK.md"
+      ]
+    },
+    {
+      "id": "M02",
+      "kind": "credit and citation",
+      "action": "add row",
+      "key": "Erbin",
+      "old": null,
+      "new": {
+        "key": "Erbin",
+        "citation": "Harold Erbin. A cubic closed string field theory, 2026. arXiv:2611.14670v1, paragraph ``The asymmetric cubic vertex''. https://arxiv.org/abs/2611.14670v1.",
+        "address": "https://arxiv.org/abs/2611.14670v1",
+        "used": "cited in the paper",
+        "how_read": "Current primary TeX check: NOVELTY_SCOPE.md; separate source and marking-map check: NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md; final literal check: FINAL_SOURCE_AND_HISTORY_CHECK.md"
+      },
+      "old_literal_row": null,
+      "new_literal_row": "Erbin\tHarold Erbin. A cubic closed string field theory, 2026. arXiv:2611.14670v1, paragraph ``The asymmetric cubic vertex''. https://arxiv.org/abs/2611.14670v1.\thttps://arxiv.org/abs/2611.14670v1\tcited in the paper\tCurrent primary TeX check: NOVELTY_SCOPE.md; separate source and marking-map check: NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md; final literal check: FINAL_SOURCE_AND_HISTORY_CHECK.md\n",
+      "reason": "Metadata entry for newly adopted manuscript credit",
+      "basis": [
+        "NONAUTHOR_ERBIN_SPECIAL_CASE_CHECK.md",
+        "FINAL_SOURCE_AND_HISTORY_CHECK.md"
+      ]
+    },
+    {
+      "id": "M03",
+      "kind": "credit and citation",
+      "action": "add row",
+      "key": "RadnellSchippers",
+      "old": null,
+      "new": {
+        "key": "RadnellSchippers",
+        "citation": "David Radnell and Eric Schippers. Quasisymmetric sewing in rigged {Teichm\\\"uller} space. {\\em Communications in Contemporary Mathematics}, 8:481--534, 2006. arXiv:math-ph/0507031v2, Theorems 5.9 and 6.7. https://arxiv.org/abs/math-ph/0507031v2.",
+        "address": "https://arxiv.org/abs/math-ph/0507031v2",
+        "used": "cited in the paper",
+        "how_read": "Current primary reading by /root and /root/paper5_blind_fibers: ROOT_LITERATURE_COMPARISON_PROPOSAL.md and NONAUTHOR_LITERATURE_CREDIT_CHECK.md; final literal check: FINAL_SOURCE_AND_HISTORY_CHECK.md"
+      },
+      "old_literal_row": null,
+      "new_literal_row": "RadnellSchippers\tDavid Radnell and Eric Schippers. Quasisymmetric sewing in rigged {Teichm\\\"uller} space. {\\em Communications in Contemporary Mathematics}, 8:481--534, 2006. arXiv:math-ph/0507031v2, Theorems 5.9 and 6.7. https://arxiv.org/abs/math-ph/0507031v2.\thttps://arxiv.org/abs/math-ph/0507031v2\tcited in the paper\tCurrent primary reading by /root and /root/paper5_blind_fibers: ROOT_LITERATURE_COMPARISON_PROPOSAL.md and NONAUTHOR_LITERATURE_CREDIT_CHECK.md; final literal check: FINAL_SOURCE_AND_HISTORY_CHECK.md\n",
+      "reason": "Metadata entry for newly adopted manuscript credit",
+      "basis": [
+        "NONAUTHOR_LITERATURE_CREDIT_CHECK.md",
+        "FINAL_SOURCE_AND_HISTORY_CHECK.md"
+      ]
+    },
+    {
+      "id": "M04",
+      "kind": "credit and citation",
+      "action": "add row",
+      "key": "Yamada",
+      "old": null,
+      "new": {
+        "key": "Yamada",
+        "citation": "Akira Yamada. Precise variational formulas for abelian differentials. {\\em Kodai Mathematical Journal}, 3:114--143, 1980. Theorems 3--4, pp. 123--127; Example 1, pp. 140--142. https://doi.org/10.2996/kmj/1138036124.",
+        "address": "https://doi.org/10.2996/kmj/1138036124",
+        "used": "cited in the paper",
+        "how_read": "Current primary reading by /root and /root/paper5_blind_fibers: ROOT_LITERATURE_COMPARISON_PROPOSAL.md and NONAUTHOR_LITERATURE_CREDIT_CHECK.md; final literal check: FINAL_SOURCE_AND_HISTORY_CHECK.md"
+      },
+      "old_literal_row": null,
+      "new_literal_row": "Yamada\tAkira Yamada. Precise variational formulas for abelian differentials. {\\em Kodai Mathematical Journal}, 3:114--143, 1980. Theorems 3--4, pp. 123--127; Example 1, pp. 140--142. https://doi.org/10.2996/kmj/1138036124.\thttps://doi.org/10.2996/kmj/1138036124\tcited in the paper\tCurrent primary reading by /root and /root/paper5_blind_fibers: ROOT_LITERATURE_COMPARISON_PROPOSAL.md and NONAUTHOR_LITERATURE_CREDIT_CHECK.md; final literal check: FINAL_SOURCE_AND_HISTORY_CHECK.md\n",
+      "reason": "Metadata entry for newly adopted manuscript credit",
+      "basis": [
+        "NONAUTHOR_LITERATURE_CREDIT_CHECK.md",
+        "FINAL_SOURCE_AND_HISTORY_CHECK.md"
+      ]
+    },
+    {
+      "id": "M05",
+      "kind": "credit and citation",
+      "action": "add row",
+      "key": "HuNorton",
+      "old": null,
+      "new": {
+        "key": "HuNorton",
+        "citation": "Xuntao Hu and Chaya Norton. General variational formulas for Abelian differentials, 2018. arXiv:1706.05366v2, Theorem 3.3, equations (3.3) and (3.9), Remark 3.5 and \\S5.3. https://arxiv.org/abs/1706.05366v2.",
+        "address": "https://arxiv.org/abs/1706.05366v2",
+        "used": "cited in the paper",
+        "how_read": "Current versioned primary reading: HU_NORTON_LEAD_DISPOSITION.md; separate primary and exact-map check: NONAUTHOR_HU_NORTON_CHECK.md; final literal and metadata check: FINAL_HU_NORTON_SOURCE_DELTA.md"
+      },
+      "old_literal_row": null,
+      "new_literal_row": "HuNorton\tXuntao Hu and Chaya Norton. General variational formulas for Abelian differentials, 2018. arXiv:1706.05366v2, Theorem 3.3, equations (3.3) and (3.9), Remark 3.5 and \\S5.3. https://arxiv.org/abs/1706.05366v2.\thttps://arxiv.org/abs/1706.05366v2\tcited in the paper\tCurrent versioned primary reading: HU_NORTON_LEAD_DISPOSITION.md; separate primary and exact-map check: NONAUTHOR_HU_NORTON_CHECK.md; final literal and metadata check: FINAL_HU_NORTON_SOURCE_DELTA.md\n",
+      "reason": "Complete the previously identified Hu–Norton optional methods-credit lead with the actual v2 recursion and exact target-family comparison; grouped with Yamada in existing finding C1",
+      "finding_group_as_supplied_by_parent": "C1: Yamada and Hu–Norton expansion-method credit",
+      "basis": [
+        "HU_NORTON_LEAD_DISPOSITION.md",
+        "NONAUTHOR_HU_NORTON_CHECK.md",
+        "FINAL_HU_NORTON_SOURCE_DELTA.md"
+      ]
+    }
+  ],
+  "unchanged_rows": [
+    "Bishop1990",
+    "Bishop2007",
+    "CapRigidity",
+    "FarbMargalit",
+    "Grauert",
+    "GrauertCorrection",
+    "Grothendieck67",
+    "Hamilton",
+    "Hinich",
+    "HubbardKoch",
+    "Kra",
+    "Lind",
+    "LiontouNestoridis",
+    "MarshallRohde",
+    "Mondello",
+    "Stacks",
+    "Younsi"
+  ],
+  "unchanged_rows_byte_identical": true,
+  "unchanged_header_byte_identical": true,
+  "historical_provenance_note": "Original rows retain their historical how_read values, including RadiusDomain. Current reading evidence is separately linked by SOURCES_README.md and the final citation-use table. No original input file was edited.",
+  "candidate_history": [
+    {
+      "candidate_source_sha256": "cb034b44c836cf7c56cbd07dd67797431f9ab36dbfa2e33fe350d02465fbe4ac",
+      "state": "Pre-Hu–Norton source/metadata snapshot",
+      "metadata_snapshot": {
+        "SOURCES.tsv": {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/pre_hu_norton_metadata/SOURCES.tsv",
+          "bytes": 5936,
+          "sha256": "f82419cfee36d7cba3ec85e34e4b5295ac3461986f1ed90ca8b5d9db265f4f72"
+        },
+        "METADATA_CHANGES.json": {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/pre_hu_norton_metadata/METADATA_CHANGES.json",
+          "bytes": 8286,
+          "sha256": "69adb6185e66a2dc53d651fe13ae2fc9d4210c4f4661cf982b5060d8b915405f"
+        },
+        "SOURCES.diff": {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/pre_hu_norton_metadata/SOURCES.diff",
+          "bytes": 4925,
+          "sha256": "0b7f831d723c2c67a71557895374b5bac80a553aef15f6ea75f1ba214e164205"
+        },
+        "SOURCES_README.md": {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/pre_hu_norton_metadata/SOURCES_README.md",
+          "bytes": 2643,
+          "sha256": "5d3933edeb089153427485de9ca0de9b4f04c0d96409b158123ed327838f2241"
+        },
+        "SOURCE_USES_FINAL.tsv": {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/records/pre_hu_norton_metadata/SOURCE_USES_FINAL.tsv",
+          "bytes": 14905,
+          "sha256": "d6db503b95b39812cad522ee186a882a7ec16fac554deb518249325af38ab4c3"
+        }
+      }
+    }
+  ],
+  "updated_utc": "2026-12-07T04:03:25.546189+00:00",
+  "finding_groups_as_supplied_by_parent": {
+    "C1": [
+      "Yamada",
+      "HuNorton"
+    ]
+  }
+}

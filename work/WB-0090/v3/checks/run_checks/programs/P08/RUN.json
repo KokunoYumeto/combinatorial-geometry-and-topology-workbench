@@ -1,0 +1,138 @@
+{
+  "category": "metadata exporter or validator",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py --paper . --inventory VOL_IV_B_COMBINATORIAL_papers_formal_result_inventory.tsv",
+  "expected_outputs": [
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stdout",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P08/expected/P08.stdout.txt"
+    },
+    {
+      "comparison": "Recorded output; comparisons retain the original run scope.",
+      "generated": "stderr",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P08/expected/P08.stderr.txt"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_old_convolution_disposition.tsv",
+      "original_expected_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_old_convolution_disposition.tsv",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P08/expected/files/VOL_IV_B_COMBINATORIAL_papers_old_convolution_disposition.tsv"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "VOL_IV_B_COMBINATORIAL_papers_convolution_statements.tsv",
+      "original_expected_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_statements.tsv",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P08/expected/files/VOL_IV_B_COMBINATORIAL_papers_convolution_statements.tsv"
+    },
+    {
+      "comparison": "byte-identical",
+      "generated": "stdout",
+      "original_expected_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_statement_extraction.json",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P08/expected/files/stdout"
+    }
+  ],
+  "inputs": [
+    {
+      "exported_sha256": "beb7064a99c4476c1b8392f1a7babd920224a70c57d43586188a4274b54a205b",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "beb7064a99c4476c1b8392f1a7babd920224a70c57d43586188a4274b54a205b",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P08/inputs/VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py"
+    },
+    {
+      "exported_sha256": "b3f14b1d4caccb3c524ace5e5e3eb701265cfb0b60e567d71405abfa06d794d4",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "b3f14b1d4caccb3c524ace5e5e3eb701265cfb0b60e567d71405abfa06d794d4",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/paper/VOL_IV_B_COMBINATORIAL_papers_convolution_two_point.tex",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_convolution_two_point.tex",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_two_point.tex"
+    },
+    {
+      "exported_sha256": "fc36d36328e2e7923005561bfe3dafe906a0e1bfc25a4d9a0459d4914d39615a",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "fc36d36328e2e7923005561bfe3dafe906a0e1bfc25a4d9a0459d4914d39615a",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/paper/VOL_IV_B_COMBINATORIAL_papers_convolution_symmetry.tex",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_convolution_symmetry.tex",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_symmetry.tex"
+    },
+    {
+      "exported_sha256": "22128ce4a73c08a4362b520434e31e4bc5a53dbdb59dadd46de12883ee2e7703",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "22128ce4a73c08a4362b520434e31e4bc5a53dbdb59dadd46de12883ee2e7703",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/paper/VOL_IV_B_COMBINATORIAL_papers_convolution_core.tex",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_convolution_core.tex",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_core.tex"
+    },
+    {
+      "exported_sha256": "cc4286e97e835f0db14a2242b1993d7fe0df126a8b350fc8e5e916368f694f8b",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "cc4286e97e835f0db14a2242b1993d7fe0df126a8b350fc8e5e916368f694f8b",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/paper/VOL_IV_B_COMBINATORIAL_papers_convolution_chains.tex",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_convolution_chains.tex",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_chains.tex"
+    },
+    {
+      "exported_sha256": "098998c3c4d7bba13d399409d6507c3a154962f7e0a067f9bd48d2053e9a7331",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "098998c3c4d7bba13d399409d6507c3a154962f7e0a067f9bd48d2053e9a7331",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/paper/VOL_IV_B_COMBINATORIAL_papers_convolution_cosets.tex",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_convolution_cosets.tex",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_cosets.tex"
+    },
+    {
+      "exported_sha256": "a9a8176bb54d28d44182d18796251c00641126636d1dddfd17212204043aa857",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "a9a8176bb54d28d44182d18796251c00641126636d1dddfd17212204043aa857",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/paper/VOL_IV_B_COMBINATORIAL_papers_convolution_background.tex",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_convolution_background.tex",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_background.tex"
+    },
+    {
+      "exported_sha256": "45effc7cdd56cf3ded854205062392cd5ccd499ab26baab8f0a56cefcbf4caed",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "45effc7cdd56cf3ded854205062392cd5ccd499ab26baab8f0a56cefcbf4caed",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/paper/VOL_IV_B_COMBINATORIAL_papers_convolution_intervals.tex",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_convolution_intervals.tex",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_intervals.tex"
+    },
+    {
+      "exported_sha256": "4307ea598876e6402bbdb83556becedcb1dd781b5ce9eb56807d917e793cde2e",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "4307ea598876e6402bbdb83556becedcb1dd781b5ce9eb56807d917e793cde2e",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/paper/VOL_IV_B_COMBINATORIAL_papers_convolution_references.tex",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_convolution_references.tex",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_references.tex"
+    },
+    {
+      "exported_sha256": "db7539d897bec10be278edcab98b73a2efb3a6b458cc3c0e19540c8387522dc8",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "db7539d897bec10be278edcab98b73a2efb3a6b458cc3c0e19540c8387522dc8",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/records/VOL_IV_B_COMBINATORIAL_papers_convolution_label_numbers.tsv",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_convolution_label_numbers.tsv",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_convolution_label_numbers.tsv"
+    },
+    {
+      "exported_sha256": "8e4af5ac7098cd078f0de95664f462c869fb7ef95e403d7237959d3b8626f63b",
+      "metadata_redacted": false,
+      "recorded_input_sha256": "8e4af5ac7098cd078f0de95664f462c869fb7ef95e403d7237959d3b8626f63b",
+      "repository_path": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P08/inputs/VOL_IV_B_COMBINATORIAL_papers_formal_result_inventory.tsv",
+      "run_path": "VOL_IV_B_COMBINATORIAL_papers_formal_result_inventory.tsv",
+      "source_locator": "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_formal_result_inventory.tsv"
+    }
+  ],
+  "owner": "convolution_chains",
+  "prior_run": "predeposit/LOCAL-convolution_chains/v0-predeposit/checks/programs/P08/PRIOR_RUN.json",
+  "prior_run_date": "2026-12-03T16:22:55.803406+00:00",
+  "prior_status": "PASS",
+  "program_aliases": [
+    {
+      "sha256": "beb7064a99c4476c1b8392f1a7babd920224a70c57d43586188a4274b54a205b",
+      "source_locator": "papers/convolution_chains/VOL_IV_B_COMBINATORIAL_papers_extract_convolution_statements.py"
+    }
+  ],
+  "replay_semantics": "Copy only listed inputs into a new empty directory at run_path, then execute command. Historical run dates/independence claims are not re-created by execution.",
+  "run_id": "P08",
+  "runtime": "Python3; standard library only",
+  "scope": "Extraction and placement-table serialization, not fresh mathematical checking."
+}

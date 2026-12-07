@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "source_date_epoch": "1796169600",
+  "inputs": {
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_background.tex": "a9a8176bb54d28d44182d18796251c00641126636d1dddfd17212204043aa857",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_chains.tex": "a8be99291236af45ff710d67ca59453b1ef03f8fc002f5ded1e98b300a6fbb02",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_core.tex": "22128ce4a73c08a4362b520434e31e4bc5a53dbdb59dadd46de12883ee2e7703",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_cosets.tex": "098998c3c4d7bba13d399409d6507c3a154962f7e0a067f9bd48d2053e9a7331",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_intervals.tex": "5819c46c755f4a19c7cd12e436fd691f83161f9baa76cb64f2db8a5e8b71c0f5",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_references.tex": "b07362846e34aba6551bda5a28d18f89927ba1b4bc9f4cf33f7ad4457caa5277",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_symmetry.tex": "fc36d36328e2e7923005561bfe3dafe906a0e1bfc25a4d9a0459d4914d39615a",
+    "VOL_IV_B_COMBINATORIAL_papers_convolution_two_point.tex": "ab56943cbeac616ec9288c37120a0dd379132292da665ed0798aeb2dc2576541"
+  },
+  "clean_build_passes": 3,
+  "warning_lines": [],
+  "page_count": 23,
+  "pdf_sha256": "c934b1e6d9f8877ab5789f2eb3e290a6a4449d3a657bb0433a7bfde100ff7613",
+  "clean_pdf_sha256": "c934b1e6d9f8877ab5789f2eb3e290a6a4449d3a657bb0433a7bfde100ff7613",
+  "network_required": false,
+  "byte_identical_pdf": true
+}

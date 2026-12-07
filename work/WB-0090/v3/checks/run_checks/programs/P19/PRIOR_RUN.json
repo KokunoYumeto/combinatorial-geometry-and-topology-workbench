@@ -1,0 +1,33 @@
+{
+  "id": "P19",
+  "representative": "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.py",
+  "duplicates": [
+    "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.py"
+  ],
+  "program_sha256": "d791d0add39d316996e82c584ced092d80b1574dc01f1c0aaaf8354824d0b217",
+  "command": "python -B VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.py",
+  "inputs": [
+    "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.py",
+    "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_convolution.py"
+  ],
+  "input_hashes": {
+    "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.py": "d791d0add39d316996e82c584ced092d80b1574dc01f1c0aaaf8354824d0b217",
+    "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_convolution.py": "1fbbce3a5cbad7e53e8cb4e8963ec5df0c9c3160ffeee3dc6d8354dd7927a531"
+  },
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 59.296,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P19_closed",
+  "run_utc": "2026-12-03T16:22:36.517924+00:00",
+  "scope": "Isolated execution with only the listed delivered inputs. Mathematical assertions and metadata export roles are distinguished in CODE_REPLAY.tsv.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_coset_complements.json",
+      "sha256": "df545111e9bd33573dadfc104accb0f7c9e3f8bd4df711ef3f89f2ec932c7e6f"
+    }
+  ],
+  "comparison_summary": "byte-identical"
+}

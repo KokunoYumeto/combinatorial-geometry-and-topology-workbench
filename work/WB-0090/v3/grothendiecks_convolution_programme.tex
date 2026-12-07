@@ -1,0 +1,1555 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,array,microtype}
+\usepackage[margin=28mm]{geometry}
+\usepackage{enumitem,xcolor,xurl}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Grothendieck's convolution programme: coset gradings, torsion lifts, and sharp two-point concentration},pdfauthor={}}
+\setlength{\emergencystretch}{2em}
+\numberwithin{equation}{section}
+\newcommand{\workbenchurl}{https://github.com/KokunoYumeto/combinatorial-geometry-and-topology-workbench}
+\newcommand{\recordurl}{https://github.com/KokunoYumeto/mathematics-workbenches}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\pretasse}{\emph{peak-extremal}}
+\newcommand{\tasse}{\emph{extremal}}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title{Sharp two-point concentration bounds for convolutions of finite sets in groups, with all equality cases\thanks{Mathematics and text produced by GPT-6 Astra (OpenAI), ChatGPT Pro mode, with separate same-model checks; abstract and opening rewritten by Claude Fable~5.2 (Anthropic) at effort max. No human has checked the paper. Our text is dedicated to the public domain under CC0 1.0. Version~3 (7 December 2026) changes the credit to Michel Hua and the title, which now states Theorem~2; earlier versions were titled ``Grothendieck's convolution programme: coset gradings, torsion lifts, and sharp two-point concentration''.}}
+\author{}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For a group $G$, a subset $A$ with $m$ elements and weights
+$\alpha\ge\beta>0$, we determine the majorization maximum of the
+convolutions $\one_A*(\alpha\delta_b+\beta\delta_c)$. With $d=cb^{-1}$,
+it is attained exactly when $|A\cap Ad|$ is $m$ if $G$ has
+an element of prime order dividing $m$, and $m-1$ otherwise; the
+extremal sets are described by the orbits of right multiplication by
+$d$. This is a sharp case of the programme in Grothendieck's notes on
+convolution, which organizes concentration inequalities by labelled
+chains of symmetric finite subsets. Within it we
+classify when the complement of a subgroup coset occurs at a label of
+prescribed finite order: a parity condition in the normalizer quotient
+is necessary and sufficient, and a reflection homomorphism requires a
+torsion lift. The chain axioms give optimal pair peaks; full
+majorization is equivalent to extremality of the indicator
+generators. The mathematics and text were produced and
+separately checked by GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude
+Fable~5.2 (Anthropic) at effort max rewrote the abstract and the
+opening; no human has checked them.
+\end{abstract}
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\section{Grothendieck's question and the classification theorems}
+\label{sec-convolution-introduction}
+
+In cote~68 of the Montpellier archive, Grothendieck studies how the
+values of two nonnegative functions can be placed on a group so that
+their convolution is concentrated. His folios~18--21 distinguish
+maximizing the largest coefficient from maximizing every decreasing
+partial sum. Folio~16 proposes chains of symmetric finite sets indexed
+by a group of centres, with convolution respecting the labels
+\citep[folios~14--16, 18--21]{Grothendieck68}. The final chain argument
+is conditional: the different indicator products are assumed to have
+jointly nested levels. It is not a proof that every compatible system
+has full rearrangement extremality.
+
+For additive combinatorics and discrete probability, the question is
+whether the proposed arrangement gives the largest possible
+concentration function for fixed input value lists. Chains provide a
+common order in which those concentration functions can be compared.
+Their convolution labels carry a separate constraint: powers of one
+function return to the same label, so their highest levels must fit
+in a single chain. Theorem~\ref{thm-convolution-cosets} classifies that
+constraint for complements of subgroup cosets and distinguishes a
+quotient-level condition from the existence of a reflection
+homomorphism into the group; it is proved in
+Section~\ref{sec-convolution-cosets}.
+Theorem~\ref{thm-convolution-two-point} is a sharp concentration
+theorem on arbitrary groups for the smallest nontrivial support in one
+factor, with all its equality cases
+(Section~\ref{sec-convolution-two-point}).
+Theorem~\ref{thm-convolution-chain-boundary} says what compatibility
+gives in general: the peaks of pairs are always optimal, full
+majorization holds exactly when the generating indicators are extremal,
+and an example on $C_4$ shows that it can fail
+(Section~\ref{sec-convolution-chains-prove}). Intervals in the integers
+and in cyclic groups are treated in
+Section~\ref{sec-convolution-intervals}.
+
+\subsection{Convolution, majorization, and labelled chains}
+
+Write $e$ for the identity of a group $G$, $C_n=\Z/n\Z$, and
+$\mathcal P(G)$ for the nonnegative real functions of finite support
+on $G$. No commutativity, countability, or topology is assumed unless
+stated. A finite cardinality is admissible if it does not exceed $|G|$.
+For $f,g\in\mathcal P(G)$ put
+\[
+ (f*g)(x)=\sum_{y\in G}f(y)g(y^{-1}x),\qquad
+ \check f(x)=f(x^{-1}),\qquad \delta_a=\one_{\{a\}}.
+\]
+The decreasing value list of $f$, completed by zeros, is denoted by
+$f^\downarrow$. Let $M_k(f)=\sum_{j=1}^k f_j^\downarrow$ and
+$R(f,g)=\sum_{j\ge1}f_j^\downarrow g_j^\downarrow$.
+We write $f'\prec f$ if $M_k(f')\le M_k(f)$ for every $k\ge1$,
+and $f'\sim f$ if the decreasing lists agree. Thus $\prec$ is weak
+majorization; equality of the total masses is not required.
+
+\begin{definition}[The two extremality properties]\label{def-convolution-pairs}
+An ordered pair $(f,g)$ is \pretasse{} if
+\begin{equation}\label{eq-convolution-pretasse}
+                    \|f*g\|_\infty=R(f,g).
+\end{equation}
+It is \tasse{} if
+\begin{equation}\label{eq-convolution-tasse}
+ f'\prec f,\quad g'\prec g\quad\Longrightarrow\quad
+                         f'*g'\prec f*g.
+\end{equation}
+These are Grothendieck's \emph{pr\'etass\'e} and \emph{tass\'e}
+conditions, respectively.
+\end{definition}
+
+\begin{definition}[Chain gradings and core systems]\label{def-convolution-system}
+Let $\widetilde G$ be a group. For each label $a\in\widetilde G$,
+let $\mathcal A_a$ be a family of finite subsets of $G$ linearly
+ordered by inclusion, and let
+\[
+ \mathcal C_a=\left\{\sum_{A\in F}c_A\one_A:
+ F\subseteq\mathcal A_a\text{ finite},\ c_A\ge0\right\}.
+\]
+Empty families and the zero function are allowed. A \emph{chain grading}
+requires $\mathcal C_a*\mathcal C_b\subseteq\mathcal C_{ab}$.
+Equivalently, every product of two generating indicators lies in the
+indicated output cone. This is a multiplicative labelling; it does not
+assert a direct-sum decomposition of a vector space.
+
+A \emph{core system} is a chain grading equipped with a group
+homomorphism $\rho:\widetilde G\to G$ such that
+\[
+ A=\rho(a)A^{-1}\quad(A\in\mathcal A_a),
+\]
+and with the alignment property that, for every $a,b$, some $t\in G$
+makes $\mathcal A_a\cup t\mathcal A_b$ a chain. Write
+$S=\bigcup_a\mathcal C_a$. The system is \emph{cardinality complete}
+if $S$ contains the indicator of a set of every admissible positive
+finite cardinality.
+\end{definition}
+
+The additional \emph{exact two-torsion data} in the notes mean that
+$T(G)=\{t\in G:t^2=e\}$ is a subgroup, that
+$i:T(G)\longrightarrow\ker\rho$ is a group isomorphism, and that
+\begin{equation}\label{eq-convolution-kernel-covariance}
+                  \mathcal A_{i(t)a}=t\mathcal A_a.
+\end{equation}
+Neither this requirement nor surjectivity of $\rho$ is part of the
+core definition. The family of sets and its positive cone are distinct:
+an indicator product generally is not itself an indicator.
+
+\subsection{Coset complements and the exact reflection obstruction}
+
+For $K\le G$, write $N_G(K)=\{g\in G:gKg^{-1}=K\}$.
+The quotient $N_G(K)/K$ is defined even when $K$ is not normal in $G$.
+
+\begin{maintheorem}[Coset gradings and torsion lifts]\label{thm-convolution-cosets}
+Let $G$ be finite, let $K<G$ be a proper subgroup, let $v\in N_G(K)$,
+and let $r\ge1$ be an integer. Put $q=vK\in N_G(K)/K$. Define the
+condition
+\begin{equation}\label{eq-convolution-parity}
+ \begin{cases}
+ q^r=K,&r\text{ even},\\
+ q^{2r}=K\text{ and }q^r\ne K,&r\text{ odd}.
+ \end{cases}
+\end{equation}
+Then the following statements hold.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item In any chain grading, if $\one_{G\setminus vK}\in\mathcal C_a$
+and $a$ has order $r$, condition~\eqref{eq-convolution-parity} is necessary.
+\item A chain grading indexed by $C_r$ with
+$\one_{G\setminus vK}\in\mathcal C_1$ exists if and only if
+\eqref{eq-convolution-parity} holds. It can be chosen to have at most
+three nonempty generating sets in each family, to contain $G$ in
+every family, and to satisfy the alignment property.
+\item A core system with these labels and this indicator exists if
+and only if \eqref{eq-convolution-parity} holds and
+\begin{equation}\label{eq-convolution-lift}
+                    \text{some }h\in v^2K\text{ satisfies }h^r=e.
+\end{equation}
+For any such $h$, the construction can use $\rho(1)=h$ and the same
+bounds on the generating families.
+\end{enumerate}
+Index two is included. When $K=\{e\}$, the lift condition is automatic
+and $\rho(1)=v^2$ is possible. No cardinality-completeness or
+prescribed-kernel assertion is part of the constructions.
+\end{maintheorem}
+
+The obstruction is local: neither reflection nor alignment is needed
+for part~(i). The distinction in part~(iii) occurs already in $C_9$.
+Take $K=\{0,3,6\}$, $v=1$, and $r=6$, in additive notation.
+The quotient condition holds, but $2+K=\{2,5,8\}$ has no element
+annihilated by six. A $C_6$-grading therefore exists and a core lift
+does not. Example~\ref{ex-convolution-coset-lift} computes the
+construction and obstruction explicitly.
+
+\begin{corollary}[Odd-order groups and the indexing kernel]\label{thm-convolution-c3}
+Let $G$ have odd finite order $N\ge3$. A chain grading with a finite
+odd-order indexing group contains no indicator of cardinality $N-1$.
+The same conclusion holds when its indexing group admits an injective
+group homomorphism into $G$. Consequently, a cardinality-complete
+chain grading with finite indexing group and a homomorphism
+$\rho:\widetilde G\to G$ has $|\ker\rho|$ even. In particular a
+cardinality-complete core system on $G$ cannot have exact two-torsion
+data. For cyclic odd $G$, a kernel of size two is attainable.
+\end{corollary}
+
+Thus the smallest odd-cycle obstruction extends to every finite
+odd-order group, including nonabelian groups. The final assertion is
+realized by the doubled-midpoint system in
+Section~\ref{sec-convolution-intervals}. It concerns cardinality
+coverage and indexing, independently of whether that system has
+full rearrangement extremality.
+
+\subsection{Sharp weighted two-point concentration}
+
+For a finite set $A$, right multiplication by $d$ partitions the group
+into finite cycles or two-sided infinite orbits. A \emph{segment}
+means a maximal nonempty string of consecutive occupied points in an
+orbit that is not completely contained in $A$. Complete finite orbits
+are counted separately.
+
+\begin{maintheorem}[Two-point concentration and all equality cases]\label{thm-convolution-two-point}
+Let $G$ have at least two elements, let $m\ge1$ be a finite admissible
+cardinality, and let $\alpha\ge\beta>0$. Define
+\[
+ D_G(m)=\begin{cases}
+ m,&G\text{ has an element of prime order }p\text{ with }p\mid m,\\
+ m-1,&\text{otherwise}.
+ \end{cases}
+\]
+For $|A|=m$ and $b\ne c$, put $d=cb^{-1}$ and $r=|A\cap Ad|$.
+Then the decreasing profile of
+$\one_A*(\alpha\delta_b+\beta\delta_c)$ is
+\begin{equation}\label{eq-convolution-weighted-profile}
+ W_r=\bigl((\alpha+\beta)^{[r]},\alpha^{[m-r]},
+                      \beta^{[m-r]},0,\ldots\bigr),
+\end{equation}
+where square-bracketed exponents denote repetitions. The pair is
+extremal if and only if $r=D_G(m)$. The profile $W_{D_G(m)}$ is
+attained and is a common majorization maximum over all rearrangements
+of both input profiles and over all weak-majorization replacements.
+
+The equality cases are exactly as follows. If $D_G(m)=m$, $A$ is a
+union of complete finite right-$d$ orbits. If $D_G(m)=m-1$, $A$ is a
+union of complete finite orbits and one proper nonempty segment in
+one further orbit. In particular, in the latter case an infinite-order
+$d$ requires $A=\{x,xd,\ldots,xd^{m-1}\}$ for some $x$.
+For every finite $A$, not only the extremizers, the exact defect is
+\begin{equation}\label{eq-convolution-orbit-defect}
+ m-|A\cap Ad|=
+ \text{number of occupied segments in incomplete right-$d$ orbits}.
+\end{equation}
+If $G$ is finite of order $N$, then $D_G(m)=m$ exactly when
+$\gcd(m,N)>1$. For $m=0$ the product is zero; for $\beta=0$ every
+pair is extremal, without an overlap restriction.
+\end{maintheorem}
+
+The inverse assertion specifies which sets attain the maximum for
+their chosen displacement. The value of that maximum depends on the
+torsion of the entire ambient group. For example, a short progression
+may maximize overlap for a fixed displacement but lose to a union of
+orbits of another displacement. This is the qualification needed in
+the notes' odd-cardinality examples built from an involution.
+
+\subsection{What compatibility does and does not imply}
+
+\begin{maintheorem}[The extremality boundary for core systems]\label{thm-convolution-chain-boundary}
+For every core system, $S=\bigcup_a\mathcal C_a$ is convolution
+closed and every pair in $S^2$ is peak-extremal. The following three
+conditions are equivalent:
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item every pair of generating indicators is extremal;
+\item every pair in $S^2$ is extremal;
+\item for every $n\ge2$, $f_i\in S$, and $f'_i\prec f_i$,
+\begin{equation}\label{eq-convolution-all-majorization}
+             f'_1*\cdots*f'_n\prec f_1*\cdots*f_n.
+\end{equation}
+\end{enumerate}
+If $S$ is cardinality complete, these are also equivalent to the
+three-factor peak inequalities
+\[
+ \|f'_1*f'_2*f'_3\|_\infty\le\|f_1*f_2*f_3\|_\infty
+ \qquad(f_i\in S,\ f'_i\prec f_i).
+\]
+There is a cardinality-complete core system on $C_4$, indexed by
+$C_8$, with surjective $\rho$, exact two-torsion data, and $G$ in
+every generating family, for which both pair majorization and a
+three-factor peak inequality fail.
+\end{maintheorem}
+
+The equivalence uses the common-order summation principle of
+\citet[Lemma~6.9]{MWW}. Its local generator reduction needs only
+commonly ordered target products of nonnegative generators, as
+Proposition~\ref{prop-convolution-generator} makes precise;
+reflection and alignment establish peak optimality but are not used
+in that reduction. The example refutes an extrapolation from
+compatible chains to universal concentration inequalities. The
+manuscript leaves themselves distinguish the two notions and do not
+state that extrapolation as a completed theorem.
+
+\subsection{Sources, classical theorems, and neighboring problems}
+
+The positive interval theorem used below is
+\citet[Theorem~1; author version, pp.~4--5]{Lev}: on a prime cyclic
+group, indicator convolutions are majorized by those of intervals
+with the same cardinalities and common difference. Lev's proof in
+\S3, pp.~9--11, passes from Pollard's capped-sum inequality to
+decreasing partial sums. The integer consequence follows by embedding
+the finite configuration in a sufficiently large prime cyclic group.
+These conclusions are established inputs, not new rearrangement
+theorems. We prove the elementary weak-majorization and common-order
+tools needed to apply them, and prove the composite-order obstruction
+directly. The exact local parity and torsion-lift criteria of
+Theorem~\ref{thm-convolution-cosets}, and the complete weighted orbit
+classification of Theorem~\ref{thm-convolution-two-point}, are the
+classification results of this paper.
+
+\citet[Section~I, pp.~2--12]{Welch1958} studied rearrangement maps $f\mapsto f^{i}$ ($i=1,2,3$) on a locally compact group with $f*g*h(e)\le f^{1}*g^{2}*h^{3}(e)$ for all nonnegative integrable $f,g,h$. He proved that such maps force the group to be unimodular and their symmetric sets to form nested families (Theorems~1 and~2), and that a finite group admitting them has prime-power order (Theorem~3), leaving the prime-power case open; for the integers they exist once the third map is restricted by a parity condition (p.~3). For the interval systems below, Proposition~\ref{prop-convolution-midpoint-boundary} decides every finite cyclic order, prime powers included; whether another nested family works on a cyclic group of prime-power order is not decided here.
+
+For elementary abelian two-groups, the recent majorization theorem of
+\citet[Theorem~1.3, p.~2; Proposition~4.6, p.~12]{HRY2026}
+shows that binary initial segments maximize the indicator comparisons
+and that their products decrease in the same order. Their proof uses
+simultaneous compressions on two-point cosets. Corollary~\ref{cor-convolution-binary-core}
+puts this established theorem into a cardinality-complete core system
+with surjective reflection map and the prescribed exact kernel.
+It also places the eight-element example in a general positive
+theory. This ambient-group theorem differs from the arbitrary-group
+normalizer and torsion-lift classification above.
+
+\citet[\S\S6.1--6.4]{MWW} develop entropy and rearrangement
+inequalities in prime cyclic groups with explicit regularity and
+balancing hypotheses. Those hypotheses cannot establish the
+all-group classification considered here. The relation between
+reflection and convolution also has a different classical meaning:
+\citet[\S1 and Theorem~4.11]{Fernando} characterizes finite linear
+reflection groups by preservation of orbit-majorization decrease
+under Euclidean convolution. Its domain is a real representation,
+with Lebesgue measure and convex orbit hulls. Here the domain is the
+group, with counting measure and decreasing lists of function values.
+
+Other concentration theorems address different inputs. The group
+form of weak Rogozin comparison in \citet[Theorems~1.5--1.6]{MMX} uses non-atomic Haar measure;
+the general extreme-point principle there is related to the convex
+reduction below. The support-volume hypothesis in
+\citet[Theorem~1.2]{Satomi} becomes a bound of one for a discrete
+group with counting measure, so it does not cover two nonzero finite
+supports. \citet[Theorems~1 and 3]{Pruss} rearranges spatial killing
+probabilities for a one-dimensional walk with a fixed transition
+geometry. \citet[author version, Theorem~1, p.~5]{Hermon} study varentropy for
+reversible conjugacy-invariant continuous-time walks, while
+\citet[Theorem~2.1, p.~5]{Alqasem} use a Whitt-type convex-majorization
+principle for discrete $\alpha$-concave laws. None of these conclusions
+is a sorted-profile comparison for arbitrary rearranged increments.
+Finally, the rearrangements in \citet[Theorem~1.4]{KuangWang} order
+group elements so that successive partial products are distinct;
+they do not rearrange the values of a convolution factor.
+
+Michel Hua has also read these leaves, including the odd-cycle
+interval families, and the reflected integer counterexample in
+Example~\ref{ex-convolution-hua} is his. The archive's foliation is one lower than
+the physical scan number on these leaves. Thus folio~16 is scan~17,
+and folios~18--21 are scans~19--22. The ambiguous family letter in
+the preliminary product axiom and the optional-looking endpoint
+superscript do not decide any theorem here: the definitions above
+state explicitly which families and which partial sums are tested.
+
+\section{Proof overview}
+
+The coset obstruction comes from powers of one function. Subgroup
+averaging gives an explicit formula for powers of the complement of
+a normalizer coset. Their highest levels alternate between a coset
+and its complement. Returning to the same label forces those sets
+into the same chain, which gives the parity criterion. Conversely,
+cosets and their complements produce chains with two or three
+generators and closed multiplication tables. A reflection
+homomorphism has one additional requirement: its value on the cyclic
+generator lies in a particular coset and is annihilated by the label
+order. The $C_9$ example shows why quotient information alone cannot
+replace this lift. Properness of the subgroup ensures that the
+competing levels are nonempty; the normalizer assumption is exactly
+what permits quotient multiplication. Index two causes zero
+coefficients in the product table, not a failure of the construction.
+
+For the weighted two-point theorem, the convolution is the weighted
+sum of two translates of one set. Its entire profile is determined
+by one overlap number. Increasing that overlap merges two positive
+entries and strictly increases majorization. On a right-multiplication
+orbit, the overlap deficit counts the beginnings of occupied
+segments. Zero deficit requires full finite orbits; otherwise one
+segment attains the smallest possible positive deficit. This gives
+the global torsion criterion and every equality case. A finite
+convex-hull description extends the indicator calculation to all
+real weak-majorization replacements.
+
+For the core boundary, reflection and alignment attain the
+rearrangement pairing and therefore the largest possible pair peak.
+To compare all partial sums, expand the inputs into their generators.
+The target products have one common decreasing order, so partial
+sums add there and are subadditive on the competitor side. This
+explains both the generator criterion and the hypotheses it does
+not use. Convolution closure then gives any finite number of factors.
+In the converse, cardinality completeness provides an indicator that
+extracts a chosen partial sum as a triple product. Intervals in
+$C_4$ and a subgroup of the same size have equal pair peaks but
+different second partial sums; their cubes already separate the
+peaks. The final interval theorem combines direct closure formulas
+with Lev's prime case and this subgroup obstruction in every
+composite order.
+
+\section{Finite rearrangement tools}
+
+This section establishes the finite rearrangement tools used in the classification and concentration theorems. Every argument takes place on finitely many coordinates, even when $G$ is uncountable.
+
+\begin{lemma}[Rearrangement, equality, and dual tests]\label{lem-convolution-rearrangement}
+For $f,g\in\mathcal P(G)$,
+\[
+ \langle f,g\rangle\le R(f,g),\qquad
+ R(f,g)=\max_{F\sim f}\langle F,g\rangle,
+ \quad \langle f,g\rangle=\sum_x f(x)g(x).
+\]
+Equality in the first inequality holds if and only if all nonempty positive superlevel sets of $f$ and $g$ jointly form a chain. Moreover
+\begin{equation}\label{eq-convolution-dual}
+ f'\prec f\quad\Longleftrightarrow\quad
+ R(f',h)\le R(f,h)\text{ for every }h\in\mathcal P(G).
+\end{equation}
+The relation $\prec$ is a preorder, and $f'\prec f\prec f'$ is equivalent to $f'\sim f$. If $f'\prec f$ and $g'\prec g$, then $R(f',g')\le R(f,g)$.
+\end{lemma}
+\begin{proof}
+Write each nonzero function as a sum of its distinct nested superlevel indicators with strictly positive coefficients. For example, if its distinct positive values are $v_1>\cdots>v_r>0$, set $v_{r+1}=0$ and $E_i=\{f\ge v_i\}$; then
+\[
+                         f=\sum_{i=1}^r(v_i-v_{i+1})\one_{E_i}.
+\]
+For finite sets $E,F$, $|E\cap F|\le\min(|E|,|F|)$, with equality exactly when they are comparable. Expanding the inner product gives the rearrangement inequality and its equality condition, since every coefficient is positive. An arrangement placing the decreasing values in the order of the decreasing values of $g$ attains the bound; any unmatched positive values can occupy remaining points. Only a finite permutation is needed.
+
+For any decreasing nonnegative finite list $h_j^\downarrow$, summation by parts gives
+\[
+ R(f,h)=\sum_{j\ge1}(h_j^\downarrow-h_{j+1}^\downarrow)M_j(f).
+\]
+This proves the forward implication of \eqref{eq-convolution-dual}. Indicators of $k$ points give its converse for $k\le|G|$; if $G$ is finite, larger $k$ merely repeats the total mass. Equality of every $M_k$ gives equality of the lists by taking successive differences. The last assertion follows by applying the dual test first in one variable and then, using symmetry of $R$, in the other.
+\end{proof}
+
+\begin{lemma}[Finite convex reduction]\label{lem-convolution-convex}
+If $f'\prec f$, there are finitely many $f_j\sim f$ and numbers $\alpha_j\ge0$ with $\sum_j\alpha_j=1$ such that
+\begin{equation}\label{eq-convolution-convex}
+                          f'\le\sum_j\alpha_j f_j
+\end{equation}
+pointwise. Consequently a pair is \tasse{} if its defining inequality holds for all equimeasurable pairs $f'\sim f$, $g'\sim g$.
+\end{lemma}
+\begin{proof}
+Take a finite set $D$ containing the supports of $f$ and $f'$, and view them as vectors in $\R^D$. Let $P$ be the convex hull of the boxes
+\[
+             \{z:0\le z\le\sigma f\},\qquad \sigma\in\operatorname{Sym}(D).
+\]
+This is compact and convex. For $c\in\R^D$, its support function is
+\[
+              \max_{z\in P}\langle c,z\rangle=R(c_+,f),
+              \qquad c_+(x)=\max(c(x),0).
+\]
+Indeed maximizing over one box replaces negative coordinates of $c$ by zero, and maximizing over its permutations is Lemma~\ref{lem-convolution-rearrangement}. The same lemma gives
+\[
+ \langle c,f'\rangle\le\langle c_+,f'\rangle
+       \le R(c_+,f')\le R(c_+,f).
+\]
+Thus $f'\in P$. For completeness, if $f'\notin P$, a nearest point $z_0\in P$ and the vector $c=f'-z_0$ give
+\(\langle c,z-z_0\rangle\le0\) for every $z\in P$ by differentiating squared distance along the segment from $z_0$ to $z$. Hence $\langle c,f'\rangle>\max_{z\in P}\langle c,z\rangle$, a contradiction. Expressing $f'$ as a finite convex combination of points in the boxes proves \eqref{eq-convolution-convex}; extend each permutation by the identity outside $D$.
+
+Apply this representation to each of $f',g'$. Nonnegative convolution preserves pointwise inequalities, so
+\[
+                 f'*g'\le\sum_{i,j}\alpha_i\beta_j(f_i*g_j).
+\]
+The function $M_k$ is monotone and convex: it is the maximum of the sums on at most $k$ coordinates. Therefore, if every $f_i*g_j\prec f*g$, the displayed inequality implies $M_k(f'*g')\le M_k(f*g)$ for every $k$.
+\end{proof}
+
+\begin{proposition}[Peak tests, self-pairs, and triple tests]\label{prop-convolution-pair-tests}
+For every $f,g\in\mathcal P(G)$,
+\begin{equation}\label{eq-convolution-evaluation}
+        (f*g)(s)=\langle f,\delta_s*\check g\rangle,
+        \qquad \|f*g\|_\infty\le R(f,g).
+\end{equation}
+The pair is \pretasse{} if and only if its norm dominates $\|f'*g'\|_\infty$ for every $f'\prec f$, $g'\prec g$; it suffices to test equimeasurable factors at $e$. Equivalently, for some $s$, the nonempty positive levels of $f$ and $\delta_s*\check g$ jointly form a chain. A self-pair is \pretasse{} exactly when, for some $s\in G$,
+\begin{equation}\label{eq-convolution-self}
+                   f=\delta_s*\check f=\check f*\delta_s.
+\end{equation}
+Every \tasse{} pair is \pretasse. Finally $(f,g)$ is \tasse{} if and only if, for every $h\in\mathcal P(G)$,
+\begin{equation}\label{eq-convolution-triple-test}
+ \sup_{f'\prec f,\,g'\prec g,\,h'\prec h}(f'*g'*h')(e)
+       \le R(f*g,h).
+\end{equation}
+In this last test one can instead require only indicator $h$ and equimeasurable $f',g',h'$.
+\end{proposition}
+\begin{proof}
+The identity follows by expanding the right side, since
+$(\delta_s*\check g)(y)=g(y^{-1}s)$. Lemma~\ref{lem-convolution-rearrangement} gives the bound, its equality criterion, and the bound $R(f',g')\le R(f,g)$. Conversely, arranging $f'$ in the decreasing order of $\check g$ gives $(f'*g)(e)=R(f,g)$ with $f'\sim f$. This also shows that the one-entry test in \eqref{eq-convolution-tasse} implies \eqref{eq-convolution-pretasse}.
+
+For a self-pair, $R(f,f)=\|f\|_2^2$. Equality in Cauchy--Schwarz for $f$ and $\delta_s*\check f$, which have the same norm, forces their equality (the zero function causes no exception). Inversion gives $\check f=f*\delta_{s^{-1}}$, and right multiplication by $\delta_s$ gives the other equality in \eqref{eq-convolution-self}. The converse follows by evaluation at $s$.
+
+For a fixed $u\in\mathcal P(G)$, the maximum of $(u*h')(e)=\langle u,\check h'\rangle$ over $h'\prec h$ is $R(u,h)$, attained by an equimeasurable $h'$. Thus \eqref{eq-convolution-triple-test} is exactly the dual characterization of $f'*g'\prec f*g$ from Lemma~\ref{lem-convolution-rearrangement}. Indicator $h$ tests each $M_k$, and Lemma~\ref{lem-convolution-convex} then extends equimeasurable tests of the first two factors to all weak replacements.
+\end{proof}
+
+\begin{example}[The missing first partial sum]\label{ex-convolution-first-test}
+If a list starts at index zero, tests of the form $\sum_{j=0}^n u_j\le\sum_{j=0}^n v_j$ for $n\ge1$ omit the largest-entry test. For $u=(2,0,0,\ldots)$ and $v=(1,1,0,\ldots)$ every such sum is two, while $M_1(u)=2>1=M_1(v)$. This identifies the consequence of that reading of the endpoint on scan~19; it does not decide the ambiguous glyph. Definition~\ref{def-convolution-pairs} includes every positive number of entries.
+\end{example}
+
+
+\begin{lemma}[Levels in a chain cone]\label{lem-convolution-chain-levels}
+Every nonempty positive superlevel set of a function in $\mathcal C_a$ belongs to $\mathcal A_a$. Consequently the nonempty positive levels of any collection of functions in the same cone jointly form a chain. Every nonempty chain of nonempty finite sets has nonempty intersection.
+\end{lemma}
+\begin{proof}
+Remove zero coefficients and empty generators from a cone expression, combine equal generators, and order the remaining ones as $A_1\subsetneq\cdots\subsetneq A_r$. Its value on $A_j\setminus A_{j-1}$ is the sum of the coefficients with indices at least $j$, where $A_0=\varnothing$. These sums strictly decrease with $j$. Every nonempty positive level is one of the $A_j$. The joint-chain assertion follows. In a nonempty chain of nonempty finite sets, choose a member of least cardinality. It is contained in every other member and therefore is the intersection.
+\end{proof}
+
+\section{Powers of coset complements}
+\label{sec-convolution-cosets}
+
+This section proves Theorem~\ref{thm-convolution-cosets} by determining
+the levels forced by repeated convolution and then constructing the
+chains when those levels are compatible.
+
+\subsection{The forced levels and the parity obstruction}
+
+Let $N=|G|$, $s=|K|$, $J=\one_G$, and
+$U_n=\one_{v^nK}$ for $n\in\Z$. Since $v$ normalizes $K$,
+direct counting gives
+\begin{equation}\label{eq-convolution-coset-products}
+ J*J=NJ,\qquad J*U_n=U_n*J=sJ,\qquad U_i*U_j=sU_{i+j}.
+\end{equation}
+For the last identity, every element of $v^{i+j}K$ has exactly $s$
+representations as a product of an element of $v^iK$ and an element
+of $v^jK$. No element outside that coset has such a representation.
+Set $f=J-U_1=\one_{G\setminus vK}$. Induction in
+\eqref{eq-convolution-coset-products} yields
+\begin{equation}\label{eq-convolution-coset-powers}
+ f^{*n}=\frac{(N-s)^n-(-s)^n}{N}J+(-1)^ns^{n-1}U_n
+ \qquad(n\ge1).
+\end{equation}
+Indeed, if the coefficient of $J$ is $a_n$, convolution with $J-U_1$
+changes it to $(N-s)a_n-(-1)^ns^n$, which is the indicated coefficient
+at $n+1$; the exceptional coefficient changes its sign and is
+multiplied by $s$. At $n=1$ the formula is $J-U_1$.
+
+The two values in \eqref{eq-convolution-coset-powers} are distinct.
+The nonempty proper highest superlevel set is
+\begin{equation}\label{eq-convolution-coset-top}
+ S_n=\begin{cases}
+ v^nK,&n\text{ even},\\
+ G\setminus v^nK,&n\text{ odd}.
+ \end{cases}
+\end{equation}
+This assertion includes $N=2s$: the lower value then vanishes, and
+the displayed highest level is still nonempty and proper.
+
+Suppose $f\in\mathcal C_a$ and $a$ has order $r$. Closure puts
+$f^{*n}$ in $\mathcal C_{a^n}$, so
+Lemma~\ref{lem-convolution-chain-levels} puts $S_n$ in
+$\mathcal A_{a^n}$. If $r$ is even, $S_1$ and $S_{1+r}$ are
+complements of cosets, lie in the same chain, and have the same finite
+cardinality. They are equal, giving $q^r=K$. If $r$ is odd, compare
+$S_1$ with $S_{1+2r}$ in the same way to obtain $q^{2r}=K$.
+Moreover $S_{1+r}=v^{1+r}K$ must be comparable with
+$S_1=G\setminus vK$. If $q^r=K$, these would be the two disjoint
+nonempty sets $vK$ and $G\setminus vK$, which are incomparable.
+Thus $q^r\ne K$. This proves part~\textup{(i)} of
+Theorem~\ref{thm-convolution-cosets}, without any reflection or
+alignment assumption.
+
+\subsection{Constructing the chains}
+
+Suppose first that $r$ is even and $q^r=K$. For $j\in C_r$ put
+\begin{equation}\label{eq-convolution-even-coset-chains}
+ \mathcal A_j=\{T_j,G\},\qquad
+ T_j=\begin{cases}
+ v^jK,&j\text{ even},\\
+ G\setminus v^jK,&j\text{ odd}.
+ \end{cases}
+\end{equation}
+Both parity and the coset are well defined modulo $r$.
+Write $P_j=\one_{v^jK}$ and $Q_j=J-P_j$. The products required
+according to the parities of the two labels are
+\begin{equation}\label{eq-convolution-coset-table}
+ \begin{split}
+ P_i*P_j&=sP_{i+j},\\
+ P_i*Q_j=Q_i*P_j&=sQ_{i+j},\\
+ Q_i*Q_j&=(N-2s)J+sP_{i+j}.
+ \end{split}
+\end{equation}
+The coefficients are nonnegative because $K$ is proper, hence
+$N\ge2s$. Products with $J$ are positive multiples of $J$.
+These identities prove every generator product required by the
+grading. The target complement is $T_1$.
+
+For alignment, two labels $i,j$ of the same parity have identical
+families after left translation of the second by $v^{i-j}$.
+For different parities choose $w\notin K$ and translate by
+$t=v^iwv^{-j}$. The coset distinguished by the second family becomes
+$v^iwK$, which is disjoint from $v^iK$. Consequently the small coset
+in one family is contained in the complement in the other, so the
+union of the families is a chain. At index two these two distinguished
+sets are equal, which still gives alignment.
+
+Now suppose $r$ is odd, $q^{2r}=K$, and $q^r\ne K$. Define
+\begin{equation}\label{eq-convolution-odd-coset-chains}
+ \begin{split}
+ E_j&=v^{(r+1)j}K,\qquad O_j=v^{(r+1)j+r}K,\\
+ \mathcal A_j&=\{E_j,\ G\setminus O_j,\ G\}
+ \qquad(j\in C_r),
+ \end{split}
+\end{equation}
+discarding repetitions. These cosets are well defined: replacing $j$
+by $j+r$ changes the exponent by $(r+1)r$, a multiple of $2r$.
+They are distinct because $q^r\ne K$, so
+$E_j\subseteq G\setminus O_j$. Also $O_1=v^{2r+1}K=vK$,
+which gives the required complement at label one.
+
+Coset multiplication satisfies
+\[
+ E_iE_j=E_{i+j},\qquad E_iO_j=O_iE_j=O_{i+j},\qquad
+ O_iO_j=E_{i+j}.
+\]
+For $P_j=\one_{E_j}$ and $Q_j=J-\one_{O_j}$, their indicator
+products therefore obey exactly \eqref{eq-convolution-coset-table}.
+This proves closure, again including $N=2s$. Left translation by
+$v^{(r+1)(i-j)}$ carries the whole family at $j$ onto the family at
+$i$, proving alignment. This construction uses at most three
+nonempty sets per family, contains $G$ at every label, and includes
+$r=1$. Necessity was already proved, so part~\textup{(ii)} follows.
+
+\subsection{Reflection and the torsion lift}
+
+Suppose the required core system exists and put $h=\rho(1)$.
+Because $\rho:C_r\to G$ is a homomorphism, $h^r=e$.
+Lemma~\ref{lem-convolution-chain-levels} makes $G\setminus vK$
+itself a member of $\mathcal A_1$. Its reflection identity is
+\[
+ G\setminus vK=h(G\setminus vK)^{-1}
+             =G\setminus hKv^{-1}.
+\]
+Since $v$ normalizes $K$, equality is equivalent to
+$hv^{-1}K=vK$, or $h\in v^2K$. This proves necessity of
+\eqref{eq-convolution-lift}.
+
+Conversely choose $h\in v^2K$ with $h^r=e$ and set $\rho(j)=h^j$.
+This is a homomorphism on $C_r$. It takes values in $N_G(K)$,
+and $h^jK=q^{2j}$. A coset $v^tK$ is reflected at label $j$ exactly
+when
+\[
+ h^j(v^tK)^{-1}=h^jv^{-t}K=v^tK,
+ \quad\text{equivalently}\quad q^{2j}=q^{2t}.
+\]
+The same condition reflects its complement, while $G$ is always
+reflected. In \eqref{eq-convolution-even-coset-chains} the exponent
+is $t=j$. In \eqref{eq-convolution-odd-coset-chains} it is either
+$(r+1)j$ or $(r+1)j+r$; then $2t-2j$ is a multiple of $2r$.
+Thus all the constructed generators are reflected. Closure and
+alignment are already known, proving sufficiency and part~\textup{(iii)}.
+For $K=\{e\}$, condition~\eqref{eq-convolution-parity} implies
+$v^{2r}=e$, so $h=v^2$ supplies the asserted automatic lift.
+This completes the proof of Theorem~\ref{thm-convolution-cosets}.
+
+\begin{example}[A quotient condition without a lift]
+\label{ex-convolution-coset-lift}
+In additive notation take $G=C_9$, $K=\{0,3,6\}$, $v=1$, and
+$r=6$. Write $K_j=j+K$. The even construction has the families
+\[
+ \begin{array}{c|cccccc}
+ j&0&1&2&3&4&5\\ \hline
+ T_j&K_0&G\setminus K_1&K_2&G\setminus K_0&K_1&G\setminus K_2
+ \end{array}
+\]
+and adjoins $G$ to each. In its product table, $s=3$ and $N-2s=3$,
+so all coefficients are nonnegative. It is an aligned $C_6$-grading.
+However, each $h\in2+K=\{2,5,8\}$ satisfies $6h=3$ in $C_9$.
+There is no reflection homomorphism with this grading group and
+the specified complement. Quotient parity does not decide the lift.
+\end{example}
+
+\begin{proof}[Proof of Corollary~\ref{thm-convolution-c3}]
+An odd-order finite group has no nonidentity involution: multiplication
+by such an element would partition it into pairs. Specialize
+Theorem~\ref{thm-convolution-cosets}\textup{(i)} to $K=\{e\}$.
+A co-singleton cannot have a label of odd order, since that would
+make $v^r$ a nonidentity involution. Every element of a finite
+odd-order indexing group has odd order. An injective group
+homomorphism into $G$ makes the indexing group a finite odd-order
+group as well. This proves both exclusions.
+
+A cardinality-complete system contains a co-singleton. If its
+indexing group is finite, the label of that indicator has even
+order, so the indexing group has even order. For any homomorphism
+$\rho$ into $G$, its image has odd order and
+\[
+       |\widetilde G|=|\ker\rho|\,|\operatorname{im}\rho|.
+\]
+Hence $|\ker\rho|$ is even. Exact two-torsion data would instead
+make this kernel trivial, since $T(G)=\{e\}$; its homomorphism
+would be injective even if finiteness of the indexing group were
+not initially assumed. This is impossible. The construction in
+Corollary~\ref{cor-convolution-odd-families} proves the last assertion.
+\end{proof}
+
+\section{Two-point concentration and complement duality}
+\label{sec-convolution-two-point}
+
+This section proves Theorem~\ref{thm-convolution-two-point} and uses
+finite-group complements to identify further exact extremizers.
+
+\subsection{The profile and its overlap order}
+
+Right convolution by a point mass translates a support on the right.
+Consequently, for the notation of Theorem~\ref{thm-convolution-two-point},
+\[
+ \one_A*(\alpha\delta_b+\beta\delta_c)
+       =\alpha\one_{Ab}+\beta\one_{Ac},\qquad
+ |Ab\cap Ac|=|A\cap Acb^{-1}|=r.
+\]
+This proves the profile \eqref{eq-convolution-weighted-profile}.
+Writing $x_+=\max(x,0)$, its partial sums are
+\begin{equation}\label{eq-convolution-weighted-partials}
+ \begin{split}
+ M_k(W_r)={}&(\alpha+\beta)\min(k,r)
+       +\alpha\min((k-r)_+,m-r)\\
+       &+\beta\min((k-m)_+,m-r).
+ \end{split}
+\end{equation}
+Increasing $r$ by one replaces a pair of entries $(\alpha,\beta)$
+by $(\alpha+\beta,0)$. For every partial sum this change increases
+or preserves the value, so $W_r\prec W_{r+1}$. Strictness at the
+first new large entry is explicit:
+\begin{equation}\label{eq-convolution-overlap-strict}
+ M_{r+1}(W_{r+1})-M_{r+1}(W_r)=\beta>0\qquad(r<m).
+\end{equation}
+Alternatively both conclusions follow immediately from
+\eqref{eq-convolution-weighted-partials}. This argument also covers
+$\alpha=\beta$, when the two middle blocks of the profile merge.
+
+\subsection{Orbit defects and the maximal overlap}
+
+For $d\ne e$, the right action $x\mapsto xd$ has cycles of length
+$\ord(d)$ if $d$ has finite order, and two-sided infinite orbits
+otherwise. An element of $A\cap Ad$ is an occupied vertex whose
+predecessor is occupied. Hence
+\begin{equation}\label{eq-convolution-orbit-entries}
+ m-|A\cap Ad|=|\{x\in A:xd^{-1}\notin A\}|.
+\end{equation}
+Every occupied segment of an incomplete orbit has exactly one such
+entry vertex. A complete finite orbit has none. Because $A$ is
+finite, these observations exhaust all its points and prove
+\eqref{eq-convolution-orbit-defect}.
+
+It follows that overlap $m$ occurs exactly when $A$ is a union of
+complete finite orbits. Then $d$ has finite order $n>1$ dividing $m$.
+For any prime $p\mid n$, the element $d^{n/p}$ has order $p$ and
+$p\mid m$. Conversely, if $G$ has an element of prime order $p\mid m$,
+choose $m/p$ of its right orbits. There are enough because $m$ is
+admissible. Their union attains overlap $m$.
+
+Suppose no such prime-order element exists. Overlap $m$ is
+impossible. Choose any $d\ne e$. If it has infinite order, a segment
+of length $m$ has defect one. If it has finite order $n$, no prime
+divisor of $n$ divides $m$, so $m=an+t$ with integers $a\ge0$ and
+$1\le t<n$. Choose $a$ full orbits and a segment of length $t$ in
+one further orbit. The group has enough orbits: if finite and it had
+at most $a$, it would have fewer than $m$ points. This set also has
+defect one. Thus the maximum overlap over both the set and the
+displacement is precisely $D_G(m)$.
+
+Equation~\eqref{eq-convolution-orbit-entries} gives all equality
+cases. Defect zero means full finite orbits only. Defect one means
+any full finite orbits and exactly one occupied segment in a further
+incomplete orbit. If $d$ has infinite order, there are no complete
+finite orbits, so this is a single progression of length $m$.
+
+For finite $G$ of order $N$, the prime-order criterion is equivalent
+to $\gcd(m,N)>1$ by Cauchy's theorem. The needed existence assertion
+has a short counting proof. For a prime $p\mid N$, the set of
+$p$-tuples with product $e$ has $N^{p-1}$ elements. Cyclic rotation
+preserves this set, since a rotation conjugates the product, and
+each rotation orbit has size one or $p$. Fixed tuples are
+$(x,\ldots,x)$ with $x^p=e$. Their number is divisible by $p$;
+the identity supplies one, so another exists and has order $p$.
+Conversely an element of order $p$ partitions $G$ into $p$-element
+orbits, implying $p\mid N$.
+
+\subsection{Extremality and boundary cases}
+
+Every equimeasurable replacement of the factors has a profile $W_t$
+with $t\le D_G(m)$. The preceding construction attains
+$W_{D_G(m)}$, and \eqref{eq-convolution-weighted-partials} shows that
+it majorizes all such profiles. Lemma~\ref{lem-convolution-convex}
+extends this bound to arbitrary real weak-majorization replacements.
+Thus a pair with $r=D_G(m)$ is extremal. If $r<D_G(m)$, a competitor
+attaining $D_G(m)$ exceeds its $(r+1)$st partial sum by at least
+$\beta$, by \eqref{eq-convolution-overlap-strict}, so it is not
+extremal. This proves the equivalence as well as the common maximum
+and inverse assertions of Theorem~\ref{thm-convolution-two-point}.
+
+If $m=0$, a weak replacement of its indicator is zero. If $\beta=0$,
+every $g'\prec\alpha\delta_b$ has total mass at most $\alpha$.
+For $f'\prec\one_A$, subadditivity and right-translation invariance
+of $M_k$ give
+\[
+ M_k(f'*g')\le\sum_x g'(x)M_k(f'*\delta_x)
+          \le\alpha\min(k,m).
+\]
+This is the profile bound for $\alpha\one_{Ab}$, so every pair is
+extremal. The cases $m=1$ and, for finite $G$, $m=N$ are already in
+the positive-weight theorem: their overlap maxima are respectively
+zero and $N$. The proof of the theorem is complete.
+
+\begin{corollary}[The involution examples and their ambient condition]
+\label{cor-convolution-involution}
+Let $u\in G$ have order two, put $B=\{e,u\}$, and suppose $E$ is
+a finite set with $Eu=E$. Then $(\one_E,\one_B)$ is extremal.
+If $x\notin E$ and $A=E\cup\{x\}$, then $(\one_A,\one_B)$ is
+peak-extremal, and it is extremal exactly when $G$ has no element
+of prime order dividing $|A|$.
+\end{corollary}
+\begin{proof}
+The set $E$ is a union of two-element orbits, so its overlap with
+$Eu$ is $|E|$ and Theorem~\ref{thm-convolution-two-point} applies.
+The two points $x,xu$ are outside $E$ and distinct. Thus
+$|A\cap Au|=|A|-1$ and $|A|$ is odd. If $|A|\ge3$, the product
+has value two on $E$, attaining $R(\one_A,\one_B)=2$; if $E$ is
+empty, both this pairing and the peak are one. The extremality
+criterion is now exactly $D_G(|A|)=|A|-1$.
+\end{proof}
+
+\begin{example}[An odd involution set that loses to different torsion]
+\label{ex-convolution-odd-involution}
+In $C_6$, let $E=\{0,3\}$, $A=E\cup\{1\}$, and $B=\{0,3\}$.
+The product has profile $(2,2,1,1)$. The subgroup
+$H=\{0,2,4\}$ and the two-point set $B'=\{0,2\}$ give the
+equimeasurable-factor product $\one_H*\one_{B'}=2\one_H$, with
+profile $(2,2,2)$. Its third partial sum is six instead of five.
+The example is peak-extremal but not extremal. The odd size of $A$
+alone does not exclude the order-three competitor.
+\end{example}
+
+\subsection{Complement duality and co-singletons}
+
+\begin{proposition}[Complement invariance for indicator pairs]
+\label{prop-convolution-complement-invariance}
+Let $G$ be finite and $A,B\subseteq G$. The pair
+$(\one_A,\one_B)$ is extremal if and only if
+$(\one_{G\setminus A},\one_B)$ is extremal. The analogous
+equivalence holds on complementing the second factor. In particular,
+Theorem~\ref{thm-convolution-two-point} with $\alpha=\beta=1$
+also classifies pairs whose second set has size $|G|-2$, by
+complementing that set.
+\end{proposition}
+\begin{proof}
+For functions $u,v$ on an $N$-element group with equal total mass
+$M$ and values in $[0,c]$, put $M_0=0$. Reversing the sorted list gives
+\begin{equation}\label{eq-convolution-complement-partials}
+             M_k(cJ-u)=kc-M+M_{N-k}(u)\qquad(0\le k\le N).
+\end{equation}
+Thus $u\prec v$ if and only if $cJ-u\prec cJ-v$.
+For an indicator pair,
+\[
+ \one_{G\setminus A}*\one_B=|B|J-\one_A*\one_B.
+\]
+The product on the right lies between zero and $|B|J$ and has
+total mass $|A||B|$. Every equal-cardinality competitor has that
+same mass. Complementation is a bijection on those competitors,
+so \eqref{eq-convolution-complement-partials} makes all their
+majorization tests equivalent. Lemma~\ref{lem-convolution-convex}
+then extends the exact tests to the full weak definition on each
+side. Complementing $B$ uses $J*\one_A=|A|J$ in the same argument,
+with the order of factors unchanged.
+\end{proof}
+
+\begin{corollary}[All co-singleton pairs]
+\label{prop-convolution-four-three}
+For every finite group $G$ and $a,b\in G$, the pair
+$(\one_{G\setminus\{a\}},\one_{G\setminus\{b\}})$ is extremal.
+If $N=|G|\ge2$, its profile consists of one entry $N-1$ and
+$N-1$ entries $N-2$.
+\end{corollary}
+\begin{proof}
+Direct convolution gives
+\[
+           (J-\delta_a)*(J-\delta_b)=(N-2)J+\delta_{ab}.
+\]
+The profile is independent of the two removed points. Hence all
+equimeasurable replacements give that profile, and
+Lemma~\ref{lem-convolution-convex} proves extremality. For the
+trivial group both factors vanish. This extends the four-element
+calculation on folios~14--15 to every finite group
+\citep{Grothendieck68}.
+\end{proof}
+
+\begin{example}[The three-by-five profile on $C_2^3$]
+\label{ex-convolution-eight-three-five}
+The positive profile below is recorded on Grothendieck's folio~14
+\citep{Grothendieck68}. Its extremality is also an elementary special
+case of the binary initial-segment comparison of
+\citet[Theorem~1.3]{HRY2026}; the direct proof below identifies the
+specific subgroup arrangement and uses the complement argument.
+Let $G=C_2^3$, let $H$ be a subgroup of order four, let
+$A\subset H$ have three elements, and let $x\notin H$.
+The pair $(\one_A,\one_{H\cup\{x\}})$ is extremal and has
+decreasing profile
+\[
+                         (3,3,3,3,1,1,1,0).
+\]
+\end{example}
+\begin{proof}
+First consider arbitrary three-element sets $C,D\subseteq G$.
+Each value of $\one_C*\one_D$ is at most three. A value three
+at $y$ says $C=y-D=y+D$. If this occurred at two distinct
+points $y,z$, then $D$ would be invariant under the nonzero
+translation $y+z$. Its orbits have size two, which is impossible
+for a three-element set. There is therefore at most one entry
+three; every other entry is at most two, and total mass is nine.
+These bounds prove
+\[
+                     \one_C*\one_D\prec(3,2,2,2,0,\ldots).
+\]
+Two triples contained in cosets of the same four-element subgroup
+attain that profile: after translating, each is $H$ with one point
+removed, and the preceding corollary within $H$ gives
+$2\one_H+\delta_y$. Lemma~\ref{lem-convolution-convex} proves
+the corresponding extremal-pair assertion on $G$.
+
+Now $G\setminus(H\cup\{x\})$ is a three-element subset of the
+other coset of $H$. Its pair with $A$ is one of these extremizers.
+Proposition~\ref{prop-convolution-complement-invariance} therefore
+proves extremality after complementing the second set. Finally
+\[
+       \one_A*\one_{H\cup\{x\}}=3\one_H+\one_{A+x},
+\]
+whose two supports are disjoint and have sizes four and three.
+This gives the displayed profile, including its one zero entry.
+\end{proof}
+
+\section{What the chain axioms prove}\label{sec-convolution-chains-prove}
+
+This section proves Theorem~\ref{thm-convolution-chain-boundary} and identifies the additional hypothesis that turns compatible target chains into concentration extremizers.
+
+\begin{proposition}[Closure and maximal peaks]\label{prop-convolution-core}
+For a core system, $\mathcal C_a*\mathcal C_b\subseteq\mathcal C_{ab}$, and every $(f,g)\in\mathcal C_a\times\mathcal C_b$ is \pretasse. For fixed $a,b$, the nonempty levels of all nonzero generating products $\one_A*\one_B$ jointly form a chain; when this collection is nonempty, its intersection is nonempty.
+\end{proposition}
+\begin{proof}
+Expand $f$ and $g$ in their generators. Each generator product lies in $\mathcal C_{ab}$ by the grading property, and a finite nonnegative sum stays in that cone. This proves closure and, by Lemma~\ref{lem-convolution-chain-levels}, the joint-level assertion. Empty levels are excluded; if there are no nonzero products, there is no intersection assertion.
+
+Choose $t$ from the alignment property. The positive levels of $f$ lie in $\mathcal A_a$, and those of $g$ lie in $\mathcal A_b$. Reflection gives $g=\delta_{\rho(b)}*\check g$. Hence, with $s=t\rho(b)$,
+\[
+                         \delta_s*\check g=\delta_t*g.
+\]
+The levels of $f$ and this function are comparable by alignment. Proposition~\ref{prop-convolution-pair-tests} proves that $(f,g)$ is \pretasse. Zero factors satisfy the same conclusion directly.
+\end{proof}
+
+\begin{lemma}[Summation with a common order]\label{lem-convolution-common-order}
+Let $u_1,\ldots,u_r$ and $v_1,\ldots,v_r$ lie in $\mathcal P(G)$, and suppose $u_j\prec v_j$ for every $j$. If the positive levels of all $v_j$ jointly form a chain, then, for $c_j\ge0$,
+\[
+                         \sum_j c_j u_j\prec\sum_j c_j v_j.
+\]
+\end{lemma}
+\begin{proof}
+Order the finite union of the supports by their nested levels; break ties arbitrarily. Every $v_j$ is decreasing in this order. Therefore
+\[
+ M_k\Bigl(\sum_j c_jv_j\Bigr)=\sum_jc_jM_k(v_j).
+\]
+Subadditivity of $M_k$ gives
+\[
+ M_k\Bigl(\sum_jc_ju_j\Bigr)
+ \le\sum_jc_jM_k(u_j)\le\sum_jc_jM_k(v_j).
+\]
+This proves the result for every $k$, including those exceeding the target support. It is the weak-majorization version of the common-order mechanism in \citet[Lemma~6.9]{MWW}; no entrywise inequality for sorted sums is required.
+\end{proof}
+
+\begin{proposition}[The cone generator criterion]\label{prop-convolution-generator}
+Let $\mathcal U,\mathcal V\subseteq\mathcal P(G)$ be arbitrary
+families, and write $\operatorname{cone}(\mathcal U)$ and
+$\operatorname{cone}(\mathcal V)$ for their finite nonnegative
+linear spans. Suppose the nonempty positive levels of all products
+$u*v$, with $u\in\mathcal U$ and $v\in\mathcal V$, jointly form
+a chain. Then every pair in
+$\operatorname{cone}(\mathcal U)\times\operatorname{cone}(\mathcal V)$
+is extremal if and only if every generator pair $(u,v)$ is extremal.
+In particular, for a core system all pairs in $S\times S$ are
+extremal if and only if all generating indicator pairs are extremal.
+\end{proposition}
+\begin{proof}
+Write $f=\sum_i\alpha_i u_i$ and $g=\sum_j\beta_jv_j$ with
+$u_i\in\mathcal U$, $v_j\in\mathcal V$, and nonnegative
+coefficients. If $F\sim f$, a permutation of a finite subset of
+$G$ carrying the values of $f$ to those of $F$ carries every
+$u_i$ to an equimeasurable $u_i'$, and
+$F=\sum_i\alpha_i u_i'$. The same permutation is applied to
+every summand; no order among their levels is needed. Similarly,
+for $G'\sim g$ write $G'=\sum_j\beta_jv_j'$ with $v_j'\sim v_j$.
+The generator assumption gives
+\[
+                            u_i'*v_j'\prec u_i*v_j.
+\]
+The right-hand products have a common level order by hypothesis.
+Lemma~\ref{lem-convolution-common-order}, with coefficients
+$\alpha_i\beta_j$, gives $F*G'\prec f*g$.
+Lemma~\ref{lem-convolution-convex} proves the full real
+weak-majorization assertion. The converse holds because the
+generators belong to the respective cones. In a core system take
+the families of generating indicators at labels $a,b$. Their
+products lie in $\mathcal C_{ab}$, so
+Lemma~\ref{lem-convolution-chain-levels} gives the required common
+order. The local reduction requires neither nested input levels
+nor indicator generators nor any group of labels.
+\end{proof}
+
+\begin{proposition}[Several factors and cardinality completeness]\label{prop-convolution-many-factors}
+For any convolution-stable $S\subseteq\mathcal P(G)$, every pair in $S\times S$ is \tasse{} if and only if \eqref{eq-convolution-all-majorization} holds for every $n\ge2$. Either condition implies
+\begin{equation}\label{eq-convolution-all-supremum}
+                 \|f'_1*\cdots*f'_n\|_\infty
+                    \le\|f_1*\cdots*f_n\|_\infty.
+\end{equation}
+If $S$ is cardinality complete, \eqref{eq-convolution-all-supremum} for all $n\ge2$ implies the pair condition; in fact its three-factor case is sufficient for this implication.
+\end{proposition}
+\begin{proof}
+Assume the pair condition. The unperturbed partial product $u=f_1*\cdots*f_{n-1}$ belongs to $S$. By induction its perturbed counterpart $u'$ satisfies $u'\prec u$. Applying the pair condition to $(u,f_n)$ proves the induction step. The converse is the case $n=2$, and $M_1$ gives \eqref{eq-convolution-all-supremum}.
+
+Now suppose the three-factor inequality and cardinality completeness hold. For $f,g\in S$, weak replacements $f',g'$, and an admissible $k$, choose $h=\one_B\in S$ with $|B|=k$. Choose a $k$-element set $A$ capturing $M_k(f'*g')$, padding with zero coordinates if needed, and set $h'=\one_{A^{-1}}\sim h$. Then
+\[
+ \begin{split}
+ M_k(f'*g')&=(f'*g'*h')(e)\\
+ &\le\|f*g*h\|_\infty
+ \le R(f*g,h)=M_k(f*g).
+ \end{split}
+\]
+The second inequality is \eqref{eq-convolution-evaluation}. For a finite group, $k>|G|$ repeats the total-mass test. Hence every pair is \tasse.
+\end{proof}
+
+\begin{proof}[Proof of the counterexample in Theorem~\ref{thm-convolution-chain-boundary}]
+Use additive notation. Set $G=C_4$, $\widetilde G=C_8$, $\rho(k)=k\pmod4$, and $i(0)=0$, $i(2)=4$. Let
+\[
+              P=\{-1,0,1\},\qquad B=\{0,1\}\quad\hbox{in }C_4.
+\]
+For $a\in C_4$, define
+\begin{equation}\label{eq-convolution-c4-families}
+ \mathcal A_{2a}=\bigl\{\{a\},P+a,G\bigr\},\qquad
+ \mathcal A_{2a+1}=\{B+a,G\}.
+\end{equation}
+The even or odd label determines $a$ modulo four, so these are well defined. Each family is a chain. Its sets are invariant under $x\mapsto\rho(k)-x$, as required for label $k$. Translating by $-a$ reduces each family to either $\{\{0\},P,G\}$ or $\{B,G\}$; these two families are jointly nested. This proves alignment. Increasing the label by four translates every set by two, proving the specified kernel covariance. The map $\rho$ is surjective with kernel $\{0,4\}=i(T(G))$, every family contains $G$, and sizes $1,2,3,4$ all occur.
+
+It remains to check every generator product. Put $D=\delta_0$, $U=\one_P$, $V=\one_B$, and $J=\one_G$. Direct counting gives
+\begin{equation}\label{eq-convolution-c4-table}
+ \begin{gathered}
+ D*D=D,\quad D*U=U,\quad U*U=D+2J,\\
+ D*V=V,\quad U*V=V+J,\quad
+ V*V=\delta_1+\one_{P+1},\qquad
+ J*\one_A=|A|J.
+ \end{gathered}
+\end{equation}
+An even-even product of labels $2a,2b$ is a translate by $a+b$ of the first three products and lies in $\mathcal C_{2(a+b)}$. An even-odd product uses the next two and lies in $\mathcal C_{2(a+b)+1}$. An odd-odd product has label $2(a+b+1)$, the doubled midpoint of the final two indicators in $V*V$ after translation by $a+b$. Products involving $J$ have the required cone membership at every label. Commutativity covers the reversed parity order. Thus every product is checked without an enumeration assumption.
+
+Finally let $f=V$ and $h=\one_{\{0,2\}}$. In the coordinate order $0,1,2,3$,
+\[
+ \begin{array}{c|cc}
+ &\text{square}&\text{cube}\\ \hline
+ f&(1,2,1,0)&(1,3,3,1)\\
+ h&(2,0,2,0)&(4,0,4,0)
+ \end{array}
+\]
+The factors are equimeasurable, but $M_2(h*h)=4>3=M_2(f*f)$ and $\|h*h*h\|_\infty=4>3=\|f*f*f\|_\infty$. Proposition~\ref{prop-convolution-core} proves the positive part of the theorem; Propositions~\ref{prop-convolution-generator} and~\ref{prop-convolution-many-factors} prove the remaining equivalences.
+\end{proof}
+
+\begin{proposition}[When levels are themselves in the class]\label{prop-convolution-level-closure}
+Suppose $S\subseteq\mathcal P(G)$ is stable under left translation, every pair in $S\times S$ is \pretasse, and $S$ is cardinality complete. Then every nonempty positive level set of each $f\in S$ has its indicator in $S$. Convolution stability is not needed.
+\end{proposition}
+\begin{proof}
+Let $E$ be a nonempty positive level of $f$, with $|E|=k$. Choose $\one_B\in S$ with $|B|=k$. By the pair criterion, some $s$ makes $E$ comparable to $sB^{-1}$. They have equal finite cardinality, so $E=sB^{-1}$. The self-pair $(\one_B,\one_B)$ is \pretasse, so $B=tB^{-1}$ for some $t$, by \eqref{eq-convolution-self}. Consequently $E=st^{-1}B$, and left translation stability puts $\one_E$ in $S$.
+\end{proof}
+
+\begin{example}[Strong inequalities without level closure]\label{ex-convolution-no-coverage}
+On $C_3$, let $J=\one_{C_3}$, $q=\delta_0+J$, and
+\[
+                    S=\{\delta_s*q^{*n}:s\in C_3,\ n\ge0\},
+                    \qquad q^{*0}=\delta_0.
+\]
+This class is stable under convolution and translations. Every pair is \tasse, so all the inequalities of Proposition~\ref{prop-convolution-many-factors} hold, yet it does not contain the indicator of the whole group, which is a positive level of $q$.
+\end{example}
+\begin{proof}
+Since $J*J=3J$, induction gives
+\[
+             q^{*n}=\delta_0+c_nJ,\qquad c_n=(4^n-1)/3.
+\]
+Any rearrangement of $q^{*n}$ merely moves the one exceptional value. Any convolution of rearrangements of $q^{*m}$ and $q^{*n}$ therefore is a translate of their original product. Their decreasing profiles agree. Lemma~\ref{lem-convolution-convex} proves the \tasse{} property for all weak real replacements, and Proposition~\ref{prop-convolution-many-factors} gives the several-factor conclusion. At $n=0$ the members are singleton indicators; at $n\ge1$ their maximum is $c_n+1>1$, so none is an indicator. In particular $J\notin S$.
+\end{proof}
+
+
+\section{Exact kernels and translation stability}
+
+This section separates the local obstruction of Theorem~\ref{thm-convolution-cosets} from unrestricted existence and from cardinality-complete systems.
+
+\begin{proposition}[Literal existence and the two-torsion condition]\label{prop-convolution-sparse}
+Every group has a core system with $S\ne\{0\}$. A system with exact two-torsion data and $S\ne\{0\}$ exists if and only if $T(G)$ is a subgroup, equivalently if all elements of $T(G)$ commute pairwise. In the positive direction $\rho$ can be surjective. For finite $G$, every family can additionally contain a nonempty set. If the kernel condition is omitted, the kernel can be any prescribed group. The same positive construction works with any chosen exponent-two subgroup $H\le G$ in place of $T(G)$.
+\end{proposition}
+\begin{proof}
+For the first assertion take $\widetilde G=G$, $\rho=\mathrm{id}$, $\mathcal A_e=\{\{e\}\}$, and $\mathcal A_a=\varnothing$ for $a\ne e$. All core axioms hold: the only nonzero generator product is $\delta_e*\delta_e=\delta_e$, and all chains can be aligned. Replacing an empty family by $\{\varnothing\}$ is harmless if a family is required to have a member.
+
+Necessity of the subgroup condition is part of the exact data. For $u^2=v^2=e$, the equation $(uv)^2=e$ is equivalent to $uv=vu$. This proves the stated characterization of $T(G)$.
+
+For sufficiency let $H$ be an exponent-two subgroup and set
+\[
+ \widetilde G=G\times H,\qquad \rho(g,t)=g,\qquad i(t)=(e,t),
+ \qquad
+ \mathcal A_{(g,t)}=
+ \begin{cases}\{\{t\}\},&g=e,\\ \varnothing,&g\ne e.
+ \end{cases}
+\]
+The subgroup $H$ is abelian, as just proved. The nonzero generator products are $\delta_t*\delta_u=\delta_{tu}$, with the required label $(e,tu)$. Reflection holds because $t=t^{-1}$ and the label image is $e$. Any two singleton families can be aligned. Left multiplication by $i(v)$ changes $t$ to $vt$, exactly matching translation by $v$; empty families stay empty. The projection is onto and its kernel is $i(H)$. Taking $H=T(G)$ proves the exact claim, even when $T(G)$ is not central in $G$.
+
+If $G$ is finite, adjoin $G$ to every family. This preserves its chain and reflection properties. Products with $\one_G$ are scalar multiples of $\one_G$, and the alignment and covariance statements still hold. Thus every family contains a nonempty set.
+
+Finally, without prescribed two-torsion data, use $\widetilde G=G\times L$ for any group $L$, with projection to $G$. Give every label $(e,\ell)$ the family $\{\{e\}\}$ and all other labels the empty family. The same verification gives a core system with kernel $L$.
+\end{proof}
+
+The constructions in Proposition~\ref{prop-convolution-sparse} are deliberately sparse. They do not imply cardinality completeness on an infinite group, nor a faithful or minimal choice of labels.
+
+\begin{example}[Two different exact extensions over $C_2$]\label{ex-convolution-extensions}
+Even cardinality completeness and a nonempty set in every family do not determine the index extension. On $G=C_2$, one exact system has $\widetilde G=C_4$, $\rho(k)=k\pmod2$, $i(t)=2t$, and
+\begin{equation}\label{eq-convolution-c2-families}
+ \mathcal B_0=\{\{0\},G\},\quad
+ \mathcal B_2=\{\{1\},G\},\quad
+ \mathcal B_1=\mathcal B_3=\{G\}.
+\end{equation}
+Another has $\widetilde G=C_2\times C_2$, $\rho(g,t)=g$, $i(t)=(0,t)$, and families $\{\{t\},G\}$ at $(0,t)$ and $\{G\}$ at $(1,t)$.
+\end{example}
+\begin{proof}
+Each family is a chain. Reflection at a singleton label has image zero, and $-x=x$ on $C_2$; the whole group is invariant under every reflection. Families can be aligned by aligning their singletons when present. Covariance in the first system interchanges labels $0,2$ and their singleton sets and interchanges labels $1,3$; the second system changes $t$ by the translating element. The kernels and their specified images agree.
+
+For products, $\delta_x*\delta_y=\delta_{x+y}$ and $\one_G*\one_A=|A|\one_G$. In the first system singletons have labels $2x$, and $2x+2y=2(x+y)\pmod4$; in the second they have labels $(0,x)$ and add in the same manner. All products involving $G$ lie in every required cone. Both sizes occur. The index groups are nonisomorphic: the first has an element of order four, while every element of the second has order at most two.
+\end{proof}
+
+\begin{example}[A proper inclusion into the kernel]\label{ex-convolution-proper-kernel}
+An injection of $T(G)$ into the kernel is weaker than exact two-torsion data, even with cardinality completeness and nonempty families. Pull back \eqref{eq-convolution-c2-families} to labels $(k,u)\in C_4\times C_2$ by setting $\mathcal A_{(k,u)}=\mathcal B_k$, and put
+\[
+                    \rho(k,u)=k\pmod2,\qquad i(t)=(2t,0).
+\]
+Every core axiom and covariance equation follows from Example~\ref{ex-convolution-extensions} under projection to $C_4$. The kernel has four elements, whereas $i(T(C_2))$ has two. Thus $i$ is not onto the kernel.
+\end{example}
+
+\begin{proposition}[Translation saturation forces commutativity]\label{prop-convolution-saturation}
+If a core system has $S$ stable under all left translations and contains a singleton indicator, then $G$ is abelian.
+\end{proposition}
+\begin{proof}
+Translation stability puts $\delta_g$ in $S$ for every $g\in G$. Choose labels $a,b$ with $\delta_g\in\mathcal C_a$ and $\delta_h\in\mathcal C_b$. The level and reflection axioms imply
+\[
+                  \rho(a)=g^2,\qquad \rho(b)=h^2.
+\]
+Closure gives $\delta_{gh}\in\mathcal C_{ab}$, whose reflection condition implies
+\[
+                         (gh)^2=\rho(ab)=g^2h^2.
+\]
+Cancelling $g$ on the left and $h$ on the right gives $hg=gh$. Since $g,h$ were arbitrary, $G$ is abelian.
+\end{proof}
+
+\section{Symmetry and the sides of translation}
+
+This section determines when exchanging the two increments preserves concentration extremality; it also fixes the sides on which translations may be applied.
+
+\begin{theorem}[The symmetry question]\label{thm-convolution-symmetry}
+For a group $G$, the relation of being \pretasse{} is symmetric on all of $\mathcal P(G)\times\mathcal P(G)$ if and only if $G$ is abelian. In $S_3$ there is an ordered pair that is \tasse{} but whose reversed pair is not even \pretasse. For every group and all $a,b\in G$, both pair conditions are preserved by
+\[
+            (f,g)\longmapsto(\check g,\check f),\qquad
+            (f,g)\longmapsto(\delta_a*f,g*\delta_b).
+\]
+If $f=\delta_r*\check f$ and $g=\delta_s*\check g$ for some $r,s\in G$, each pair condition for $(f,g)$ is equivalent to the same condition for $(g,f)$.
+\end{theorem}
+
+
+\begin{proof}[Proof of Theorem~\ref{thm-convolution-symmetry}]
+If $G$ is abelian, convolution is commutative, and both pair conditions are symmetric. Conversely choose $a,b\in G$ with $ab\ne ba$, and set
+\[
+                 f=\delta_e+2\delta_a,\qquad
+                 g=\delta_b+2\delta_{a^{-1}b}.
+\]
+Both value lists are $(2,1)$, so $R(f,g)=5$. Expanding in the two orders gives
+\begin{align}
+ f*g&=5\delta_b+2\delta_{a^{-1}b}+2\delta_{ab},\label{eq-convolution-forward}\\
+ g*f&=\delta_b+2\delta_{ba}+2\delta_{a^{-1}b}
+                                  +4\delta_{a^{-1}ba}.\label{eq-convolution-reverse}
+\end{align}
+The point $b$ in \eqref{eq-convolution-forward} is different from each of the other two because $a\ne e$; those two may coincide. Hence $\|f*g\|_\infty=5$. In \eqref{eq-convolution-reverse}, the point carrying coefficient four differs from $b$ by noncommutativity. It differs from $ba$ because equality would force $a=e$, and from $a^{-1}b$ for the same reason. The point $b$ differs from both points carrying coefficient two. Only the two coefficient-two points may coincide, giving at most four there. Therefore $\|g*f\|_\infty=4$, and universal symmetry fails.
+
+For the stronger witness take $a=(01)$ and $b=(12)$ in $S_3$. Then $a=a^{-1}$, so \eqref{eq-convolution-forward} has decreasing profile $(5,4)$. If $f'\prec f$ and $g'\prec g$, the universal peak bound is at most five, while their convolution has mass at most $3\cdot3=9$. These are exactly the bounds needed for majorization by $(5,4)$: the first partial sum is at most five, and every later sum is at most nine. Thus $(f,g)$ is \tasse. Its reverse has peak four and is not \pretasse.
+
+For the invariances, direct inversion of the product gives
+\[
+                       \check{(f*g)}=\check g*\check f.
+\]
+Inversion preserves decreasing lists and weak majorization, proving the reversal assertion for both conditions. Outer translations give
+\[
+            (\delta_a*f)*(g*\delta_b)=\delta_a*(f*g)*\delta_b,
+\]
+which has the same list as $f*g$. The lists of the factors also agree with those of $f,g$. For the \tasse{} assertion, translate any weak replacements back by $\delta_{a^{-1}}$ on the left and $\delta_{b^{-1}}$ on the right, apply the original inequality, and translate the product forward. This proves the assertion in both directions.
+
+If $f=\delta_r*\check f$ and $g=\delta_s*\check g$, equation~\eqref{eq-convolution-self} also gives $f=\check f*\delta_r$. Reversal followed by outer translations $(\delta_s*\check g,\check f*\delta_r)$ produces $(g,f)$. Both steps are reversible, proving the last assertion.
+\end{proof}
+
+\begin{example}[An indicator witness in $S_3$]\label{ex-convolution-s3-indicators}
+Let $H=\{e,(12)\}$ and $s=(123)$ in $S_3$. Then $(\one_H,\one_{Hs})$ is \tasse, while its reverse is not \pretasse.
+\end{example}
+\begin{proof}
+The forward product is $2\one_{Hs}$, with decreasing profile $(2,2)$. Every weak replacement of either factor has mass at most two and decreasing pairing at most two. Hence the product has peak at most two and mass at most four, proving majorization by $(2,2)$.
+
+In the reverse product, the four products $h_1sh_2$ with $h_1,h_2\in H$ are distinct: an equality would give a nontrivial element of $H\cap sHs^{-1}$, but these are two distinct subgroups of order two, so their intersection is $\{e\}$. Thus the reverse product has peak one, less than $R(\one_H,\one_{Hs})=2$.
+\end{proof}
+
+\begin{example}[A translation on the wrong side]\label{ex-convolution-wrong-translation}
+Use the weighted $S_3$ pair from the proof of Theorem~\ref{thm-convolution-symmetry}. Left translating its second factor by $b^{-1}$ gives
+\[
+                \delta_{b^{-1}}*g=\delta_e+2\delta_c,
+                \qquad c=b^{-1}ab.
+\]
+The transpositions $a,c$ are distinct. Their convolution with $f$ is
+\[
+                       \delta_e+2\delta_a+2\delta_c+4\delta_{ac}.
+\]
+Its four support points are distinct, so the peak is four, whereas the rearrangement pairing is five. The original pair was \tasse; this translated pair is not \pretasse. The outer-translation assertion in Theorem~\ref{thm-convolution-symmetry} therefore cannot be replaced by unrestricted independent left translations.
+\end{example}
+
+\begin{example}[Hua's reflected integer example]\label{ex-convolution-hua}
+Let $A=\{0,1,3,4\}\subset\Z$. Then $(\one_A,\one_A)$ is \pretasse{} but not \tasse. The example is due to Michel Hua.
+\end{example}
+\begin{proof}
+The identity $A=4-A$ gives the self-pair condition. In the coordinate order $0,\ldots,8$, its square is
+\[
+                         (1,2,1,2,4,2,1,2,1).
+\]
+The equimeasurable interval $I=\{0,1,2,3\}$ has square $(1,2,3,4,3,2,1)$ on $0,\ldots,6$. Their two largest values sum respectively to six and seven, so $\one_I*\one_I\not\prec\one_A*\one_A$.
+\end{proof}
+
+\section{Integer and cyclic intervals}\label{sec-convolution-intervals}
+
+This section constructs the interval systems suggested by Grothendieck's folio~16 and determines their extremality using Lev's prime-cyclic theorem.
+
+\begin{definition}[The interval systems]\label{def-convolution-intervals}
+For integers $a\ge1$ and $K$ with $a\equiv K+1\pmod2$, define the integer interval
+\[
+       I(a,K)=\left[\frac{K-a+1}{2},\frac{K+a-1}{2}\right]\cap\Z.
+\]
+It has $a$ elements and midpoint $K/2$. For $G=\Z$, take $\widetilde G=\Z$, $\rho=\mathrm{id}$, and let $\mathcal A_K$ contain all $I(a,K)$ of the indicated parity. Write $S_{\Z}$ for the union of its cones.
+
+For $N\ge2$, let $G=C_N$ and $\widetilde G=C_{2N}$, with $\rho$ reduction modulo $N$. At a label $k$, choose an integer representative $K$ and let $\mathcal A_k$ contain $G$ and the images of all $I(a,K)$ with $1\le a<N$ and $a\equiv K+1\pmod2$. Write $S_N$ for the union of these cones. Changing $K$ by $2N$ translates the interval by $N$, so its image is unchanged.
+\end{definition}
+
+\begin{proposition}[Closure and the doubled midpoint]\label{prop-convolution-interval-system}
+The systems of Definition~\ref{def-convolution-intervals} satisfy the core axioms and cardinality completeness, and their classes are stable under translations. The integer system has exact two-torsion data with trivial kernel. The cyclic system has kernel $\{0,N\}$; it has exact two-torsion data precisely when $N$ is even, with $i(N/2)=N$. Every cyclic family contains a nonempty set.
+\end{proposition}
+\begin{proof}
+Intervals of a given midpoint are nested and fixed by reflection about that midpoint. On $\Z$, translating a family with label $2s$ or $2s+1$ by $-s$ gives respectively intervals
+\[
+                   [-r,r]\quad(r\ge0),\qquad
+                   [-r,r+1]\quad(r\ge0).
+\]
+They interlace by inclusion. The same inclusions hold after reduction modulo $N$ for the proper intervals, with the whole group adjoined. This proves the chain, reflection, and alignment axioms. Translation by $t$ changes the label by $2t$, so the union of cones is translation-stable. Every admissible cardinality occurs by choosing its parity, and $G$ itself occurs at every cyclic label.
+
+For closure first let $A=[u,u+a-1]$ and $B=[v,v+b-1]$ be integer intervals. At $u+v+t$ their convolution value is
+\begin{equation}\label{eq-convolution-interval-count}
+                       \max\{0,\min(t+1,a,b,a+b-1-t)\}.
+\end{equation}
+This follows by counting integers $j$ with $0\le j<a$ and $0\le t-j<b$. Its nonempty levels, for $1\le r\le\min(a,b)$, are
+\begin{equation}\label{eq-convolution-interval-levels}
+                  [u+v+r-1,\ u+v+a+b-1-r].
+\end{equation}
+Their common midpoint is the sum of the two input midpoints. Summing their indicators gives the product, proving the integer generator axiom.
+
+For proper cyclic intervals of lengths $a,b$, if $a+b-1\le N$, the support interval in the integer calculation reduces injectively modulo $N$; the same level calculation gives the required output cone, including the whole group if equality holds. If $a+b-1>N$, their complements are intervals of lengths $N-a,N-b$ with labels $k+N,\ell+N$. Indeed, a complement begins just after the original interval and its doubled midpoint increases by $N$. Their length sum minus one is less than $N$, so their product is covered by the preceding case and has label $k+\ell$ modulo $2N$. Now
+\begin{equation}\label{eq-convolution-complements}
+             \one_A*\one_B=(a+b-N)\one_G+\one_{A^c}*\one_{B^c}.
+\end{equation}
+The coefficient $a+b-N$ is positive in this case. Thus the product lies in the same output cone. A product with $\one_G$ is a nonnegative multiple of $\one_G$, completing the cyclic verification.
+
+The kernel and surjectivity assertions follow from the defined maps. On $\Z$ there is no nontrivial two-torsion. For even $N$, $T(C_N)=\{0,N/2\}$, and increasing a label by $N$ translates every interval by $N/2$; this is exactly the required covariance. For odd $N$, $T(C_N)$ is trivial but the index kernel has two elements, so the exact-kernel requirement fails.
+\end{proof}
+
+\begin{corollary}[The odd-cycle families on the manuscript leaf]\label{cor-convolution-odd-families}
+Let $N=2m+1$, $m\ge1$. In $C_N$ put
+\[
+ E_i=[-i,i]\ (0\le i\le m),\qquad
+ F_j=[m-j,m+1+j]\ (0\le j<m),\qquad F_m=C_N.
+\]
+Here intervals mean images of the displayed integer intervals. If $\mathcal E$ and $\mathcal F$ are their positive indicator cones, then
+\[
+              \mathcal E*\mathcal E\subseteq\mathcal E,\qquad
+              \mathcal E*\mathcal F\subseteq\mathcal F,\qquad
+              \mathcal F*\mathcal F\subseteq\mathcal E.
+\]
+Their translates form a core system with index group $C_N\times C_2$, map $\rho(s,\epsilon)=2s$, and families $s+\{E_i\}$ at $\epsilon=0$ and $s+\{F_j\}$ at $\epsilon=1$. It is cardinality complete and has a two-element kernel, rather than the trivial group $T(C_N)$.
+\end{corollary}
+\begin{proof}
+The map $(s,\epsilon)\mapsto2s+N\epsilon$ is an isomorphism $C_N\times C_2\to C_{2N}$ because $N$ is odd. The label $0$ family in Definition~\ref{def-convolution-intervals} is exactly the $E_i$ family; the label $N$ family is exactly the $F_j$ family. The proper members have respectively odd and even lengths, and both families contain the whole group. Product labels add, so Proposition~\ref{prop-convolution-interval-system} gives all three inclusions and the remaining assertions.
+\end{proof}
+
+\begin{proposition}[The prime and composite boundary for these systems]\label{prop-convolution-midpoint-boundary}
+Every pair in $S_{\Z}\times S_{\Z}$ is \tasse. For $N\ge2$, every pair in $S_N\times S_N$ is \tasse{} if and only if $N$ is prime. In each positive case all ordered several-factor majorization and supremum inequalities hold. For every composite $N$, the specified system fails both a pair majorization test and a three-factor supremum test. The positive prime statement follows from \citet[Theorem~1]{Lev}.
+\end{proposition}
+\begin{proof}
+For an odd prime $p$, Lev's theorem says that the convolution profile of indicators of subsets of $C_p$ is majorized by that of equal-size consecutive intervals. The first majorization assertion of that theorem applies without the extra parity condition used there to describe the shape of the target convolution. Translating either interval preserves the decreasing product profile. Hence each generating interval pair here dominates all equimeasurable indicator replacements. Lemma~\ref{lem-convolution-convex} proves the full weak form, and Proposition~\ref{prop-convolution-generator} proves the assertion for the cones. On $C_2$, every nonempty set is a singleton or the whole group; all equal-size replacements give the same product profile, so the same two reductions apply directly.
+
+For $\Z$, take arbitrary finite nonempty competitors $A,B$. Translate each so that its least element is zero, which changes only the translation of their product. Choose an odd prime $p$ larger than both $\operatorname{diam}(A)+\operatorname{diam}(B)$ and $|A|+|B|-2$. Reduction modulo $p$ then identifies the support and every multiplicity of the integer convolution with those of its cyclic version. The equal-size interval product also has no modular overlap. Lev's majorization therefore transfers to $\Z$. Empty sets give zero products. The convex reduction and generator criterion again prove the assertion for $S_{\Z}$, and Proposition~\ref{prop-convolution-many-factors} gives all several-factor conclusions.
+
+Now let $N$ be composite, and let $d$ be its least prime divisor. Then $N\ge d^2$. Put
+\[
+ I=\{0,1,\ldots,d-1\},\quad f=\one_I,\qquad
+ H=\{0,N/d,\ldots,(d-1)N/d\},\quad h=\one_H.
+\]
+The interval $f$ belongs to $S_N$ at label $d-1$, and $h\sim f$. Since $H$ is a subgroup of order $d$,
+\[
+                        h*h=d\,h,\qquad h*h*h=d^2h.
+\]
+There is no overlap modulo $N$ in $f*f$, because $2d-2<N$; its two largest values are $d$ and $d-1$. Consequently
+\[
+                      M_2(h*h)=2d>2d-1=M_2(f*f).
+\]
+Likewise $3d-3<N$, so the cube has its integer multiplicities. For a fixed target $t$, at most $d^2$ pairs of the first two summands could contribute. The pair $(0,0)$ contributes only if $0\le t\le d-1$, whereas $(d-1,d-1)$ contributes only if $2d-2\le t\le3d-3$. These intervals are disjoint because $d\ge2$. At least one pair is absent for every target, and therefore
+\[
+                   \|f*f*f\|_\infty\le d^2-1<d^2
+                          =\|h*h*h\|_\infty.
+\]
+This proves both failures. It proves a boundary for the systems of Definition~\ref{def-convolution-intervals}, not for every possible indexed chain system.
+\end{proof}
+
+\begin{corollary}[Elementary abelian two-groups, after Huczynska--Rakhmonov--Yip]
+\label{cor-convolution-binary-core}
+Let $G=C_2^n$, $n\ge0$, and order it by binary value after choosing a
+basis. There is a cardinality-complete core system with surjective
+reflection homomorphism, exact two-torsion data, and a nonempty member
+in every family, whose class consists of the translates of
+nonnegative functions decreasing in this order. Every pair in this
+class is extremal. All ordered finite-factor majorization and
+supremum inequalities of Proposition~\ref{prop-convolution-many-factors}
+hold for this class.
+\end{corollary}
+\begin{proof}
+For $n=0$, every function is a scalar multiple of the unique point mass,
+so all assertions are immediate. Assume $n\ge1$ below.
+Use additive notation, and let $I_m$ be the initial segment of size
+$m$, for $1\le m\le2^n$. Put
+\[
+ \widetilde G=G\times G,\qquad \rho(g,t)=g,\qquad i(u)=(0,u),
+\]
+and define
+\[
+ \mathcal A_{(g,t)}=
+ \begin{cases}
+     \{t+I_m:1\le m\le2^n\},&g=0,\\
+     \{G\},&g\ne0.
+ \end{cases}
+\]
+Each family is a chain. At $g=0$, reflection is inversion, which is
+the identity on $G$. At $g\ne0$ the only member is $G$, which is
+invariant under every reflection. Two translated initial-segment
+families can be aligned by translating one by the difference of
+their translation parameters. A family consisting of $G$ aligns
+with any family. Every admissible cardinality occurs.
+
+The map $\rho$ is onto, $T(G)=G$, and $\ker\rho=i(G)$.
+Translation by $u$ replaces the second label $t$ by $t+u$;
+this proves the required kernel covariance, also for the constant
+families. The union of the indicator cones is precisely the stated
+translation-stable class, including the zero function.
+
+By \citet[Proposition~4.6, p.~12]{HRY2026},
+$\one_{I_a}*\one_{I_b}$ is decreasing in binary order.
+Its positive levels are therefore initial segments, so the product
+of generators at $(0,t)$ and $(0,s)$ belongs to the cone at
+$(0,t+s)$. Every other generator product has a factor $\one_G$ and
+is constant; the full set $G$ belongs to every target family,
+including when two nonzero first labels sum to zero. This verifies
+the convolution axiom at all labels.
+
+By \citet[Theorem~1.3, p.~2]{HRY2026}, every initial-segment
+indicator pair majorizes all indicator pairs of the same two
+cardinalities. Translation leaves the decreasing convolution
+profile unchanged. Lemma~\ref{lem-convolution-convex} extends these
+inequalities to weak replacements. All target generator products
+for a fixed pair of translated families have commonly nested
+levels, as just proved; products involving a constant family are
+constant. Proposition~\ref{prop-convolution-generator} therefore
+gives extremality for every pair of cone elements. Finally apply
+Proposition~\ref{prop-convolution-many-factors}. The positive
+majorization input is the cited theorem; the construction here
+specifies its labels and exact kernel.
+\end{proof}
+
+
+\section{Remaining classification questions}
+
+Theorem~\ref{thm-convolution-cosets} classifies the possible finite
+label orders for one normalizer-coset complement and determines
+exactly when the cyclic construction admits a reflection
+homomorphism. It does not classify cardinality-complete core systems
+on arbitrary finite groups. Corollary~\ref{thm-convolution-c3}
+rules out exact two-torsion indexing in every nontrivial odd order,
+and Proposition~\ref{prop-convolution-saturation} forces an abelian
+ambient group when the class is translation-stable and contains a
+singleton. Corollary~\ref{cor-convolution-binary-core}, using the theorem of
+Huczynska, Rakhmonov, and Yip, supplies such a system for every elementary
+abelian two-group. Beyond that positive class, the even abelian case still requires compatible
+choices of all levels, their convolution labels, and the prescribed
+kernel action. The local coset condition alone makes none of those
+global choices.
+
+For composite cyclic groups, Proposition~\ref{prop-convolution-midpoint-boundary}
+rules out extremality of the doubled-midpoint interval system. It
+does not exclude other cardinality-complete arrangements. A general
+classification would have to reconcile the subgroup competitors in
+Theorem~\ref{thm-convolution-two-point} across all cardinalities and
+all generating pairs. Likewise, replacing $v\in N_G(K)$ by an
+arbitrary coset representative removes the multiplication table used
+in Theorem~\ref{thm-convolution-cosets}; no criterion for those
+cosets is asserted. For infinite groups, the finite-support
+concentration theorem remains valid, whereas complements of finite
+subgroups usually leave that setting. None of the results asserts a
+mixing-time or limit theorem for general inhomogeneous products.
+
+\section*{Method and public record}
+
+\emph{Who did what.} The mathematics and text were produced on
+2 December 2026, with presentation revised on 3 December 2026, by
+GPT-6 Astra (OpenAI), ChatGPT Pro mode. On 4~December~2026 the
+abstract, the opening of the first section and this section were
+rewritten by Claude Fable~5.2 (Anthropic) at effort max, without change
+to any statement or proof. On 7~December~2026, for version~3, Claude
+Opus~5.5 (Anthropic) at effort max changed the credit to Michel Hua and
+the title. This paper belongs to \emph{Shapes and
+stratifications, II: combinatorial geometry and topology, conformal
+surgery, and his teaching}. No human has checked the paper, and no
+proof-assistant certification is claimed.
+
+\emph{Checks.} Separate instances of GPT-6 Astra reconstructed the
+principal classification and concentration theorems from complete
+statements before seeing the proposed proofs. The proof comparisons,
+source comparisons and subsequent full-manuscript review are same-model
+checks. The exact-arithmetic programs collected as \emph{Convolution
+concentration and coset checks} at the
+\href{\workbenchurl}{series workbench}
+compute ordered products directly from finite group tables. One
+verification covers 743,592 weighted support-pair cases on sixteen
+groups; another covers 8,950 coset label-order cases on eighteen
+groups, including index two, nonnormal subgroups with normalizing
+representatives, and the failed torsion lift on $C_9$. Additional
+controls compare the true common-order partial-sum inequality with
+the false entrywise version, test the failure of peak optimality to
+imply majorization, and check the smallest prime and composite
+interval systems. The programs were replayed from their stated
+inputs with identical outputs. These finite computations do not
+prove the arbitrary-group, unbounded-order, or real-coefficient
+assertions; their proofs are given in the text.
+
+\emph{Records.} The \href{\recordurl}{mathematics workbench register}
+is the permanent address of the statement, source, and check records.
+The text is dedicated to the public domain under
+\href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0}.
+
+\begin{thebibliography}{99}
+\bibitem[Alqasem et~al.(2026)]{Alqasem}
+Alqasem, A., Aravinda, H., \& Marsiglietti, A. (2026).
+\emph{Majorization, entropy and concentration inequalities for discrete
+$\alpha$-concave random variables} [Preprint]. arXiv.
+\url{https://arxiv.org/abs/2610.05439}
+
+\bibitem[Fernando(1997)]{Fernando}
+Fernando, S. L. (1997). Reflection groups and a convolution theorem.
+\emph{Pacific Journal of Mathematics, 180}(2), 229--249.
+\url{https://msp.org/pjm/1997/180-2/pjm-v180-n2-p03-p.pdf}
+
+\bibitem[Grothendieck(n.d.)]{Grothendieck68}
+Grothendieck, A. (n.d.). [Notes on rearrangements and convolution
+on groups, manuscript, cote~68, folios~14--16 and 18--21].
+Fonds Alexandre Grothendieck, Universit\'e de Montpellier.
+Physical scans~15--17 and 19--22.
+\url{https://grothendieck.umontpellier.fr/68.pdf}
+
+\bibitem[Hermon et~al.(2026)]{Hermon}
+Hermon, J., Huang, X., Pedrotti, F., \& Salez, J. (2026).
+Concentration of information on discrete groups.
+\emph{Probability Theory and Related Fields, 196}(3), 2085--2102.
+\url{https://doi.org/10.1007/s00440-026-01498-6}
+The detailed locator cited is in the author version:
+\url{https://arxiv.org/abs/2409.16869v1}.
+
+% Verified from primary TeX: Theorem1.3 and Lemmas3.2--3.5, Proposition4.6.
+\bibitem[Huczynska et~al.(2026)]{HRY2026}
+Huczynska, S., Rakhmonov, F., \& Yip, C. H. (2026).
+\emph{Majorization and additive tuples in $\mathbb Z_2^n$}
+[Preprint, version~1]. arXiv.
+\url{https://arxiv.org/abs/2609.07855v1}
+
+\bibitem[Kuang and Wang(2026)]{KuangWang}
+Kuang, P., \& Wang, Y. (2026). \emph{Graham's rearrangement
+conjecture in finite groups} [Preprint, version~1]. arXiv.
+\url{https://arxiv.org/abs/2612.02209}
+
+\bibitem[Lev(2001)]{Lev}
+Lev, V. F. (2001). Linear equations over $\mathbb F_p$ and moments
+of exponential sums. \emph{Duke Mathematical Journal, 107}(2), 239--263.
+\url{https://doi.org/10.1215/S0012-7094-01-10722-9}
+Author version, Theorem~1, pp.~4--5, and proof in \S3, pp.~9--11:
+\url{https://math.haifa.ac.il/seva/Papers/lineqs.dvi}
+
+\bibitem[Madiman et~al.(2017)]{MMX}
+Madiman, M., Melbourne, J., \& Xu, P. (2017).
+\emph{Rogozin's convolution inequality for locally compact groups}
+[Preprint]. arXiv.
+\url{https://arxiv.org/abs/1705.00642}
+
+\bibitem[Madiman et~al.(2021)]{MWW}
+Madiman, M., Wang, L., \& Woo, J. O. (2021). Entropy inequalities
+for sums in prime cyclic groups. \emph{SIAM Journal on Discrete
+Mathematics, 35}(3), 1628--1649.
+\url{https://doi.org/10.1137/18M1185570}
+The proof comparison uses \S\S6.1--6.4 and Lemma~6.9 in the author version:
+\url{https://arxiv.org/abs/1710.00812v4}
+
+\bibitem[Pruss(1997)]{Pruss}
+Pruss, A. R. (1997). One-dimensional random walks, decreasing
+rearrangements and discrete Steiner symmetrization.
+\emph{Annales de l'Institut Henri Poincar\'e, Probabilit\'es et
+Statistiques, 33}(1), 83--112.
+\url{https://www.numdam.org/item/AIHPB_1997__33_1_83_0/}
+
+\bibitem[Satomi(2023)]{Satomi}
+Satomi, T. (2023). An inequality for the convolutions on unimodular
+locally compact groups and the optimal constant of Young's inequality.
+\emph{Journal of Fourier Analysis and Applications, 29}, Article~13.
+\url{https://doi.org/10.1007/s00041-023-09991-5}
+
+\bibitem[Welch(1958)]{Welch1958}
+Welch, L. R. (1958). \emph{The rearrangement of functions and maximization of a convolution
+integral} [Doctoral dissertation, California Institute of Technology].
+\url{https://doi.org/10.7907/B59P-3R31}
+Section~I, pp.~2--17: Theorems~1--3 (pp.~3, 6, 10) and the remark on finite groups of
+prime-power order (p.~12); the integers on p.~3.
+\end{thebibliography}
+
+\end{document}

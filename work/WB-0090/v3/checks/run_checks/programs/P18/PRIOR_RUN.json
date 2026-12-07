@@ -1,0 +1,31 @@
+{
+  "id": "P18",
+  "representative": "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_convolution.py",
+  "duplicates": [
+    "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_convolution.py"
+  ],
+  "program_sha256": "1fbbce3a5cbad7e53e8cb4e8963ec5df0c9c3160ffeee3dc6d8354dd7927a531",
+  "command": "python -I VOL_IV_B_COMBINATORIAL_papers_check_convolution.py",
+  "inputs": [
+    "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_convolution.py"
+  ],
+  "outputs": [],
+  "status": "PASS",
+  "exit_code": 0,
+  "seconds": 15.623,
+  "isolated_directory": "runtime/tmp/vol_ivb_isolated_ot5rvs1_/P18",
+  "run_utc": "2026-12-03T16:19:23.030352+00:00",
+  "scope": "Finite computation or negative-control replay; no general theorem follows from this execution alone.",
+  "comparison_records": [
+    {
+      "generated": "stdout",
+      "comparison": "byte-identical",
+      "expected": "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_convolution.json",
+      "sha256": "0c29929041e4021dac03de3bcc63824c4530e621187239e98b68ce664d1ceb4b"
+    }
+  ],
+  "comparison_summary": "byte-identical",
+  "input_hashes": {
+    "audit/convolution/VOL_IV_B_COMBINATORIAL_papers_check_convolution.py": "1fbbce3a5cbad7e53e8cb4e8963ec5df0c9c3160ffeee3dc6d8354dd7927a531"
+  }
+}

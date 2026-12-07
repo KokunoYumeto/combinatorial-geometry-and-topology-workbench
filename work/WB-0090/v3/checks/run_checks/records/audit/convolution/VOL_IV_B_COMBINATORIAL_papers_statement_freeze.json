@@ -1,0 +1,14 @@
+{
+  "frozen_date": "2026-12-02",
+  "status": "ready for fresh statement-only reconstruction; do not read proof_handoff before reconstructing",
+  "author": "GPT-6 Astra (ChatGPT Pro mode; separate effort not exposed)",
+  "files": {
+    "VOL_IV_B_COMBINATORIAL_papers_statement_packet.md": "ecbbce380f6ff43c7f4d553e24b1155189fcae28c539b0097f15bb4321f6526f",
+    "VOL_IV_B_COMBINATORIAL_papers_coset_statement_addendum.md": "a8b818953b555ef19304ebaee1fd68355a97a75659f19ecb4c17ba429a7a5519"
+  },
+  "explicit_pre_gate_changes": [
+    "Candidate 2 clarified to require injective GROUP HOMOMORPHISM, following root independent-reader finding.",
+    "Coset addendum index restriction strengthened from at least three to at least two; withdrawn earlier claim of essentiality; parity and lift conditions unchanged."
+  ],
+  "subsequent_revision_rule": "Any theorem revision requires a new recorded version/addendum and a new relevant check."
+}

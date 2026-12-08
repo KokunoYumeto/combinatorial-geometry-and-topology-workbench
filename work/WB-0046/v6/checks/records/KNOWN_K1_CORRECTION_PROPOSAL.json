@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-12-07T08:48:15.555511+00:00",
+  "source_sha256": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f",
+  "kind": "known mathematics finding K1; corresponding required updated citation",
+  "edits": [
+    {
+      "id": "C01",
+      "old": "$(0,\\infty)^I$ onto $K$ \\citep[Theorem~A]{OwnRadius}. For $0\\ne a\\geq0$, $Q_a$ is the\nJenkins--Strebel differential with double-pole coefficient $-a_i$ at every mark\nwith $a_i>0$ and at most simple poles at the other marks; its characteristic\ndisks are the extremal disks for $H(a)$ \\citep[Proposition~5.1]{OwnRadius}.",
+      "new": "$(0,\\infty)^I$ onto $K$ \\citep[Theorem~A]{OwnRadius}. For $0\\ne a\\geq0$, $Q_a$ is the\nunique Jenkins--Strebel differential whose characteristic domains are exactly\npunctured disks at the positive-weight marks, with double-pole coefficient\n$-a_i$ there and at most simple poles at the other marks. Its characteristic\ndisk domains have complement equal to the critical graph and uniquely maximize\nthe positive-weight functional, with value $H(a)$\n\\citep[Proposition~5.1]{OwnRadius}.",
+      "reason": "Specify all characteristic domains, so uniqueness is the exact corrected disk-only extremal theorem."
+    },
+    {
+      "id": "C02",
+      "old": "\\emph{The radius domain and geodesic-gluing image in Grothendieck's conformal surgery}. (2026). Hexagon, 2612.00008, version~1. \\url{https://hexagonmath.org/2612.00008}.",
+      "new": "\\emph{The radius domain and geodesic-gluing image in Grothendieck's conformal surgery}. (2026). Hexagon, 2612.00008, version~3. \\url{https://hexagonmath.org/2612.00008}.",
+      "reason": "Cite the posted corrected radius-paper version3 requested by006."
+    }
+  ],
+  "later_use_lines": [
+    1264,
+    1265,
+    1267,
+    1274,
+    1275,
+    1278,
+    1279,
+    1283,
+    1285,
+    1286,
+    1287
+  ],
+  "proof_check": "At weights with zeros, Proposition5.1 maximizes over only positive-weight disks; the equality clause identifies the actual common pointed disk. Its uniformizing coordinates differ by a rotation, so (dw/w)^2 agrees. Meromorphic continuation on connected X gives global proportionality; comparing double-pole terms handles zeros. The product proof uses the separately verified shrinking/inserting-disks description.",
+  "status": "awaiting separate nonauthor literal/source/version check; not inserted"
+}

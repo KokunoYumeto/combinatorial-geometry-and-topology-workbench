@@ -1,0 +1,129 @@
+{
+  "frozen_utc": "2026-12-07T08:52:37.453021+00:00",
+  "reviewer": {
+    "agent": "/root/paper88_sources_history",
+    "model": "GPT-6 Astra Pro",
+    "mode": "ChatGPT Work",
+    "effort": "not exposed"
+  },
+  "status": "accept_C01_and_corrected_C02_before_insertion",
+  "accepted_edits": [
+    {
+      "id": "C01",
+      "old": "$(0,\\infty)^I$ onto $K$ \\citep[Theorem~A]{OwnRadius}. For $0\\ne a\\geq0$, $Q_a$ is the\nJenkins--Strebel differential with double-pole coefficient $-a_i$ at every mark\nwith $a_i>0$ and at most simple poles at the other marks; its characteristic\ndisks are the extremal disks for $H(a)$ \\citep[Proposition~5.1]{OwnRadius}.",
+      "new": "$(0,\\infty)^I$ onto $K$ \\citep[Theorem~A]{OwnRadius}. For $0\\ne a\\geq0$, $Q_a$ is the\nunique Jenkins--Strebel differential whose characteristic domains are exactly\npunctured disks at the positive-weight marks, with double-pole coefficient\n$-a_i$ there and at most simple poles at the other marks. Its characteristic\ndisk domains have complement equal to the critical graph and uniquely maximize\nthe positive-weight functional, with value $H(a)$\n\\citep[Proposition~5.1]{OwnRadius}.",
+      "reason": "Specify all characteristic domains, so uniqueness is the exact corrected disk-only extremal theorem."
+    },
+    {
+      "id": "C02",
+      "old": "\\emph{The radius domain and geodesic-gluing image in Grothendieck's conformal surgery}. (2026). Hexagon, 2612.00008, version~1. \\url{https://hexagonmath.org/2612.00008}.",
+      "new": "\\emph{Canonical caps are determined by their conformal radii, which fill the strict support domain}. (2026). Hexagon, 2612.00008, version~3. \\url{https://hexagonmath.org/2612.00008v3}.",
+      "reason": "Actual publicv3 title and fixed version link accompany the requested version update; changing only version while retaining the historicalv1 title would misidentify this edition."
+    }
+  ],
+  "actual_Q_occurrences": [
+    {
+      "line": 1246,
+      "text": "$(0,\\infty)^I$ onto $K$ \\citep[Theorem~A]{OwnRadius}. For $0\\ne a\\geq0$, $Q_a$ is the"
+    },
+    {
+      "line": 1265,
+      "text": "disks then makes the disks of $Q_{a+b}$ and of $Q_a$ coincide at the"
+    },
+    {
+      "line": 1267,
+      "text": "constant multiples of $(dw/w)^2$, so $Q_{a+b}$ is a constant multiple"
+    },
+    {
+      "line": 1268,
+      "text": "of $Q_a$. Their double-pole coefficients are the weights, so the"
+    },
+    {
+      "line": 1275,
+      "text": "disks of $Q_c$. Their positive-$a$ subfamily is an admissible competitor"
+    },
+    {
+      "line": 1279,
+      "text": "positive $a_i$ with the corresponding disk of $Q_a$. Choose one such"
+    },
+    {
+      "line": 1283,
+      "text": " Q_c=-c_i(dw/w)^2,\\qquad Q_a=-a_i(dw/w)^2."
+    },
+    {
+      "line": 1285,
+      "text": "Hence $Q_c=(c_i/a_i)Q_a$ on a nonempty open set and therefore globally."
+    },
+    {
+      "line": 1287,
+      "text": "$c=(c_i/a_i)a$. At zero-$a$ marks the differential $Q_a$ has at most a"
+    }
+  ],
+  "target_source_sha256": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f",
+  "actual_public_radius_v3_sha256": "4a7ef9430de5262f9f938ed21d49793a7d7109ce43f9b553bbc5bbf1e64d544c",
+  "public_version_date": "2026-12-07; exact03:34UTC minute not independently verified",
+  "public_math_blocks_byte_equal_to_closed_audit_v3": true,
+  "public_whole_files_identical": false,
+  "public_diff_changes": [
+    "opening series sentence deleted",
+    "current-check model/mode public wording substituted"
+  ],
+  "root_proposal_C02_altered_to_actual_title_and_fixed_version_URL": true,
+  "read_ranges": {
+    "target": [
+      1231,
+      1318
+    ],
+    "public_radius": [
+      [
+        149,
+        159
+      ],
+      [
+        837,
+        923
+      ]
+    ],
+    "prior_reviews": "All four REVIEW/CHANGES MDs, full prior-review VERDICTS/SOURCE_CHECKS/INPUT_SHA256; diffheader only at this stage"
+  },
+  "receipts": [
+    {
+      "path": "/tmp/paper88_primary_sources/radius_public_v3.tex",
+      "bytes": 66797,
+      "sha256": "4a7ef9430de5262f9f938ed21d49793a7d7109ce43f9b553bbc5bbf1e64d544c"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/radius_public_v3_receipt.json",
+      "bytes": 482,
+      "sha256": "aaa8207843742861c95736f2b4b0e6f6066e6ebf5702a147f8cba1adecdbf5fb"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/radius_v3_page.html",
+      "bytes": 79735,
+      "sha256": "bd8dbbc461f9b56e5c858d1accea1179564e4ca93d9defc95a811c520d175b28"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/radius_v3_files.html",
+      "bytes": 16153,
+      "sha256": "f8e73521b5a58c77644278f00c9c857f39c508a7d70bf0a6aeffc8f2740050ff"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/radius_our_to_public.diff",
+      "bytes": 936,
+      "sha256": "d80a31bec02fc643e6ffd0d9f88184ce0719a682a34f554f8ab87b87da690cdf"
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/KNOWN_K1_CORRECTION_PROPOSAL.json",
+      "bytes": 2393,
+      "sha256": "197a763dcfff15d78455cdcb2b18d1f0dd8f1f8dc52193d20369bce8a56b2aff"
+    }
+  ],
+  "known_not_new": true,
+  "no_shared_edit": true,
+  "no_program_run": true,
+  "report": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/NONAUTHOR_KNOWN_K1_PRECHECK.md",
+    "bytes": 6294,
+    "sha256": "72414e89ff82bd58a8fce6d7f373c1162479c4f43f93d7edf23eaec343bfcca2"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "accepted_utc": "2026-12-07T09:42:20.340828+00:00",
+  "model": "GPT-6 Astra Pro",
+  "mode": "ChatGPT Work",
+  "reasoning_effort": "unexposed",
+  "full_proof_read_lines": 732,
+  "complete_receipt_read": true,
+  "hashes_verified": {
+    "FRESH_FINITE_CAP_REPROOF.md": "fa1c6df4228c20eabca6df22b2eec2da149ba1b92c8486fac4920b5c7db6196e",
+    "FRESH_FINITE_CAP_REPROOF.json": "a67df17786c49c3d57dd782b7ff68ac502924fdd086806c407efe8d14f80f956"
+  },
+  "statement_only_gate": "complete",
+  "proof_scope": "Theorem A, every clause, including arbitrary complex linear-system uniqueness and identity of embedded caps",
+  "controls_checked": 6,
+  "earlier_qualified_proof_preserved": true,
+  "acceptance_md_sha256": "480d47ed2a4dc2d2cf14ee8e8532b41b6a888ff9284424aa667d40acf665e6c8"
+}

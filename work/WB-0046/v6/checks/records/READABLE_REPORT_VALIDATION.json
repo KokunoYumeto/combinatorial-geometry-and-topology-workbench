@@ -1,0 +1,1271 @@
+{
+  "frozen_at_utc": "2026-12-07T09:51:51.082984+00:00",
+  "reviewer": {
+    "agent": "/root/paper88_blind_one_cut",
+    "model": "GPT-6 Astra Pro",
+    "mode": "ChatGPT Work",
+    "reasoning_effort": "selector not exposed"
+  },
+  "status": "PASS_FAITHFUL_EDITORIAL_RESTATEMENT",
+  "inputs": [
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/ROOT_SOURCE_PROOF_CHECK.md",
+      "sha256": "aebd1703f3e1b54d66eb8a924ab14cbe0f85be8c4f1dc539a3e4d903f32b7fc9",
+      "bytes": 31325,
+      "lines": 300
+    },
+    {
+      "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/ROOT_SOURCE_PROOF_CHECK_READABLE.md",
+      "sha256": "9dddaefe6db773c829872e3c523f6567d88b46856ea2a2172b9ae8b4d8fd7b44",
+      "bytes": 37340,
+      "lines": 791
+    }
+  ],
+  "actual_reading": {
+    "original_overview": [
+      1,
+      48
+    ],
+    "readable_overview": [
+      1,
+      176
+    ],
+    "paired_route_reading": "all 63, displayed in three consecutive groups of21",
+    "original_remainder": [
+      49,
+      300
+    ],
+    "readable_remainder": [
+      177,
+      791
+    ]
+  },
+  "unit_count": 63,
+  "unit_order_exact": true,
+  "all_source_ranges_exact": true,
+  "all_pdf_page_locators_exact": true,
+  "manual_formula_sign_scope_comparison": "PASS_ALL63_AND_OVERVIEW",
+  "invented_root_readings": false,
+  "historical_statuses_preserved": true,
+  "historical_source_hash": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f",
+  "historical_root_recorded_utc": "2026-12-07T09:26:52.398636+00:00",
+  "route_heading_typography_changes": [
+    {
+      "unit": "7.4",
+      "old": "7.4 — F\\i rat's formula in the two-cusp normalization",
+      "new": "7.4 — Fırat's formula in the two-cusp normalization"
+    },
+    {
+      "unit": "10.1",
+      "old": "10.1 — Known Weil--Petersson inputs",
+      "new": "10.1 — Known Weil–Petersson inputs"
+    }
+  ],
+  "route_pairs": [
+    {
+      "index": 1,
+      "unit": "A",
+      "original_report_range": [
+        49,
+        52
+      ],
+      "readable_report_range": [
+        177,
+        197
+      ],
+      "preserved_original_source_range": [
+        109,
+        130
+      ],
+      "preserved_original_pdf_page": 4,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 2,
+      "unit": "(1.1)",
+      "original_report_range": [
+        53,
+        56
+      ],
+      "readable_report_range": [
+        198,
+        203
+      ],
+      "preserved_original_source_range": [
+        154,
+        156
+      ],
+      "preserved_original_pdf_page": 5,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 3,
+      "unit": "(1.2)",
+      "original_report_range": [
+        57,
+        60
+      ],
+      "readable_report_range": [
+        204,
+        209
+      ],
+      "preserved_original_source_range": [
+        162,
+        166
+      ],
+      "preserved_original_pdf_page": 5,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 4,
+      "unit": "(1.3)",
+      "original_report_range": [
+        61,
+        64
+      ],
+      "readable_report_range": [
+        210,
+        215
+      ],
+      "preserved_original_source_range": [
+        175,
+        179
+      ],
+      "preserved_original_pdf_page": 5,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 5,
+      "unit": "B",
+      "original_report_range": [
+        65,
+        68
+      ],
+      "readable_report_range": [
+        216,
+        229
+      ],
+      "preserved_original_source_range": [
+        182,
+        208
+      ],
+      "preserved_original_pdf_page": 5,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 6,
+      "unit": "(1.4)",
+      "original_report_range": [
+        69,
+        72
+      ],
+      "readable_report_range": [
+        230,
+        239
+      ],
+      "preserved_original_source_range": [
+        184,
+        187
+      ],
+      "preserved_original_pdf_page": 5,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 7,
+      "unit": "(1.5)",
+      "original_report_range": [
+        73,
+        76
+      ],
+      "readable_report_range": [
+        240,
+        249
+      ],
+      "preserved_original_source_range": [
+        190,
+        195
+      ],
+      "preserved_original_pdf_page": 5,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 8,
+      "unit": "(1.6)",
+      "original_report_range": [
+        77,
+        80
+      ],
+      "readable_report_range": [
+        250,
+        260
+      ],
+      "preserved_original_source_range": [
+        197,
+        199
+      ],
+      "preserved_original_pdf_page": 6,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 9,
+      "unit": "(1.7)",
+      "original_report_range": [
+        81,
+        84
+      ],
+      "readable_report_range": [
+        261,
+        266
+      ],
+      "preserved_original_source_range": [
+        217,
+        219
+      ],
+      "preserved_original_pdf_page": 6,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 10,
+      "unit": "(1.8)",
+      "original_report_range": [
+        85,
+        88
+      ],
+      "readable_report_range": [
+        267,
+        272
+      ],
+      "preserved_original_source_range": [
+        221,
+        224
+      ],
+      "preserved_original_pdf_page": 6,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 11,
+      "unit": "C",
+      "original_report_range": [
+        89,
+        92
+      ],
+      "readable_report_range": [
+        273,
+        284
+      ],
+      "preserved_original_source_range": [
+        228,
+        237
+      ],
+      "preserved_original_pdf_page": 6,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 12,
+      "unit": "3.1",
+      "original_report_range": [
+        93,
+        96
+      ],
+      "readable_report_range": [
+        285,
+        290
+      ],
+      "preserved_original_source_range": [
+        319,
+        332
+      ],
+      "preserved_original_pdf_page": 8,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 13,
+      "unit": "3.2",
+      "original_report_range": [
+        97,
+        100
+      ],
+      "readable_report_range": [
+        291,
+        304
+      ],
+      "preserved_original_source_range": [
+        334,
+        356
+      ],
+      "preserved_original_pdf_page": 8,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 14,
+      "unit": "(3.1)",
+      "original_report_range": [
+        101,
+        104
+      ],
+      "readable_report_range": [
+        305,
+        310
+      ],
+      "preserved_original_source_range": [
+        340,
+        344
+      ],
+      "preserved_original_pdf_page": 8,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 15,
+      "unit": "(3.2)",
+      "original_report_range": [
+        105,
+        108
+      ],
+      "readable_report_range": [
+        311,
+        320
+      ],
+      "preserved_original_source_range": [
+        348,
+        350
+      ],
+      "preserved_original_pdf_page": 9,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 16,
+      "unit": "(3.3)",
+      "original_report_range": [
+        109,
+        112
+      ],
+      "readable_report_range": [
+        321,
+        330
+      ],
+      "preserved_original_source_range": [
+        352,
+        354
+      ],
+      "preserved_original_pdf_page": 9,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 17,
+      "unit": "4.1",
+      "original_report_range": [
+        113,
+        116
+      ],
+      "readable_report_range": [
+        331,
+        340
+      ],
+      "preserved_original_source_range": [
+        399,
+        414
+      ],
+      "preserved_original_pdf_page": 9,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 18,
+      "unit": "(4.1)",
+      "original_report_range": [
+        117,
+        120
+      ],
+      "readable_report_range": [
+        341,
+        350
+      ],
+      "preserved_original_source_range": [
+        411,
+        413
+      ],
+      "preserved_original_pdf_page": 9,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 19,
+      "unit": "4.2",
+      "original_report_range": [
+        121,
+        124
+      ],
+      "readable_report_range": [
+        351,
+        362
+      ],
+      "preserved_original_source_range": [
+        432,
+        437
+      ],
+      "preserved_original_pdf_page": 10,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 20,
+      "unit": "(4.2)",
+      "original_report_range": [
+        125,
+        128
+      ],
+      "readable_report_range": [
+        363,
+        368
+      ],
+      "preserved_original_source_range": [
+        463,
+        466
+      ],
+      "preserved_original_pdf_page": 10,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 21,
+      "unit": "(4.3)",
+      "original_report_range": [
+        129,
+        132
+      ],
+      "readable_report_range": [
+        369,
+        374
+      ],
+      "preserved_original_source_range": [
+        470,
+        473
+      ],
+      "preserved_original_pdf_page": 10,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 22,
+      "unit": "(4.4)",
+      "original_report_range": [
+        133,
+        136
+      ],
+      "readable_report_range": [
+        375,
+        380
+      ],
+      "preserved_original_source_range": [
+        518,
+        520
+      ],
+      "preserved_original_pdf_page": 11,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 23,
+      "unit": "4.3",
+      "original_report_range": [
+        137,
+        140
+      ],
+      "readable_report_range": [
+        381,
+        386
+      ],
+      "preserved_original_source_range": [
+        533,
+        542
+      ],
+      "preserved_original_pdf_page": 11,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 24,
+      "unit": "4.4",
+      "original_report_range": [
+        141,
+        144
+      ],
+      "readable_report_range": [
+        387,
+        392
+      ],
+      "preserved_original_source_range": [
+        544,
+        550
+      ],
+      "preserved_original_pdf_page": 11,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 25,
+      "unit": "4.5",
+      "original_report_range": [
+        145,
+        148
+      ],
+      "readable_report_range": [
+        393,
+        398
+      ],
+      "preserved_original_source_range": [
+        560,
+        574
+      ],
+      "preserved_original_pdf_page": 11,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 26,
+      "unit": "4.6",
+      "original_report_range": [
+        149,
+        152
+      ],
+      "readable_report_range": [
+        399,
+        404
+      ],
+      "preserved_original_source_range": [
+        579,
+        585
+      ],
+      "preserved_original_pdf_page": 11,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 27,
+      "unit": "4.7",
+      "original_report_range": [
+        153,
+        156
+      ],
+      "readable_report_range": [
+        405,
+        414
+      ],
+      "preserved_original_source_range": [
+        606,
+        613
+      ],
+      "preserved_original_pdf_page": 12,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 28,
+      "unit": "(5.1)",
+      "original_report_range": [
+        157,
+        160
+      ],
+      "readable_report_range": [
+        415,
+        425
+      ],
+      "preserved_original_source_range": [
+        650,
+        653
+      ],
+      "preserved_original_pdf_page": 12,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 29,
+      "unit": "5.1",
+      "original_report_range": [
+        161,
+        164
+      ],
+      "readable_report_range": [
+        426,
+        449
+      ],
+      "preserved_original_source_range": [
+        671,
+        688
+      ],
+      "preserved_original_pdf_page": 13,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 30,
+      "unit": "(5.2)",
+      "original_report_range": [
+        165,
+        168
+      ],
+      "readable_report_range": [
+        450,
+        459
+      ],
+      "preserved_original_source_range": [
+        679,
+        684
+      ],
+      "preserved_original_pdf_page": 13,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 31,
+      "unit": "(5.3)",
+      "original_report_range": [
+        169,
+        172
+      ],
+      "readable_report_range": [
+        460,
+        469
+      ],
+      "preserved_original_source_range": [
+        679,
+        684
+      ],
+      "preserved_original_pdf_page": 13,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 32,
+      "unit": "5.2",
+      "original_report_range": [
+        173,
+        176
+      ],
+      "readable_report_range": [
+        470,
+        479
+      ],
+      "preserved_original_source_range": [
+        718,
+        731
+      ],
+      "preserved_original_pdf_page": 13,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 33,
+      "unit": "5.3",
+      "original_report_range": [
+        177,
+        180
+      ],
+      "readable_report_range": [
+        480,
+        485
+      ],
+      "preserved_original_source_range": [
+        733,
+        739
+      ],
+      "preserved_original_pdf_page": 13,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 34,
+      "unit": "6.1",
+      "original_report_range": [
+        181,
+        184
+      ],
+      "readable_report_range": [
+        486,
+        495
+      ],
+      "preserved_original_source_range": [
+        764,
+        771
+      ],
+      "preserved_original_pdf_page": 14,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 35,
+      "unit": "6.2",
+      "original_report_range": [
+        185,
+        188
+      ],
+      "readable_report_range": [
+        496,
+        503
+      ],
+      "preserved_original_source_range": [
+        773,
+        777
+      ],
+      "preserved_original_pdf_page": 14,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 36,
+      "unit": "(7.1)",
+      "original_report_range": [
+        189,
+        192
+      ],
+      "readable_report_range": [
+        504,
+        514
+      ],
+      "preserved_original_source_range": [
+        802,
+        804
+      ],
+      "preserved_original_pdf_page": 15,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 37,
+      "unit": "7.1",
+      "original_report_range": [
+        193,
+        196
+      ],
+      "readable_report_range": [
+        515,
+        522
+      ],
+      "preserved_original_source_range": [
+        808,
+        829
+      ],
+      "preserved_original_pdf_page": 15,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 38,
+      "unit": "(7.2)",
+      "original_report_range": [
+        197,
+        200
+      ],
+      "readable_report_range": [
+        523,
+        532
+      ],
+      "preserved_original_source_range": [
+        810,
+        814
+      ],
+      "preserved_original_pdf_page": 15,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 39,
+      "unit": "(7.3)",
+      "original_report_range": [
+        201,
+        204
+      ],
+      "readable_report_range": [
+        533,
+        543
+      ],
+      "preserved_original_source_range": [
+        816,
+        821
+      ],
+      "preserved_original_pdf_page": 15,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 40,
+      "unit": "(7.4)",
+      "original_report_range": [
+        205,
+        208
+      ],
+      "readable_report_range": [
+        544,
+        549
+      ],
+      "preserved_original_source_range": [
+        823,
+        827
+      ],
+      "preserved_original_pdf_page": 15,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 41,
+      "unit": "(7.5)",
+      "original_report_range": [
+        209,
+        212
+      ],
+      "readable_report_range": [
+        550,
+        561
+      ],
+      "preserved_original_source_range": [
+        840,
+        846
+      ],
+      "preserved_original_pdf_page": 15,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 42,
+      "unit": "7.2",
+      "original_report_range": [
+        213,
+        216
+      ],
+      "readable_report_range": [
+        562,
+        571
+      ],
+      "preserved_original_source_range": [
+        849,
+        859
+      ],
+      "preserved_original_pdf_page": 15,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 43,
+      "unit": "(7.6)",
+      "original_report_range": [
+        217,
+        220
+      ],
+      "readable_report_range": [
+        572,
+        581
+      ],
+      "preserved_original_source_range": [
+        853,
+        857
+      ],
+      "preserved_original_pdf_page": 15,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 44,
+      "unit": "(7.7)",
+      "original_report_range": [
+        221,
+        224
+      ],
+      "readable_report_range": [
+        582,
+        587
+      ],
+      "preserved_original_source_range": [
+        873,
+        876
+      ],
+      "preserved_original_pdf_page": 16,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 45,
+      "unit": "7.3",
+      "original_report_range": [
+        225,
+        228
+      ],
+      "readable_report_range": [
+        588,
+        595
+      ],
+      "preserved_original_source_range": [
+        890,
+        903
+      ],
+      "preserved_original_pdf_page": 16,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 46,
+      "unit": "(7.8)",
+      "original_report_range": [
+        229,
+        232
+      ],
+      "readable_report_range": [
+        596,
+        601
+      ],
+      "preserved_original_source_range": [
+        894,
+        897
+      ],
+      "preserved_original_pdf_page": 16,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 47,
+      "unit": "(7.9)",
+      "original_report_range": [
+        233,
+        236
+      ],
+      "readable_report_range": [
+        602,
+        611
+      ],
+      "preserved_original_source_range": [
+        900,
+        902
+      ],
+      "preserved_original_pdf_page": 16,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 48,
+      "unit": "(7.10)",
+      "original_report_range": [
+        237,
+        240
+      ],
+      "readable_report_range": [
+        612,
+        622
+      ],
+      "preserved_original_source_range": [
+        931,
+        934
+      ],
+      "preserved_original_pdf_page": 17,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 49,
+      "unit": "7.4",
+      "original_report_range": [
+        241,
+        244
+      ],
+      "readable_report_range": [
+        623,
+        632
+      ],
+      "preserved_original_source_range": [
+        948,
+        950
+      ],
+      "preserved_original_pdf_page": 17,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 50,
+      "unit": "8.1",
+      "original_report_range": [
+        245,
+        248
+      ],
+      "readable_report_range": [
+        633,
+        647
+      ],
+      "preserved_original_source_range": [
+        986,
+        1000
+      ],
+      "preserved_original_pdf_page": 18,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 51,
+      "unit": "(8.1)",
+      "original_report_range": [
+        249,
+        252
+      ],
+      "readable_report_range": [
+        648,
+        658
+      ],
+      "preserved_original_source_range": [
+        988,
+        991
+      ],
+      "preserved_original_pdf_page": 18,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 52,
+      "unit": "(8.2)",
+      "original_report_range": [
+        253,
+        256
+      ],
+      "readable_report_range": [
+        659,
+        664
+      ],
+      "preserved_original_source_range": [
+        993,
+        997
+      ],
+      "preserved_original_pdf_page": 18,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 53,
+      "unit": "(8.3)",
+      "original_report_range": [
+        257,
+        260
+      ],
+      "readable_report_range": [
+        665,
+        674
+      ],
+      "preserved_original_source_range": [
+        1040,
+        1044
+      ],
+      "preserved_original_pdf_page": 18,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 54,
+      "unit": "8.2",
+      "original_report_range": [
+        261,
+        264
+      ],
+      "readable_report_range": [
+        675,
+        680
+      ],
+      "preserved_original_source_range": [
+        1049,
+        1064
+      ],
+      "preserved_original_pdf_page": 19,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 55,
+      "unit": "8.3",
+      "original_report_range": [
+        265,
+        268
+      ],
+      "readable_report_range": [
+        681,
+        698
+      ],
+      "preserved_original_source_range": [
+        1066,
+        1069
+      ],
+      "preserved_original_pdf_page": 19,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 56,
+      "unit": "(8.4)",
+      "original_report_range": [
+        269,
+        272
+      ],
+      "readable_report_range": [
+        699,
+        708
+      ],
+      "preserved_original_source_range": [
+        1076,
+        1079
+      ],
+      "preserved_original_pdf_page": 19,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 57,
+      "unit": "(9.1)",
+      "original_report_range": [
+        273,
+        276
+      ],
+      "readable_report_range": [
+        709,
+        719
+      ],
+      "preserved_original_source_range": [
+        1119,
+        1122
+      ],
+      "preserved_original_pdf_page": 20,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 58,
+      "unit": "10.1",
+      "original_report_range": [
+        277,
+        280
+      ],
+      "readable_report_range": [
+        720,
+        731
+      ],
+      "preserved_original_source_range": [
+        1156,
+        1164
+      ],
+      "preserved_original_pdf_page": 20,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 59,
+      "unit": "(10.1)",
+      "original_report_range": [
+        281,
+        284
+      ],
+      "readable_report_range": [
+        732,
+        741
+      ],
+      "preserved_original_source_range": [
+        1159,
+        1161
+      ],
+      "preserved_original_pdf_page": 20,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 60,
+      "unit": "(10.2)",
+      "original_report_range": [
+        285,
+        288
+      ],
+      "readable_report_range": [
+        742,
+        752
+      ],
+      "preserved_original_source_range": [
+        1182,
+        1184
+      ],
+      "preserved_original_pdf_page": 21,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 61,
+      "unit": "(10.3)",
+      "original_report_range": [
+        289,
+        292
+      ],
+      "readable_report_range": [
+        753,
+        764
+      ],
+      "preserved_original_source_range": [
+        1197,
+        1201
+      ],
+      "preserved_original_pdf_page": 21,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 62,
+      "unit": "11.1",
+      "original_report_range": [
+        293,
+        296
+      ],
+      "readable_report_range": [
+        765,
+        780
+      ],
+      "preserved_original_source_range": [
+        1252,
+        1260
+      ],
+      "preserved_original_pdf_page": 22,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    },
+    {
+      "index": 63,
+      "unit": "11.2",
+      "original_report_range": [
+        297,
+        300
+      ],
+      "readable_report_range": [
+        781,
+        791
+      ],
+      "preserved_original_source_range": [
+        1309,
+        1311
+      ],
+      "preserved_original_pdf_page": 23,
+      "mathematical_restating_status": "PASS_MANUAL_PAIRED_READING",
+      "locator_status": "EXACT_MATCH"
+    }
+  ],
+  "introduced_errors": [],
+  "scope": "Bounded comparison of two reports; no new paper audit or mathematical program run.",
+  "input_files_unchanged": true,
+  "shared_edits": false,
+  "markdown": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/READABLE_REPORT_VALIDATION.md",
+    "sha256": "f76242d77de282cabaf4fecd8aa36a94c80486e3ed5cb81b4e74e8e8cdc942fd"
+  }
+}

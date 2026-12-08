@@ -1,0 +1,21 @@
+{
+  "accepted_utc": "2026-12-07T09:56:49.778850+00:00",
+  "record_hashes_verified": {
+    "DECISIVE_STEPS.md": "4c20a7c987e202c25e9c087615bc760a40d3c12fceacd0ff3cb7da316946cc05",
+    "DECISIVE_STEPS_FINAL.md": "afd6d75745086e38dd2e747d11cf6780205090c0c8e499b4ef2871c70b1a7d4d",
+    "SOURCE_USE_C065_SCOPE_CLARIFICATION.md": "38c5c0ad2894419d04afef8282ece567c4c407a6ccfa0068fc543fe40dd2d826",
+    "SOURCE_USE_C065_SCOPE_CLARIFICATION.json": "77f236f2e2d98b74179ae7bcc8d617e4d87712d08c866980d22c5ca6f6db1c63",
+    "ROOT_SOURCE_PROOF_CHECK_READABLE.md": "9dddaefe6db773c829872e3c523f6567d88b46856ea2a2172b9ae8b4d8fd7b44",
+    "READABLE_REPORT_VALIDATION.md": "f76242d77de282cabaf4fecd8aa36a94c80486e3ed5cb81b4e74e8e8cdc942fd",
+    "READABLE_REPORT_VALIDATION.json": "835d64cc2cc83ceae252a097a54845d71c6347c67b008333d93eb4b13f0d0ee0"
+  },
+  "decisive_original_full_read": true,
+  "exact_successor_replacements_read": 2,
+  "C065_actual_primary_and_target_reread": true,
+  "C065_manuscript_finding": false,
+  "readable_validator_complete_read": true,
+  "readable_overview_root_read": true,
+  "all_63_readable_routes_separately_validated_and_adopted": true,
+  "root_new_personal_all_readable_routes_claim": false,
+  "md_sha256": "48971ca21143c567dfedaf30170549bec4460d12af322ac27cb5943ec407d7e7"
+}

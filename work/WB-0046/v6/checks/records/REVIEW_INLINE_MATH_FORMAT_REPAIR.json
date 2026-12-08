@@ -1,0 +1,8 @@
+{
+  "recorded_utc": "2026-12-07T09:54:38.384141+00:00",
+  "cause": "Inline delimiter backslashes were consumed by the JavaScript string used to write the Python document helper. Display math was intact.",
+  "change": "Restored inline math delimiters with dollar notation while retaining every mathematical expression byte-for-byte. Equation-number parentheses retained.",
+  "distinct_delimiter_repairs": 35,
+  "no_mathematical_content_changed": true,
+  "executed_initial_helper_preserved": "records/audit_helpers/prepare_paper88_final_review_initial.py"
+}

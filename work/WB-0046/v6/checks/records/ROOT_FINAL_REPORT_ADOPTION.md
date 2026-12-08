@@ -1,0 +1,11 @@
+# Root final report adoption
+
+Accepted at 2026-12-07T09:56:49.778850+00:00. Root read the entire 255-line original decisive-step report in two bounded calls, then read the exact two-replacement successor diff and the complete C065 scope clarification. The successor assigns degree to the line bundle and explicitly uses conjugacy with the nonzero Wronskian. Its original frozen predecessor is preserved. The final file at the paper root is byte-identical to records/DECISIVE_STEPS_FINAL.md.
+
+The seven entries cover A, B, C, 11.1, 11.2, M1 and M2, with actual maps, primary relationships, hypothesis use and adverse controls. Root checked the exact local divisor and finite-matrix maps, torus-cover degeneration, disk equality and all pole coefficients, inverse cap/Hom maps, incomplete coordinate projections and exact r/4 phase control. The original programs retain their finite computational scope.
+
+Root directly reread public Toric lines 450–457 and final target lines 1308–1319. The source-use C065 clarification correctly attributes the no-active-external case to Toric Proposition 5.2 and the active-external extension to target Proposition 11.2. The manuscript already states this accurately. The historical TSV remains unchanged and is read together with the clarification; no new manuscript finding is counted.
+
+Root read the entire readable-report validator, its metadata and exact pair structure, and verified both input hashes and all 63 preserved locator pairs. Root personally read the readable overview and adopts the separate reviewer's actual full paired reading of all 63 rewritten routes. The original complete root analytical pass and its frozen record are retained. No fresh root reading of every rewritten route is claimed. The validator found no changed formula, sign, scope or root-reading assertion.
+
+The final REVIEW combines the accepted 63-unit final-referee routes with the complete root/independent proof records, exact findings, primary relationships and limits. An inline-math delimiter error in its document-writing helper was repaired without changing any mathematical expression; the initial helper and repair receipt are preserved. All mathematical, source, program, correction-referee, build, page and final-report gates are complete at their recorded scopes.

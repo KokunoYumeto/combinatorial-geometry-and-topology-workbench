@@ -1,0 +1,94 @@
+{
+  "record": "BLIND_ONE_CUT_REPROOF",
+  "status": "complete_self_checked_frozen_before_source_comparison",
+  "frozen_at_utc": "2026-12-07T09:06:08.817185Z",
+  "checker": {
+    "model": "GPT-6 Astra Pro",
+    "environment": "ChatGPT Work",
+    "effort_selector": "not exposed"
+  },
+  "proof": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/BLIND_ONE_CUT_REPROOF.md",
+    "sha256": "293df44ebe465bc5799483c81fe5eca9accbe15d5f1e8adf2ebe5001fa23b6f4",
+    "bytes": 37778
+  },
+  "statement_packet": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/records/STATEMENT_ONLY_ONE_CUT.md",
+    "sha256": "a350527068aae568f0edffbe2f449e393122b3c7c02de3653d5b3993f9b054fc"
+  },
+  "target_source_exposure_before_freeze": false,
+  "other_audit_records_read_before_freeze": false,
+  "target_title_or_identifier_searched": false,
+  "imported_firat_normalization": false,
+  "mathematical_helpers_created": [],
+  "computational_evidence_used_for_proof": false,
+  "proof_gaps": [],
+  "proved": [
+    "Actual cap coordinate and collar developing map f=i w^(i ell/(2 pi))",
+    "Unique three-singularity Schwarzian and hypergeometric solutions",
+    "Exact geometric phase lift and gamma duplication normalization",
+    "Exact radius formula and strict phase/radius monotonicity",
+    "Small-length prefactor 16 and large-length limit 4",
+    "Tangent tensor coefficient and strict punctured-disk image",
+    "Analytic inverse, real Jacobian, and fundamental-group isomorphism",
+    "Nonholomorphicity for every continuous strictly monotone positive h",
+    "Analytification comparison excluding an etale realization with the specified complex structures"
+  ],
+  "independent_search_queries": [
+    "Wolpert symplectic geometry deformations hyperbolic surface Fenchel Nielsen coordinates symplectic form pdf",
+    "DLMF hypergeometric F a b a+b logarithmic continuation 15.8.10 gamma duplication digamma difference"
+  ],
+  "primary_sources": [
+    {
+      "title": "NIST Digital Library of Mathematical Functions",
+      "version": "1.2.8",
+      "release_date": "2026-09-15",
+      "urls": [
+        "https://dlmf.nist.gov/",
+        "https://dlmf.nist.gov/15.1",
+        "https://dlmf.nist.gov/15.6",
+        "https://dlmf.nist.gov/15.10",
+        "https://dlmf.nist.gov/15.8",
+        "https://dlmf.nist.gov/5.5",
+        "https://dlmf.nist.gov/5.9"
+      ],
+      "used_equations": [
+        "15.1.2",
+        "15.6.1",
+        "15.10.1",
+        "15.8.10",
+        "5.5.5",
+        "5.9.12"
+      ]
+    },
+    {
+      "author": "Scott Wolpert",
+      "title": "On the symplectic geometry of deformations of a hyperbolic surface",
+      "publication": "Annals of Mathematics 117 (1983), 207-234",
+      "url": "https://math.umd.edu/~swolpert/preprints/On_the_Symplectic.pdf",
+      "download_path": "/tmp/paper88_primary_sources/Wolpert_1983_On_the_Symplectic.pdf",
+      "sha256": "9eecdc08a3276a74977e99004157cc60586bf37450f3c3b8c2b65f97b6b3559c",
+      "pages_visually_read": [
+        207,
+        208,
+        209,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218
+      ],
+      "used_passages": [
+        "p. 207 WP metric and invariance",
+        "p. 208 length-twist duality",
+        "p. 213 length differential",
+        "p. 215 unit hyperbolic displacement and Definition 2.1",
+        "p. 216 Lemma 2.3 and proof"
+      ]
+    }
+  ],
+  "phase_precision": "The reduced gamma quotient has principal argument equal to phi after the bound 0<phi<pi/4 is proved; the unreduced connection coefficient has unbounded lifted phase and gives a genuine false principal-argument control.",
+  "freeze_note": "This receipt freezes the completed independent proof before any target-source comparison. Any later correction or comparison must be recorded separately and preserve this hash."
+}

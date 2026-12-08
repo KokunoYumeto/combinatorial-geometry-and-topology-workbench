@@ -1,0 +1,139 @@
+{
+  "frozen_at_utc": "2026-12-07T09:26:41.834135+00:00",
+  "provenance": {
+    "agent": "/root/paper88_sources_history",
+    "model": "GPT-6 Astra Pro",
+    "mode": "ChatGPT Work",
+    "effort": "selector not exposed"
+  },
+  "programs": [
+    {
+      "name": "Finite cap jets",
+      "file": {
+        "path": "/tmp/paper88_primary_sources/original_programs/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py",
+        "bytes": 4092,
+        "sha256": "f64897efe80f07364789ed5b0ed297b630178267bce6daa581f4eedbb8918f40"
+      },
+      "repository": "KokunoYumeto/combinatorial-geometry-and-topology-workbench",
+      "actual_repository_path": "work/WB-0046/v2/checks/run_checks/programs/P05/inputs/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py",
+      "git_blob_sha1": "d2bb51bef2b74d51e368789362e9d14026776137",
+      "immutable_blob_url": "https://api.github.com/repos/KokunoYumeto/combinatorial-geometry-and-topology-workbench/git/blobs/d2bb51bef2b74d51e368789362e9d14026776137",
+      "source_aware_child_read_complete_code": true,
+      "executed_by_child": false,
+      "root_replay_receipts": [
+        {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_finite_jets/RUN.json",
+          "bytes": 1220,
+          "sha256": "b0e704e19b8c6ec3902f99c4d2199c03e61faf64b0fe1b667e8e84436186196b"
+        },
+        {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_finite_jets/stdout.txt",
+          "bytes": 812,
+          "sha256": "4cf7f681899bbdb04c28ce183dbc6421f319edbbb48d2d0553a6551ceceb891c"
+        },
+        {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_finite_jets/stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "root_run": {
+        "started_utc": "2026-12-07T09:11:49.153471+00:00",
+        "ended_utc": "2026-12-07T09:12:04.628632+00:00",
+        "seconds": 15.475124553995556,
+        "program": "/tmp/paper88_primary_sources/original_programs/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py",
+        "program_sha256_before": "f64897efe80f07364789ed5b0ed297b630178267bce6daa581f4eedbb8918f40",
+        "program_sha256_after": "f64897efe80f07364789ed5b0ed297b630178267bce6daa581f4eedbb8918f40",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "/tmp/paper88_primary_sources/original_programs/VOL_IV_B_COMBINATORIAL_papers_finite_jets.py"
+        ],
+        "cwd": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_finite_jets/empty_working_directory",
+        "working_directory_empty_before": true,
+        "files_after": [],
+        "exit_code": 0,
+        "stdout_sha256": "4cf7f681899bbdb04c28ce183dbc6421f319edbbb48d2d0553a6551ceceb891c",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "scope": "Recovered exact original program; root read complete code before this isolated run. Finite sample/identity checks do not substitute for the complete analytic proofs."
+      },
+      "recovery_commit": "9f16d7741add1070ea1f28552afc4b7c1a81a874",
+      "expected_stdout": {
+        "path": "/tmp/paper88_primary_sources/original_programs/P05.stdout.txt",
+        "bytes": 812,
+        "sha256": "4cf7f681899bbdb04c28ce183dbc6421f319edbbb48d2d0553a6551ceceb891c"
+      },
+      "new_stdout_equals_archived_bytes": true
+    },
+    {
+      "name": "Capping phase",
+      "file": {
+        "path": "/tmp/paper88_primary_sources/original_programs/BLIND_CAPPING_CHECKS.py",
+        "bytes": 5745,
+        "sha256": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0"
+      },
+      "repository": "KokunoYumeto/combinatorial-geometry-and-topology-workbench",
+      "actual_repository_path": "work/WB-0098/v2/checks/run_checks/programs/P23/inputs/BLIND_CAPPING_CHECKS.py",
+      "git_blob_sha1": "5eb064bd7b6501e016bfd0c6c052faa26489e216",
+      "immutable_blob_url": "https://api.github.com/repos/KokunoYumeto/combinatorial-geometry-and-topology-workbench/git/blobs/5eb064bd7b6501e016bfd0c6c052faa26489e216",
+      "source_aware_child_read_complete_code": true,
+      "executed_by_child": false,
+      "root_replay_receipts": [
+        {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_capping_phase/RUN.json",
+          "bytes": 1179,
+          "sha256": "a9e7de2e758b8b4c02e31bb09656ab1d9e0a683a2ebba3cf1959ba3e72a3a221"
+        },
+        {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_capping_phase/stdout.txt",
+          "bytes": 2308,
+          "sha256": "a382d42c230af2a3208ada550a7803685078567e21ebbac6a14b0173745a2dc8"
+        },
+        {
+          "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_capping_phase/stderr.txt",
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "root_run": {
+        "started_utc": "2026-12-07T09:11:49.153422+00:00",
+        "ended_utc": "2026-12-07T09:12:06.285568+00:00",
+        "seconds": 17.13215208800102,
+        "program": "/tmp/paper88_primary_sources/original_programs/BLIND_CAPPING_CHECKS.py",
+        "program_sha256_before": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0",
+        "program_sha256_after": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0",
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "/tmp/paper88_primary_sources/original_programs/BLIND_CAPPING_CHECKS.py"
+        ],
+        "cwd": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_capping_phase/empty_working_directory",
+        "working_directory_empty_before": true,
+        "files_after": [],
+        "exit_code": 0,
+        "stdout_sha256": "a382d42c230af2a3208ada550a7803685078567e21ebbac6a14b0173745a2dc8",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "scope": "Recovered exact original program; root read complete code before this isolated run. Finite sample/identity checks do not substitute for the complete analytic proofs."
+      },
+      "archived_stdout": {
+        "path": "/tmp/paper88_primary_sources/original_programs/P23.stdout.txt",
+        "bytes": 2308,
+        "sha256": "6597ba06dfa4378f093068e0d4d81070f41a18158d954e1c8a72f12559338379"
+      },
+      "wb0046_continuation_stdout": {
+        "path": "/tmp/paper88_primary_sources/original_programs/BLIND_CAPPING_CHECKS_continuation_stdout.txt",
+        "bytes": 2308,
+        "sha256": "0a5d1ea2bac3b26f0c7db7557a7ea7092f9ee25df40ecd3d1707a7511a69c702"
+      },
+      "root_vs_archived_json_differences": {
+        "seconds": [
+          21.734,
+          17.082
+        ]
+      },
+      "recovery_tree_sha": "fcc9ebfd8c2ebf6ff842d4e581356a8fef45c0dd",
+      "path_explanation": "Actual program recovered inWB0098P23; itsmanifest SHA matches the Cappingphase original and WB0046 continuationoutput. NoWB0098mathematicalpaper/proof was inspected."
+    }
+  ],
+  "recovery_route": "WB0046/v3checksREADME saysno newprograms; followedv2P05manifest and complete nontruncated checks tree. Missing capping code inWB0046 led to complete nontruncated repositoryworktree1923entries; foundWB0098P23. GitHubcode search returned0 with incomplete_results=true and oldpredepositpath404; neither was treated as absence.",
+  "code_review": "Both complete codes were read by this source-aware child. Root separately read both complete codes before replay; records/ORIGINAL_PROGRAM_CODE_REVIEW.md is root’s code-review record.",
+  "scope": "Finite algebraic identities and finite numerical samples/negative controls. No formal certification and no recreation of historical blind independence. Originals remain outsideoutput; only own reports/receipts are deliverables."
+}

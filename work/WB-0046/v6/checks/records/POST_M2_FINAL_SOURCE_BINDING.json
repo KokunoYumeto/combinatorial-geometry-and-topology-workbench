@@ -1,0 +1,56 @@
+{
+  "frozen_at_utc": "2026-12-07T09:34:40.819924+00:00",
+  "agent": "/root/paper88_sources_history",
+  "model": "GPT-6 Astra Pro",
+  "mode": "ChatGPT Work",
+  "reasoning_effort": "selector not exposed",
+  "final_source": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+    "sha256": "9feaa8e02cb6450e07dfb5521d25ccc9f96163dc4b29f08332c37429d9677587",
+    "bytes": 90260
+  },
+  "final_pdf": {
+    "path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/next_version/grothendiecks_conformal_surgery_finite_cap_data_one_cut.pdf",
+    "sha256": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3",
+    "bytes": 463702,
+    "verification_scope": "Byte hash independently checked here; this is not a new visual page review."
+  },
+  "root_reported_M2_insertion_utc": "2026-12-07T09:32:14.943165Z",
+  "root_reported_three_pass_build_utc": "2026-12-07T09:32:26Z",
+  "checks": {
+    "M2_old_literal_count": 0,
+    "M2_new_literal_count": 1,
+    "C1_old_literal_count": 0,
+    "C1_new_literal_count": 1,
+    "C2_old_literal_count": 0,
+    "C2_new_literal_count": 1,
+    "Hua_correct_original_sentence_count": 1,
+    "Hua_bibkey_retained": true,
+    "all_input_citation_literals_and_ordered_key_uses_unchanged": true,
+    "citation_commands": 66,
+    "key_uses": 68,
+    "bibliography_keys": 20,
+    "existing_label_positive_phase_defined": true,
+    "existing_label_phase_radius_defined": true
+  },
+  "pre_M2_binding_preserved": {
+    "file": "FINAL_SOURCE_CITATION_BINDING.json",
+    "sha256": "a2e1d384425ee958306aafda45499870adad25db7441dbae3f14c26ee21d5046",
+    "source_sha256": "8e1b62d2ed8d88f56f642fd2ba32e02d0297b1d280b2c565dcc7e968eef24d35"
+  },
+  "main_source_review_preserved": {
+    "file": "PRIMARY_SOURCE_AND_HISTORY_REVIEW.md",
+    "sha256": "42960e85701ba9f7a2082645eb7d949773a735f461880b3dd295f93fcf157e66"
+  },
+  "postfreeze_finding": {
+    "id": "M2_GAMMA_PHASE_SCOPE",
+    "author": "/root/paper88_blind_one_cut, source-aware referee after proof freeze",
+    "nonauthor_checker": "/root",
+    "source_aware_confirmation": "This agent independently checked the explicit maps after parent notified the precision and then read the frozen exact proposal; no worker blind-proof file was read.",
+    "status": "Exact proposed paragraph inserted and verified. Main statements and all proof formulas unchanged. Closing provenance records the additional explanatory correction.",
+    "proof": "Let G(xi)=Gamma(1+i xi)/Gamma(1/2+i xi). The proved0<phi(xi)<pi/4 givesArgG=phi. DLMF5.5.5 givesg_lambda=2^(i lambda)G(lambda/2)/sqrt(pi), henceA=lambda log2+phi(lambda/2). The correct radiusisr=exp((2A−pi/2)/lambda). ReplacingAbyA+2pi m scalesrbyexp(4pi m/lambda). Atlambda0=2pi/log2, A=2pi+phi(lambda0/2), soArg(g)=phi andtheprincipalsubstitutiondividesrby4.",
+    "primary_evidence": "Actual DLMF5.5.5; actual SciPost Tadpolep11 around42/43 andp24 around93 explicitly discuss branch adjustments. Actual source948–978 supplies the duplication/phase-radius map; existing positive-phase lemma supplies the interval.",
+    "no_program_rerun": "The original phase program already checks the unreduced connection coefficient; no code or formula was changed. Existing successful replay remains applicable."
+  },
+  "scope": "Final source/citation binding supplement only. All earlier frozen source/history/receipt reports and the pre-M2 checkpoint are preserved. No source was edited by this agent."
+}

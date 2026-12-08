@@ -1,0 +1,503 @@
+{
+  "frozen_at_utc": "2026-12-07T09:26:41.834135+00:00",
+  "primary_sources": [
+    {
+      "key": "Grothendieck67",
+      "title": "Chirurgie des surfaces conformes, cote67",
+      "version": "Actual Montpellier archive PDF; letter dated15April1984",
+      "url": "https://grothendieck.umontpellier.fr/67.pdf",
+      "files": [
+        {
+          "path": "/tmp/paper2_source_audit/Grothendieck67/source.pdf",
+          "bytes": 54021657,
+          "sha256": "69be60f7fe3f3456992dd71a60bce03b99dbc7ebc4c0a9497183e605b33586b8"
+        }
+      ],
+      "actually_read": "Fresh visual reading of physical16,18–21,55–61,64–68,71–81 (28pages). Printed archive footer=physical−1.",
+      "source_use_assessment": "The letter date, radius determination and product-box expectation, fixed orange/concentric model, own-length dependence, Bergman question, toric tangent tensors, inverse/isotopy proposals, collar question and broad slit/welding proposals are present. These are questions and revised proposals, not proved theorems attributed to Grothendieck.",
+      "limit": "Fresh reading uses cached actual original bytes, not a new whole-PDF download. The manuscript handwriting has cancellations; only the cited claims and their surrounding context are certified."
+    },
+    {
+      "key": "OwnRadius",
+      "title": "Canonical caps are determined by their conformal radii, which fill the strict support domain",
+      "version": "Actual publicly posted2612.00008v3; source date6December, public version7December2026",
+      "url": "https://hexagonmath.org/2612.00008v3",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/radius_public_v3.tex",
+          "bytes": 66797,
+          "sha256": "4a7ef9430de5262f9f938ed21d49793a7d7109ce43f9b553bbc5bbf1e64d544c"
+        },
+        {
+          "path": "/tmp/paper88_primary_sources/radius_v3_page.html",
+          "bytes": 79735,
+          "sha256": "bd8dbbc461f9b56e5c858d1accea1179564e4ca93d9defc95a811c520d175b28"
+        }
+      ],
+      "actually_read": "TheoremA122–140; disk-only predicate149–159; TheoremB162–177; TheoremC184–237; entire Proposition5.1840–923 inclzero-weight clause894–901; external-domain criterion1083–1101; examples1110–1216; Hua Proposition7.41218–1255; Corollary7.51257–1272; actual diff to closed Radius source.",
+      "source_use_assessment": "Every target use supports its stated scope after the known K1 predicate and v3 bibliography correction. Actual public math equals the closed corrected Radius source; only opening series/provenance wording differs.",
+      "limit": "The exact03:34UTC public posting minute comes from telegram006, not an independently recovered timestamp. Public posting date/version are verified."
+    },
+    {
+      "key": "OwnToric",
+      "title": "Toric sewing and isotopy in Grothendieck’s conformal surgery",
+      "version": "Actual public2612.00028v1, compared with already closed corrected paper5v3",
+      "url": "https://hexagonmath.org/2612.00028v1",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/toric_public_v1.tex",
+          "bytes": 59449,
+          "sha256": "6bc141f71afe301695bbf92b40ff0beb391714ddc26355bf11bfdb6b73aab15e"
+        }
+      ],
+      "actually_read": "Definitions46–111; TheoremsA/B/C95–144; Corollary2.3246–254 and proof; Proposition5.2450–457; copied assertion459; Section6 statements and local absolute-continuity proof475–545; source comparisons to closed paper5.",
+      "source_use_assessment": "The cited product diffeomorphism and equal-length full-cap equivalence support the corrected numerical reconstruction. The original sentence denying sufficiency of all external radii with the other marked numerical data was false; explicit inverse s(y,0) and naturality prove the replacement. The original TheoremA, Corollary2.3 and Proposition5.2 blocks match the closed source byte for byte.",
+      "limit": "Publicv1 still has the overstatement at459. Parent corrected both target88 and closed paper5 as a new postclosure erratum while preserving paper5’s original closure history."
+    },
+    {
+      "key": "OwnCollar",
+      "title": "Grothendieck’s collar question: Hyperbolic metrics need not increase",
+      "version": "Actual public2612.00007v1",
+      "url": "https://hexagonmath.org/2612.00007v1",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/collar_public_v1.tex",
+          "bytes": 35993,
+          "sha256": "0a03a3e58f7c55a176c41cb3b60c8821e456f952e3c40727a24335bf5c0fec6f"
+        }
+      ],
+      "actually_read": "TheoremsA/B35–96; Proposition3.2148–160 and its constant-width statement.",
+      "source_use_assessment": "The target’s comparison follows the actual sign convention and the positive constant-width result; its general analytic-cut counterexample is in A/B. This is citation verification, not a fresh whole-paper audit.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "Mondello",
+      "title": "Riemann surfaces with boundary and natural triangulations of the Teichmüller space",
+      "version": "JEMS13(2011),635–684; DOI10.4171/JEMS/263; actual published PDF and arXiv0804.0605v2 source",
+      "url": "https://doi.org/10.4171/JEMS/263",
+      "files": [
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_published/source.pdf",
+          "bytes": 737488,
+          "sha256": "422704aaf610ea6838ef51588ead7640df9b150c8b18bad6316157acd07cd33f"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Mondello_src/extracted/Triang-submitted.tex",
+          "bytes": 170614,
+          "sha256": "ce1aa16781b87241b736a7dfc6e2e8b88d864a6fc548c4112f068630ce785aee"
+        }
+      ],
+      "actually_read": "Published640,659,660,666; source thm:mydumas4476–4500; theorem/definition context for inverse infinite grafting and the differential limit.",
+      "source_use_assessment": "Theorem5.4 gives the finite-stratum real-analytic inverse grafting used throughout. Section2.2 includes cusp/boundary coordinates. Published Theorem5.12p666 is the differential Jenkins–Strebel limit (preprint Theorem5.13). This supports the stated historical relationship; it does not by itself assert that extracting one tangent coefficient is holomorphic.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "CostelloZwiebach",
+      "title": "Hyperbolic string vertices",
+      "version": "arXiv1909.00033v1,2019",
+      "url": "https://arxiv.org/abs/1909.00033v1",
+      "files": [
+        {
+          "path": "/tmp/paper2_source_audit/CostelloZwiebach_src/extracted/hyper_vertices.tex",
+          "bytes": 97281,
+          "sha256": "a7dacb47dc6cb55ef0e037447dd5f60039cf38ebd6f3555e729daccafb390e79"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/CostelloZwiebach_pdf/source.pdf",
+          "bytes": 378530,
+          "sha256": "8cb31b4c3dff3bcf1d9a90c9907a4235754d4f26f074fa9e4ae733ef829551d2"
+        }
+      ],
+      "actually_read": "Actual source1584–1645, long-boundary discussion, with the construction context.",
+      "source_use_assessment": "The source explicitly connects large hyperbolic boundaries, rescaled cylinders and Strebel/minimal-area vertices. The target gives the existing construction and limit credit.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "Firat2021",
+      "title": "Hyperbolic three-string vertex",
+      "version": "Published JHEP08(2021)035",
+      "url": "https://doi.org/10.1007/JHEP08(2021)035",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/Firat2021_published.pdf",
+          "bytes": 3485880,
+          "sha256": "f13552e566fca5da002f9402cb5707171a926467ebd9977a194ea2dd4bba2328"
+        }
+      ],
+      "actually_read": "Publishedp4(1.3a); pp14–17(3.11),(3.13),(3.14a),(3.23); pp22–24(3.30)–(3.34). Actual physical pages5,15–18,23–26 read.",
+      "source_use_assessment": "Projective connection, hypergeometric solutions and b coefficient are already explicit and correctly credited. C1 repairs the broad range at input251: pp14–17 and24–25 → pp14–17 and22–24. All other exact Fırat2021 locators pass.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "Firat2023",
+      "title": "Bootstrapping closed string field theory",
+      "version": "JHEP05(2023)186; arXiv2302.12843v2",
+      "url": "https://doi.org/10.1007/JHEP05(2023)186",
+      "files": [
+        {
+          "path": "/tmp/paper2_source_audit/Firat_published/source.pdf",
+          "bytes": 947274,
+          "sha256": "b07db6df8d5c696e5cd0ab9376c0bf6d0a7e51f236674744d04c2ef8b612d11f"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/Firat_src/extracted/WKB-short.tex",
+          "bytes": 215996,
+          "sha256": "14d835e01bd96df518e3ecab18ae87d60a23c2ecde29cfed94bf4d90cf8dd5bf"
+        }
+      ],
+      "actually_read": "Publishedpp3–4 equations1.2–1.7 and p22 equations3.42–3.44; source290–348 and645–680.",
+      "source_use_assessment": "The WKB limit and the weighted reduced-modulus functional are explicitly prior. On a fixed punctured sphere and fixed coordinate frames, target H(a)=S*_{0,n}(sqrt(a_i)) for positive weights. The functional itself and its extremal-disk interpretation must not be claimed as new.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "Yu2026",
+      "title": "Hyperbolic string vertices as geometric chains",
+      "version": "arXiv2611.20615v1,16November2026",
+      "url": "https://arxiv.org/abs/2611.20615v1",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/Yu2026_v1.pdf",
+          "bytes": 571795,
+          "sha256": "39696a045ae8dfad4ba56bead44c680f2c8346c9776196904a68e99e874a5273"
+        }
+      ],
+      "actually_read": "Actualpages1–2, abstract and principal chain/vertex statements.",
+      "source_use_assessment": "The target’s brief geometric-chain credit is supported. The checked theorem works with a fixed allowed boundary length and string-vertex regions; no assertion of a complete equivalence to the target’s entire groupoid is inferred from this overview.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "HadaszJaskolski",
+      "title": "Classical Liouville action on the sphere with three hyperbolic singularities",
+      "version": "arXivhep-th/0309267v1; Nuclear PhysicsB694(2004),493–508",
+      "url": "https://arxiv.org/abs/hep-th/0309267v1",
+      "files": [
+        {
+          "path": "/tmp/paper2_source_audit/HadaszJaskolski_src/extracted/3Hfin.tex",
+          "bytes": 42019,
+          "sha256": "0937f3829323fa762a4774500c25ae6ba5706f020c8e7e5942e4588f48db632f"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/HadaszJaskolski_pdf/source.pdf",
+          "bytes": 166810,
+          "sha256": "5fc493a725249c6509a5880e1b351006010a2672dace8d6aaae06a4ded192a8d"
+        }
+      ],
+      "actually_read": "Actualsource123–148 and487–564, including Section3 action derivative and boundary/geodesic normalization.",
+      "source_use_assessment": "The radius variation attribution is supported. With logr=(π(l+1/2)−ϑ)/λ, the displayed derivative −8β(ϑ−π(l+1/2)) equals8βλlogr; dividing their action by4β gives2λlogr. This is the explicit normalization map used for the comparison.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "RadnellSchippers",
+      "title": "Quasisymmetric sewing in rigged Teichmüller space",
+      "version": "Author arXivsource math-ph/0507031 and MPI2005/63 PDF; journal CCM8(2006),481–534",
+      "url": "https://arxiv.org/abs/math-ph/0507031",
+      "files": [
+        {
+          "path": "/tmp/paper5-root-literature/radnell_schippers/RadnellSchippers_Oct13.tex",
+          "bytes": 169181,
+          "sha256": "275ef820a28203f0776737ef225aeea9b5197dd32c41e93a7510a79fea146ce7"
+        },
+        {
+          "path": "/tmp/paper5-root-literature/radnell_schippers_pdf_2.pdf",
+          "bytes": 406822,
+          "sha256": "7006d9b615e106edc1bf0132fb8995189cfaa99a3075c55df357e41a09fb843e"
+        }
+      ],
+      "actually_read": "Abstract and source2552–2638,2805–2828,3029–3082,3347–3372; actualPDFTheorems5.9/6.7.",
+      "source_use_assessment": "The border/puncture map removes the rigged disks and takes boundary parametrization J∘φ, J(z)=1/z; the inverse sews the disks back. The target’s canonical analytic cap coordinates give a concrete restriction of this construction, with geodesic admissibility selecting its objects. Their holomorphic sewing theorem supplies the broader context.",
+      "limit": "The journal PDF was not newly downloaded; the actual author/preprint source and MPI preprint PDF were read. The target cites no theorem/page locator for this entry."
+    },
+    {
+      "key": "GhoshGupta",
+      "title": "Meromorphic projective structures: signed spaces, grafting and monodromy",
+      "version": "Published AGT25(8)(2025),4787–4826; arXiv2311.14299v2",
+      "url": "https://msp.org/agt/2025/25-8/agt-v25-n8-p09-s.pdf",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/GhoshGupta_published.pdf",
+          "bytes": 905945,
+          "sha256": "46ae5e8d03605cd3195b691d9f15e16e2fff4ea3e416bda1a2c944265910e953"
+        },
+        {
+          "path": "/tmp/paper88_primary_sources/GhoshGupta_v2.pdf",
+          "bytes": 912825,
+          "sha256": "8edc2b9a24dad96258ad564ff62d52a69bf0f024deecb367f6f137198524d338"
+        }
+      ],
+      "actually_read": "Published4787–4788 inclTheorem1.1 and actualpreprintpp1–2.",
+      "source_use_assessment": "The signed grafting homeomorphism is correctly described; the regular-singular signing cover and higher-pole setting are explicit. The title, volume, pages and2025publication were verified in the publisherPDF.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "Monti",
+      "title": "A geometric boundary for the moduli space of grafted surfaces",
+      "version": "arXiv2411.04921v1,7November2024",
+      "url": "https://arxiv.org/abs/2411.04921v1",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/Monti.pdf",
+          "bytes": 847981,
+          "sha256": "54b0104b672bbf337658c018dee580fd5784072e8a8c09cda17239294d3de71f"
+        }
+      ],
+      "actually_read": "Actualpages1–5, TheoremsA/B and hypotheses.",
+      "source_use_assessment": "The target correctly restricts the described theorem to closed genus≥2 and rescaled convergence to half-translation surfaces. The quantitative GH statement depends on the stated thickness/length hypotheses; no stronger convergence result is imported.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "OwnCap",
+      "title": "One cap determines every boundary length in Grothendieck’s conformal surgery",
+      "version": "Actual public2612.00005v1",
+      "url": "https://hexagonmath.org/2612.00005v1",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/cap_public_v1.tex",
+          "bytes": 25495,
+          "sha256": "95900e73d36d7e237cb05aba60b3596b69a963cc038be24471fa728c188df170"
+        }
+      ],
+      "actually_read": "TheoremA90–104; actualtitle; byte comparison with earlier auditedv1.",
+      "source_use_assessment": "The full-cap theorem is exactly the historical result stated in the target. C2 fixes the bibliography URL to v1 because the unversioned page now servesv3 and a different TheoremA.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "Hua67",
+      "title": "Annotations to Grothendieck’s conformal-surgery notes, cote67",
+      "version": "Immutable GitHubcommitfb5f002006fcb00bbdcf0b836ea97bd43ffbad24",
+      "url": "https://github.com/Commutator-IO/grothendieck-project/blob/fb5f002006fcb00bbdcf0b836ea97bd43ffbad24/transcripts/67/67.modern.tex",
+      "files": [
+        {
+          "path": "/tmp/paper2_source_audit/Hua67_credit/source.tex",
+          "bytes": 129599,
+          "sha256": "c78b1edd22db37ea7c8e96467dd9b9e5035770ef3cdc16d5fd4daabaf79860c3"
+        }
+      ],
+      "actually_read": "Actualannotation734–788 through the GitHub file API and cached full source; publicRadiusv3Prop7.41218–1255; actual publicauthorcomments.",
+      "source_use_assessment": "The archived annotation contains the extremal-length objection. PublicRadius gives a full proof and credits Hua. The target’s existing attribution and citation are correct. Parent rejected the optional removal proposal as no citation error; no Hua edit or new finding is counted.",
+      "limit": "The publicRadius author comment reports removal of a working-file citation at Hua’s request. It is historical context, not a direct instruction received in this session or evidence that the target attribution is false."
+    },
+    {
+      "key": "Langley",
+      "title": "Postgraduate notes on complex analysis",
+      "version": "Document says last updated27January2014; downloadedPDFgenerated2022",
+      "url": "https://www.maths.nottingham.ac.uk/plp/pmzjkl/pg1.pdf",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/Langley2014.pdf",
+          "bytes": 1391998,
+          "sha256": "032990304286b8d586661721bba6041222d5b3715d4394047890d68b096f7fc0"
+        }
+      ],
+      "actually_read": "Actualpreface date; printed142–143 (physical150–151), Sections7.1.2–7.1.4.",
+      "source_use_assessment": "The normalized schlicht class and Koebe quarter theorem, including equality, occur at the stated locators. The2014bibliographicdate is printed in the notes; the later PDFmetadata date is not substituted for it.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "FiratTadpole",
+      "title": "Hyperbolic string tadpole",
+      "version": "Actual SciPostPhys15(6)(2023)237, published13December2023; arXiv2306.08599v2",
+      "url": "https://doi.org/10.21468/SciPostPhys.15.6.237",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/FiratTadpole_SciPost_via_INSPIRE.pdf",
+          "bytes": 3209150,
+          "sha256": "afc61d569ab1281de65c2b7f13c61b52eab1e8b3541e5e8b5ca466e0437e0e9d"
+        },
+        {
+          "path": "/tmp/paper88_primary_sources/FiratTadpole_inspire_metadata.json",
+          "bytes": 60556,
+          "sha256": "b1613649e0bb54b3636d7d8411f276caec55c2e0c758b605650621868344addb"
+        },
+        {
+          "path": "/tmp/paper2_source_audit/FiratTadpole_src/extracted/lame.tex",
+          "bytes": 143976,
+          "sha256": "8ed8155ec7ff29ad7832c340997ac482ddb89aa18e308a98bd8d81716144bd6d"
+        }
+      ],
+      "actually_read": "Actualpublishedpp1,11,22,24: equations43,86,93–94; arXivv2 radius/variation formulas; primaryarXivversionhistory.",
+      "source_use_assessment": "All published locators pass. Equation43 is the general gamma radius;86 defines|dz/dw|;93–94 give the two-cusp limit and16exp(−π/(2λ)). The torus coordinate carries2πr; the target’s spherical R has the stated constant.",
+      "limit": "Direct SciPost rawPDF/screenshot/find attempts hit Anubis HTML. Resolved by downloading the publisher-origin PDF linked in the public INSPIRE API (source SciPost Fundation). Rawpublisherbytes and metadata are preserved. No HTML response is treated as PDF."
+    },
+    {
+      "key": "Wolpert",
+      "title": "On the symplectic geometry of deformations of a hyperbolic surface",
+      "version": "Annals117(2)(1983),207–234; actual author-hosted PDF",
+      "url": "https://math.umd.edu/~swolpert/preprints/On_the_Symplectic.pdf",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/Wolpert_1983_On_the_Symplectic.pdf",
+          "bytes": 2396493,
+          "sha256": "9eecdc08a3276a74977e99004157cc60586bf37450f3c3b8c2b65f97b6b3559c"
+        }
+      ],
+      "actually_read": "Fresh visualreading printed208,209,215,228,229; actualLemma4.1p229. After the one-cut worker froze09:06:08UTC, its source-only normalization message was also received.",
+      "source_use_assessment": "The finite-area scope includes punctures. Unit hyperbolic-displacement speed is fixed on215; g=2Reh and ω(X,Y)=g(JX,Y) on228; Lemma4.1 givesω(tα,·)=−dℓα on229. Thus the target’s arclength convention yieldsω=dℓ∧dτ. No factor/sign repair is needed.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "BrockMargalit",
+      "title": "Weil–Petersson isometries via the pants complex",
+      "version": "arXivmath/0412499v1; PAMS135(3)(2007),795–803",
+      "url": "https://arxiv.org/abs/math/0412499v1",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/BrockMargalit_v1.pdf",
+          "bytes": 185760,
+          "sha256": "c84bc0f4eac14a6436f55e0cb00839884954df57e016fb782c959bab34e15123"
+        }
+      ],
+      "actually_read": "ActualarXivpp1–2 MainTheorem; authorpublicationlists for journal metadata.",
+      "source_use_assessment": "The MainTheorem explicitly includes the four-punctured sphere and states surjectivity from the extended mapping class group, with the statedZ2⊕Z2kernel there. It supports the countability input and the target’s low-complexity warning.",
+      "limit": "No cited-content access limit remains."
+    },
+    {
+      "key": "DLMF",
+      "title": "Digital Library of Mathematical Functions",
+      "version": "ActualNISTonlineequationpages opened7December2026; targetretrievaldate2Decemberis historical",
+      "url": "https://dlmf.nist.gov/",
+      "files": [
+        {
+          "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_dlmf_web.json",
+          "bytes": 21938,
+          "sha256": "24a698f219af86cb5c0503b779df212da9bd767642f8580a515147ca34d72398"
+        },
+        {
+          "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_dlmf_find.json",
+          "bytes": 23070,
+          "sha256": "421ebe667af2513466e4f7123274dd5a16657ea34b07cdf65a01819d57fbf7e8"
+        }
+      ],
+      "actually_read": "Equations15.4.21,5.5.5,5.9.16,5.11.1,5.11.13 and stated domains.",
+      "source_use_assessment": "Zero-balanced hypergeometric limit, duplication formula, positive-real-part digamma integral and gamma asymptotics apply with the target substitutions. In particulara=b=(1+iλ)/2 hasRea=1/2, and the large-imaginary arguments stay in an allowed fixed sector.",
+      "limit": "These files are rawwebtoolreceipts, not sourcePDFs. Formula URLs and retrieved reference IDs are retained; no numerical certificate is inferred from a web lookup."
+    }
+  ],
+  "other_primary_literature": [
+    {
+      "name": "Liu2008Jenkins–Strebel differentialswithpoles",
+      "url": "https://ems.press/content/serial-article-files/43156",
+      "file": {
+        "path": "/tmp/paper2_source_audit/Liu/source.pdf",
+        "bytes": 241118,
+        "sha256": "1198aee06fa702b6cc26def3192764d537af96dbb7c4bab6e42ea281d77bf99a"
+      },
+      "read": "Printed221–223 and226–227; Theorem3.1generalheight,3.4disk-only,Definition4.1,Lemma4.3,Theorem4.4.",
+      "scope": "The support inequalities for annulusmoduli and the disk-only theorem are actual prior input. Annuli and punctured-disk reducedmoduli are related by inner-circle truncation; no categorical separation is asserted."
+    }
+  ],
+  "retrieval_receipt_files": [
+    {
+      "path": "/tmp/paper88_primary_sources/FiratTadpole_SciPost_via_INSPIRE.receipt.json",
+      "bytes": 455,
+      "sha256": "79b6b0cdd82130bb2efd89ac332b71193adac4b29d181a06089752ff0924f82f"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/FiratTadpole_inspire_metadata.json",
+      "bytes": 60556,
+      "sha256": "b1613649e0bb54b3636d7d8411f276caec55c2e0c758b605650621868344addb"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/FiratTadpole_published_receipt.json",
+      "bytes": 620,
+      "sha256": "69ed7c2211da1201db7e464a7ad8678125b0c4f42166c593914ba5e5da088224"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/missing_primary_retrieval_receipts.json",
+      "bytes": 4147,
+      "sha256": "9f32f23fabb1db4f62cba6248cf1cf424066656c4adbc130344edfcaa287ebb4"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/primary_retrieval_receipts_03.json",
+      "bytes": 2890,
+      "sha256": "70d0b59fdb235a70d685b9744b732b89ba54705c7264c602589a5d84a4cc71e0"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/public_downloads_01.json",
+      "bytes": 796,
+      "sha256": "c733219a4ace8fe54ab7363026f5e780a9c59230a0e0af01b498f2c0e7b651f0"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/radius_public_v3_receipt.json",
+      "bytes": 482,
+      "sha256": "aaa8207843742861c95736f2b4b0e6f6066e6ebf5702a147f8cba1adecdbf5fb"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/retrieval_tool_receipts_01.json",
+      "bytes": 19472,
+      "sha256": "30f24ca99b5c0fff5dbcce58ada85a5c81edc0c782ce18c404517c4b85a2ad80"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/retrieval_tool_receipts_02.json",
+      "bytes": 90045,
+      "sha256": "39b6902ed15a9f58f27a436196043e1fc3993809de3fbbcb56c3d576e762ecab"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/toric_public_v1_receipt.json",
+      "bytes": 355,
+      "sha256": "ab9bc49008041bee97cd2acedfb44d2412233c3ff9d4c3ad16b4f4df256d4d01"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_dlmf_find.json",
+      "bytes": 23070,
+      "sha256": "421ebe667af2513466e4f7123274dd5a16657ea34b07cdf65a01819d57fbf7e8"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_dlmf_web.json",
+      "bytes": 21938,
+      "sha256": "24a698f219af86cb5c0503b779df212da9bd767642f8580a515147ca34d72398"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_extra_lit0.json",
+      "bytes": 23664,
+      "sha256": "d1e1ed6566ec12f498051f93502a650ac70e773a2b2b5e9e08af7d1c1f3fd080"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_literature_search01.json",
+      "bytes": 17724,
+      "sha256": "d0598e8e2baa3eef9aff800e823b861c4111a59578bd569ba72fb2d574fe2416"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_locator_search_final.json",
+      "bytes": 17588,
+      "sha256": "4c0e22e6090b195c8a3706e357894ef58cd6f39f021d3301daa625b38ff22244"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_official_extra0.json",
+      "bytes": 26451,
+      "sha256": "cb8a83f7bacc708e574eeea634f1d8cc79a619941f4ec16b18abd04a664f05ef"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_official_pages02.json",
+      "bytes": 14162,
+      "sha256": "fb7b4a9808317773414b5d88ac7f9214aea5e5786a7f874bf8391109f22c2fb2"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_scipost_retry.json",
+      "bytes": 14198,
+      "sha256": "57901e2c3c4218ea8e8e5550be17396565730e1095313008719ef2f3b684b432"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_tadpole_formula_web.json",
+      "bytes": 1112,
+      "sha256": "498a1476ed4e03244f4c6acd582d534353d72da61f1bce5318b385b27116e396"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_tadpole_screenshots.json",
+      "bytes": 5326,
+      "sha256": "6264a02eee26f2f76c2903a6d5edec99055a5539fbb0dd64645f18a9f4bf76dd"
+    },
+    {
+      "path": "/tmp/paper88_primary_sources/raw_tool_receipts/paper88_tadpole_version_check.json",
+      "bytes": 7503,
+      "sha256": "2d4ae08bf3a409a978215fddc0d72d09d81de4eb50621278dec1cc4cce97950c"
+    }
+  ],
+  "failures_and_recovery": [
+    "DirectSciPostURLreturnedAnubisHTMLwithHTTP200, notPDF; pdftotexterror retained. Webcachefirstloadedpublishertext but subsequentfind/screenshot failed. Resolved throughactualpublisher-origin INSPIREPDF.",
+    "A publicpage HTMLparse attempted unavailablebs4 aftersuccessfuldownload; retriedwithstdlibHTMLParser. Bytes/hash preserved.",
+    "Costello source isLatin1; initialUTF8readfailed, then complete relevantpassagesreadwithcorrectencoding.",
+    "One initialpage selection forWolpert/Langleyusedphysicalratherthanprintednumber; correctpages subsequentlyrendered/read. No incorrectpage iscertified.",
+    "GitHuboldpredepositpath404 and incomplete codesearch0; resolved throughcompleteworktree tooriginalP23.",
+    "The original separate finite_cap_jets.tex include referred to in the historical merged patch was not recovered as a standalonefile. The actual publicv2 contains its complete expanded section, and that section is byte-identical inpublicv3. No false byte-comparison to the unavailablestandaloneinclude isclaimed."
+  ]
+}

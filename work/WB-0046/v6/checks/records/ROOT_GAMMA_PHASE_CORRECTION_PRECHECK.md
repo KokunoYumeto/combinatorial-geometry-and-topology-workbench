@@ -1,0 +1,13 @@
+# Root nonauthor precheck of M2
+
+Reviewer: GPT-6 Astra Pro, ChatGPT Work; exact effort selector unexposed. The root read the complete authored GAMMA_PHASE_SCOPE_CORRECTION_ANALYSIS.md and proposal JSON before insertion, verified both hashes and the exact source base, and independently checked every equality against actual source173–180,948–978,982–1048 and the phase-radius formula. This is a targeted source-aware correction check, not a new blind reproof.
+
+The line180 necessity claim immediately follows the reduced gamma quotient. Lemma8.1 proves strict increase from0 to limitpi/4, hence0<phi(xi)<pi/4. The quotient is exactly exp(ReL)exp(i phi), so its principal Arg in(-pi,pi] equalsphi for everypositive xi. Inserting that principal Arg into the reduced radius formula leaves r exactly unchanged. Thus the original unqualified warning overstates what happens for the displayed quotient; it is an explanatory mathematical finding, with no defect in the main theorem or phase-range proof.
+
+Duplication gives g_lambda=2^{i lambda}G(lambda/2)/sqrt(pi). The two analytic logarithms agree atlambda0 becauseg0=1/pi>0, fixing the integer in A=lambda log2+phi(lambda/2). This A is strictly increasing and unbounded. The actual unreduced radius formula is log r=(2A-pi/2)/lambda, so changing A by2pi m multipliesr byexp(4pi m/lambda), with the exact positive sign for a positive phase shift. The adjacent seam fixes the correct lift; the replacement makes no assertion that other lifts give the same canonical full cap.
+
+For the exact adverse control proposed by root and separately verified by the author, lambda0=2pi/log2 makes A=2pi+phi(lambda0/2). Since0<phi<pi/4, principalArg(g)=phi=A−2pi and the resulting wrongradius is r/4. No numerical experiment is needed; the recovered original phase program already uses the unreduced coefficient and passes its own finite wrong-branch control. No computation has been changed, so rerunning that unchanged program is unnecessary for this prose repair.
+
+The exact proposed source paragraph is accepted. Its forward reference to Lemma8.1 supplies the reduced range, its explicit unreduced quotient supplies the duplication map, and its reference to the phase-radius equation supplies the precise exponential factor. All later uses already keep the correct lifted A and are unchanged: the joint cusp-phase proof, seam normalization, gamma specialization, monotonicity/range and original program all agree. Title, disclosure and theorem statements remain unchanged. The closing check sentence is updated factually to mention this new correction; that administrative update adds no mathematical premise.
+
+Accepted before insertion at 2026-12-07T09:32:14.936369+00:00

@@ -1,0 +1,19 @@
+{
+  "started_utc": "2026-12-07T09:11:49.153422+00:00",
+  "ended_utc": "2026-12-07T09:12:06.285568+00:00",
+  "seconds": 17.13215208800102,
+  "program": "/tmp/paper88_primary_sources/original_programs/BLIND_CAPPING_CHECKS.py",
+  "program_sha256_before": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0",
+  "program_sha256_after": "85726f16dab39ec5f0ed7d16df6e16615e66444cb610313a541a458e8a677cf0",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/tmp/paper88_primary_sources/original_programs/BLIND_CAPPING_CHECKS.py"
+  ],
+  "cwd": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_capping_phase/empty_working_directory",
+  "working_directory_empty_before": true,
+  "files_after": [],
+  "exit_code": 0,
+  "stdout_sha256": "a382d42c230af2a3208ada550a7803685078567e21ebbac6a14b0173745a2dc8",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "Recovered exact original program; root read complete code before this isolated run. Finite sample/identity checks do not substitute for the complete analytic proofs."
+}

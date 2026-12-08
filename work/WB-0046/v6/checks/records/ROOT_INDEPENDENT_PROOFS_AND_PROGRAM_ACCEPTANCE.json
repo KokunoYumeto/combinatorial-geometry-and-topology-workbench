@@ -1,0 +1,17 @@
+{
+  "accepted_utc": "2026-12-07T09:15:31.126357+00:00",
+  "read_all_proof_and_receipt_files": {
+    "BLIND_FINITE_CAP_AND_ADDITIONS_REPROOF.md": "759b1456b338df185fcdbca785400fcf014f44118d83208387643dd87db7925c",
+    "BLIND_FINITE_CAP_AND_ADDITIONS_REPROOF.json": "7246ab77105a08a782e8e30859bc213ea6b3fb41038c6c685fa82790675e1adc",
+    "BLIND_ONE_CUT_REPROOF.md": "293df44ebe465bc5799483c81fe5eca9accbe15d5f1e8adf2ebe5001fa23b6f4",
+    "BLIND_ONE_CUT_REPROOF.json": "47ed9a24bdd463cf69404b031bed79209665a2d5b400fad359440a03e853623f"
+  },
+  "acceptance_md_sha256": "2d4570e7c3e33c6ab6c490e1c25997a11f5ea64dd1fc94db7b2601b239ec7134",
+  "finite_main_clean_gate": "Fresh reconstruction pending; older qualified exposure retained",
+  "B_C_clean_gate": "Completed and accepted",
+  "additions": "Completed qualified independent checks accepted",
+  "original_program_runs": [
+    "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_finite_jets/RUN.json",
+    "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/88_2612.00005v3/checks/original_capping_phase/RUN.json"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "status": "exact proposal authored and frozen; separate root nonauthor check required before insertion; no source mutation",
+  "frozen_utc": "2026-12-07T09:06:37.564364+00:00",
+  "author_model": "GPT-6 Astra Pro",
+  "author_mode": "ChatGPT Work",
+  "author_effort": "not exposed",
+  "analysis_record": "EXTERNAL_CAP_NUMERICAL_DATA_ANALYSIS.md",
+  "reason": "The stated equal-length numerical forgetful functor has the proved inverse s(y,0); the unqualified denial of numerical reconstruction is false.",
+  "source_exposure": [
+    "target input lines 1231-1318",
+    "actual public Toric v1 definitions, Theorem A, Corollary 2.3, Proposition 5.2",
+    "closed corrected Toric v3 same passages",
+    "actual public Radius v3 Theorem A"
+  ],
+  "edits": [
+    {
+      "target": "paper88",
+      "base_path": "/tmp/complexity_joint_inputs/PART_A/AUDIT/papers/88_2612.00005v3/source/grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex",
+      "base_sha256": "1040da32f18a808ecf5101d212f8b530d6530137513028b92e68dfba03859f8f",
+      "old": "In this equivalence, equality of full external disks as embedded domains is part of the data; Corollary~2.3 of that paper states the extra condition in numerical coordinates. Merely storing their radii does not produce that groupoid. Likewise, choosing the geodesic representative first gives a well-defined operation on isotopy classes, but it is a different operation from canonical capping of an arbitrary compatible analytic representative. Its Theorem~C separates them.",
+      "new": "In this equivalence the external caps are full embedded domains. They can also be recorded by numerical coordinates together with the marked normalization and the paired tangent tensors. In the tangent frames of that paper, put\n\\[\n y_e=\\log|q_e|,\\qquad y_l=\\log r_l,\\qquad c_e=q_e/|q_e|.\n\\]\nWrite $s(y,d)$ for the squared-length part of the inverse in its Theorem~A, where $d_e=s_{e,+}-s_{e,-}$. Equal paired lengths impose $d=0$, so these numerical data in the theorem's admissible image recover $s(y,0)$ and hence every full canonical cap, with boundary length $2\\pi\\sqrt{s_h(y,0)}$, and every pairing $w_hw_{h'}=c_e$. A label-preserving conformal isomorphism of the marked normalizations respecting the numerical data transports these reconstructed caps and pairings to one another: uniqueness of the inverse and of the canonical cores, together with the theorem's equivariance under frame changes, gives this naturality. Keeping the same underlying component maps therefore makes forgetting and reconstruction inverse on morphisms as well as on objects. For prescribed external domains $D_l^*$, the additional equations are $D_l(s(y,0))=D_l^*$; Corollary~2.3 states the corresponding equations on the full toric product before $d=0$ is imposed. Likewise, choosing the geodesic representative first gives a well-defined operation on isotopy classes, but it is a different operation from canonical capping of an arbitrary compatible analytic representative. Its Theorem~C separates them.",
+      "occurrences": 1
+    },
+    {
+      "target": "closed paper5 successor erratum",
+      "base_path": "/workspace/scratch/c80dffcaa5c0/COMPLEXITY_JOINT/PART_A/AUDIT/papers/05_2612.00028v2/next_version/isotopic_cuts_canonical_tangent_tensors.tex",
+      "base_sha256": "c6a9b8cdf57b3893f563ff4071f13d37187c2d919e1aa6a988a178601e245870",
+      "old": "Full external disks can also be retained, but their equality as embedded domains is then part of the data; Corollary~\\ref{cor-toric-dimensions-disks} states the extra condition in numerical coordinates. Merely storing their radii does not produce that groupoid. Likewise, choosing the geodesic representative first gives a well-defined operation on isotopy classes, but it is a different operation from canonical capping of an arbitrary compatible analytic representative. Theorem~\\ref{thm-toric-isotopy} separates them.",
+      "new": "Full external disks can also be retained. On the equal-length toric source they are reconstructed from the marked normalization, paired tangent tensors and external radii. In the chosen tangent frames, put\n\\[\n y_e=\\log|q_e|,\\qquad y_l=\\log r_l,\\qquad c_e=q_e/|q_e|.\n\\]\nWrite $s(y,d)$ for the squared-length part of the inverse in Theorem~\\ref{thm-toric-fibers}. Equal paired lengths impose $d=0$, so numerical data in its admissible image recover $s(y,0)$ and hence every full canonical cap, with boundary length $2\\pi\\sqrt{s_h(y,0)}$, and every pairing $w_hw_{h'}=c_e$. A label-preserving conformal isomorphism of the marked normalizations respecting these numerical data transports the reconstructed caps and pairings to one another, by uniqueness of the inverse and of the canonical cores and by equivariance under frame changes. Keeping the underlying component maps makes forgetting and reconstruction inverse on morphisms as well as on objects of these two presentations of the equal-length cap data. For prescribed external domains $D_l^*$ the additional equations are $D_l(s(y,0))=D_l^*$; Corollary~\\ref{cor-toric-dimensions-disks} states the corresponding equations on the full toric product before $d=0$ is imposed. Likewise, choosing the geodesic representative first gives a well-defined operation on isotopy classes, but it is a different operation from canonical capping of an arbitrary compatible analytic representative. Theorem~\\ref{thm-toric-isotopy} separates them.",
+      "occurrences": 1
+    }
+  ],
+  "cross_paper_consequence": {
+    "public_toric_v1_line": 459,
+    "closed_toric_v3_line": 469,
+    "history_rule": "Record this demonstrated dependency error as discovered during paper88 after the original paper5 closure; retain original closure time, evidence, and verdict history, and append the new correction and its fresh independent review. This agent has not changed either source, the ledger or any check events."
+  },
+  "checks_performed": [
+    "exact old literal occurs once in each actual base",
+    "Theorem A inverse restricted to d=0",
+    "cap/core uniqueness and coordinate phase recovery",
+    "same underlying conformal component maps give inverse Hom maps",
+    "frame changes handled by existing equivariance",
+    "prescribed external domains interpreted by D_l(s(y,0))=D_l^*",
+    "subsequent isotopy sentences preserved literally"
+  ],
+  "not_claimed": [
+    "a universal insufficiency of numerical data",
+    "a reconstruction from one isolated external radius without the other data",
+    "fresh rereview of every result of the closed toric paper",
+    "program execution or source insertion"
+  ]
+}

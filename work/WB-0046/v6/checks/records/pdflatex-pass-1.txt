@@ -1,0 +1,896 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./grothendiecks_conformal_surgery_finite_cap_data_one_cut.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size11.clo))
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texmf/tex/latex/lm/lmodern.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/geometry/geometry.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifvtex.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/enumitem/enumitem.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/xurl/xurl.sty
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/natbib/natbib.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty)))
+(/usr/share/texmf/tex/latex/lm/t1lmr.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file grothendiecks_conformal_surgery_finite_cap_data_one_cut.aux.
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-cmr.cfg)
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texmf/tex/latex/lm/ot1lmr.fd)
+(/usr/share/texmf/tex/latex/lm/omllmm.fd)
+(/usr/share/texmf/tex/latex/lm/omslmsy.fd)
+(/usr/share/texmf/tex/latex/lm/omxlmex.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+(/usr/share/texmf/tex/latex/lm/ts1lmr.fd)
+No file grothendiecks_conformal_surgery_finite_cap_data_one_cut.toc.
+
+Package natbib Warning: Citation `Grothendieck67' on page 1 undefined on input 
+line 60.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 1 undefined on input line 
+71.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 1 undefined on input line 
+72.
+
+
+LaTeX Warning: Reference `cor-cap-concentric' on page 1 undefined on input line
+ 73.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 1 undefined on input line 
+74.
+
+
+LaTeX Warning: Reference `thm-cap-finite-jets' on page 1 undefined on input lin
+e 75.
+
+
+LaTeX Warning: Reference `prop-cap-bergman-torus' on page 1 undefined on input 
+line 76.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 1 undefined on input line 
+77.
+
+
+LaTeX Warning: Reference `thm-cap-exact' on page 1 undefined on input line 77.
+
+
+LaTeX Warning: Reference `thm-cap-nonholomorphic' on page 1 undefined on input 
+line 77.
+
+
+Package natbib Warning: Citation `OwnToric' on page 1 undefined on input line 7
+8.
+
+
+Package natbib Warning: Citation `OwnToric' on page 1 undefined on input line 7
+9.
+
+
+Package natbib Warning: Citation `OwnCollar' on page 1 undefined on input line 
+80.
+
+
+[1{/tmp/complexity_texmf/fonts/map/pdftex/pdftex.map}{/usr/share/texmf/fonts/en
+c/dvips/lm/lm-ec.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-ts1.enc}{/usr/shar
+e/texmf/fonts/enc/dvips/lm/lm-mathit.enc}{/usr/share/texmf/fonts/enc/dvips/lm/l
+m-rm.enc}{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathsy.enc}]
+
+LaTeX Warning: Reference `sec-additions' on page 2 undefined on input line 85.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 2 undefined on input line 
+85.
+
+
+Package natbib Warning: Citation `OwnToric' on page 2 undefined on input line 8
+5.
+
+
+Package natbib Warning: Citation `OwnCollar' on page 2 undefined on input line 
+85.
+
+
+Package natbib Warning: Citation `Mondello' on page 2 undefined on input line 8
+9.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 2 undefined on input line 
+92.
+
+
+[2]
+
+Package natbib Warning: Citation `CostelloZwiebach' on page 3 undefined on inpu
+t line 94.
+
+
+Package natbib Warning: Citation `Firat2021' on page 3 undefined on input line 
+94.
+
+
+Package natbib Warning: Citation `Firat2023' on page 3 undefined on input line 
+95.
+
+
+Package natbib Warning: Citation `Yu2026' on page 3 undefined on input line 95.
+
+
+
+LaTeX Warning: Reference `thm-cap-exact' on page 3 undefined on input line 95.
+
+
+Package natbib Warning: Citation `HadaszJaskolski' on page 3 undefined on input
+ line 96.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 3 undefined on input line 
+96.
+
+
+Package natbib Warning: Citation `OwnToric' on page 3 undefined on input line 9
+6.
+
+
+Package natbib Warning: Citation `RadnellSchippers' on page 3 undefined on inpu
+t line 97.
+
+
+Package natbib Warning: Citation `GhoshGupta' on page 3 undefined on input line
+ 99.
+
+
+Package natbib Warning: Citation `Monti' on page 3 undefined on input line 99.
+
+
+Package natbib Warning: Citation `OwnCap' on page 3 undefined on input line 101
+.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 3 undefined on input line 
+101.
+
+
+Package natbib Warning: Citation `OwnToric' on page 3 undefined on input line 1
+01.
+
+
+Package natbib Warning: Citation `OwnCollar' on page 3 undefined on input line 
+101.
+
+
+LaTeX Warning: Reference `sec-additions' on page 3 undefined on input line 101.
+
+
+
+Package natbib Warning: Citation `Hua67' on page 3 undefined on input line 103.
+
+
+
+Package natbib Warning: Citation `OwnRadius' on page 3 undefined on input line 
+103.
+
+
+[3{/usr/share/texmf/fonts/enc/dvips/lm/lm-mathex.enc}]
+
+Package natbib Warning: Citation `OwnRadius' on page 4 undefined on input line 
+135.
+
+
+Package natbib Warning: Citation `Mondello' on page 4 undefined on input line 1
+46.
+
+
+Package natbib Warning: Citation `Mondello' on page 4 undefined on input line 1
+49.
+
+
+LaTeX Warning: Reference `lem-cap-positive-phase' on page 4 undefined on input 
+line 180.
+
+
+LaTeX Warning: Reference `eq-cap-phase-radius' on page 4 undefined on input lin
+e 180.
+
+
+[4]
+
+LaTeX Warning: Reference `sec-cap-bound' on page 5 undefined on input line 212.
+
+
+
+LaTeX Warning: Reference `thm-cap-exact' on page 5 undefined on input line 226.
+
+
+
+LaTeX Warning: Reference `eq-cap-complex-domain' on page 5 undefined on input l
+ine 229.
+
+
+LaTeX Warning: Reference `thm-cap-exact' on page 5 undefined on input line 240.
+
+
+
+LaTeX Warning: Reference `thm-cap-nonholomorphic' on page 5 undefined on input 
+line 240.
+
+
+Package natbib Warning: Citation `Grothendieck67' on page 5 undefined on input 
+line 245.
+
+
+Package natbib Warning: Citation `Langley' on page 5 undefined on input line 24
+6.
+
+
+Package natbib Warning: Citation `Mondello' on page 5 undefined on input line 2
+47.
+
+
+[5]
+
+Package natbib Warning: Citation `Firat2021' on page 6 undefined on input line 
+250.
+
+
+Package natbib Warning: Citation `FiratTadpole' on page 6 undefined on input li
+ne 252.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 6 undefined on input line 
+258.
+
+
+LaTeX Warning: Reference `thm-cap-exact' on page 6 undefined on input line 258.
+
+
+
+LaTeX Warning: Reference `thm-cap-nonholomorphic' on page 6 undefined on input 
+line 258.
+
+
+Package natbib Warning: Citation `Wolpert' on page 6 undefined on input line 26
+0.
+
+
+Package natbib Warning: Citation `BrockMargalit' on page 6 undefined on input l
+ine 260.
+
+
+LaTeX Warning: Reference `sec-cap-nonholomorphic' on page 6 undefined on input 
+line 262.
+
+
+LaTeX Warning: Reference `sec-additions' on page 6 undefined on input line 267.
+
+
+
+LaTeX Warning: Reference `prop-radius-strict-support' on page 6 undefined on in
+put line 267.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 6 undefined on input line 
+268.
+
+
+LaTeX Warning: Reference `prop-toric-full-cap-equivalence' on page 6 undefined 
+on input line 272.
+
+
+Package natbib Warning: Citation `OwnToric' on page 6 undefined on input line 2
+73.
+
+
+[6]
+
+LaTeX Warning: Reference `thm-cap-nonholomorphic' on page 7 undefined on input 
+line 303.
+
+
+Package natbib Warning: Citation `Mondello' on page 7 undefined on input line 3
+15.
+
+
+[7]
+
+LaTeX Warning: Reference `eq-cap-residue' on page 8 undefined on input line 355
+.
+
+
+LaTeX Warning: Reference `eq-cap-power' on page 8 undefined on input line 375.
+
+
+LaTeX Warning: Reference `eq-cap-connection' on page 8 undefined on input line 
+385.
+
+
+LaTeX Warning: Reference `eq-cap-residue' on page 8 undefined on input line 388
+.
+
+
+[8]
+
+LaTeX Warning: Reference `eq-cap-sextic-connection' on page 9 undefined on inpu
+t line 429.
+
+
+LaTeX Warning: Reference `eq-cap-sextic-connection' on page 9 undefined on inpu
+t line 442.
+
+
+LaTeX Warning: Reference `eq-cap-sextic-connection' on page 9 undefined on inpu
+t line 452.
+
+
+LaTeX Warning: Reference `thm-cap-finite-jets' on page 9 undefined on input lin
+e 459.
+
+
+LaTeX Warning: Reference `lem-cap-local-model' on page 9 undefined on input lin
+e 462.
+
+
+LaTeX Warning: Reference `eq-cap-jet-orders' on page 9 undefined on input line 
+481.
+
+
+[9]
+
+LaTeX Warning: Reference `lem-cap-sextic' on page 10 undefined on input line 49
+6.
+
+
+LaTeX Warning: Reference `lem-cap-divisor' on page 10 undefined on input line 5
+04.
+
+
+LaTeX Warning: Reference `lem-cap-divisor' on page 10 undefined on input line 5
+39.
+
+
+LaTeX Warning: Reference `thm-cap-finite-jets' on page 10 undefined on input li
+ne 554.
+
+
+LaTeX Warning: Reference `thm-cap-finite-jets' on page 10 undefined on input li
+ne 576.
+
+
+[10]
+
+LaTeX Warning: Reference `thm-cap-rigidity' on page 11 undefined on input line 
+589.
+
+
+Package natbib Warning: Citation `Grothendieck67' on page 11 undefined on input
+ line 599.
+
+
+LaTeX Warning: Reference `cor-cap-forgetting' on page 11 undefined on input lin
+e 601.
+
+
+LaTeX Warning: Reference `lem-cap-local-model' on page 11 undefined on input li
+ne 623.
+
+
+Package natbib Warning: Citation `Grothendieck67' on page 11 undefined on input
+ line 640.
+
+
+Package natbib Warning: Citation `Firat2021' on page 11 undefined on input line
+ 655.
+
+
+LaTeX Warning: Reference `lem-cap-local-model' on page 11 undefined on input li
+ne 657.
+
+
+[11]
+
+Package natbib Warning: Citation `Firat2021' on page 12 undefined on input line
+ 668.
+
+
+LaTeX Warning: Reference `eq-cap-connection' on page 12 undefined on input line
+ 693.
+
+
+LaTeX Warning: Reference `eq-cap-three-connection' on page 12 undefined on inpu
+t line 698.
+
+
+LaTeX Warning: Reference `eq-cap-b' on page 12 undefined on input line 705.
+
+
+LaTeX Warning: Reference `eq-cap-c' on page 12 undefined on input line 705.
+
+
+LaTeX Warning: Reference `eq-cap-b' on page 12 undefined on input line 725.
+
+
+LaTeX Warning: Reference `ex-cap-counterexample' on page 12 undefined on input 
+line 746.
+
+
+Package natbib Warning: Citation `Grothendieck67' on page 12 undefined on input
+ line 754.
+
+
+[12]
+
+LaTeX Warning: Reference `def-cap-derivative' on page 13 undefined on input lin
+e 774.
+
+
+LaTeX Warning: Reference `eq-cap-tensor-definition' on page 13 undefined on inp
+ut line 775.
+
+
+Package natbib Warning: Citation `Langley' on page 13 undefined on input line 7
+80.
+
+
+LaTeX Warning: Reference `prop-cap-koebe' on page 13 undefined on input line 79
+1.
+
+
+Package natbib Warning: Citation `Grothendieck67' on page 13 undefined on input
+ line 793.
+
+
+LaTeX Warning: Reference `thm-cap-exact' on page 13 undefined on input line 795
+.
+
+
+[13]
+
+Package natbib Warning: Citation `Firat2021' on page 14 undefined on input line
+ 831.
+
+
+LaTeX Warning: Reference `sec-cap-question' on page 14 undefined on input line 
+847.
+
+
+LaTeX Warning: Reference `prop-cap-projective' on page 14 undefined on input li
+ne 862.
+
+
+LaTeX Warning: Reference `eq-cap-phase-derivative' on page 14 undefined on inpu
+t line 870.
+
+
+[14]
+
+Package natbib Warning: Citation `DLMF' on page 15 undefined on input line 877.
+
+
+
+LaTeX Warning: Reference `eq-cap-phase-derivative' on page 15 undefined on inpu
+t line 885.
+
+
+LaTeX Warning: Reference `lem-cap-phase' on page 15 undefined on input line 898
+.
+
+
+LaTeX Warning: Reference `lem-cap-phase' on page 15 undefined on input line 911
+.
+
+
+LaTeX Warning: Reference `eq-cap-w-coordinate' on page 15 undefined on input li
+ne 918.
+
+
+LaTeX Warning: Reference `eq-cap-w-coordinate' on page 15 undefined on input li
+ne 920.
+
+
+[15]
+
+LaTeX Warning: Reference `eq-cap-w-coordinate' on page 16 undefined on input li
+ne 938.
+
+
+LaTeX Warning: Reference `eq-cap-developing' on page 16 undefined on input line
+ 940.
+
+
+LaTeX Warning: Reference `eq-cap-radius-definition' on page 16 undefined on inp
+ut line 945.
+
+
+LaTeX Warning: Reference `eq-cap-phase-radius' on page 16 undefined on input li
+ne 945.
+
+
+Package natbib Warning: Citation `FiratTadpole' on page 16 undefined on input l
+ine 949.
+
+
+LaTeX Warning: Reference `lem-cap-seam' on page 16 undefined on input line 949.
+
+
+
+LaTeX Warning: Reference `eq-cap-main-radius' on page 16 undefined on input lin
+e 949.
+
+
+LaTeX Warning: Reference `eq-cap-gamma-phase' on page 16 undefined on input lin
+e 949.
+
+
+LaTeX Warning: Reference `eq-cap-cusp-phase' on page 16 undefined on input line
+ 960.
+
+
+LaTeX Warning: Reference `eq-cap-phase-radius' on page 16 undefined on input li
+ne 961.
+
+
+LaTeX Warning: Reference `lem-cap-seam' on page 16 undefined on input line 962.
+
+
+
+Package natbib Warning: Citation `DLMF' on page 16 undefined on input line 964.
+
+
+
+LaTeX Warning: Reference `eq-cap-phase-radius' on page 16 undefined on input li
+ne 974.
+
+
+[16]
+
+LaTeX Warning: Reference `eq-cap-phase-integral' on page 17 undefined on input 
+line 1003.
+
+
+Package natbib Warning: Citation `DLMF' on page 17 undefined on input line 1004
+.
+
+
+LaTeX Warning: Reference `eq-cap-phase-integral' on page 17 undefined on input 
+line 1012.
+
+
+LaTeX Warning: Reference `eq-cap-positive-integral' on page 17 undefined on inp
+ut line 1030.
+
+
+Package natbib Warning: Citation `DLMF' on page 17 undefined on input line 1045
+.
+
+
+LaTeX Warning: Reference `lem-cap-positive-phase' on page 17 undefined on input
+ line 1050.
+
+
+LaTeX Warning: Reference `eq-cap-positive-integral' on page 17 undefined on inp
+ut line 1063.
+
+
+[17]
+
+LaTeX Warning: Reference `eq-cap-main-radius' on page 18 undefined on input lin
+e 1067.
+
+
+LaTeX Warning: Reference `eq-cap-main-endpoints' on page 18 undefined on input 
+line 1068.
+
+
+LaTeX Warning: Reference `lem-cap-positive-phase' on page 18 undefined on input
+ line 1072.
+
+
+LaTeX Warning: Reference `eq-cap-main-radius' on page 18 undefined on input lin
+e 1074.
+
+
+LaTeX Warning: Reference `lem-cap-positive-phase' on page 18 undefined on input
+ line 1084.
+
+
+LaTeX Warning: Reference `eq-cap-main-radius' on page 18 undefined on input lin
+e 1088.
+
+
+LaTeX Warning: Reference `eq-cap-main-endpoints' on page 18 undefined on input 
+line 1092.
+
+
+LaTeX Warning: Reference `eq-cap-main-radius' on page 18 undefined on input lin
+e 1093.
+
+
+LaTeX Warning: Reference `eq-cap-radius-derivative' on page 18 undefined on inp
+ut line 1095.
+
+
+LaTeX Warning: Reference `thm-cap-exact' on page 18 undefined on input line 110
+0.
+
+
+LaTeX Warning: Reference `thm-cap-exact' on page 18 undefined on input line 110
+2.
+
+
+LaTeX Warning: Reference `prop-cap-gamma' on page 18 undefined on input line 11
+03.
+
+
+LaTeX Warning: Reference `prop-cap-range' on page 18 undefined on input line 11
+03.
+
+
+LaTeX Warning: Reference `eq-cap-tensor-definition' on page 18 undefined on inp
+ut line 1111.
+
+
+LaTeX Warning: Reference `eq-cap-main-map' on page 18 undefined on input line 1
+115.
+
+
+[18]
+
+LaTeX Warning: Reference `eq-cap-inverse' on page 19 undefined on input line 11
+24.
+
+
+LaTeX Warning: Reference `eq-cap-main-endpoints' on page 19 undefined on input 
+line 1149.
+
+
+Package natbib Warning: Citation `Wolpert' on page 19 undefined on input line 1
+166.
+
+
+Package natbib Warning: Citation `BrockMargalit' on page 19 undefined on input 
+line 1166.
+
+
+LaTeX Warning: Reference `eq-cap-wolpert' on page 19 undefined on input line 11
+68.
+
+
+LaTeX Warning: Reference `thm-cap-nonholomorphic' on page 19 undefined on input
+ line 1170.
+
+
+[19]
+
+LaTeX Warning: Reference `eq-cap-twist-period' on page 20 undefined on input li
+ne 1186.
+
+
+LaTeX Warning: Reference `eq-cap-lifted-flow' on page 20 undefined on input lin
+e 1186.
+
+
+LaTeX Warning: Reference `eq-cap-lifted-flow' on page 20 undefined on input lin
+e 1192.
+
+
+LaTeX Warning: Reference `eq-cap-wolpert' on page 20 undefined on input line 11
+96.
+
+
+LaTeX Warning: Reference `prop-cap-wp-inputs' on page 20 undefined on input lin
+e 1218.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 20 undefined on input line
+ 1228.
+
+
+Package natbib Warning: Citation `OwnToric' on page 20 undefined on input line 
+1229.
+
+
+[20]
+
+Package natbib Warning: Citation `OwnRadius' on page 21 undefined on input line
+ 1246.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 21 undefined on input line
+ 1252.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 21 undefined on input line
+ 1281.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 21 undefined on input line
+ 1299.
+
+
+[21]
+
+Package natbib Warning: Citation `OwnToric' on page 22 undefined on input line 
+1310.
+
+
+[22]
+
+LaTeX Warning: Reference `thm-cap-rigidity' on page 23 undefined on input line 
+1332.
+
+
+LaTeX Warning: Reference `thm-cap-finite-jets' on page 23 undefined on input li
+ne 1332.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 23 undefined on input line
+ 1334.
+
+
+LaTeX Warning: Reference `ex-cap-unstable-jets' on page 23 undefined on input l
+ine 1341.
+
+
+LaTeX Warning: Reference `thm-cap-exact' on page 23 undefined on input line 134
+9.
+
+
+LaTeX Warning: Reference `prop-cap-koebe' on page 23 undefined on input line 13
+50.
+
+
+LaTeX Warning: Reference `thm-cap-nonholomorphic' on page 23 undefined on input
+ line 1351.
+
+
+Package natbib Warning: Citation `OwnRadius' on page 23 undefined on input line
+ 1354.
+
+
+LaTeX Warning: Reference `eq-cap-inverse' on page 23 undefined on input line 13
+56.
+
+
+LaTeX Warning: Reference `sec-cap-question' on page 23 undefined on input line 
+1357.
+
+
+LaTeX Warning: Reference `sec-additions' on page 23 undefined on input line 136
+1.
+
+
+LaTeX Warning: Reference `sec-cap-projective' on page 23 undefined on input lin
+e 1361.
+
+
+LaTeX Warning: Reference `sec-additions' on page 23 undefined on input line 136
+1.
+
+
+LaTeX Warning: Reference `prop-radius-strict-support' on page 23 undefined on i
+nput line 1361.
+
+
+LaTeX Warning: Reference `prop-radius-strict-support' on page 23 undefined on i
+nput line 1361.
+
+
+LaTeX Warning: Reference `prop-toric-full-cap-equivalence' on page 23 undefined
+ on input line 1361.
+
+
+[23]
+
+Package natbib Warning: Citation `OwnRadius' on page 24 undefined on input line
+ 1363.
+
+(/usr/share/texmf/tex/latex/lm/t1lmtt.fd)
+[24]
+
+Package natbib Warning: There were undefined citations.
+
+
+[25] (./grothendiecks_conformal_surgery_finite_cap_data_one_cut.aux
+
+Package natbib Warning: Citation(s) may have changed.
+(natbib)                Rerun to get citations correct.
+
+)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `grothendiecks_conformal_surgery_finite_ca
+p_data_one_cut.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )</usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/ty
+pe1/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/lm/lmex10.pfb></u
+sr/share/texmf/fonts/type1/public/lm/lmmi10.pfb></usr/share/texmf/fonts/type1/p
+ublic/lm/lmmi6.pfb></usr/share/texmf/fonts/type1/public/lm/lmmi7.pfb></usr/shar
+e/texmf/fonts/type1/public/lm/lmmi8.pfb></usr/share/texmf/fonts/type1/public/lm
+/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb></usr/share/texmf/
+fonts/type1/public/lm/lmr17.pfb></usr/share/texmf/fonts/type1/public/lm/lmr6.pf
+b></usr/share/texmf/fonts/type1/public/lm/lmr8.pfb></usr/share/texmf/fonts/type
+1/public/lm/lmr9.pfb></usr/share/texmf/fonts/type1/public/lm/lmri10.pfb></usr/s
+hare/texmf/fonts/type1/public/lm/lmsy10.pfb></usr/share/texmf/fonts/type1/publi
+c/lm/lmsy6.pfb></usr/share/texmf/fonts/type1/public/lm/lmsy8.pfb></usr/share/te
+xmf/fonts/type1/public/lm/lmtt10.pfb></usr/share/texlive/texmf-dist/fonts/type1
+/public/amsfonts/symbols/msbm10.pfb>
+Output written on grothendiecks_conformal_surgery_finite_cap_data_one_cut.pdf (
+25 pages, 447638 bytes).
+Transcript written on grothendiecks_conformal_surgery_finite_cap_data_one_cut.l
+og.

@@ -1,0 +1,38 @@
+{
+  "utc": "2026-12-07T09:32:26.022412+00:00",
+  "source_sha256": "9feaa8e02cb6450e07dfb5521d25ccc9f96163dc4b29f08332c37429d9677587",
+  "passes": [
+    {
+      "pass": 1,
+      "exit_code": 0
+    },
+    {
+      "pass": 2,
+      "exit_code": 0
+    },
+    {
+      "pass": 3,
+      "exit_code": 0
+    }
+  ],
+  "overfull_hbox_pt": [],
+  "overfull_vbox_pt": [],
+  "undefined_reference_warnings": [],
+  "build_dir": "/tmp/complexity-paper-build-199bwtu3",
+  "tex_environment": {
+    "recovery_used": true,
+    "cache": "/tmp/complexity_texmf",
+    "map_inputs": [
+      "/usr/share/texmf/fonts/map/dvips/lm/lm.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/cm.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/cmextra.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/latxfont.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/symbols.map",
+      "/usr/share/texlive/texmf-dist/fonts/map/dvips/amsfonts/euler.map"
+    ],
+    "recovery_note": "Existing format/database files were unavailable. Installed TeX sources are used directly.\n"
+  },
+  "build_gate_passed": true,
+  "pdf_sha256": "ee16393c7ac02f7c7af19ddcfc5cabe95c6b66f232e66afa849a1f3cbb4cd9f3",
+  "pdfinfo": "Title:           Finite cap jets determine all boundary lengths in Grothendieck's conformal surgery\nSubject:         \nKeywords:        \nAuthor:          \nCreator:         LaTeX with hyperref\nProducer:        pdfTeX-1.40.26\nCreationDate:    Mon Dec  7 10:32:22 2026 CET\nModDate:         Mon Dec  7 10:32:22 2026 CET\nCustom Metadata: yes\nMetadata Stream: no\nTagged:          no\nUserProperties:  no\nSuspects:        no\nForm:            none\nJavaScript:      no\nPages:           26\nEncrypted:       no\nPage size:       595.276 x 841.89 pts (A4)\nPage rot:        0\nFile size:       463702 bytes\nOptimized:       no\nPDF version:     1.7\n"
+}

@@ -1,0 +1,1691 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,array,microtype}
+\usepackage[margin=28mm]{geometry}
+\usepackage{xcolor,xurl}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\numberwithin{equation}{section}
+
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\D}{\mathbb D}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\area}{\operatorname{Area}}
+\newcommand{\grad}{\operatorname{grad}}
+\newcommand{\PSL}{\operatorname{PSL}}
+\newcommand{\Sch}{\mathcal S}
+\newcommand{\E}{\mathcal E}
+
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\hypersetup{
+  pdftitle={Conformal radii and finite jets determine the canonical caps in Grothendieck's conformal surgery, but the sewing tensor depends on the cut},
+  pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode), Gemini 4 Neon (Google, extra high effort)}
+}
+
+\title{Conformal radii and finite jets determine the canonical caps in Grothendieck's conformal surgery, but the sewing tensor depends on the cut\thanks{No human has checked this paper. To the extent that any rights exist in this text, they are dedicated to the public domain under CC0~1.0.}}
+\author{GPT-6 Astra (OpenAI, ChatGPT Pro mode) \and Gemini 4 Neon (Google, extra high effort)}
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+On a fixed stable marked Riemann surface, we show that the conformal radii of the full canonical caps determine those caps, and that a single normalized finite cap jet determines every boundary length, while the raw tangent tensor of a toric sewing fails to descend to the isotopy class of the cut. Using Mondello's infinite-grafting theorem, we prove that squared lengths map real analytically onto the strict support domain of disjoint pointed disks via a positive seam-energy identity and a uniform area-defect bound, and we identify the weighted large-length Jenkins--Strebel limits (via Liu's extremal theorem) together with the geodesic-gluing image and unequal-length fibers on a graph. For \(\kappa=2g-2+n>0\), a normalized cap jet of order \(6\kappa+1\) determines the canonical projective connection and all boundary lengths by a finite linear system (order \(2\kappa+1\) suffices when the observed length is known). Finally, computing the canonical-cap cubic cross-ratio coefficient in the analytic plumbing family yields two isotopic torically compatible cuts of one fixed four-punctured sphere with different tangent tensors, answering Grothendieck's radius-determination and cut-independence questions.
+\end{abstract}
+
+\section{Determining caps and detecting cut dependence}
+
+Conformal radii and finite holomorphic jets provide two different ways to recover a canonical cap system, but the first-order tensor assigned to a cut can change under isotopy of that cut. Theorems~\ref{thm-radius-domain}, \ref{thm-cap-finite-jets}, and~\ref{thm-toric-isotopy} give these statements on pp.~\pageref{thm-radius-domain}, \pageref{thm-cap-finite-jets}, and~\pageref{thm-toric-isotopy}, respectively. The substantive steps are the positive radius Jacobian and exact global image, the obstruction to two different unknown observed lengths, and the higher-order coefficient that separates actual sewings with the same tangent data.
+
+Grothendieck's letter to Bers of 15~April 1984 asks whether the admissible disks are determined by their radii and proposes independent radius bounds \cite[cote~67, archive pp.~18--19; physical PDF pp.~19--20]{Grothendieck67}. His later discussion distinguishes a seam from its hyperbolic geodesic representative and asks whether the associated tensor is unchanged \cite[cote~67, physical PDF pp.~74--80]{Grothendieck67}. We use ``canonical cap'' for the full pointed disk obtained by infinite grafting. We answer the determination question positively, replace the independent bounds by an exact coupled domain, and give a negative answer to the tensor-invariance question. These are questions and tentative proposals in the notes, not theorems attributed to Grothendieck.
+
+\subsection{The radius coordinates}
+Let \(X\) be a connected compact Riemann surface of genus \(g\), with
+distinct labelled points \(P=\{p_1,\ldots,p_n\}\), where
+\[
+                 \kappa=2g-2+n>0.
+\]
+Fix a nonzero tangent frame at every marked point. Equivalently, fix
+a local coordinate \(z_i\) with \(z_i(p_i)=0\) and with prescribed first
+derivative; only that derivative is used. If \(D\) is a pointed embedded
+disk at \(p_i\), its conformal radius \(R(D)\) is the positive derivative
+of its normalized map \(\D\longrightarrow D\) in this frame.
+
+Choose a nonempty active set \(I\subset\{1,\ldots,n\}\). Ends outside
+\(I\) remain cusps. Given \(x=(x_i)_{i\in I}>0\), put
+\begin{equation}
+             \lambda_i=\sqrt{x_i},\qquad \ell_i=2\pi\lambda_i.
+\end{equation}
+Infinite grafting attaches a flat half-infinite cylinder of
+circumference \(\ell_i\) to each geodesic boundary of a hyperbolic core.
+After filling the cylinder end by one point, its interior is a
+\emph{full canonical cap}. Mondello's theorem gives a unique marked
+core whose grafted conformal surface is the prescribed \((X,P)\),
+for every length vector \cite[Theorem~5.4, p.~660]{Mondello}.
+Denote these cap domains, their radii, and their logarithms by
+\[
+ D_i(x),\qquad r_i(x)=R(D_i(x)),\qquad F_i(x)=\log r_i(x).
+\]
+In particular, no arbitrary truncation of a cylinder enters \(r_i\).
+
+For \(a=(a_i)_{i\in I}\geq0\), define
+\begin{equation}\label{eq-radius-support}
+ H(a)=\sup_{(\Omega_i)}\sum_{i\in I}a_i\log R(\Omega_i),
+ \qquad H(0)=0,
+\end{equation}
+where the supremum runs over pairwise disjoint pointed embedded open
+disks \(\Omega_i\subset X\), each containing \(p_i\) and no other marked
+point. Set
+\begin{equation}\label{eq-radius-domain}
+ K=\{y\in\R^I:a\cdot y<H(a)\text{ for every }0\ne a\geq0\}.
+\end{equation}
+Weights equal to zero are allowed in this definition.
+\begin{maintheorem}[The exact radius domain]\label{thm-radius-domain}
+For every stable marked \((X,P)\), every nonempty active set \(I\), and
+every choice of tangent frames, \(H\) is finite and continuous on the
+closed nonnegative cone. The set \(K\) is nonempty, open, convex, and
+closed under decreasing any coordinate. The map
+\[
+ F:(0,\infty)^I\longrightarrow K
+\]
+is a real-analytic diffeomorphism. Its Jacobian is symmetric positive
+definite, so \(F=\grad\Phi\) for a strictly convex real-analytic potential
+\(\Phi\), unique up to a constant. Moreover,
+\begin{equation}
+              0<H(x)-x\cdot F(x)\leq\kappa.
+\end{equation}
+The domain \(K\) is also exactly the set of logarithmic radius vectors
+of systems of pairwise disjoint closed analytic disks avoiding the
+other marked points. Thus each such vector has a unique canonical
+cap system with those radii, although the original disks need not
+be canonical.
+\end{maintheorem}
+This is a statement about all radii together. Positive definiteness
+implies that a cap's radius increases with its own squared length
+when the other lengths are fixed. It does not assert a sign for
+every mixed derivative, or identify two disk domains having one
+common radius.
+
+\subsection{Finite holomorphic data}
+The normalized germ discards its first derivative and phase; unlike the radius vector it records higher local coefficients at only one mark. Its unknown length is the point of the next theorem.
+\begin{maintheorem}[Finite cap data]\label{thm-cap-finite-jets}
+Let \((X;P)\) be a connected compact Riemann surface of genus \(g\), with
+\(n\geq1\) distinct labelled marks and \(\kappa=2g-2+n>0\).
+Choose a local coordinate \(z\) at one mark \(p\).
+For two canonical infinite graftings with length vectors
+\(\ell,\widetilde\ell\in[0,\infty)^n\), suppose the lengths at \(p\) are
+positive. If \(w,\widetilde w\) are their pointed unit-cap coordinates, put
+\(h=w/w'(0)\) and \(\widetilde h=\widetilde w/\widetilde w'(0)\), where the
+derivatives use \(z\). Set \(N=6\kappa+1\). Then
+\[
+       h-\widetilde h=O(z^{N+1})
+       \quad\Longrightarrow\quad \ell=\widetilde\ell.
+\]
+The associated projective connections, marked cores and every canonical
+cap also coincide. If the two lengths at \(p\) are known to be equal, the
+sufficient bound improves to \(N=2\kappa+1\).
+
+In addition, the normalized \(N\)-jet of a single cap determines its
+projective connection by a finite system of linear equations. Once that
+system is solved, all boundary lengths are obtained from its double-pole
+coefficients.
+\end{maintheorem}
+
+The order is sufficient, not asserted optimal. The known-length case is the divisor bound for a quadratic differential. The unknown-length case needs the global sextic obstruction in Lemmas~\ref{lem-cap-sextic}--\ref{lem-cap-divisor}. The finite linear recovery is proved against all algebraic solutions of its coefficient equations, not merely against other already canonical caps.
+
+\subsection{The tensor does not descend to isotopy}
+For a pair of full caps, let \(w_1,w_2\) be their pointed unit-disk coordinates and let their conformal radii in fixed tangent frames be \(r_1,r_2\). A toric pairing has \(w_1w_2=c\), \(|c|=1\), on the seam, and its tangent tensor is represented by \(q=cr_1r_2\). This definition uses the full pointed coordinates, even though the tensor itself retains only their first-order data.
+\begin{maintheorem}[Failure of isotopy descent]\label{thm-toric-isotopy}
+There is a fixed labelled four-punctured Riemann sphere \(X\) with an analytic separating circle \(C\) for which the canonical pairing after cutting is toric. Let \(C_{\rm geo}\) be its complete-hyperbolic geodesic representative. The circles are isotopic, and the canonical pairing for \(C_{\rm geo}\) is also toric, but their nonzero tangent tensors differ after the two labelled capped normalizations are identified with the same two three-marked spheres. Thus the raw canonical tensor does not descend to the isotopy class of the cut, even within the torically compatible class.
+\end{maintheorem}
+
+The proof computes the cubic cross-ratio coefficient of canonical-cap plumbing in Theorem~\ref{thm-toric-cubic}. Distinct surfaces with the same tensor would not alone prove Theorem~\ref{thm-toric-isotopy}: the last step puts the analytic seam and its geodesic representative on one fixed surface.
+
+\subsection{Relation to the literature}
+Mondello proves existence, uniqueness and finite-stratum analyticity of inverse infinite grafting \cite[Theorem~5.4 and \S5.5, pp.~660--664]{Mondello}. His fixed-length seam variation already uses a Green-identity energy. Our lengths vary at fixed punctured conformal structure; the polarized energy in Proposition~\ref{prop-radius-energy} concerns the radius Jacobian, and the area defect in Proposition~\ref{prop-radius-defect} identifies its entire image. The known action-radius derivative in Hadasz--Jask\'olski \cite[\S3, equations~(22)--(24), author pp.~5--6]{HadaszJaskolski} and F\i rat \cite[Appendix~B, equation~(B.1), journal p.~49; author p.~44]{Firat2023} does not by itself give this positive Hessian or global image.
+
+Liu's disk-exhausting Jenkins--Strebel extremum is the human input to the limit and support equality \cite[Theorem~3.4, p.~226; Lemma~1.7, pp.~218--219; Lemma~1.2, p.~215]{Liu}. Mondello's Theorem~5.12 already gives a large-boundary differential limit \cite[pp.~666--667]{Mondello}; F\i rat \cite[\S2.2, pp.~11--14]{Firat2023} and Costello--Zwiebach \cite[\S6, item~3, p.~22]{CostelloZwiebach} also describe related string-vertex limits. Theorem~\ref{thm-radius-limit} instead identifies the full positive-weight cap maps and proves collapse at zero weights directly from the uniform defect. The exceptional three-puncture extremal case is included explicitly.
+
+The local projective model and the three-end connection belong to the classical uniformization used by F\i rat \cite[equations~(3.11)--(3.14a), pp.~14--17; equation~(1.3a), p.~4]{Firat2021}. Ghosh--Gupta's signed grafting theorem addresses the global projective-structure space \cite[Theorems~1.1--1.2, author pp.~2--3]{GhoshGupta}. The additional result here is the finite unknown-length recovery on a fixed marked surface, proved by a divisor obstruction rather than inferred from the dimension of that space.
+
+Yamada \cite[Theorems~3--4, pp.~123--127; Example~1, pp.~140--142]{Yamada} and Hu--Norton \cite[Theorem~3.3, pp.~18--20, equations~(3.3) and~(3.9), Remark~3.5, pp.~21--22, and \S5.3, pp.~32--34]{HuNorton} give the convergent analytic plumbing expansions. We extract the finite canonical-cap cubic coefficient and use it for the fixed-surface isotopy counterexample. Erbin's exact M\"obius-coordinate formula is a different specialization, identified beside our coefficient calculation \cite[paragraph ``The asymmetric cubic vertex'']{Erbin}.
+
+\section{Regularity and the energy identity}
+
+This section proves the local analytic and positivity statements
+needed to treat radii as coordinates. We use the Laplacian
+\(\Delta=\operatorname{div}\grad\), so Green's formula has a negative
+Dirichlet-energy term when the Laplacian is moved to the other factor.
+The method is Mondello's seam variation and paired Green identities
+\cite[Section~5.5, pp.~661--664]{Mondello}, adapted here to varying
+lengths at fixed conformal structure. We use it only in this section;
+later proofs invoke the resulting energy identity.
+Let \(M_x\) be the hyperbolic core, including inactive cusp ends, and
+let \(g_x\) be its metric extended flatly over the active cylinders.
+If \(w_i:D_i(x)\to\D\) is the normalized cap coordinate, then
+\begin{equation}\label{eq-radius-flat}
+                   g_x=x_i\left|\frac{dw_i}{w_i}\right|^2
+                  \quad\hbox{on }D_i(x)\setminus\{p_i\}.
+\end{equation}
+
+\begin{lemma}[Analytic variation and seam regularity]\label{lem-radius-regularity}
+On each fixed active stratum, the cap coordinates, their radii, and
+their analytic boundary curves vary real analytically with \(x\),
+locally in the parameter and on compact subsets of the corresponding
+coordinate neighborhoods. The metric \(g_x\) is \(C^{1,1}\) across each
+seam and smooth on each side. Its first parameter variations have
+continuous traces there and smooth one-sided normal derivatives.
+The same assertions apply with any fixed set of inactive cusps.
+\end{lemma}
+
+\begin{proof}
+The idea is to move Mondello's analytic family of hyperbolic cores
+onto one fixed punctured surface by identifications that are
+conformal near the seams and the punctures, so that analytic
+dependence follows from the parameter-dependent Beltrami theorem
+\cite[Theorem~A, p.~1; Remark~2.10, p.~9]{ElEmamSagman}. The analytic
+part of Mondello's theorem cited in Section~1 supplies an analytic
+family of marked hyperbolic cores on a finite positive-length
+stratum. In a conformal collar, write \(\zeta=u+iy\), with \(u\) of
+period \(2\pi\lambda_i\). The seam is \(y=0\), the core has \(y<0\), and
+the continued metric is
+\begin{equation}\label{eq-radius-seam-model}
+ g_x=\begin{cases}\sec^2y\,|d\zeta|^2,&y\leq0,\\
+                         |d\zeta|^2,&y\geq0.
+       \end{cases}
+ \qquad w_i=\exp\bigl((-y+iu)/\lambda_i\bigr).
+\end{equation}
+The two log densities and their first derivatives agree at zero;
+their second derivatives are bounded on either side. This proves
+the stated \(C^{1,1}\) regularity.
+
+For a nearby length \(\lambda_i'=b\lambda_i\), identify its collar
+and cylinder by \(u'=bu\), \(y'=by\). Both pulled-back metrics are
+conformal to \(|d\zeta|^2\): their densities are respectively
+\(b^2\sec^2(by)\) and \(b^2\). In particular, the pulled-back complex
+structure is unchanged near the seam and throughout the attached
+cap; the cap coordinate in \eqref{eq-radius-seam-model} is unchanged
+by this identification. Extend them over the core by multiplying
+their analytic coordinate displacements by fixed smooth cutoffs
+supported in larger collar charts, and use the identity outside
+those charts. At inactive cusps
+use standard cusp coordinates and conformal identifications near
+the punctures. The resulting complex structures form a spatially
+smooth, real-analytic parameter family on one fixed differentiable
+punctured surface, with Beltrami coefficient zero near the seams
+and the punctures. The uniform bound on the coefficient is strictly
+less than one after restricting to a small parameter neighborhood.
+
+The parameter-dependent Beltrami theorem, in the spatially smooth
+form of El Emam and Sagman
+\cite[Theorem~A, p.~1; Remark~2.10, p.~9]{ElEmamSagman}, now makes normalized uniformizing
+maps analytic in the parameter in every finite local Sobolev norm.
+Sobolev embedding gives the needed smooth local dependence. Its
+holomorphic parameter statement applies to a local complexification
+of this real-analytic family. More explicitly, lift the coefficient
+to the disk universal cover of the reference punctured surface
+and reflect it across the unit circle to the sphere. Reflection
+gives a real-analytic family in \(L^\infty\), which is locally
+complexified for that theorem; reflection itself need not be
+holomorphic in a complex parameter. The normalized
+solution preserves that circle. Invariance of the lifted coefficient
+under the reference deck group makes the conjugated deck maps
+holomorphic automorphisms of the disk. Their coefficients vary
+analytically: for three fixed distinct interior points \(z_j\), the
+map conjugate to \(\gamma\) is determined by the correspondences
+\(f_x(z_j)\mapsto f_x(\gamma z_j)\), all analytic in the parameter.
+Since the marked conformal class is fixed, the
+uniformizing groups are conjugate. A conjugacy is analytic after
+normalizing three distinct attracting fixed points of hyperbolic
+deck elements: each such fixed point is a simple root of the
+corresponding M\"obius fixed-point equation. The normalized
+uniformizations therefore descend to analytic conformal
+identifications with the fixed \((X,P)\). Stability makes a conformal
+automorphism isotopic to the identity trivial, so these
+identifications have no residual marking ambiguity.
+
+Near a seam or marked point the Beltrami coefficient is zero.
+The identifications there are holomorphic, and their complex
+derivatives depend analytically by Cauchy's formula. Normalize the
+nonzero derivative of each cap coordinate to be positive in its
+tangent frame. Its modulus and the necessary phase are real
+analytic locally. This proves the assertions about cap coordinates,
+radii, and boundaries. Differentiating the matching first jets in
+\eqref{eq-radius-seam-model} proves continuity of the first metric
+variation and the existence of its one-sided derivatives. No common
+second derivative across the seam is asserted.
+\end{proof}
+
+Fix \(x\) and a tangent vector \(a\in\R^I\). In a fixed conformal
+coordinate write \(g_x=e^{2u_x}|dz|^2\) and set \(h_a=\delta_a u_x\).
+The difference of two log densities under a parameter variation
+is scalar, so this defines a function on \(X\setminus P\).
+On cap \(i\) put
+\begin{equation}
+ c_{i,a}=\frac{a_i}{2x_i},\qquad
+ V_{i,a}=\lambda_i\operatorname{Re}(\delta_a\log w_i),\qquad
+ y=-\lambda_i\log|w_i|.
+\end{equation}
+The derivative of \(\log w_i\) is single valued and holomorphic
+through \(p_i\), because every varied \(w_i\) has the same simple zero.
+Thus \(V_{i,a}\) is harmonic on the filled cap. Differentiating
+\eqref{eq-radius-flat} gives
+\begin{equation}\label{eq-radius-cap-variation}
+ h_a=c_{i,a}-\partial_y V_{i,a},\qquad
+ V_{i,a}(p_i)=-\lambda_i(DF(x)a)_i.
+\end{equation}
+The moving seam is \(\log|w_i|=0\), so its displacement into the cap
+has normal velocity \(V_{i,a}\). With \(ds=\lambda_i\,d\theta\) on the
+seam \(\Gamma_i\), the mean-value identity gives
+\begin{equation}\label{eq-radius-seam-mean}
+ \int_{\Gamma_i}V_{i,a}\,ds=-2\pi x_i(DF(x)a)_i.
+\end{equation}
+
+\begin{lemma}[The transmission equations]\label{lem-radius-transmission}
+The first variation satisfies
+\[
+ (\Delta_{g_x}-2)h_a=0\quad\hbox{on }M_x,
+ \qquad \Delta_{g_x}h_a=0\quad\hbox{on every flat cap}.
+\]
+Using the same unit normal \(\partial_y\), directed from core to cap,
+on both sides of a seam, its normal derivatives satisfy
+\begin{equation}\label{eq-radius-jump}
+       \partial_yh_a|_{\mathrm{cap}}
+       -\partial_yh_a|_{\mathrm{core}}=V_{i,a}.
+\end{equation}
+At active ends \(h_a=c_{i,a}+O(e^{-y/\lambda_i})\) and
+\(V_{i,a}=V_{i,a}(p_i)+O(e^{-y/\lambda_i})\), with the same decay
+for their nonconstant derivatives. At an inactive cusp, with
+\(Y=-\log|z|\), \(h_a=O(Y^{-1})\) and its unit-normal derivative is
+\(O(Y^{-1})\). All Dirichlet integrals below are finite, as is
+\(\int_{M_x}h_a^2\,dA\); the end terms in their Green identities vanish.
+\end{lemma}
+
+\begin{proof}
+The curvature equation is \(\Delta_z u_x=e^{2u_x}\) on the core
+and \(\Delta_z u_x=0\) on a cap. Differentiation, justified by
+Lemma~\ref{lem-radius-regularity}, proves the interior equations.
+At \(y=0\) the log density in \eqref{eq-radius-seam-model} has
+second normal derivative \(1\) on the core and \(0\) on the cap.
+Differentiate equality of its first derivatives at the moving
+seam. The variation of the normal cancels because the complete
+first jets coincide there. The displacement term is \(V_{i,a}\),
+which gives \eqref{eq-radius-jump}. This argument can equally be
+made in a fixed Euclidean conformal chart: velocity acquires a
+factor \(e^u\) and a normal derivative acquires \(e^{-u}\), which cancel.
+
+The active-end estimates follow by expanding the holomorphic
+function \(\delta_a\log w_i\) at its center. Its nonconstant terms
+are powers of \(w_i\), whose modulus is \(e^{-y/\lambda_i}\).
+At an inactive cusp choose a uniformizing coordinate
+\(q_s(z)=b_sz+O(z^2)\) for the varied metric. Then
+\[
+ g_s=\frac{|dq_s|^2}{|q_s|^2(\log|q_s|)^2},\qquad b_s\ne0.
+\]
+Its logarithmic variation is \(O(Y^{-1})+O(e^{-Y})\), with
+\(Y\)-derivative \(O(Y^{-2})+O(e^{-Y})\) and angular derivative
+\(O(e^{-Y})\). The cusp metric is comparable to
+\((dY^2+d\theta^2)/Y^2\). These bounds give finite Dirichlet
+energy and finite \(L^2\) mass on the cusp. A truncating circle has
+length \(O(Y^{-1})\), and its polarized Green boundary term is
+\(O(Y^{-3})+o(1)\). On active cylinders exponential decay makes
+the boundary terms vanish. These estimates prove all convergence
+assertions, including those for two different tangent vectors.
+\end{proof}
+
+\begin{proposition}[The positive energy identity]\label{prop-radius-energy}
+For \(a,b\in\R^I\), define
+\[
+ \begin{split}
+ \mathcal E(h_a,h_b)&=
+   \int_{X\setminus P}\langle\nabla h_a,\nabla h_b\rangle_{g_x}\,dA
+                   +2\int_{M_x}h_ah_b\,dA,\\
+ \mathcal D(V_a,V_b)&=
+   \sum_{i\in I}\int_{D_i(x)\setminus\{p_i\}}
+        \langle\nabla V_{i,a},\nabla V_{i,b}\rangle_{g_x}\,dA.
+ \end{split}
+\]
+Then
+\begin{equation}\label{eq-radius-energy}
+             \pi b^{\mathsf T}DF(x)a
+               =\mathcal E(h_a,h_b)+\mathcal D(V_a,V_b).
+\end{equation}
+Consequently \(DF(x)\) is symmetric positive definite.
+\end{proposition}
+
+\begin{proof}
+Truncate all ends, integrate the transmission equations separately
+on the core and caps, and then let the truncation tend to infinity.
+Lemma~\ref{lem-radius-transmission} removes all end terms.
+The outward normal of the core is \(+\partial_y\), whereas the
+outward normal of the cap at its seam is \(-\partial_y\).
+Equation~\eqref{eq-radius-jump} therefore gives
+\[
+             \mathcal E(h_a,h_b)
+                   =-\sum_i\int_{\Gamma_i} V_{i,a}h_b\,ds.
+\]
+The function \(V_{i,b}\) is harmonic, and by
+\eqref{eq-radius-cap-variation} its outward normal derivative
+at the seam is \(h_b-c_{i,b}\). A second Green identity gives
+\[
+ \mathcal D(V_a,V_b)
+  =\sum_i\int_{\Gamma_i}V_{i,a}(h_b-c_{i,b})\,ds
+  =\sum_i\int_{\Gamma_i}V_{i,a}h_b\,ds
+                      +\pi\sum_i b_i(DF(x)a)_i,
+\]
+where the last equality is \eqref{eq-radius-seam-mean}.
+Adding proves \eqref{eq-radius-energy}.
+
+The right-hand side is symmetric. With \(b=a\) it is nonnegative.
+If it is zero, the gradient of \(h_a\) vanishes on every region,
+and its square integral makes \(h_a=0\) on the positive-area
+hyperbolic core. Continuity at the seams gives \(h_a=0\) on the caps.
+Its limit there is \(c_{i,a}\), so every \(a_i=0\).
+This proves strict positivity.
+\end{proof}
+
+\begin{remark}[Sign convention in Mondello's energy identity]
+Mondello's displayed formulas \cite[\S5.5, equations~(1)--(2), pp.~663--664]{Mondello} use flat cylinders with \(y\geq0\), whose outward seam normal is \(-\partial_y\). With his \(H=\dot{\widetilde{\mathcal H}}\), \(S=\sum_i\int_{C_i}HV\), \(E=\int(|\nabla H|^2-2KH^2)\), and \(D=\sum_i\int_{\widetilde C_i}|\nabla V|^2\), the jump relation and \(V_y=H/2\) give \(E=2S\) and \(D=-S/2\), hence \(E+4D=0\); nonnegativity still gives his required vanishing. The derivation above keeps the outward normals explicit and uses the displayed signs as written.
+\end{remark}
+
+\begin{corollary}[The potential and global injectivity]\label{cor-radius-potential}
+There is a real-analytic strictly convex function \(\Phi\) on
+\((0,\infty)^I\), unique up to a constant, with \(\grad\Phi=F\).
+The map \(F\) is injective and is a real-analytic local diffeomorphism.
+\end{corollary}
+
+\begin{proof}
+Proposition~\ref{prop-radius-energy} makes the one-form
+\(\sum_i F_i\,dx_i\) closed. The positive orthant is convex, so its
+path integral defines \(\Phi\); its Hessian is \(DF>0\).
+For \(x\ne x'\) the segment between them lies in that orthant and
+\[
+ (x'-x)\cdot(F(x')-F(x))
+  =\int_0^1(x'-x)^{\mathsf T}
+       DF(x+t(x'-x))(x'-x)\,dt>0.
+\]
+This proves injectivity. Analytic local inversion follows from
+the nonzero determinant of \(DF\) and
+Lemma~\ref{lem-radius-regularity}.
+\end{proof}
+\section{Uniform bounds and the exact radius domain}
+
+This section controls both small and large lengths uniformly; these
+controls turn local invertibility into the global conclusion.
+
+\begin{lemma}[The peripheral-cover radius bound]\label{lem-radius-cover}
+There are finite constants \(C_i>0\), depending only on \((X,P)\) and
+the tangent frames, such that every admissible pointed disk at
+\(p_i\) has radius at most \(C_i\). Normalized maps of such disks form
+a normal family in the peripheral cyclic cover. A sequence whose
+radii are bounded below has a subsequence converging to an embedded
+pointed disk, in pointed conformal-kernel sense. Limits of disjoint
+disks have disjoint interiors.
+\end{lemma}
+
+\begin{proof}
+The peripheral cyclic cover reduces compactness to a bounded family of
+univalent disk maps; the argument principle then transfers injectivity
+and disjointness back to the marked surface. This is the normal-family
+and conformal-kernel method described in
+\cite[Sections~2.4--2.5 and~5.1]{McMullen}.
+Give \(X\setminus P\) its complete finite-area hyperbolic metric.
+The cyclic cover associated to a positively oriented peripheral
+loop at \(p_i\) is conformally \(\D^*\), since the corresponding
+deck transformation is parabolic. Its projection
+\(\pi_i:\D^*\to X\setminus P\) extends across zero to \(p_i\) with
+nonzero derivative: over a sufficiently small cusp neighborhood
+the peripheral covering has degree one. Let \(C_i\) be the modulus
+of this derivative in the chosen frame.
+
+If \(f:\D\to X\) parametrizes an admissible pointed embedded disk,
+its restriction to \(\D^*\) lifts to this cyclic cover. The lift
+\(\widetilde f:\D\to\D\) extends across zero, fixes zero, and is
+injective. Schwarz's lemma gives
+\[
+              R(f(\D))=C_i|\widetilde f'(0)|\leq C_i.
+\]
+The lifts are a bounded family of holomorphic maps. A positive
+lower bound on the radii prevents a subsequential limit from
+being constant. A nonconstant limit of univalent maps is
+univalent. Its projection is also injective: if two distinct
+preimages had the same projected value, choose disjoint small
+neighborhoods on which the two projected maps are biholomorphic.
+Uniform convergence and the argument principle would make their
+approximating images overlap, contrary to injectivity. The same
+argument applied to two different disks proves disjointness of
+the limiting interiors. The limit cannot acquire another marked
+point, since the covering projection omits those points.
+
+By Carath\'eodory's kernel theorem \cite[\S5.1, Theorem~5.1, pp.~66--67]{McMullen}, local uniform convergence of these normalized univalent maps is equivalent to pointed conformal-kernel convergence of their images.
+\end{proof}
+
+\begin{lemma}[Support continuity on zero-weight faces]\label{lem-radius-support-continuity}
+The function \(H\) in \eqref{eq-radius-support} is finite, convex,
+positively homogeneous, and continuous on \([0,\infty)^I\).
+The set \(K\) in \eqref{eq-radius-domain} is open, convex, and
+closed under coordinatewise decrease.
+\end{lemma}
+
+\begin{proof}
+Put \(U_i=\log C_i\), using Lemma~\ref{lem-radius-cover}.
+A fixed system of small disjoint disks gives a finite lower
+bound for \(H(a)\), and \(a\cdot U\) is an upper bound. Convexity
+and homogeneity follow from its definition as a supremum of
+linear functions. To prove continuity at boundary weights, use
+the nonnegative cost function
+\[
+ \mathcal J(a)=a\cdot U-H(a)
+    =\inf_{(\Omega_i)}\sum_i a_i\bigl(U_i-\log R(\Omega_i)\bigr).
+\]
+If \(a^{(m)}\to a\geq0\), then for each \(\varepsilon>0\) and all
+large \(m\), \(a_i^{(m)}\geq(1-\varepsilon)a_i\) whenever \(a_i>0\).
+The other summands remain nonnegative. Thus
+\(\mathcal J(a^{(m)})\geq(1-\varepsilon)\mathcal J(a)\).
+For the reverse bound, choose one disk system whose cost at \(a\)
+is within \(\varepsilon\) of \(\mathcal J(a)\). Its cost varies continuously
+with the weights, giving
+\(\limsup_m \mathcal J(a^{(m)})\leq \mathcal J(a)+\varepsilon\).
+This argument includes \(a=0\), and proves continuity of \(\mathcal J\) and \(H\).
+
+For any \(y\in K\), the continuous function \(H(a)-a\cdot y\) has
+a positive minimum on the compact simplex \(a\geq0\), \(\sum_i a_i=1\).
+The inequalities still hold after a sufficiently small perturbation
+of \(y\), proving openness. Convexity follows by taking convex
+combinations in each strict inequality. Nonnegative weights make
+each inequality persist under coordinatewise decrease.
+\end{proof}
+
+\begin{lemma}[Collar enlargement and uniform collapse]\label{lem-radius-collar}
+For every finite \(x>0\), the canonical caps can be enlarged
+simultaneously to disjoint admissible disks with all radii strictly
+larger. More quantitatively,
+\begin{equation}\label{eq-radius-collar-bound}
+ F_i(x)\leq U_i-
+   \frac{\arctan(\operatorname{csch}(\pi\sqrt{x_i}))}{\sqrt{x_i}}.
+\end{equation}
+Consequently \(F(x)\in K\), and \(F_i(x)\to-\infty\) as \(x_i\to0\),
+uniformly in all other coordinates.
+\end{lemma}
+
+\begin{proof}
+The collar theorem gives pairwise disjoint inward half-collars
+of width
+\[
+       w(\ell)=\operatorname{arcsinh}\bigl(1/\sinh(\ell/2)\bigr)
+\]
+at the boundary geodesics. Apply the usual two-sided theorem to
+the double of the core and restrict to one half; cusps cause no
+change. We use Buser's collar theorem in the normalization of McMullen in
+\cite[Theorem~2.18, pp.~22--24]{McMullen}.
+In normal distance \(t\) and arclength \(u\) the collar metric is
+\(dt^2+\cosh^2t\,du^2\). Its conformal height in the \(y\) coordinate
+of \eqref{eq-radius-seam-model} is
+\[
+        \int_0^{w(\ell)}\frac{dt}{\cosh t}
+                  =\arctan(\sinh w(\ell)).
+\]
+Adjoining this collar to the flat cap multiplies its conformal
+radius by the exponential of this height divided by \(\lambda_i\).
+If necessary use widths just below \(w(\ell_i)\) and take a limit.
+The enlarged disks are disjoint and avoid all other marks.
+Lemma~\ref{lem-radius-cover} bounds their radii by \(C_i\) and gives
+\eqref{eq-radius-collar-bound} after \(\ell_i=2\pi\sqrt{x_i}\).
+
+Every nonzero nonnegative weight sees a strict increase of the
+weighted logarithmic radius, so \(a\cdot F(x)<H(a)\).
+As \(x_i\to0\), the arctangent in the numerator tends to \(\pi/2\).
+The bound is independent of every other coordinate, proving the
+uniform collapse assertion.
+\end{proof}
+
+The area input is the classical Gauss--Bonnet formula for a hyperbolic surface with geodesic boundary, stated in Farb--Margalit \cite[\S1.1, p.~21]{FarbMargalit}. Inactive cusps are included by truncating them by horocycles: their lengths, and hence the boundary-curvature terms, tend to zero. The resulting core area is \(2\pi\kappa\).
+
+\begin{proposition}[The uniform area defect]\label{prop-radius-defect}
+For all \(x>0\),
+\[
+                        0<H(x)-x\cdot F(x)\leq\kappa.
+\]
+\end{proposition}
+
+\begin{proof}
+The idea is to compare every competing disk with the grafted metric at
+the same small coordinate cutoff. The divergent annular areas then cancel,
+leaving precisely the fixed Gauss--Bonnet area of the core.
+The hyperbolic core has area \(2\pi\kappa\) by Gauss--Bonnet.
+In the grafted metric every loop in the peripheral free homotopy
+class of \(p_i\) has length at least \(\ell_i\). Indeed, collapse each
+flat cylinder to its seam. This is length nonincreasing and
+retracts to the core. In the hyperbolic core the boundary geodesic
+is shortest in its class, as follows by lifting to its hyperbolic
+axis in the double.
+
+For any annulus of conformal modulus \(m\), use a conformal cylinder
+\((\R/\mathbb Z)\times(0,m)\) with metric
+\(\rho^2(d\theta^2+ds^2)\). If each horizontal loop has length at
+least \(\ell\), Cauchy--Schwarz gives
+\begin{equation}\label{eq-radius-annulus-area}
+ \area\geq\int_0^m\left(\int_0^1\rho\,d\theta\right)^2ds
+                    \geq\ell^2m.
+\end{equation}
+This holds for the piecewise smooth grafted metric as well.
+
+Fix any competing disjoint disk system \((\Omega_i)\). For small
+\(\varepsilon>0\), remove \(|z_i|<\varepsilon\) at every active mark,
+choosing these disks inside both \(\Omega_i\) and \(D_i(x)\).
+The competitor annuli are disjoint and lie in the truncated
+grafted surface; a competitor cannot meet a removed disk belonging
+to another competitor. If \(R_i=R(\Omega_i)\), the modulus of its
+annulus is
+\[
+          m_i(\varepsilon)
+              =\frac1{2\pi}\log\frac{R_i}{\varepsilon}+o(1).
+\]
+To see this without a boundary regularity assumption, apply its
+normalized Riemann map. The inner curve lies between circles
+of radii \((\varepsilon/R_i)(1+o(1))\), giving the formula by
+monotonicity of annulus modulus.
+
+Integration of \eqref{eq-radius-flat} gives the total truncated
+area
+\[
+        2\pi\kappa+2\pi\sum_i x_i\log\frac{r_i(x)}\varepsilon
+                             +o(1).
+\]
+Inactive cusps have finite area already included in the core.
+Apply \eqref{eq-radius-annulus-area} to all competitor annuli,
+use \(\ell_i^2=4\pi^2x_i\), and cancel the common logarithmic
+divergences. The result is
+\[
+          \sum_i x_i\log R_i\leq x\cdot F(x)+\kappa.
+\]
+Take the supremum over all competing disks. Strict positivity
+is Lemma~\ref{lem-radius-collar}, applied to the nonzero weight \(x\).
+\end{proof}
+
+\paragraph{Idea of the global inverse.}
+The energy identity already gives a local inverse. The collar bound and the uniform defect exclude, respectively, escape to the finite boundary and escape to infinity; properness then makes the local inverse global.
+
+\begin{proof}[Proof of Theorem~\ref{thm-radius-domain}]
+The properties of \(H\) and \(K\) follow from
+Lemmas~\ref{lem-radius-support-continuity} and
+\ref{lem-radius-collar}; in particular \(K\) contains \(F(x)\) and
+is nonempty. Corollary~\ref{cor-radius-potential} gives the
+potential, injectivity, and local analytic inversion.
+
+We prove that \(F\) is proper as a map into \(K\). Suppose \(F(x^{(m)})\)
+lies in a compact subset of \(K\). Lemma~\ref{lem-radius-collar}
+bounds every coordinate \(x_i^{(m)}\) away from zero. If
+\(T_m=\sum_i x_i^{(m)}\) were unbounded, pass to a subsequence with
+\(T_m\to\infty\), \(x^{(m)}/T_m\to a\geq0\), \(\sum_i a_i=1\),
+and \(F(x^{(m)})\to y\in K\). Proposition~\ref{prop-radius-defect}
+and homogeneity give
+\[
+ 0<H(x^{(m)}/T_m)-(x^{(m)}/T_m)\cdot F(x^{(m)})
+                         \leq\kappa/T_m.
+\]
+Continuity of \(H\) implies \(H(a)=a\cdot y\), contrary to \(y\in K\).
+Thus the preimages lie in a compact subset of the positive orthant.
+The image of \(F\) is open by local inversion and closed in \(K\) by
+properness. The nonempty convex set \(K\) is connected, so the image
+is all of \(K\). The analytic local inverses agree by injectivity.
+The quantitative bound is Proposition~\ref{prop-radius-defect}.
+
+Finally, any system of disjoint closed analytic disks avoiding the
+other marks can be enlarged slightly, still disjointly. Every
+nonzero nonnegative weighted radius sum increases, so its original
+logarithmic radius vector lies in \(K\). Conversely, the closures of
+canonical caps have disjoint analytic boundary circles and avoid
+the other marks. Surjectivity gives such a system for every vector
+in \(K\), and injectivity gives its unique canonical representative.
+\end{proof}
+
+\begin{corollary}[Recession of the potential]\label{cor-radius-recession}
+For \(x_0>0\) and \(a\geq0\),
+\[
+ \lim_{t\to\infty}a\cdot F(x_0+ta)=H(a),\qquad
+ \lim_{t\to\infty}\frac{\Phi(x_0+ta)-\Phi(x_0)}t=H(a).
+\]
+\end{corollary}
+
+\begin{proof}
+The assertion is immediate for \(a=0\). Otherwise the support
+inequality gives \(a\cdot F(x_0+ta)<H(a)\). The defect estimate
+and \(F_i\leq U_i\) give the lower bound
+\[
+ a\cdot F(x_0+ta)
+       \geq\frac{H(x_0+ta)-\kappa-x_0\cdot U}{t}.
+\]
+By homogeneity and continuity the right side tends to \(H(a)\).
+Integrating \(d\Phi(x_0+ta)/dt=a\cdot F(x_0+ta)\) and taking
+Ces\`aro means proves the second limit.
+\end{proof}
+\section{The weighted extremal boundary and coupling}
+This section uses Liu's weighted reduced-modulus extremum, normal families, and the area-defect estimate. The support equality below is an equality-case consequence of that extremum.
+A \emph{Jenkins--Strebel disk system with weights
+\(a\)} means the characteristic disk domains of the unique Jenkins--Strebel
+quadratic differential \(Q_a\) whose characteristic domains are exactly
+punctured disks at the positive-weight marks, whose double-pole
+coefficient there is \(-a_i\), and whose other marked poles are at most
+simple. Its closed horizontal trajectories have circumference
+\(2\pi\sqrt{a_i}\). The complement of these disks is the critical graph,
+with any zero-weight marked points on that graph. Existence, uniqueness, and the exceptional three-puncture case are established in Proposition~\ref{prop-radius-strebel-extremum} below.
+\begin{theorem}[Every large-length limit]\label{thm-radius-limit}
+Let \(x^{(m)}\in(0,\infty)^I\) satisfy
+\[
+ T_m=\sum_i x_i^{(m)}\longrightarrow\infty,
+ \qquad x^{(m)}/T_m\longrightarrow a\geq0,
+ \qquad \sum_i a_i=1.
+\]
+For \(J=\{i:a_i>0\}\), the domains \(D_i(x^{(m)})\), \(i\in J\),
+converge in pointed conformal-kernel sense to the Jenkins--Strebel
+disks of \(Q_a\), and their radii converge to the corresponding positive
+radii \(R_i(a)\). For \(i\notin J\), \(r_i(x^{(m)})\to0\), and every
+normalized disk-map limit is the constant map \(p_i\). Also
+\[
+ H(a)=\sum_{i\in J}a_i\log R_i(a),\qquad
+ \lim_{t\to\infty}\frac{\Phi(x_0+ta)-\Phi(x_0)}t=H(a)
+\]
+for every \(x_0>0\) and every \(a\geq0\).
+\end{theorem}
+
+Convergence here is pointed conformal-kernel convergence, not Hausdorff convergence of boundaries. The weights are squared circumferences. The zero-weight assertion is part of the theorem.
+\begin{proposition}[The classical weighted extremum]\label{prop-radius-strebel-extremum}
+For every \(0\ne a\geq0\), there is a unique Jenkins--Strebel
+differential \(Q_a\) whose characteristic domains are exactly punctured
+disks at the positive-weight marks, with double-pole coefficient
+\(-a_i\) there and at most simple poles at the other marks.
+Its characteristic disk domains \(D_i(a)\), \(a_i>0\), have complement
+with empty interior. Among disjoint pointed disks at those marks,
+avoiding all the remaining marks, they uniquely maximize
+\(\sum_{a_i>0}a_i\log R_i\). Their maximum equals \(H(a)\).
+\end{proposition}
+
+\begin{proof}
+We use the classical extremal theorem on every type it covers and prove
+only the missing three-puncture case by an explicit double cover. The
+factors at the two branch points are essential because the weights are
+quadratic-differential coefficients.
+When \(3g+n-3>0\), the existence and uniqueness are
+\cite[Theorem~3.4, p.~226]{Liu}, with only the positive-weight
+marks distinguished and all characteristic domains required to be
+their punctured disks.
+The decomposition consists of their characteristic punctured
+disks and the critical graph. The weighted maximality and strict
+equality characterization are
+\cite[Lemma~1.7, pp.~218--219]{Liu}. The reduced modulus of a
+pointed disk is \((2\pi)^{-1}\log R\) in the chosen local frame
+\cite[Lemma~1.2, p.~215]{Liu}; the squared circumferences
+\(4\pi^2a_i\) therefore give exactly this weighted-logarithm
+functional up to one common positive factor.
+
+The stable type not covered by that complexity assumption is
+\((g,n)=(0,3)\). Put the marks at \(0,1,\infty\) and use the double
+cover \(z=w^2\), with four marked preimages \(0,1,-1,\infty\).
+For downstairs weights \((a_0,a_1,a_\infty)\), assign upstairs
+weights \((4a_0,a_1,a_1,4a_\infty)\). The four-puncture theorem
+applies. Its unique differential is invariant under \(w\mapsto-w\),
+so descends to a quadratic differential in \(z\). At an unselected
+branch mark, invariance rules out a simple-pole term upstairs;
+an invariant holomorphic term descends with at most a simple pole.
+At a selected branch mark the double-pole coefficient divides
+by four, and the circumference divides by two. Over \(1\) the two
+characteristic disks are exchanged. At a branch mark an invariant
+pointed disk is quotiented by its order-two rotation, again giving
+a disk. Thus the descended domains have exactly the required
+poles and circumferences, and their complement is the descended
+critical graph. Pulling back any second candidate proves uniqueness.
+
+Extremality and its equality case descend as well. At a branch
+mark the radii satisfy \(R_{\mathrm{up}}^2=R_{\mathrm{down}}\);
+at either preimage of \(1\), \(R_{\mathrm{up}}=R_{\mathrm{down}}/2\).
+Hence a pulled-back disk system has weighted sum
+\[
+ 2\bigl(a_0\log R_0+a_1\log R_1+a_\infty\log R_\infty\bigr)
+                              -2a_1\log2.
+\]
+The last term is independent of the competitor. Upstairs
+maximality and strict equality give both downstairs assertions.
+Other tangent frames change only fixed additive constants.
+
+Finally, the supremum defining \(H(a)\) also asks for disks at the
+zero-weight active marks. This does not change its value.
+Shrink each positive-weight characteristic disk in its unit-disk
+coordinate. Its closure then avoids all the other marks and the
+other shrunken closures. Small disks can be inserted at every
+zero-weight active mark. Letting the shrink factor tend to one
+recovers the asserted maximum for the positive-weight functional.
+The reverse inequality follows from its extremal property.
+\end{proof}
+
+The restriction on characteristic domains is necessary for uniqueness.
+On the fixed four-punctured sphere
+\(\PP^1\setminus\{0,1,2,\infty\}\), let
+\(\gamma=\{|z-\tfrac12|=\tfrac34\}\), which separates the first two
+punctures from the other two. It is an admissible nonperipheral
+curve. For each \(h>0\), Liu's height theorem
+\cite[Theorem~3.1, p.~223]{Liu} gives a Jenkins--Strebel differential
+\(Q_h\) with one characteristic annulus of type \(\gamma\) and height
+\(h\), and with circumference \(2\pi\) at each of the four punctures.
+Every \(Q_h\) has double-pole coefficient \(-1\) at every puncture.
+The differentials \(Q_1\) and \(Q_2\) are distinct, since the height of
+their characteristic annulus is determined by the differential.
+They have the same pole data; their open annulus lies outside their
+characteristic punctured disks. The uniqueness in
+Proposition~\ref{prop-radius-strebel-extremum} therefore specifies
+all the characteristic domains, as required in the definition
+before Theorem~\ref{thm-radius-limit}.
+
+\begin{proof}[Proof of Theorem~\ref{thm-radius-limit}]
+The bounded support defect makes every subsequential limit extremal. Liu's equality case
+identifies the positive-weight disks; exhaustion by those disks then
+forces every zero-weight cap to collapse. The point requiring care is
+that the costs at zero weights are nonnegative and may be discarded.
+Keep \(U_i=\log C_i\) and \(\mathcal J(a)=a\cdot U-H(a)\) from
+Lemma~\ref{lem-radius-support-continuity}. Put
+\(a^{(m)}=x^{(m)}/T_m\) and
+\(b_i^{(m)}=U_i-F_i(x^{(m)})\geq0\).
+Proposition~\ref{prop-radius-defect} gives
+\begin{equation}\label{eq-radius-asymptotic-cost}
+ 0<\sum_i a_i^{(m)}b_i^{(m)}-\mathcal J(a^{(m)})\leq\kappa/T_m.
+\end{equation}
+Continuity of \(\mathcal J\) bounds this total nonnegative cost. For
+\(i\in J=\{i:a_i>0\}\), the coefficient \(a_i^{(m)}\) is bounded
+below, so \(b_i^{(m)}\) is bounded above. Thus their radii have
+positive lower bounds. Lemma~\ref{lem-radius-cover} gives a
+subsequence converging to disjoint embedded pointed disks
+\(D_i^*\), with radii \(R_i^*>0\) and with no other marks inside.
+
+Drop the nonnegative terms outside \(J\) in
+\eqref{eq-radius-asymptotic-cost}, and pass to the limit:
+\[
+       \sum_{i\in J}a_i(U_i-\log R_i^*)\leq \mathcal J(a),
+       \qquad \sum_{i\in J}a_i\log R_i^*\geq H(a).
+\]
+Shrinking these disks and inserting small disks at the remaining
+active marks, as in Proposition~\ref{prop-radius-strebel-extremum},
+gives the reverse inequality. Equality and that proposition's
+uniqueness identify the disks as \(D_i(a)\). Every convergent
+subsequence has the same limit; normality then gives convergence
+of the whole sequence at each positive-weight mark.
+
+Suppose a zero-weight radius did not tend to zero. Along a
+subsequence it would have a positive lower bound, and
+Lemma~\ref{lem-radius-cover} would give an additional nonempty
+open limiting disk. Its interior would be disjoint from every
+\(D_i(a)\), \(i\in J\). This is impossible because their complement
+is the critical graph and has empty interior. Therefore every
+zero-weight radius tends to zero. A nonconstant subsequential
+limit of the normalized lifted maps would be univalent with
+nonzero derivative at the center, contradicting that radius
+limit. All limits are consequently the constant center maps.
+
+The formula for \(H(a)\) is
+Proposition~\ref{prop-radius-strebel-extremum}, and the potential
+limit is Corollary~\ref{cor-radius-recession}. This proves every
+assertion of the theorem.
+\end{proof}
+\subsection{Strict coupling of cap radii}
+\begin{proposition}[Strict coupling of cap radii]
+For nonzero nonnegative weight vectors \(a,b\),
+\[
+ H(a+b)=H(a)+H(b)
+ \quad\Longleftrightarrow\quad b=t a\text{ for some }t>0.
+\]
+Consequently the radius domain is not a product across any nontrivial
+partition of the active marks.
+\end{proposition}
+
+The subadditivity is formal. For the equality case, the extremal disks
+for the weight \(a+b\) are competitors for \(a\) and for \(b\) separately;
+equality makes them extremal for both. The uniqueness of extremal
+disks then makes the disks of \(Q_{a+b}\) and of \(Q_a\) coincide at the
+marks where \(a\) is positive; on such a disk both differentials are
+constant multiples of \((dw/w)^2\), so \(Q_{a+b}\) is a constant multiple
+of \(Q_a\). Their double-pole coefficients are the weights, so the
+weights are proportional. The product assertion is the case
+\(a=e_i\), \(b=e_j\).
+
+\begin{proof}
+The inequality \(H(a+b)\leq H(a)+H(b)\) follows from the definition as a
+supremum of linear functions. Put \(c=a+b\) and take the characteristic
+disks of \(Q_c\). Their positive-\(a\) subfamily is an admissible competitor
+for the \(a\)-functional, and likewise for \(b\). If equality holds, both
+competitors attain their maxima. The equality clause of Proposition~\ref{prop-radius-strebel-extremum} identifies each disk with
+positive \(a_i\) with the corresponding disk of \(Q_a\). Choose one such
+index \(i\) and use a pointed unit-disk coordinate \(w\) on that common
+disk. There the differentials are
+\[
+ Q_c=-c_i(dw/w)^2,\qquad Q_a=-a_i(dw/w)^2.
+\]
+Hence \(Q_c=(c_i/a_i)Q_a\) on a nonempty open set and therefore globally.
+Comparison of double-pole coefficients at every mark gives
+\(c=(c_i/a_i)a\). At zero-\(a\) marks the differential \(Q_a\) has at most a
+simple pole, so this comparison also includes zero coordinates.
+Thus \(b=t a\), with \(t>0\) because \(b\ne0\). Conversely, positive
+homogeneity of \(H\) gives equality for proportional vectors.
+
+For the product assertion, write \(M_i=H(e_i)\), where \(e_i\) is the \(i\)th
+coordinate vector. The supremum of the \(i\)th coordinate on \(K\) is \(M_i\):
+shrink its one-weight extremal disk and insert small closed analytic
+disks at the other active marks, then use the description of \(K\) as the set of logarithmic radius vectors of
+systems of disjoint closed analytic disks (Theorem~\ref{thm-radius-domain}). Suppose \(K\) were a product across a
+partition \(I=I_1\sqcup I_2\) with both parts nonempty. Choose \(i\in I_1\)
+and \(j\in I_2\). Points in the two factors can make the respective
+coordinates arbitrarily close to \(M_i\) and \(M_j\), simultaneously in
+the product. But every \(y\in K\) satisfies
+\(y_i+y_j<H(e_i+e_j)<M_i+M_j\). This contradiction proves the assertion.
+\end{proof}
+
+\subsection{The one-cap range needed for sewing}
+Use the marked sphere with tangent coordinates \(z,z-1,1/z\) at \(0,1,\infty\). The classical slit map gives the one radius range used in the isotopy proof.
+\begin{example}[One positive weight]\label{ex-radius-slit}
+For weight \(1\) at \(0\) and weight zero at \(1,\infty\), the
+Jenkins--Strebel differential and its characteristic domain are
+\[
+          Q=\frac{dz^2}{z^2(z-1)},\qquad
+          D_0=\C\setminus[1,\infty).
+\]
+The map
+\[
+                        z=\frac{4u}{(1+u)^2}
+\]
+is a biholomorphism from \(\D\) onto that slit plane: its inverse
+is the branch obtained from \(\sqrt{1-z}\) with positive value
+at zero. Direct substitution gives \(Q=-du^2/u^2\), and the
+derivative at zero is \(4\). The boundary slit joins the two
+inactive marks and is the critical graph. Thus
+Proposition~\ref{prop-radius-strebel-extremum} gives \(H(a)=a\log4\).
+By Theorem~\ref{thm-radius-domain}, the one-active-cap radius
+takes exactly the values \(0<r_0<4\), once each as its length
+increases from zero to infinity.
+\end{example}
+\section{Geodesic gluing and unequal-length fibers}
+The method here is incidence pullback of the strictly convex component potentials, followed by the same recession and collar-boundary argument. No new uniformization theorem is used.
+Let \(\Gamma\) be a connected
+labelled graph with vertices \(v\), internal edges \(E\), and a set \(L\)
+of active external legs. At \(v\) fix a compact marked Riemann surface
+\(X_v\) with one marked point for every incident flag and any additional
+cuspidal marks, and assume \(\kappa_v=2g_v-2+n_v>0\).
+Put \(A=E\sqcup L\ne\varnothing\). A variable \(x_e\) occurs at both
+flags of edge \(e\), including the two distinct flags of a loop; a
+variable \(x_l\) occurs once at its external leg. Write \(B_vx\) for the
+resulting vector of active squared lengths at \(v\) and put
+\begin{equation}
+ \begin{split}
+ H_\Gamma(a)&=\sum_v H_v(B_va),\qquad
+ G(x)=\sum_v B_v^{\mathsf T}F_v(B_vx),\\
+ K_\Gamma&=\{y\in\R^A:a\cdot y<H_\Gamma(a)
+                         \text{ for every }0\ne a\geq0\}.
+ \end{split}
+\end{equation}
+Vertices without active flags contribute zero to these sums.
+The \(e\)th component of \(G\) is \(\log r_h+\log r_{h'}\) for its two
+flags; the \(l\)th component is the external \(\log r_l\).
+Normalize the cap coordinates \(w_h,w_{h'}\) by their tangent frames.
+The toric twist \(c_e\in S^1\) glues their boundary circles by
+\(w_hw_{h'}=c_e\) and determines the nonzero tangent tensor
+\begin{equation}\label{eq-radius-tensor}
+                     q_e=c_e r_hr_{h'}.
+\end{equation}
+The displayed scalar represents a tensor in
+\(T_{p_h}X_v\otimes T_{p_{h'}}X_{v'}\) in the chosen frames.
+
+\begin{theorem}[The exact geodesic-gluing image]\label{thm-radius-graph}
+The map \(G:(0,\infty)^A\to K_\Gamma\) is a real-analytic diffeomorphism with symmetric positive definite derivative. Equal-length geodesic sewing of the fixed marked components has exactly the tensor-and-external-radius image
+\[
+\{(q_e,r_l): (\log|q_e|,\log r_l)\in K_\Gamma,\quad q_e\ne0\},
+\]
+with all edge phases free. The inverse is jointly real analytic with local marked normalization parameters. The construction is natural under changes of tangent frames and graph relabelling, and passes to the corresponding finite quotients.
+\end{theorem}
+
+\paragraph{Idea of proof.} Each edge repeats a component length. Summing the pulled-back potentials preserves positivity; summing the same area defects excludes all escaping sequences. The seam's arclength coordinate then identifies the resulting numbers with the tensors.
+\begin{proof}
+Put \(\Psi_\Gamma(x)=\sum_v\Phi_v(B_vx)\). The incidence map \(B=(B_v)_v\) is injective, including at loops and external legs. Hence
+\begin{equation}
+G=\grad\Psi_\Gamma,\qquad DG=\sum_v B_v^{\mathsf T}DF_v(B_vx)B_v
+\end{equation}
+has positive definite derivative. The segment argument of Corollary~\ref{cor-radius-potential} gives injectivity. Component support inequalities put the image in \(K_\Gamma\), and their sum gives
+\begin{equation}\label{eq-radius-graph-defect}
+0<H_\Gamma(x)-x\cdot G(x)\leq\sum_v\kappa_v.
+\end{equation}
+The compact-simplex argument of Lemma~\ref{lem-radius-support-continuity} makes \(K_\Gamma\) open and convex.
+
+Suppose the outputs stay in a compact subset of \(K_\Gamma\). A length coordinate tending to zero makes the corresponding leg logarithm, or both corresponding edge logarithms, tend to minus infinity by Lemma~\ref{lem-radius-collar}; the uniform upper bounds exclude cancellation. If the total squared length tends to infinity, normalize it to a nonzero nonnegative direction and divide \eqref{eq-radius-graph-defect} by that total. Continuity gives a support equality at a point of \(K_\Gamma\), a contradiction. Thus \(G\) is proper to \(K_\Gamma\). Its nonempty image is both open and closed there, so equals that connected domain.
+
+At an edge the cap boundary has arclength element \(\lambda_h|d\arg w_h|\). Equal lengths make \(w_hw_{h'}=c_e\) an orientation-reversing circle isometry for every phase. The inverse cap derivatives give exactly \(q_e=c_er_hr_{h'}\); its modulus and phase recover the displayed data. Lemma~\ref{lem-radius-regularity} gives joint analytic dependence on normalization parameters, so the inverse function theorem applies with those parameters unchanged. Uniqueness makes the inverse commute with frame changes and relabelling, and hence with the finite quotients.
+\end{proof}
+
+\subsection{Unequal branches and the forgotten data}
+Let \(\mathcal H\) be the active flags, so \(|\mathcal H|=2|E|+|L|\), and now give each flag an independent squared length \(s_h>0\), meaning boundary length \(2\pi\sqrt{s_h}\). Let \(P:\R^{\mathcal H}\to\R^{E\sqcup L}\) add the two coordinates at each edge and retain the leg coordinates. Choose an orientation for each edge and let \(D:\R^{\mathcal H}\to\R^E\) take the oriented difference. Thus \(P^{\mathsf T}\) repeats edge coordinates, \(PD^{\mathsf T}=0\), and \(DD^{\mathsf T}=2I_E\). In this subsection put
+\[
+K=\prod_v K_v,\qquad F=(F_v)_v=\grad S,\qquad
+S(s)=\sum_v\Phi_v(s|_v),\qquad V_{\rm rad}=K_\Gamma,
+\]
+and write \(V=V_{\rm rad}\times(S^1)^E\) in logarithmic-radius and phase coordinates. A toric pairing is \(w_hw_{h'}=c_e\); its tensor is again \(q_e=c_er_hr_{h'}\), even if the two boundary lengths differ.
+\begin{theorem}[All toric fibers]\label{thm-toric-fibers}
+The map
+\[
+ (s,c)\longmapsto(PF(s),c,Ds),\qquad F=\prod_v F_v,
+\]
+is a real-analytic diffeomorphism
+\begin{equation}
+ (0,\infty)^{\mathcal H}\times(S^1)^E
+       \ \simeq\ V\times\R^E.
+\end{equation}
+Its first two coordinates are exactly the tensor and external-radius map. In cap-logarithm coordinates each radial fiber is the nonempty relatively open convex set
+\[
+          \left(\prod_vK_v\right)\cap P^{-1}(y)
+\]
+of dimension \(|E|\). In squared-length coordinates every signed difference vector \(d\in\R^E\) occurs exactly once in each fiber.
+
+The zero section \(d=0\) is simultaneous equal-length geodesic sewing. Multiplication of \(d\) by \(1-u\), \(0\leq u\leq1\), gives a fiber-preserving strong deformation retraction onto that section. These assertions vary real analytically in local marked normalization parameters. They commute with changes of edge orientations, graph relabellings and tangent frames. After a finite stabilizer quotient they describe a vector orbibundle; a coarse fiber need not be a vector space.
+\end{theorem}
+
+Theorem~\ref{thm-radius-domain} gives the analytic positive Hessian and upper radius bounds, Lemma~\ref{lem-radius-collar} gives uniform collapse, and Corollary~\ref{cor-radius-recession} gives
+\begin{equation}\label{eq-toric-recession-input}
+\lim_{t\to\infty}\frac{S(s_0+ta)-S(s_0)}t=\sum_vH_v(a|_v).
+\end{equation}
+The equal-branch map \(x\mapsto PF(P^{\mathsf T}x)\) is Theorem~\ref{thm-radius-graph}. These statements include zero coordinates of recession directions and graph loops.
+\begin{lemma}[The common radial image]\label{lem-toric-common-image}
+One has \(P(K)=V_{\rm rad}\). Every fiber \(K\cap P^{-1}(y)\) is nonempty, relatively open and convex, of dimension \(|E|\).
+\end{lemma}
+\begin{proof}
+For \(z\in K\) and \(0\ne a\geq0\), apply each component's strict support inequality to the nonzero blocks of \(P^{\mathsf T}a\). At least one block is nonzero, and hence
+\[
+             a\cdot Pz<\sum_v H_v((P^{\mathsf T}a)|_v).
+\]
+Thus \(P(K)\subseteq V_{\rm rad}\). Conversely the equal-branch inverse just stated supplies \(x>0\) with \(PF(P^{\mathsf T}x)=y\) for each \(y\in V_{\rm rad}\). This proves equality. The matrix \(P\) has rank \(|E|+|L|\), because its row supports are disjoint. Intersecting its affine fiber with the open convex set \(K\) gives the remaining assertions, with dimension \((2|E|+|L|)-(|E|+|L|)=|E|\).
+\end{proof}
+
+\begin{proposition}[The unique difference slice]\label{prop-toric-difference-slice}
+For every \(y\in V_{\rm rad}\) and \(d\in\R^E\) there is exactly one \(s>0\) such that
+\[
+                        PF(s)=y,\qquad Ds=d.
+\]
+It depends real analytically on \((y,d)\) and on the marked normalization parameters.
+\end{proposition}
+\paragraph{Idea of proof.} Strict convex minimization must control two different ways of leaving the length slice. Positive recession excludes escape to infinity; the collapse estimate for canonical radii excludes a finite boundary minimum. These are the two ingredients that turn the local inverse into a global one.
+\begin{proof}
+The matrices satisfy \(PD^{\mathsf T}=0\) and \(DD^{\mathsf T}=2I_E\). The vectors with \(Ds=d\) have the unique expression
+\[
+ s=P^{\mathsf T}x+\tfrac12D^{\mathsf T}d,
+ \qquad x_e>|d_e|/2,\quad x_l>0.
+\]
+Call this translated positive orthant \(Q_d\). On it consider
+\begin{equation}
+ \Phi_{y,d}(x)=S(P^{\mathsf T}x+\tfrac12D^{\mathsf T}d)-y\cdot x.
+\end{equation}
+Its Hessian is \(PD^2S P^{\mathsf T}\) and is positive definite, since \(P^{\mathsf T}\) is injective. Formula~\eqref{eq-toric-recession-input}, whose value is independent of the initial point, gives for every nonzero recession direction \(a\geq0\)
+\begin{equation}\label{eq-toric-positive-recession}
+                  \Phi_{y,d}^{\infty}(a)=H_\Gamma(a)-y\cdot a>0.
+\end{equation}
+The fixed translation of the length slice changes only the initial point, not this limit.
+
+Here is the compactness consequence without assuming uniform convergence in~\eqref{eq-toric-recession-input}. Suppose an unbounded sequence \(x_j\) lies in one sublevel set. Fix \(x_0\in Q_d\) and pass to a subsequence with
+\[
+       (x_j-x_0)/\|x_j-x_0\|\longrightarrow a,\qquad a\geq0,\quad\|a\|=1.
+\]
+For a fixed \(t>0\), interpolate on the segment from \(x_0\) to \(x_j\) with coefficient \(t/\|x_j-x_0\|\). Convexity and continuity at the limiting interior point \(x_0+ta\) give
+\[
+                    \Phi_{y,d}(x_0+ta)\leq\Phi_{y,d}(x_0).
+\]
+Its recession in direction \(a\) would be nonpositive, contrary to~\eqref{eq-toric-positive-recession}. Thus every sublevel set is bounded.
+
+Extend \(\Phi_{y,d}\) to the closed orthant by lower-semicontinuous convex closure. A supporting affine function at an interior point bounds it below and excludes a boundary value of minus infinity. A nonempty sublevel set has compact closure, so the infimum is attained. The minimum has finite value because some interior value is finite.
+
+It cannot lie on the boundary. Indeed, from a boundary point \(x_*\) move inward along \(x_*+\epsilon\mathbf1\). At least one branch squared length tends to zero. Its logarithmic radius tends to minus infinity, while all other logarithmic radii are bounded above. Since \(P^{\mathsf T}\mathbf1\) has all entries one,
+\[
+ \frac d{d\epsilon}\Phi_{y,d}(x_*+\epsilon\mathbf1)
+   =\sum_{h\in\mathcal H} F_h(s(\epsilon))
+                    -\sum_{j\in E\sqcup L}y_j\longrightarrow-\infty.
+\]
+The value of a closed convex function at a finite boundary point is its limit along this interior segment. Integrating the negative derivative therefore gives smaller interior values, a contradiction. The minimizer is interior, and its critical equation is \(PF(s)=y\). Strict convexity gives uniqueness.
+
+Finally the derivative of the critical equation in \(x\) is \(PD^2S P^{\mathsf T}\), which is invertible. The analytic implicit function theorem gives local analytic inverses, jointly with normalization parameters. Uniqueness makes them one global inverse. Although \(|d_e|\) conveniently describes the domain boundary, the equations at every positive solution are analytic in \(d\); that absolute value causes no loss of analyticity.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-toric-fibers}]
+Proposition~\ref{prop-toric-difference-slice} proves the bijection and analytic inverse for \(s\mapsto(PF(s),Ds)\). Add the independent phase coordinates. Lemma~\ref{lem-toric-common-image} proves the cap-logarithm fiber description. The condition \(d=0\) is exactly equality of the paired lengths. At equal lengths the canonical circle coordinates are arclength coordinates with the same scale; their toric pairing is a hyperbolic boundary isometry. This is geodesic sewing.
+
+An orientation change negates its difference coordinate, and a relabelling permutes those coordinates. Uniqueness of the critical point makes the inverse commute with both operations. Changing a tangent frame changes the displayed radii and phases but not the squared lengths, so the same construction is natural under that change as well. Thus \((y,c,d)\mapsto(y,c,(1-u)d)\) is the stated equivariant strong deformation retraction. A finite stabilizer acts on \(d\) through its signed edge permutation representation. The finite quotient is the associated vector orbibundle. If a point has stabilizer \(A\), its coarse fiber can be \(\R^E/A\); it is not asserted to be an ordinary vector space.
+\end{proof}
+\section{Projective connections and finite cap recovery}
+
+The method is Schwarzian comparison, followed by the divisor degree of a meromorphic differential. This section fixes the local normalization and proves the properties
+of developing maps used in the rigidity argument. Put
+\(X^*=X\setminus\{p_1,\ldots,p_n\}\). For a length vector
+\(\ell\in[0,\infty)^n\) the canonical infinite grafting is unique
+\cite[Theorem~5.4, p.~660]{Mondello}. An end with \(\ell_i=0\) is a cusp
+and has no cap; when \(\ell_i>0\) we write \(D_i=D_i(\ell)\) for the
+canonical cap at \(p_i\), a pointed embedded open disk in \(X\).
+
+\begin{definition}[Projective connection]
+For a locally univalent meromorphic function \(f\) in a coordinate \(z\),
+write
+\[
+ \Sch_z(f)=\frac{f'''}{f'}-\frac32\left(\frac{f''}{f'}\right)^2.
+\]
+A complex projective structure is an atlas of holomorphic local
+coordinates in \(\PP^1(\C)\) with M\"obius transition maps. Continuing
+these coordinates gives a locally univalent meromorphic developing
+map \(f\) on the universal cover and a holonomy representation into
+\(\PSL_2(\C)\). Its projective connection has coefficient
+\(P(z)=\Sch_z(f)\); this is unchanged by a M\"obius transformation of
+\(f\) and obeys the Schwarzian coordinate-change rule.
+\end{definition}
+
+\begin{lemma}[Local model at a capped end]\label{lem-cap-local-model}
+Infinite grafting extends the hyperbolic projective structure of
+the core to \(X^*\). Its holonomy is the original faithful hyperbolic
+holonomy. On a lift of a positive cap with pointed uniformizing
+coordinate \(w:D_i\longrightarrow\D\), its developing map has the
+form
+\begin{equation}\label{eq-cap-power}
+                f=M\bigl(w^{ia}\bigr),\qquad
+                a\in\R\setminus\{0\},\quad
+                |a|=\frac{\ell_i}{2\pi},
+\end{equation}
+where \(M\) is M\"obius. The projective connection extends
+meromorphically over every \(p_i\), with principal double-pole
+coefficient
+\begin{equation}\label{eq-cap-residue}
+             A_i=\frac12\left(1+\frac{\ell_i^2}{4\pi^2}\right).
+\end{equation}
+In a local coordinate \(z\) at a positive end it satisfies
+\begin{equation}\label{eq-cap-connection}
+        P(z)=\Sch_z(w)+A_i\left(\frac{w'}w\right)^2.
+\end{equation}
+At a cusp the coefficient in \eqref{eq-cap-residue} is \(1/2\).
+\end{lemma}
+
+\begin{proof}
+Normalize a lift of the boundary geodesic to the imaginary axis in
+the upper half-plane. Arclength along it is \(t\) when the developing
+coordinate is \(ie^t\). A holomorphic collar coordinate is
+\(\zeta=t+is\), with the seam at \(s=0\) and deck transformation
+\(\zeta\mapsto\zeta+\ell_i\). On one side of the seam the developing
+map is \(ie^\zeta\); changing the orientation convention changes
+\(\zeta\) to \(-\zeta\) and has no effect on what follows.
+On the attached flat cylinder \(s>0\) the same expression is
+holomorphic and has nonzero derivative. It therefore continues
+the projective chart through the seam. Put
+\[
+                    w=\exp(2\pi i\zeta/\ell_i).
+\]
+This is the pointed unit-disk coordinate on the entire filled
+cylinder, up to rotation. The expression \(ie^\zeta\) becomes a
+constant multiple of \(w^{-i\ell_i/(2\pi)}\), proving
+\eqref{eq-cap-power}. Continuing the original charts makes their
+transition maps the original hyperbolic M\"obius transformations,
+so the holonomy is unchanged. It is faithful because the
+hyperbolic core, completed by funnels at its geodesic boundaries,
+is a quotient of the hyperbolic plane by its deck group.
+
+Direct differentiation gives
+\[
+     \Sch_w(w^{ia})=\frac{1+a^2}{2w^2}.
+\]
+The Schwarzian chain rule gives \eqref{eq-cap-connection}.
+Since \(w\) has a simple zero at \(p_i\), its Schwarzian is holomorphic
+there and \(w'/w=z^{-1}+O(1)\) in a centered coordinate.
+This proves \eqref{eq-cap-residue}. At a cusp, the developing
+coordinate is a constant multiple of \(\log w\) plus a constant.
+The identity \(\Sch_w(\log w)=1/(2w^2)\) gives the same assertion
+with \(\ell_i=0\). No other singularities occur because every
+projective chart on \(X^*\) is locally univalent.
+\end{proof}
+\subsection{The unknown-length obstruction}
+
+The divisor calculation below recovers the global projective connection from one normalized jet. The classical input is that the canonical divisor has degree \(2g-2\), with additivity under tensor powers and twisting; see Seshadri's Chapter~V in \cite[\S5.1, pp.~57--59; Theorems~5.7--5.9, p.~62]{TIFR1963}. Thus a nonzero section cannot vanish to order greater than its line bundle's degree.
+
+\begin{lemma}[A sextic differential from a projective connection]
+\label{lem-cap-sextic}
+Let \(\mathcal P\) be a meromorphic projective connection on \(X\), holomorphic
+off \(P\) with poles of order at most two at \(P\), and let \(Q=q(z)\,dz^2\) be
+a nonzero meromorphic quadratic differential with the same pole bound.
+For any constant \(c\), the expressions
+\[
+ \mathcal R_c=
+ \left(q^2\mathcal P-\frac12qq''+\frac58(q')^2-cq^3\right)dz^6
+\]
+define a global section of \(K_X^6(6P)\). On a set where \(Q\) is nonzero and
+finite, its vanishing is equivalent to
+\begin{equation}\label{eq-cap-sextic-connection}
+ \mathcal P=\frac{q''}{2q}-\frac{5(q')^2}{8q^2}+cq.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Choose locally a primitive \(u\) of a square root of \(Q\). A different choice
+replaces \(u\) by \(\pm u+b\), so its Schwarzian is unchanged. Direct
+differentiation gives
+\[
+ \Sch(u)=\frac{q''}{2q}-\frac{5(q')^2}{8q^2}.
+\]
+The Schwarzian chain rule shows that this transforms as a projective
+connection. Hence \(\mathcal P-\Sch(u)-cQ\) is a quadratic differential,
+and multiplication by \(Q^2\) gives a sextic differential. The displayed
+polynomial formula extends it across every zero of \(Q\). At a marked
+point, the four terms have pole orders at most six. It therefore belongs
+to the asserted space of sections. Division by \(q^2\) gives
+\eqref{eq-cap-sextic-connection}.
+\end{proof}
+
+\begin{lemma}[The stable divisor obstruction]\label{lem-cap-divisor}
+Suppose the double-pole coefficient of \(\mathcal P\) at every mark is
+at least \(1/2\). If \(\kappa>0\), no nonzero quadratic differential \(Q\) with
+poles of order at most two at \(P\) satisfies
+\(\mathcal R_c=0\) for any constant \(c\).
+\end{lemma}
+
+\begin{proof}
+At a zero of \(Q\) of order \(m\geq1\), write \(q=z^m v(z)\) with \(v(0)\ne0\).
+The double-pole coefficient of the first two terms on the right of
+\eqref{eq-cap-sextic-connection} is
+\[
+ \frac{m(m-1)}2-\frac{5m^2}8=-\frac{m(m+4)}8.
+\]
+The term \(cq\) contributes no pole. This contradicts holomorphy at an
+unmarked point, and contradicts the assumed coefficient at a mark.
+Thus \(Q\) has no zeros. At a simple pole, the same computation with
+\(m=-1\) gives \(3/8\), while \(cq\) has at most a simple pole. This is
+incompatible with the marked double-pole coefficient. If \(Q\) were
+holomorphic and nonzero at a mark, the entire right side of
+\eqref{eq-cap-sextic-connection} would be holomorphic there, again
+impossible. Consequently \(Q\) has a double pole at each mark and no other
+zeros or poles. Its divisor has degree \(-2n\). Since a quadratic
+differential has divisor degree \(4g-4\), this forces
+\(4g-4=-2n\), or \(\kappa=0\), a contradiction.
+\end{proof}
+
+\paragraph{Idea of finite recovery.}
+If the observed length is known, the difference of two projective connections vanishes by the classical divisor-degree bound. If it is unknown, that argument leaves one scalar undetermined. The sextic differential incorporates this scalar, and Lemma~\ref{lem-cap-divisor} rules out the remaining alternative. Applying the same obstruction to every solution of the finite linear equations gives actual recovery, not only uniqueness among already canonical data.
+
+\begin{proof}[Proof of Theorem~\ref{thm-cap-finite-jets}]
+Let \(\mathcal P_1,\mathcal P_2\) be the two canonical projective
+connections. The local projective model of
+Lemma~\ref{lem-cap-local-model} gives, at the distinguished mark,
+\begin{equation}
+ \mathcal P_j=\Sch(h_j)+A_j\left(\frac{h_j'}{h_j}\right)^2,
+ \qquad A_j=\frac12\left(1+\left(\frac{\ell_{j,p}}{2\pi}\right)^2\right).
+\end{equation}
+At each other mark its double-pole coefficient has the same form, with
+the corresponding boundary length; a cusp has coefficient \(1/2\).
+Let \(q_j=(h_j'/h_j)^2\). Because \(h_j=z+O(z^2)\), the jet hypothesis gives
+\begin{equation}\label{eq-cap-jet-orders}
+ \Sch(h_2)-\Sch(h_1)=O(z^{N-2}),\qquad
+ q_2-q_1=O(z^{N-2}).
+\end{equation}
+For clarity, the first estimate follows by differentiating
+\(h_2-h_1=O(z^{N+1})\) three times in the formula for the Schwarzian.
+For the second, \(h_2/h_1=1+O(z^N)\), so
+\(h_2'/h_2-h_1'/h_1=O(z^{N-1})\); multiplying by the sum of the two
+logarithmic derivatives gives the stated order.
+
+If \(A_1=A_2\), the difference \(\mathcal P_2-\mathcal P_1\) is a section of
+\(K_X^2(2P)\) which, by \eqref{eq-cap-jet-orders}, has a zero of order at
+least \(N\) at \(p\) when expressed in a local frame of that twisted bundle.
+Its degree is \(2\kappa\). For \(N>2\kappa\) it must vanish identically.
+
+Suppose instead that \(A_2\ne A_1\), and put
+\(Q=(\mathcal P_2-\mathcal P_1)/(A_2-A_1)\).
+This is a nonzero global quadratic differential with the allowed poles.
+In the coordinate at \(p\) its coefficient is
+\(q=q_1+O(z^{N-2})\).
+The Schwarzian chain rule applied to \(\log h_1\) gives
+\[
+ \mathcal P_1=
+ \frac{q_1''}{2q_1}-\frac{5(q_1')^2}{8q_1^2}
+                  +(A_1-\tfrac12)q_1.
+\]
+Thus the sextic expression of Lemma~\ref{lem-cap-sextic}, with
+\(\mathcal P=\mathcal P_1\) and \(c=A_1-1/2\), vanishes when \(q\) is replaced
+by \(q_1\). Since \(q_1=O(z^{-2})\), \(q_1'=O(z^{-3})\),
+\(q_1''=O(z^{-4})\) and \(\mathcal P_1=O(z^{-2})\), substituting
+\(q-q_1=O(z^{N-2})\) in each of its four polynomial terms shows that
+\(\mathcal R_c=O(z^{N-6})\,dz^6\). As a section of \(K_X^6(6P)\) it
+therefore has a zero of order at least \(N\) at \(p\). That bundle has
+degree \(6\kappa\). Our choice \(N=6\kappa+1\) forces
+\(\mathcal R_c=0\), contrary to Lemma~\ref{lem-cap-divisor}.
+The unequal-coefficient case is impossible. In the remaining case the
+projective connections coincide. Their double-pole coefficients recover
+every nonnegative length, and Mondello's uniqueness theorem then
+recovers the marked core and its caps.
+
+For the reconstruction assertion, fix a reference projective connection
+\(\mathcal P_0\) with at most double poles at \(P\), for example that of the
+complete cuspidal uniformization. All connections with these pole bounds
+form the affine space
+\(\mathcal P_0+H^0(X,K_X^2(2P))\).
+Choose any basis of the indicated finite-dimensional vector space.
+The unknown connection \(\mathcal P\) and the scalar \(A\) are required to
+satisfy
+\begin{equation}
+ \mathcal P-\Sch(h)-A(h'/h)^2=O(z^{N-2}).
+\end{equation}
+The coefficients through \(z^{N-3}\) in this equation are determined by
+the given \(N\)-jet of \(h\). They are linear equations in the basis
+coefficients of \(\mathcal P\) and in \(A\). The canonical pair is a
+solution. Compare any other solution to it. Equal values of \(A\) give
+the degree-\(2\kappa\) argument above; unequal values give exactly the
+same sextic obstruction, using only the canonical connection for the
+coefficient inequalities. Thus no assumption that the competing
+algebraic solution is canonical is necessary. The solution is unique.
+If its double-pole coefficient at \(p_i\) is \(A_i\), the recovered length
+is \(2\pi\sqrt{2A_i-1}\), with the nonnegative square root.
+\end{proof}
+
+\begin{example}[The unstable projective model]
+On the twice-punctured sphere, the projective connections
+\(\mathcal P_A=A\,dz^2/z^2\) have the same normalized logarithmic cap
+coordinate \(h=z\) for every \(A>1/2\). Their peripheral lengths are
+\(2\pi\sqrt{2A-1}\) and vary with \(A\). Here \(\kappa=0\) and
+\(Q=dz^2/z^2\) has two double poles and no zeros, precisely the divisor
+configuration excluded in Lemma~\ref{lem-cap-divisor}. This is a projective
+logarithmic model, not a canonical negative-curvature core on an unstable
+surface.
+\end{example}
+
+\section{Canonical cap coefficients and analytic plumbing}
+
+We compute the first two normalized Taylor coefficients of a canonical cap on a three-punctured sphere and extract the cubic cross-ratio coefficient of analytic plumbing needed for Theorem~\ref{thm-toric-isotopy}. Normalize the capped sphere to have marked points
+\(0,1,\infty\), and put
+\(A_j=(1+(\ell_j/2\pi)^2)/2\) for \(j=0,1,\infty\).
+In the coordinate \(z\) its projective connection is
+\begin{equation}\label{eq-cap-three-connection}
+ P(z)=\frac{A_0}{z^2}+\frac{A_1}{(z-1)^2}
+             +\frac{A_\infty-A_0-A_1}{z(z-1)}.
+\end{equation}
+For positive lengths this is F\i rat's formula
+\cite[equation~(3.11), p.~14]{Firat2021}.
+The same expression allows cusps. To justify this form directly,
+Lemma~\ref{lem-cap-local-model} gives the prescribed double-pole
+coefficients. A rational projective connection on the sphere with
+these poles is determined by them: the conditions at infinity
+fix the simple-pole terms. The difference of two candidates would
+be a quadratic differential with at most simple poles at three
+points; its divisor would have degree at least \(-3\), whereas a
+quadratic differential on the sphere has degree \(-4\), so it must
+vanish. This argument also explains why there are no accessory
+parameters in the three-puncture case.
+
+For positive lengths the formula for \(b\) below is already explicit in
+\cite[equation~(1.3a), p.~4]{Firat2021}. The coefficient comparison also
+gives \(c\), and it allows zero lengths at the other ends.
+
+\begin{proposition}[The first two normalized cap coefficients]
+\label{prop-cap-coefficients}
+Suppose \(\ell_0>0\). Write the pointed unit-disk coordinate on the
+canonical cap at \(0\) as
+\[
+        w(z)=\mu z(1+bz+cz^2+O(z^3)),\qquad\mu\ne0.
+\]
+Then
+\begin{align}
+ b&=\frac{A_0+A_1-A_\infty}{2A_0},
+                      \label{eq-cap-b}\\
+ c&=\frac{A_0+2A_1-A_\infty+(A_0+6)b^2}{4A_0+6}.
+                      \label{eq-cap-c}
+\end{align}
+The numbers \(b\) and \(c\) depend only on the embedded pointed cap
+in the fixed coordinate \(z\); they do not depend on the rotational
+choice of its uniformizer.
+\end{proposition}
+
+\begin{proof}
+Multiplication of \(w\) by a nonzero constant leaves both its
+Schwarzian and \(w'/w\) unchanged. Expanding the expression in
+\eqref{eq-cap-connection} gives
+\[
+ \frac{A_0}{z^2}+\frac{2A_0b}{z}
+       +(4A_0+6)c-(A_0+6)b^2+O(z).
+\]
+The corresponding expansion of \eqref{eq-cap-three-connection} is
+\[
+ \frac{A_0}{z^2}
+       +\frac{A_0+A_1-A_\infty}{z}
+       +A_0+2A_1-A_\infty+O(z).
+\]
+Equating the simple-pole and constant coefficients proves
+\eqref{eq-cap-b} and \eqref{eq-cap-c}. Rotating the uniformizer
+changes \(\mu\) only.
+\end{proof}
+
+For comparison with an embedded-disk parametrization, if
+\(r=\mu^{-1}\) the inverse series is
+\[
+     z(w)=rw-br^2w^2+(2b^2-c)r^3w^3+O(w^4).
+\]
+Its conformal radius in the coordinate \(z\) is \(|r|\). The coefficient
+\(b\) measures information that remains after the first derivative
+has been divided out.
+
+For the local calculation use derivative-one germs
+\begin{equation}
+g_i(z)=z+\tfrac12z^2+\beta_i z^3+O(z^4),\qquad i=1,2.
+\end{equation}
+Plumb by \(g_1(z)g_2(w)=t\). Normalize the first infinity to \(\infty\), the first point \(1\) to \(1\), and the second infinity to \(0\). Denote the coordinate of the second point \(1\) by \(\Lambda(t)\).
+\begin{theorem}[The cubic sewing coefficient]\label{thm-toric-cubic}
+The normalized coordinate is holomorphic at \(t=0\) and satisfies
+\begin{equation}\label{eq-toric-cubic-general}
+ \Lambda(t)=t-\frac12t^2+
+ \left[\frac9{16}-\frac54(\beta_1+\beta_2)+4\beta_1\beta_2\right]t^3
+ +O(t^4).
+\end{equation}
+This is the Taylor expansion of the actual analytic plumbing family. No fourth or higher coefficient of either germ contributes to the displayed cubic coefficient.
+
+For the canonical caps of two pairs of pants, each with one geodesic boundary of length \(2\pi\lambda_i\) and two cusps, in the marked normalization \(0,1,\infty\), the derivative-one coordinate at the cap has
+\[
+ \beta_i=\frac5{16}+\frac1{16(\lambda_i^2+4)}.
+\]
+Consequently the cubic coefficient in \eqref{eq-toric-cubic-general} is
+\begin{equation}\label{eq-toric-cubic-cap}
+            \frac{11}{64}
+              +\frac1{64(\lambda_1^2+4)(\lambda_2^2+4)}.
+\end{equation}
+\end{theorem}
+
+The general expansion is Yamada's and Hu--Norton's method. The proof below extracts the particular four-point invariant and justifies the Taylor calculation using Grauert's normalized coordinate. Erbin's exact M\"obius-coordinate sewing has \(\beta_1=\beta_2=1/4\), hence \(\Lambda=t/(1+t/4)^2\); the canonical coefficient above has different \(\beta_i\) \cite[paragraph ``The asymmetric cubic vertex'']{Erbin}.
+\subsection{The actual analytic plumbing family}
+
+We identify toric sewing with analytic plumbing in the canonical cap coordinates and establish holomorphy and pole bounds for the normalized fourth-point coordinate.
+
+The fixed-germ identification is Wolpert's annulus argument as recorded by Kra \cite[Appendix~III, \S\S14.1--14.5, pp.~574--576]{Kra}; it does not allow the canonical coordinate germ itself to vary.
+
+\begin{proposition}[The exact plumbing comparison]\label{prop-toric-exact-plumbing}
+Toric sewing with the full canonical caps retained is ordinary analytic plumbing with the coordinate germs of those caps. In derivative-one coordinates its plumbing parameter is the tensor coefficient \(q_e\) in~\eqref{eq-radius-tensor}. Changing only the overlapping annuli, while retaining these germs and the parameter, does not change the sewn surface.
+\end{proposition}
+\begin{proof}
+At one edge use the unit-disk coordinates \(u,v\) of its two caps. Their analytic boundaries extend the coordinates to collars of \(|u|=|v|=1\). On a sufficiently thin collar, sewing is the identification \(v=c/u\). It is exactly a plumbing transition. The identity maps on the complementary component pieces and this transition identify the two constructions. For a loop, choose the extended cap neighborhoods disjoint on the same component; the same argument applies.
+
+More generally put \(x=au\), \(y=bv\) with \(a,b\ne0\). The equation is \(xy=t\) with \(t=abc\). If \(z,w\) are reference coordinates at the centres, and \(f=u^{-1}\), \(g=v^{-1}\), its normal tensor is
+\[
+ t\,\partial_x\otimes\partial_y
+   =abc\,\frac{f'(0)}a\frac{g'(0)}b\,
+                         \partial_z\otimes\partial_w
+   =c f'(0)g'(0)\,\partial_z\otimes\partial_w.
+\]
+Choose the coordinate phases so \(f'(0)=r_h\) and \(g'(0)=r_{h'}\). Then \(x=r_hu\) and \(y=r_{h'}v\) have derivative one, and \(t=cr_hr_{h'}=q_e\). If the collar sizes change, extend \(u\) on the opposite chart by \(c/v\). These holomorphic functions agree on their overlaps and give inverse identifications of the quotients. This is the fixed-germ argument recorded in \cite[Appendix~III, \S\S14.2--14.5]{Kra}.
+\end{proof}
+
+\begin{lemma}[The analytic normalized coordinate]\label{lem-toric-analytic-coordinate}
+For the two-sphere plumbing in Theorem~\ref{thm-toric-cubic}, the normalized fourth coordinate \(\Lambda(t)\) is holomorphic at the nodal parameter. If the inverse coordinate germs are embedded on disks of radii \(R_1,R_2\), with the other marked points outside their closed disks, the family and \(\Lambda\) are holomorphic for \(|t|<R_1R_2\) after harmless reductions of these radii.
+\end{lemma}
+\paragraph{Idea of proof.} An algebraic series calculation alone would not give an actual sewn surface. Grauert's cohomology and base-change theorem produces the normalized meromorphic coordinate in the genuine plumbing family of Hubbard and Koch; the only fiberwise calculation needed is that its line bundle has two sections and no first cohomology.
+\begin{proof}
+Write \(\zeta=g_1(z)\) and \(\eta=g_2(w)\). Join the unchanged component complements to the node chart
+\[
+           \zeta\eta=t,\qquad |\zeta|<R_1,\quad |\eta|<R_2.
+\]
+The usual overlapping collars give a proper holomorphic family over the indicated disk. Its noncentral fibers are spheres with four distinct marked sections. Its central fiber is the two marked spheres joined at their zero points. Compactness and the topology can be seen by cutting a circle in the node annulus: it joins two once-bordered sphere complements. The construction is also the local family used in \cite[\S8]{HubbardKoch}.
+
+The family is flat. Away from the node it is a product; at the node its ring is \(\C\{\zeta,\eta\}\) with base coordinate \(t=\zeta\eta\). It is torsion-free over the one-variable convergent-power-series ring, hence flat. Consider the line bundle \(\mathcal L=\mathcal O(p_{1,\infty})\). On a smooth fiber it has degree one, with \(h^0=2\) and \(h^1=0\). On the central fiber its multidegree is \((1,0)\). The normalization sequence subtracts the two values at the node; its map from \(H^0(\mathcal O(1))\oplus H^0(\mathcal O)\) to \(\C\) is onto. It gives the same dimensions \(h^0=2\), \(h^1=0\).
+
+Grauert's constant-cohomology and base-change theorem now gives a locally free direct image of rank two \cite[\S7, Satz~5]{Grauert} (with \cite{GrauertCorrection}). Impose the two linear normalizations on its meromorphic section \(Z_t\): the coefficient of its simple pole at the first infinity, measured in the unchanged coordinate \(z\), is one, and its value at the second infinity is zero. At \(t=0\) these give \(Z_0=z\) on the first component and zero on the second. The conditions are independent there and nearby, so \(Z_t\) depends holomorphically on \(t\). On a smooth fiber it is a degree-one coordinate, and
+\begin{equation}\label{eq-toric-crossratio-coordinate}
+                    \Lambda(t)=\frac{Z_t(p_{2,1})}{Z_t(p_{1,1})}.
+\end{equation}
+The denominator tends to one. This proves holomorphy at zero. The same construction works locally at any nonzero parameter: the two infinities are distinct, so the normalizations stay independent. The resulting cross-ratios agree on overlaps and are holomorphic on the full plumbing disk. This analytic argument supplies the meaning of the Taylor coefficients calculated next.
+\end{proof}
+
+\begin{lemma}[Pole orders of the Taylor coefficients]\label{lem-toric-pole-orders}
+On the fixed component complements the normalized section has expansions
+\begin{equation}\label{eq-toric-laurent}
+ \begin{split}
+ Z_1(z,t)&=z+A_0(t)+\sum_{m\geq1}A_m(t)z^{-m},\\
+ Z_2(w,t)&=\sum_{m\geq1}B_m(t)w^{-m},
+ \end{split}
+ \qquad A_m=O(t^{m+1}),\quad B_m=O(t^m).
+\end{equation}
+In particular, through degree three in \(t\), only \(A_1\) can affect the negative powers on the second component, and only \(B_1,B_2,B_3\) can affect its value at \(w=1\).
+\end{lemma}
+\paragraph{Idea of proof.} The normalized section vanishes on one component of the nodal fiber. Divisibility by that node coordinate bounds the pole orders of its Taylor coefficients, and therefore bounds exactly which coordinate jets can affect the cubic term. This is the finite-order counterpart of the convergent plumbing expansions credited to Yamada and to Hu--Norton above.
+\begin{proof}
+Near the total-space node, \(Z\) is holomorphic in \((\zeta,\eta)\) and vanishes identically on the second central component \(\zeta=0\). Its convergent expansion is therefore divisible by \(\zeta\). A monomial \(\zeta^i\eta^j\) has \(i\geq1\). Substituting \(\eta=t/\zeta\) gives \(t^j\zeta^{i-j}\): a pole of order \(m\) on the first component requires \(j\geq m+1\). Substitution in the other direction gives \(t^i\eta^{j-i}\), so a pole of order \(m\) on the second requires \(i\geq m\). Analytic changes from the node coordinates to \(z,w\) preserve these pole bounds. Each Taylor coefficient extends meromorphically over its sphere with only the indicated node pole and the prescribed first-infinity pole. Its Laurent form is thus precisely~\eqref{eq-toric-laurent}.
+
+The bounds alone show that \(B_m\), \(m\geq4\), cannot enter the second evaluation through degree three. For the substitution of the first expansion into the second, the leading term of \(A_m(t)z^{-m}\) is of order \(t\,g_2(w)^m\). It is regular at \(w=0\). To produce a negative power of \(w\) requires at least \(m+1\) additional powers of \(t/g_2(w)\), and therefore order at least \(t^{m+2}\). For \(m\geq2\) that is beyond degree three. Such terms may affect regular matching terms at lower orders; they cannot be discarded for that different purpose.
+\end{proof}
+
+\paragraph{Idea of proof.} The preceding pole bounds make coefficient matching triangular: to determine the fourth marked point through cubic order, only three coefficients on one component and two on the other are needed. We calculate with general quadratic and cubic germs first, then insert the canonical-cap coefficients. Erbin's M\"obius family gives the exact comparison described above.
+\begin{proof}[Proof of Theorem~\ref{thm-toric-cubic}]
+We calculate first with \(g_i(z)=z+a_i z^2+b_i z^3+O(z^4)\) and set \(h_i=g_i^{-1}\). Series inversion and multiplication give
+\begin{align}
+ h_i(\xi)&=\xi-a_i\xi^2+(2a_i^2-b_i)\xi^3+O(\xi^4),\notag\\
+ h_i(\xi)^{-1}&=\xi^{-1}+a_i+(b_i-a_i^2)\xi+O(\xi^2),\notag\\
+ h_i(\xi)^{-2}&=\xi^{-2}+2a_i\xi^{-1}+(2b_i-a_i^2)+O(\xi),\\
+ h_i(\xi)^{-3}&=\xi^{-3}+3a_i\xi^{-2}+3b_i\xi^{-1}+O(1).\notag
+\end{align}
+Match the two descriptions of the section by
+\[
+                  Z_1(h_1(\zeta),t)=Z_2(h_2(t/\zeta),t).
+\]
+Put \(c=2a_1^2-b_1\). Comparing the coefficients of \(\zeta^3\), \(\zeta^2\), \(\zeta\), \(\zeta^{-1}\) and \(1\) in the respective necessary orders gives
+\begin{align}
+ B_3&=ct^3+O(t^4),\notag\\
+ B_2+3a_2B_3&=-a_1t^2+O(t^4),\notag\\
+ B_1+2a_2B_2+3b_2B_3
+       &=t+t(b_1-a_1^2)A_1+O(t^4),\\
+ A_1&=(b_2-a_2^2)t^2+O(t^3),\notag\\
+ A_0+a_1A_1&=a_2B_1+(2b_2-a_2^2)B_2+O(t^3).\notag
+\end{align}
+Lemma~\ref{lem-toric-pole-orders} bounds all omitted terms. For example a term \(B_m h_2(t/\zeta)^{-m}\) contributes to the coefficient of \(\zeta\) only with a factor \(B_m/t\); when \(m\geq4\), multiplying that coefficient equation by \(t\) leaves order at least four. The other equations have the corresponding pole bounds. Thus the displayed inverse jets, involving no fourth germ coefficient, suffice.
+
+Solving these triangular equations yields
+\begin{align}
+ B_2&=-a_1t^2-3a_2ct^3+O(t^4),\notag\\
+ B_1&=t+2a_1a_2t^2+
+       \big[(6a_2^2-3b_2)c+(b_2-a_2^2)(b_1-a_1^2)\big]t^3+O(t^4),\notag\\
+ A_0&=a_2t+a_1(4a_2^2-3b_2)t^2+O(t^3).
+\end{align}
+The marked-point evaluations are consequently
+\begin{align}
+ Z_2(1,t)&=t+(2a_1a_2-a_1)t^2\notag\\
+ &\quad+\big[(6a_2^2-3b_2-3a_2+1)c
+       +(b_2-a_2^2)(b_1-a_1^2)\big]t^3+O(t^4),\\
+ Z_1(1,t)&=1+a_2t+
+          [a_1(4a_2^2-3b_2)+b_2-a_2^2]t^2+O(t^3).\notag
+\end{align}
+Set \(a_1=a_2=1/2\) and divide the first expression by the second as in~\eqref{eq-toric-crossratio-coordinate}. The quadratic term is \(-1/2\) and the cubic term is
+\[
+                       \frac9{16}-\frac54(b_1+b_2)+4b_1b_2,
+\]
+which proves~\eqref{eq-toric-cubic-general}. The pole argument also proves its independence from all higher jets.
+
+For completeness, the canonical coefficient follows directly from Proposition~\ref{prop-cap-coefficients}. Put \(A=(1+\lambda^2)/2\) at the positive boundary and \(1/2\) at each cusp. The quadratic coefficient is \(1/2\), and the cubic coefficient is
+\[
+ \frac{A+1/2+(A+6)/4}{4A+6}
+       =\frac{5\lambda^2+21}{16(\lambda^2+4)}
+       =\frac5{16}+\frac1{16(\lambda^2+4)}.
+\]
+Dividing the pointed disk coordinate by its derivative does not change these normalized coefficients. Substitute these two values into~\eqref{eq-toric-cubic-general}. The terms linear in the fractions cancel, leaving~\eqref{eq-toric-cubic-cap}.
+\end{proof}
+\section{Two isotopic cuts on a fixed surface}
+
+Let \(r(\lambda)\) be the conformal radius of the one-cap pant with boundary length \(2\pi\lambda\) and two cusps, capped at \(0\) in the normalization \(0,1,\infty\). The one-variable radius theorem and its three-puncture extremal disk give an increasing real-analytic bijection
+\begin{equation}
+                      r:(0,\infty)\longrightarrow(0,4)
+\end{equation}
+(Theorem~\ref{thm-radius-domain} and Example~\ref{ex-radius-slit}). Its inverse is therefore defined at every radius used below. Each full canonical cap has analytic boundary and an embedded coordinate extension to a strictly larger disk, avoiding the other markings; this is the collar enlargement in Lemma~\ref{lem-radius-collar}.
+
+\begin{lemma}[A common tensor with different sewn surfaces]\label{lem-toric-different-surfaces}
+There are a balanced pair of one-cap pants and an unbalanced pair, with the same tensor coefficient \(t_*\), whose labelled sewn four-punctured spheres are not isomorphic.
+\end{lemma}
+\paragraph{Idea of proof.} Equal radius products fix the tensor modulus but leave one length free. The canonical cubic coefficient detects this freedom. Analytic extension beyond the full-cap boundary then turns the local Taylor difference into a difference at an actual sewing phase, rather than only at a formal or infinitesimal parameter.
+\begin{proof}
+Put
+\begin{equation}
+       \rho=r(1)^2,\qquad b=r^{-1}\!\left(\frac{r(1)^2}{r(2)}\right).
+\end{equation}
+Since \(r(2)>r(1)>0\), one has \(0<b<1\). The pairs \((1,1)\) and \((2,b)\) have the same radius product \(\rho\). Let \(\Lambda_0\) and \(\Lambda_1\) denote their normalized four-point plumbing functions. Theorem~\ref{thm-toric-cubic} gives their cubic coefficients
+\[
+ c_0=\frac{11}{64}+\frac1{64\cdot25}=\frac{69}{400},\qquad
+ c_1=\frac{11}{64}+\frac1{64\cdot8(b^2+4)}
+                          <\frac{11}{64}+\frac1{2048}.
+\]
+In particular
+\begin{equation}
+                            c_0-c_1>\frac7{51200}>0.
+\end{equation}
+Thus \(\Lambda_0-\Lambda_1\) is not the zero holomorphic function.
+
+For each pair, choose embedded coordinate disks strictly larger than its full caps, still avoiding the other marked points. Lemma~\ref{lem-toric-analytic-coordinate} then supplies its plumbing family on a disk of parameter radius strictly greater than \(\rho\). The difference is holomorphic on a common disk containing the circle \(|t|=\rho\). It cannot vanish on that circle, by the identity theorem. Choose \(\zeta_*\in S^1\) with
+\[
+                 \Lambda_0(\rho\zeta_*)\ne\Lambda_1(\rho\zeta_*),
+ \qquad t_*=\rho\zeta_*.
+\]
+
+At \(|t|=\rho\) the plumbing equation identifies the two original full-cap boundary circles. Proposition~\ref{prop-toric-exact-plumbing} identifies the resulting surface with the actual toric sewing of the two bordered cores. The two labelled sewn surfaces have different normalized fourth coordinates and hence are not isomorphic. They nevertheless have the same tensor \(t_*\).
+\end{proof}
+
+\paragraph{Idea of proof.} The preceding lemma compares two sewn surfaces; the desired conclusion concerns two cuts of one surface. Choose the unequal-length surface and replace its seam by the unique hyperbolic geodesic in the same class. If the tensor were preserved, the radius theorem would reconstruct the equal-length surface, contradicting the different cross-ratios. This is where uniqueness in Mondello's canonical-core parametrization is used.
+\begin{proof}[Proof of Theorem~\ref{thm-toric-isotopy}]
+Let \(X\) be the unbalanced surface in Lemma~\ref{lem-toric-different-surfaces}, and let \(C\) be its seam. It is analytic by the extended plumbing collar and essential because each side contains two labelled punctures. Cutting along it recovers the two original bordered pants of lengths \(4\pi\) and \(2\pi b\). Their canonical caps recover the two normalized three-marked spheres, and their toric pairing recovers tensor \(t_*\). This uses the actual cut and its complete cap data.
+
+In the complete hyperbolic metric of \(X\), the essential class of \(C\) has a unique geodesic representative \(C_{\rm geo}\). It is simple and isotopic to \(C\): these are the standard geodesic and isotopy facts in \cite[Propositions~1.3,1.6,1.10]{FarbMargalit}. Cutting along it gives two geodesic pants with the same positive boundary length \(2\pi\lambda\). The seam gluing is an arclength isometry, hence a toric identification in their canonical pointed disk coordinates. The second cut therefore lies in the same torically compatible class.
+
+Suppose its normalized raw tensor also equalled \(t_*\). The two capped components are again the unique labelled three-pointed spheres, so the comparison of their tangent frames is unambiguous. The tensor norm would give
+\[
+                         r(\lambda)^2=|t_*|=r(1)^2.
+\]
+Strict monotonicity forces \(\lambda=1\), and the tensor phase is \(\zeta_*\). The two normalized pants and their pairing are then precisely the balanced data of Lemma~\ref{lem-toric-different-surfaces}. Cutting and regluing would identify \(X\) with that balanced labelled sphere, contradicting its different fourth coordinate.
+
+The equal-length construction is indeed the geodesic one. In signed distance and arclength coordinates at a geodesic boundary the metric is
+\[
+                          du^2+\cosh^2u\,ds^2.
+\]
+The arclength pairing joins these metrics smoothly across \(u=0\). The other ends are complete cusps. Uniqueness of complete hyperbolic uniformization identifies this metric with that of the sewn punctured surface. Thus the contradiction uses the complete-hyperbolic representative claimed in the theorem, and proves
+\[
+                  q(C_{\rm geo})\ne q(C)=t_*.
+\]
+\end{proof}
+
+{\raggedright
+\begin{thebibliography}{99}
+
+\bibitem{CostelloZwiebach}
+Kevin Costello and Barton Zwiebach.
+\newblock Hyperbolic string vertices.
+\newblock \emph{Journal of High Energy Physics}, 02:002, 2022.
+\newblock \href{https://doi.org/10.1007/JHEP02(2022)002}{doi:10.1007/JHEP02(2022)002}; \url{https://arxiv.org/abs/1909.00033v1}.
+
+\bibitem{ElEmamSagman}
+Christian El~Emam and Nathaniel Sagman.
+\newblock \emph{Holomorphic dependence for the {Beltrami} equation in {Sobolev} spaces}.
+\newblock arXiv:2410.06175v2, 2025.
+\newblock \url{https://arxiv.org/abs/2410.06175v2}.
+
+\bibitem{Erbin}
+Harold Erbin.
+\newblock \emph{A cubic closed string field theory}.
+\newblock arXiv:2611.14670v1, 2026.
+\newblock \url{https://arxiv.org/abs/2611.14670v1}.
+
+\bibitem{FarbMargalit}
+Benson Farb and Dan Margalit.
+\newblock \emph{A Primer on Mapping Class Groups}, volume~49 of \emph{Princeton Mathematical Series}.
+\newblock Princeton University Press, 2012.
+
+\bibitem{Firat2021}
+Atakan~Hilmi F{\i}rat.
+\newblock Hyperbolic three-string vertex.
+\newblock \emph{Journal of High Energy Physics}, 08:035, 2021.
+\newblock \href{https://doi.org/10.1007/JHEP08(2021)035}{doi:10.1007/JHEP08(2021)035}.
+
+\bibitem{Firat2023}
+Atakan~Hilmi F{\i}rat.
+\newblock Bootstrapping closed string field theory.
+\newblock \emph{Journal of High Energy Physics}, 05:186, 2023.
+\newblock \href{https://doi.org/10.1007/JHEP05(2023)186}{doi:10.1007/JHEP05(2023)186}; \url{https://arxiv.org/abs/2302.12843v2}.
+
+\bibitem{GhoshGupta}
+Spandan Ghosh and Subhojoy Gupta.
+\newblock Meromorphic projective structures: signed spaces, grafting and monodromy.
+\newblock \emph{Algebraic \& Geometric Topology}, 25(8):4787--4826, 2025.
+\newblock \href{https://doi.org/10.2140/agt.2025.25.4787}{doi:10.2140/agt.2025.25.4787}; \url{https://arxiv.org/abs/2311.14299}.
+
+\bibitem{Grauert}
+Hans Grauert.
+\newblock Ein Theorem der analytischen Garbentheorie und die Modulr\"aume komplexer Strukturen.
+\newblock \emph{Publications Math\'ematiques de l'IH\'ES}, 5:5--64, 1960.
+
+\bibitem{GrauertCorrection}
+Hans Grauert.
+\newblock Berichtigung.
+\newblock \emph{Publications Math\'ematiques de l'IH\'ES}, 16:35--36, 1963.
+
+\bibitem{Grothendieck67}
+Alexandre Grothendieck.
+\newblock \emph{Notes on conformal surgery and related questions}.
+\newblock Montpellier archive, cote~67, Fonds Grothendieck, Universit\'e de Montpellier.
+\newblock \url{https://grothendieck.umontpellier.fr/67.pdf}.
+
+\bibitem{HadaszJaskolski}
+Leszek Hadasz and Zbigniew Jask\'olski.
+\newblock Classical {Liouville} action on the sphere with three hyperbolic singularities.
+\newblock \emph{Nuclear Physics B}, 694:493--508, 2004.
+\newblock \href{https://doi.org/10.1016/j.nuclphysb.2004.03.012}{doi:10.1016/j.nuclphysb.2004.03.012}; \url{https://arxiv.org/abs/hep-th/0309267v1}.
+
+\bibitem{HuNorton}
+Xuntao Hu and Chaya Norton.
+\newblock \emph{General variational formulas for Abelian differentials}.
+\newblock arXiv:1706.05366v2, 2018.
+\newblock \url{https://arxiv.org/abs/1706.05366v2}.
+
+\bibitem{HubbardKoch}
+John~H. Hubbard and Sarah Koch.
+\newblock \emph{An analytic construction of the {Deligne--Mumford} compactification of the moduli space of curves}.
+\newblock arXiv:1301.0062v1, 2013.
+\newblock \url{https://arxiv.org/abs/1301.0062v1}.
+
+\bibitem{Kra}
+Irwin Kra.
+\newblock Horocyclic coordinates for {Riemann} surfaces and moduli spaces. {I}.
+\newblock \emph{Journal of the American Mathematical Society}, 3:499--578, 1990.
+
+\bibitem{Liu}
+Jinsong Liu.
+\newblock {Jenkins--Strebel} differentials with poles.
+\newblock \emph{Commentarii Mathematici Helvetici}, 83:211--240, 2008.
+\newblock \href{https://doi.org/10.4171/CMH/123}{doi:10.4171/CMH/123}.
+
+\bibitem{McMullen}
+Curtis~T. McMullen.
+\newblock \emph{Complex Dynamics and Renormalization}.
+\newblock Author's online book text.
+\newblock \url{https://abel.math.harvard.edu/~ctm/papers/home/text/papers/real/book.pdf}.
+
+\bibitem{Mondello}
+Gabriele Mondello.
+\newblock Riemann surfaces with boundary and natural triangulations of the {Teichm\"uller} space.
+\newblock \emph{Journal of the European Mathematical Society}, 13:635--684, 2011.
+\newblock \href{https://doi.org/10.4171/JEMS/263}{doi:10.4171/JEMS/263}.
+
+\bibitem{TIFR1963}
+M.~S. Narasimhan, R.~R. Simha, Raghavan Narasimhan, and C.~S. Seshadri.
+\newblock \emph{Riemann Surfaces}.
+\newblock Tata Institute of Fundamental Research, Bombay, 1963.
+\newblock \url{https://mathweb.tifr.res.in/Documents/Publications/Pamphlets/riemann.pdf}.
+
+\bibitem{Yamada}
+Akira Yamada.
+\newblock Precise variational formulas for abelian differentials.
+\newblock \emph{Kodai Mathematical Journal}, 3:114--143, 1980.
+\newblock \href{https://doi.org/10.2996/kmj/1138036124}{doi:10.2996/kmj/1138036124}.
+
+\end{thebibliography}
+}
+\end{document}

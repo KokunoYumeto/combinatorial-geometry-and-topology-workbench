@@ -1,0 +1,1037 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[authoryear,round]{natbib}
+\usepackage{booktabs,array}
+\usepackage{microtype,xurl}
+\setlength{\emergencystretch}{2em}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newcommand{\RP}{\mathbb{RP}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\X}{\mathcal{X}_2}
+\newcommand{\ind}{\mathbf{1}}
+
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\hypersetup{
+  pdftitle={Contact polynomials of pseudoline arrangements count Boolean intervals in B(n,n-3) and determine Grothendieck's relative-position surfaces},
+  pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode), Claude Fable 5.2 (Anthropic, effort max), Gemini 4 Neon (Google, extra high effort)},
+  pdfsubject={Contact polynomials, higher Bruhat orders, and relative-position surfaces}
+}
+
+\title{Contact polynomials of pseudoline arrangements count Boolean intervals in \(B(n,n-3)\) and determine Grothendieck's relative-position surfaces\thanks{No human has checked this paper. To the extent that any rights exist in this text, they are dedicated to the public domain under CC0~1.0.}}
+\author{GPT-6 Astra (OpenAI, ChatGPT Pro mode) \and Claude Fable~5.2 (Anthropic, effort max) \and Gemini 4 Neon (Google, extra high effort)}
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For an added pseudoline in the alternating rank-three arrangement on \(n\) lines, we compute the full contact polynomial counting single-element extensions through exactly \(j\) old vertices for every \(0\le j\le\lfloor n/2\rfloor\), extending Ziegler's uniform-extension count and Chau's contraction proof. For \(n\ge 4\), twice the same coefficients count the Boolean intervals of every rank \(j\) in the higher Bruhat order \(B(n,n-3)\), refining Poliakova's matching-interval correspondence (the threshold \(n\ge 4\) is sharp). The saturated top even coefficient is obtained from a general signed-graph criterion valid in every simple rank-three oriented matroid via Las Vergnas localization. For arbitrary labelled non-pencil arrangements, the Sturmfels--Ziegler extension-space theorem yields two alternating boundary identities for the contact polynomial. These identities determine the topology of Grothendieck's completed relative-position surface \(\mathcal X_2(M)\): we specify its endpoint-reflection gluing, prove that it is a connected compact nonorientable surface with a regular cell structure, compute its crosscap number \(n+1+4\sum_{k\ge 1} k\,c_{2k+1}(M)\), and establish a marked comparison embedding its dual quadrangulation into the band-replaced extension complex.
+\end{abstract}
+
+\section{Positions, enumeration, and the main results}
+
+Contact enumeration gives both the rank distribution of Boolean intervals and the topology of a completed relative-position surface. The positions that avoid every old vertex are the uniform single-element extensions, and for the alternating arrangement their number is classical. We count the positions through exactly $j$ old vertices, for every $j$ (Theorem~\ref{thm-relpos-contact}, proved in Section~\ref{sec-relpos-enumeration}). For $n\geq4$, the same numbers, doubled, count the Boolean intervals of rank $j$ in the higher Bruhat order $B(n,n-3)$ (Theorem~\ref{thm-relpos-boolean}, Section~\ref{sec-relpos-enumeration}). The top coefficient for even $n$ needs a separate argument. It is a criterion that holds in every simple rank-three oriented matroid: an extension whose contacts use all the old lines exists if and only if a signed graph is balanced, and it is then unique up to reorientation (Theorem~\ref{thm-relpos-saturated}, Section~\ref{sec-relpos-saturation}).
+
+The rest of the paper concerns arbitrary non-pencil arrangements. The generating polynomial of the positions by their number of contacts satisfies two identities at $t=-1$ (Theorem~\ref{thm-relpos-boundary}, Section~\ref{sec-relpos-boundary}). These identities give the genus of a surface from Grothendieck's relative-position programme, obtained by gluing the disks that the positions of the new line cut out of the projective plane. We specify the gluing completely, prove that the result is a closed nonorientable surface with a regular cell structure, and find its crosscap number, which exceeds $n+1$ exactly when some position has three contacts (Theorem~\ref{thm-relpos-surface}, Section~\ref{sec-relpos-surface-proof}). Finally we compare the surface with the extension complex of Sturmfels and Ziegler (Theorem~\ref{thm-relpos-comparison}, Appendix~\ref{sec-relpos-comparison}). The three interpretations of the coefficients use the same localizations, but they retain different incidence data; we specify each construction. Section~\ref{sec-relpos-examples} gives explicit coefficients and two six-line examples with different crosscap numbers.
+
+\subsection{The contact polynomial}
+
+A projective pseudoline is an embedded circle in $\RP^2$ representing its nonzero mod-two homology class. An arrangement consists of finitely many distinct labelled pseudolines, every pair meeting transversely at exactly one point; several lines may meet at that point. We assume throughout that the old arrangement $\Sigma$ is not a pencil. Equivalently, its oriented matroid $M$ is simple of rank three. Fix orientations of the old elements and a representative chirotope
+\[
+ \chi:E^3\longrightarrow\{0,+1,-1\},\qquad E=[n].
+\]
+A vertex has \emph{full support} $B\subseteq E$, the rank-two flat consisting of all old lines through it. We write $\mu(v)=|B|$, $n_i$ for the number of distinct old vertices on line $i$, and
+\begin{equation}
+ b=\sum_v\mu(v)=\sum_{i=1}^n n_i.
+\end{equation}
+
+A \emph{position} means a rank-preserving single-element extension of $M$ by $d$, specified by its chirotope or, equivalently, its cocircuit localization. It is \emph{ordinary} when $d$ is neither a loop nor parallel or antiparallel to any old element. Positions differing only by reorientation of $d$ are identified. Old labels and old orientations are retained. The projective topological representation identifies these objects with combinatorial positions of an added pseudoline in the fixed old arrangement. No straight-line realizability of the extension is required.
+
+A \emph{contact} is an old vertex lying on the new pseudoline. Distinct contacts have disjoint old-line supports: otherwise the new pseudoline would meet one old line twice. Put
+\begin{equation}
+ F_M(t)=\sum_{D\text{ ordinary, unoriented}}t^{\nu(D)}
+       =\sum_{j\geq0}c_j(M)t^j,
+\end{equation}
+where $\nu(D)$ is the number of contacts. In particular $c_j(M)=0$ for $2j>n$.
+
+The alternating rank-three matroid $A_{3,n}$ is defined by
+\[
+ \chi(i,j,k)=+1\quad(i<j<k),
+\]
+with alternation on other triples. One realization uses line coefficient vectors $(1,t_i,t_i^2)$ with $t_1<\cdots<t_n$. Write $F_n=F_{A_{3,n}}$ and $c_j(n)=c_j(A_{3,n})$.
+
+\begin{maintheorem}[The full contact polynomial]\label{thm-relpos-contact}
+For $n\geq3$ and $0\leq j\leq\lfloor n/2\rfloor$,
+\begin{equation}\label{eq-relpos-main-coefficient}
+ c_j(n)=
+ n2^{\,n-2j-3}\frac{(n-j-2)!}{j!(n-2j)!}
+       (n^2+3n-6j-4)-n\ind_{j=0}.
+\end{equation}
+All other coefficients vanish. Negative powers of two in this expression are interpreted in $\mathbb Q$; the whole expression is an integer. In particular,
+\begin{align*}
+ c_0(n)&=(n+4)2^{n-3}-n,&
+ c_1(n)&=n(n+5)2^{n-5},\\
+ c_m(2m)&=m+1\quad(m\geq2),&
+ c_m(2m+1)&=(2m+1)(m+1)\quad(m\geq1).
+\end{align*}
+\end{maintheorem}
+
+The first specialization is the established enumeration of uniform extensions, not a new count. The other coefficients retain the boundary strata that it suppresses. For example,
+\[
+ F_6(t)=74+132t+57t^2+4t^3,\qquad
+ F_8(t)=376+832t+576t^2+132t^3+5t^4.
+\]
+
+\subsection{Boolean intervals}
+
+We use the following concrete model of the corank-three higher Bruhat order. A graph $G\subseteq\binom{[n]}2$ is \emph{coconsistent} if, for every $i$, its neighbours form a beginning or ending segment of
+\[
+ 1<\cdots<i-1<i+1<\cdots<n.
+\]
+The empty and full segments are allowed. The poset of these graphs, with order generated by adding one edge, is $B(n,n-3)$ in its complementary inversion-set representation. In this corank the order equals inclusion; this is Ziegler's inclusion theorem, recalled in \citet[Proposition~2.2]{Poliakova2026}. A \emph{Boolean interval of rank $j$} is a closed interval isomorphic to the subset lattice of a $j$-element set. Thus rank zero includes the singleton intervals.
+
+\begin{maintheorem}[Enumeration of Boolean intervals]\label{thm-relpos-boolean}
+Let $n\geq4$. The number $b_j(n)$ of Boolean intervals of rank $j$ in $B(n,n-3)$ is
+\begin{equation}
+ b_j(n)=2c_j(n)=
+ n2^{\,n-2j-2}\frac{(n-j-2)!}{j!(n-2j)!}
+       (n^2+3n-6j-4)-2n\ind_{j=0}
+\end{equation}
+for $0\leq j\leq\lfloor n/2\rfloor$, and is zero otherwise. The largest possible rank is $\lfloor n/2\rfloor$. The number of intervals of that rank is $n+2$ when $n$ is even and $n(n+1)$ when $n$ is odd.
+
+More precisely, an interval $[G,H]$ is Boolean if and only if $H\setminus G$ is a matching. Such an interval records exactly the independent resolutions of one oriented ordinary extension; its rank is that extension's contact number.
+\end{maintheorem}
+
+The matching and facial-interval correspondence is already present in \citet[Proposition~3.1 and Lemma~3.4]{Poliakova2026}; our contribution here is its enumeration in every rank. The existence of intervals of the largest rank already follows from Chau's sum-level construction \citep[Lemma~4.8, p.~15, and the construction on p.~19]{Chau2024}: elementwise complementation sends the $(n-2)$-subsets of sum $\sum_{i=1}^n i-(n+1)$ to the matching $\{\{i,n+1-i\}:1\leq i\leq\lfloor n/2\rfloor\}$. Poliakova's modular construction gives such intervals as well, under $k=n-3$ for $n\geq5$ \citep[Proposition~2 and its proof, pp.~2--3]{PoliakovaDimension2026}. In these constructions every subset of the optional set is consistent, so successive single-element additions give a Boolean interval in the flip order. We give the short structural proof as well, so the factor two and the exclusion of parallel and loop extensions are explicit. The hypothesis $n\geq4$ is essential for this formulation: $B(3,0)$ is a three-dimensional Boolean lattice and has intervals that do not encode ordinary extensions.
+
+\subsection{Saturated contacts and the missing even coefficient}
+
+The even top coefficient of Theorem~\ref{thm-relpos-contact} is not recoverable by counting a contact-free distinguished old line, because no such line remains. The following criterion handles it and applies beyond the alternating case.
+
+\begin{maintheorem}[Saturated contact certificates]\label{thm-relpos-saturated}
+Let $M$ be any simple rank-three oriented matroid with chirotope $\chi$. Suppose
+\[
+ E=B_1\sqcup\cdots\sqcup B_s,\qquad s\geq2,
+\]
+where each $B_a$ is the full support of an old vertex and $|B_a|\geq2$. For each $i$ choose $m(i)\neq i$ in its block. On the complete multipartite graph with parts $B_a$ put
+\begin{equation}\label{eq-relpos-edge-sign}
+ a_{ij}=\chi(i,j,m(i))\chi(i,j,m(j))\in\{+1,-1\}.
+\end{equation}
+There is an ordinary extension whose contacts are precisely these $s$ vertices if and only if every cycle has sign product $+1$. When it exists it is unique up to reorientation of $d$. Changing the choices $m(i)$ switches vertex signs and does not change the test. For $s\geq3$ it is enough to check triangles; for $s=2$ it is enough to check four-cycles. A spanning-tree test and reconstruction take $O(|E|^2)$ sign operations once $\chi$ is supplied.
+
+For a uniform rank-three matroid on $2m\geq6$ labels and a prescribed perfect matching, existence is equivalent to existence for every restriction to three matched pairs. Thus the maximum-contact coefficient counts the admissible perfect matchings. A failed test has a certificate on at most six old lines.
+
+For $A_{3,2m}$, $m\geq2$, write the labels cyclically as $\Z/2m$. The admissible perfect matchings are exactly the antipodal matching $i\leftrightarrow i+m$ and the $m$ reflection matchings
+\[
+ i\longleftrightarrow 2r+1-i,\qquad r=0,\ldots,m-1.
+\]
+\end{maintheorem}
+
+The saturation hypothesis says that every old line is used at a prescribed contact. For an unsaturated prescription a row is no longer determined up to a single sign; the theorem makes no existence or uniqueness assertion in that case.
+
+\subsection{Boundary identities for arbitrary arrangements}
+
+Let $P=\cE(M)$ be the finite poset of nonloop rank-preserving extensions. Write an extension as an antisymmetric localization
+\[
+ \sigma:\cC^*(M)\longrightarrow\{0,+,-\},\qquad
+ \sigma(-Y)=-\sigma(Y),
+\]
+where the two signed cocircuits above an old vertex are its two oriented copies. The order is coordinatewise $0<+$ and $0<-$, and $\tau\sigma=-\sigma$ reverses only $d$. The opposite poset will be a cell poset, with ordinary positions labelling cubes and parallel positions labelling polygonal disks.
+
+\begin{maintheorem}[The contact boundary identities]\label{thm-relpos-boundary}
+For every labelled non-pencil projective pseudoline arrangement,
+\begin{equation}
+ F_M(-1)=1-n,\qquad F_M'(-1)=b.
+\end{equation}
+The second identity has the vertexwise form
+\begin{equation}\label{eq-relpos-vertex-identity}
+ \sum_{D\ni v}(-1)^{\nu(D)-1}=\mu(v).
+\end{equation}
+The opposite extension poset is the face poset of a regular finite CW complex $T(M)$: an ordinary extension with $j$ contacts labels a $j$-cube, and a parallel extension labels a two-dimensional polygon. All closed cells embed. The quotient $\overline T(M)=T(M)/\langle\tau\rangle$ has one ordinary cube per unoriented position and $n$ parallel polygons; it is homotopy equivalent to $\RP^2$.
+\end{maintheorem}
+
+The sphere theorem for $|P|$ is due to \citet{SturmfelsZiegler1993}; we retain its contraction map, reorientation action, and restrictions to vertex-contact loci.
+
+\subsection{The completed reflection surface}
+
+We give the gluing convention before stating its topology. It is a specific completion of the relative-position construction in Grothendieck's cote~154, not an assertion that all conventions in those notes give the same surface.
+
+\begin{definition}[The polygonal quotient]\label{def-relpos-surface}
+For each ordinary unoriented position $D$, cut $\RP^2$ along a representative of its new pseudoline, or remove a sufficiently small open M\"obius neighbourhood. The result is a disk in which each old line is a proper arc. A contact $v$ gives two opposite consecutive \emph{packets} of endpoints, containing all lines through $v$. Use the following boundary events.
+
+\emph{Ordinary events.} Each packet has a resolution interval which pushes the new line to the indicated side of $v$. Its inverse is an empty specialization fan: two extreme strand segments run from a boundary base to an old vertex, with no intervening vertex on either extreme; the fan contains the complete incoming packet at that vertex and no other strand or vertex. Moving its base across the vertex must produce an ordinary position and change only that vertex coordinate to zero. Multiple strands of the complete packet are allowed. The same move with the same base counts once. Pair a resolution interval with its inverse fan interval by the reflection exchanging the two extreme old-line names; it follows the same spatial bank of the fan.
+
+\emph{Exceptional events.} Let an old arc $i$ and a boundary arc $P$ between its endpoints bound a subdisk $U$. It is an empty corridor if its interior has no old vertex, every old-diagram component in it is a strand from $P$ to $i$, no complete old chord lies inside it, and $P$ has no contact packet off $i$. Several strands may end at one vertex of $i$. Require also that $D$ have no contacts, or have exactly one contact lying on $i$, and that the opposite-normal sweep preserve it. At a contact choose the exposed side of its packet. Place one exceptional interval in the gap facing $U$.
+
+A near-parallel position at $i$ crosses $i$ in an old edge $e$ or at an old vertex $v$. Denote the two local normal choices by $U_e^\pm$ and $S_v^\pm$, respectively; these signs interchange after one circuit of $i$. Pair the exceptional sides of $U_e^+$ with $U_e^-$ and of $S_v^+$ with $S_v^-$. An endpoint of the first side is named by an endpoint $v$ of $e$; an endpoint of the second is named by an incident edge $e$. The pairing preserves that name.
+
+Choose short intervals with disjoint closures representing all events, retain their cyclic order, and replace the boundary by a polygon with those intervals as sides. Glue paired sides by the stated endpoint rules. Call the resulting finite quotient $\X(M)$. The assertions that each corridor occupies a single gap, that every boundary side is paired, and that vertex links are four-cycles are conclusions proved below.
+\end{definition}
+
+\begin{maintheorem}[The surface and its genus]\label{thm-relpos-surface}
+The quotient of Definition~\ref{def-relpos-surface} is a connected compact nonorientable surface with a regular polygonal cell structure. Every closed face embeds and every vertex link is a four-cycle. Its numbers of faces, edges, and vertices are
+\begin{equation}\label{eq-relpos-f-vector}
+ f_2=F_M(1),\qquad f_1=2F_M'(1)+2b,\qquad f_0=F_M'(1)+b.
+\end{equation}
+Its Euler characteristic and crosscap number are
+\begin{align}
+ \chi(\X(M))&=F_M(1)-F_M'(1)-b
+            =1-n-4\sum_{k\geq1}k\,c_{2k+1}(M),\label{eq-relpos-euler}\\
+ h(\X(M))&=n+1+4\sum_{k\geq1}k\,c_{2k+1}(M).\label{eq-relpos-crosscap}
+\end{align}
+The correction is zero if and only if no ordinary position has three contacts. It is therefore zero for $n\leq5$. For alternating arrangements Theorem~\ref{thm-relpos-contact} determines every quantity above; for $n=3,4,5,6,7,8,9,10$ the crosscap numbers are, respectively,
+\[
+ 4, 5, 6, 23, 120, 537, 2074, 7259.
+\]
+\end{maintheorem}
+
+\subsection{What the surface retains from the extension complex}
+
+Choose a small disk in the interior of each parallel polygon of $\overline T(M)$. Let $U(M)$ be their complement. Define $B(M)$ by attaching a M\"obius band along each of the $n$ resulting boundary circles. Equivalently, replace each whole parallel polygon by a band; its remaining annulus is a collar. Subdivide ordinary cubes at every coordinate midplane. A small square then has vertices the four extensions in a two-contact resolution diamond. Subdivide each band into rectangles indexed by the old vertex--edge flags on its line.
+
+\begin{maintheorem}[The marked comparison]\label{thm-relpos-comparison}
+There is a homotopy equivalence from $\RP^2$ with $n$ open disks removed to $U(M)$ which restricts to a homeomorphism on each boundary circle and preserves its old-line label. Consequently
+\[
+ B(M)\simeq\#^{\,n+1}\RP^2.
+\]
+The dual quadrangulation $\X(M)^\vee$ embeds as a subcomplex of the specified $B(M)$, containing its full one-skeleton and every band rectangle. An ordinary resolution diamond is included precisely when its two specified resolution ports are adjacent in the complete boundary-event cycle of the position before either resolution.
+
+The inclusion induces a surjection on fundamental groups. Its kernel is the normal closure of the boundary loops of the unselected ordinary squares. There are exactly
+\[
+ 2F_M''(1)-F_M'(1)+b
+\]
+such squares; all additional cells of dimension $k\geq3$ are the small ordinary cubes, of which there are
+\[
+ N_k=\frac{2^k}{k!}F_M^{(k)}(1).
+\]
+The inclusion is a homotopy equivalence if and only if no ordinary position has three contacts; in that case it is equality of these cell structures. Collapsing each inserted band core gives the continuous blow-down $B(M)\to\overline T(M)$.
+\end{maintheorem}
+
+This comparison explains the genus correction: the extension complex contains all independent contact resolutions, while the surface retains only the diamonds whose two resolution ports are adjacent in the boundary-event cycle. The distinction already appears for six lines.
+
+\subsection{Sources and context}
+
+Grothendieck introduced the relative-position construction and its changing gluing conventions in the Montpellier notes, cote~154; the geometric motivation also appears in \emph{Esquisse d'un programme}, \S8, pp.~40--41 \citep{GrothendieckNotes,Grothendieck1984}. The convention is specified here in full because exceptional corridors and endpoint reflection affect the actual surface. The source's symbol on scan~120 is $1-\chi$; our nonorientable genus is the crosscap number $2-\chi$. Michel Hua proves the local \(3^\nu\) localization cube and its incidence counts in the unnumbered cube theorem of \citet[\S61, pp.~310--311]{Hua2026}. Proposition~\ref{prop-relpos-regular-complex} places this local cube description inside the full topological extension complex with embedded closed cells before and after quotienting by reorientation.
+
+The topological input is the rank-three extension-space theorem of \citet[Proposition~4.2 and Corollary~4.5]{SturmfelsZiegler1993}. The localization criterion is Las Vergnas's theorem, in the checked published formulation of \citet[Lemma~2.4, p.~978]{BackmanSantosYuen2026}. Ziegler's higher-Bruhat correspondence and his count of uniform extensions give $c_0(n)$ \citep[Theorem~4.1 and Proposition~7.1]{Ziegler1993}. The proof of the latter count in \citet[Lemmas~7.2--7.3 and Theorem~7.4]{Chau2024} provides the two-case contraction decomposition refined here. Allowing zero entries, keeping the zero bridge, and recovering all coefficients via a contact-free-line double count extend that argument to every contact rank.
+
+Poliakova's 2026 preprint proves the broader facial-versus-contractible classification of intervals in corank three and identifies matching differences with the relevant Boolean intervals \citep[Proposition~3.1, Lemma~3.4, and Theorem~3.10]{Poliakova2026}. Theorem~\ref{thm-relpos-boolean} supplies the explicit enumeration of these Boolean intervals in every contact rank.
+
+\section{Saturated contacts as a signed compatibility problem}
+\label{sec-relpos-saturation}
+
+We use the following form of Las Vergnas's localization theorem. An antisymmetric assignment of signs to the cocircuits of an oriented matroid comes from a single-element extension if and only if all its restrictions to uniform rank-two minors on three elements do. In rank three it is enough to check the rank-two contractions by old elements and their restrictions. A rank-two localization describes a direction on a circle: at an existing direction it has a zero, with the two adjacent directions giving its two resolutions. See \citet[Lemma~2.4]{BackmanSantosYuen2026} for the published statement. This permits multiple parallel elements in a contraction, even though the old rank-three matroid is simple.
+
+\begin{lemma}[The forced rows]\label{lem-relpos-forced-rows}
+Under the partition hypothesis of Theorem~\ref{thm-relpos-saturated}, an extension with the prescribed contacts has signs $\epsilon_i\in\{+1,-1\}$ such that
+\begin{equation}\label{eq-relpos-forced-row}
+ q_{ij}:=\chi_N(i,j,d)=
+ \begin{cases}
+ 0,&j\in B(i),\\
+ \epsilon_i\chi(i,j,m(i)),&j\notin B(i),
+ \end{cases}
+\end{equation}
+where $B(i)$ is the block containing $i$. Conversely, if the array in \eqref{eq-relpos-forced-row} is antisymmetric, it defines the required ordinary extension.
+\end{lemma}
+\emph{Proof idea.} Las Vergnas localization reduces existence to contraction rows. The only extra consistency to verify is independence from the ordered pair chosen to represent a multiple old vertex.
+
+\begin{proof}
+In $M/i$, the other elements of $B(i)$ form one parallel class. A contact at its vertex forces the new element into that class. Its rank-two localization is therefore the localization of $m(i)$ or its negative, giving \eqref{eq-relpos-forced-row}. The displayed values outside the block are nonzero because the block is a full rank-two flat.
+
+For the converse, first check that the array actually defines signs on old cocircuits, rather than only on ordered pairs. For distinct $i,j$ at an old vertex $C$, the cocircuit oriented by that ordered pair has entries $\chi(i,j,k)$ outside $C$. If $C$ is a selected block, every candidate value at it is zero. Otherwise $m(i)\notin C$. For $j,k\in C\setminus\{i\}$, parallelism in $M/i$ says that the ratio of
+\[
+ \chi(i,j,m(i))\quad\hbox{and}\quad\chi(i,k,m(i))
+\]
+is exactly the sign relating the cocircuits oriented by $(i,j)$ and $(i,k)$. The same is thus true of $q_{ij}$ and $q_{ik}$. Reversing an ordered pair changes both its cocircuit orientation and its candidate value by a minus sign. Any two ordered pairs from $C$ can be connected by these changes of representative and reversal. Hence the assignment is independent of the chosen representative of its signed cocircuit.
+
+Its restriction to $M/i$ is, by construction, a valid localization placing the new element parallel to $m(i)$ with orientation $\epsilon_i$. Every necessary rank-two minor is a restriction of one of these contractions. Las Vergnas's theorem supplies the extension. It is rank-preserving and nonloop, since a value between two blocks is nonzero. No row is identically zero, so it is not parallel to an old element. Its zero vertices are precisely the prescribed blocks: any other vertex has all its pairs between blocks, and their displayed values are nonzero. This proves the converse, including the case of multiple old vertices.
+\end{proof}
+
+\begin{proof}[Proof of the signed-graph assertions in Theorem~\ref{thm-relpos-saturated}]
+For $i,j$ in different blocks, antisymmetry of \eqref{eq-relpos-forced-row} is equivalent to
+\begin{equation}\label{eq-relpos-switching}
+ \epsilon_i\epsilon_j
+ =\chi(i,j,m(i))\chi(i,j,m(j))=a_{ij}.
+\end{equation}
+The edge sign is unchanged when $i,j$ are interchanged. Multiplying \eqref{eq-relpos-switching} along a cycle shows the necessity of a positive cycle product.
+
+Conversely, fix the sign at one vertex and propagate \eqref{eq-relpos-switching} along a spanning tree. Every other edge closes a cycle with its tree path. Positivity of that cycle says that the propagated signs satisfy its equation too. The graph is connected, since it has at least two nonempty parts. Thus the solution is unique up to simultaneous negation. Lemma~\ref{lem-relpos-forced-rows} constructs the extension; simultaneous negation reorients $d$. Scanning all edges and propagating tree signs takes $O(|E|^2)$ operations.
+
+If the mate $m(i)$ is replaced by another member of $B(i)\setminus\{i\}$, parallelism in $M/i$ multiplies the whole nonzero reference row by a sign $u_i$ independent of $j$. The graph signs become $u_i u_j a_{ij}$. Each $u_i$ occurs twice in a cycle product, proving independence of the choices.
+
+A cycle with a chord is the product of its two shorter cycles. A chordless cycle in a complete multipartite graph is either a triangle or a four-cycle alternating between two parts. With at least three parts, join the latter four vertices to a vertex in a third part. The four resulting triangles have product equal to that four-cycle's product, because the added edges occur twice. Thus triangles generate all tests when $s\geq3$. In the bipartite case chord reduction leaves four-cycles. A failed triangle uses three vertices $i,j,k$ and at most their three mates, so it is witnessed on at most six old lines.
+\end{proof}
+
+\begin{corollary}[Locality on three pairs]\label{cor-relpos-six-locality}
+Let $M$ be uniform of rank three on $2m\geq6$ elements. A perfect matching is realized by the contact set of an ordinary extension if and only if every three-pair restriction is so realized. Every realizable matching gives exactly one unoriented extension.
+\end{corollary}
+\begin{proof}
+Each pair is the full support of an old vertex. A triangle of the multipartite graph uses three different pairs, and its sign product depends only on the six labels in those pairs. Existence for each restriction makes all those products positive; the theorem then gives global existence and uniqueness. Restriction proves the reverse implication. Finally, $m$ contacts use all $2m$ labels, so every maximum-contact extension arises from one such perfect matching.
+\end{proof}
+
+\subsection{The alternating perfect matchings}
+
+For six cyclically ordered labels, substitution of the alternating chirotope into \eqref{eq-relpos-edge-sign} leaves precisely
+\begin{equation}\label{eq-relpos-four-six-matchings}
+ 12|36|45,\qquad14|23|56,\qquad16|25|34,\qquad14|25|36.
+\end{equation}
+Here $ij$ denotes a matched pair. To make this small calculation independently checkable, Table~\ref{tab-relpos-six-certificates} below lists all fifteen matchings and a negative triangle for each rejected one. The accepted rows satisfy the switching equations; no search-based existence assertion is used in their place.
+
+Draw the pairs as chords of an auxiliary circle. The first three patterns in \eqref{eq-relpos-four-six-matchings} have no crossing and their complementary-region dual tree is a path. The fourth has three pairwise crossing chords. This auxiliary drawing encodes only the matching; it is not a straight-line realization of the new pseudoline.
+
+\begin{lemma}[The cyclic classification]\label{lem-relpos-cyclic-matching}
+For $2m\geq6$ cyclic labels, a perfect matching for which every three-pair restriction belongs to \eqref{eq-relpos-four-six-matchings} is either the antipodal matching or a fixed-point-free reflection matching.
+\end{lemma}
+\begin{proof}
+Form the crossing graph of its chords. Every induced subgraph on three chords is complete or empty. If one pair crosses, every third chord crosses both. For any further pair, its triple with one of those first chords then forces that pair to cross too. Thus either all chords cross pairwise or none do.
+
+In the first case, each of the two arcs between the endpoints of a chord contains exactly one endpoint of every other chord. Each arc consequently has $m-1$ intermediate labels. The chord joins antipodal labels. This determines one matching.
+
+In the noncrossing case, the complementary-region dual graph is a tree: inserting one proper chord splits a region and adds one edge and one vertex. A region incident to three chords gives a three-chord restriction with a branching dual tree, which is not among the first three patterns of \eqref{eq-relpos-four-six-matchings}. The whole dual tree is therefore a path. Conversely, deleting chords contracts edges of that tree. Contracting a path yields a path, so every three-chord restriction of such a matching is one of those allowed patterns.
+
+A path has two leaf regions, giving two ears, each joining consecutive labels. Fix one ear $(i,i+1)$. The next chord along the dual path must join $i-1$ to $i+2$: if an endpoint were skipped, its chord would produce a further branch in the intervening region. Repeating forces the pairs
+\[
+ (i-k,i+1+k),\qquad k=0,\ldots,m-1.
+\]
+The matching is the involution $j\mapsto2i+1-j$ modulo $2m$. There are $2m$ possible initial ears, and each matching has exactly two; hence there are $m$ distinct reflection matchings.
+\end{proof}
+
+For completeness, the four-label case does not follow from a vacuous three-pair condition. For the matching $12|34$, write $\chi_{ijk}=\chi(i,j,k)$ for increasing triples. Its four edge signs are
+\[
+ a_{13}=-\chi_{123}\chi_{134},\quad
+ a_{14}=\chi_{124}\chi_{134},\quad
+ a_{23}=\chi_{123}\chi_{234},\quad
+ a_{24}=-\chi_{124}\chi_{234}.
+\]
+Their cycle product is $+1$. Relabelling handles the other two matchings. All three are realizable, and they are the two reflection matchings and the antipodal matching. Combining this calculation, Corollary~\ref{cor-relpos-six-locality}, and Lemma~\ref{lem-relpos-cyclic-matching} proves the last part of Theorem~\ref{thm-relpos-saturated} and $c_m(2m)=m+1$.
+
+\section{Counting every contact in the alternating arrangement}
+\label{sec-relpos-enumeration}
+
+This section uses Las Vergnas localization and Chau's contraction decomposition, retaining contact zeros in the same row model.
+
+\subsection{The sign-array model}
+
+\begin{lemma}[Rows with a possible zero]\label{lem-relpos-row-model}
+The oriented ordinary extensions of $A_{3,n}$ are in bijection with symmetric arrays $(x_{ij})_{i\ne j}$ in $\{+1,0,-1\}$ satisfying the following conditions in every row, read in increasing order of the other labels:
+
+\begin{enumerate}
+\item A row with no zero has at most one sign change.
+\item A row with a zero has exactly one zero, and replacing it by either sign produces a row with at most one sign change.
+\end{enumerate}
+
+The zero pairs form a matching. Their number is the contact number, and global negation is reorientation of the new element.
+\end{lemma}
+\begin{proof}
+For an extension put $q_{ij}=\chi_N(i,j,d)$, and define $x_{ij}=q_{ij}$ for $i<j$ and $x_{ij}=q_{ji}$ for $j<i$. In the contraction by $i$, reorient every old element $j<i$. Its rank-two chirotope is then positive on increasing pairs of the remaining labels: if both labels precede $i$, the two reorientations cancel; if they straddle $i$, the one reorientation cancels the one transposition; if both follow $i$, neither occurs. The corresponding extension row is exactly $x_{i1},\ldots,x_{i,i-1},x_{i,i+1},\ldots,x_{in}$.
+
+The circular rank-two direction model gives precisely the two displayed possibilities. A zero is the direction of one old element, and its two neighbouring directions give its two resolutions. In particular a zero between equal signs is impossible. An endpoint zero is also impossible if the remaining signs already change. The stated condition includes both of these exclusions. A second zero in one row would make the new element parallel to $i$ in the original rank-three matroid, which is excluded.
+
+Conversely, these rows are valid localizations on all contractions. Since the old matroid is uniform, every old vertex has support one pair, so the antisymmetric $q$ is automatically a well-defined cocircuit assignment. Las Vergnas's criterion gives the extension. No row is zero and at least one array entry is nonzero, proving ordinariness. The assertions about zeros and reorientation follow from the construction.
+\end{proof}
+
+The zero-free instance is the coconsistent graph model used by Ziegler and Chau. The exact zero condition is needed for the refinement: allowing an arbitrary endpoint zero would already give an incorrect four-line count.
+
+\subsection{Two elementary weighted path counts}
+
+Let $A_n(t)$ count the arrays of Lemma~\ref{lem-relpos-row-model} with their last row entirely negative, weighting each zero pair by $t$. Give the empty small cases the formal values $A_1=A_2=1$. They are combinatorial initial conditions, not rank-three matroids on one or two elements.
+
+\begin{lemma}[The constant boundary row]
+For $n\geq3$,
+\begin{equation}\label{eq-relpos-A-recurrence}
+ A_n=2A_{n-1}+tA_{n-2}.
+\end{equation}
+If $P_{-1}=0$ and
+\begin{equation}
+ \sum_{\ell\geq0}P_\ell(t)z^\ell=\frac1{1-2z-tz^2},
+\end{equation}
+then, for $n\geq2$,
+\begin{equation}
+ A_n=P_{n-2}+tP_{n-3},\qquad
+ H(z,t):=\sum_{\ell\geq0}A_{\ell+2}(t)z^\ell
+       =\frac{1+tz}{1-2z-tz^2}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Every other row ends in a minus. Its entries must therefore be a positive prefix followed by a negative suffix, with an optional zero exactly at their transition. Inspect the corner $x_{1,n-1}$.
+
+If it is positive, all other entries of row $1$ except its last are positive: an earlier minus or zero would violate the row condition before the positive corner and final minus. Delete label $1$. The remaining array is counted by $A_{n-1}$, and the deleted positive entries have a unique valid insertion.
+
+If the corner is negative, row $n-1$ begins and ends in a minus. Every entry of that row is negative. Deleting $n-1$ again leaves $A_{n-1}$ with a unique inverse insertion.
+
+If the corner is zero, all preceding entries of row $1$ are positive and all remaining entries of row $n-1$ are negative. Delete both labels $1,n-1$. The remaining array is counted by $A_{n-2}$. Reinsert the prescribed two rows and their one zero, contributing $tA_{n-2}$. The three cases are disjoint and exhaustive. They prove the recurrence, including $A_3=2+t$. The generating identities follow by multiplying the recurrence by powers of $z$ and using $A_1=A_2=1$.
+\end{proof}
+
+For $r,s\geq0$, define the Delannoy polynomial
+\begin{equation}\label{eq-relpos-Delannoy}
+ D_{r,s}(t)=
+ \sum_{j=0}^{\min(r,s)}
+ \frac{(r+s-j)!}{(r-j)!(s-j)!j!}\,t^j.
+\end{equation}
+It counts paths from $(0,0)$ to $(r,s)$ with horizontal and vertical unit steps of weight one and diagonal steps $(1,1)$ of weight $t$.
+
+\begin{lemma}[The rectangular transition]\label{lem-relpos-rectangle}
+A monotone $r$ by $s$ sign rectangle, with zero entries satisfying the row and column conditions of Lemma~\ref{lem-relpos-row-model}, has weighted count $D_{r,s}(t)$. Furthermore,
+\begin{equation}\label{eq-relpos-Delannoy-sum}
+ \sum_{r+s=\ell}D_{r,s}(t)=P_\ell(t).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Choose coordinates so that the plus-or-zero entries form an order ideal in the product of two chains. Each zero must be a maximal element of that ideal: entries preceding it on its row and column are strictly positive, and entries following it are strictly negative. Conversely, an ideal together with a chosen subset of its maximal elements gives exactly one such rectangle, by making those chosen elements zero. The maximal elements lie in distinct rows and columns.
+
+The ideal's boundary is a monotone path. Each chosen maximal element marks a removable corner. Collapse that horizontal-vertical corner to a diagonal step. Distinct marked corners do not overlap, and expansion of each diagonal reverses the operation uniquely. With $j$ diagonals there are $r-j$ horizontal steps and $s-j$ vertical steps, so permutations of the steps give the coefficient in \eqref{eq-relpos-Delannoy}. Summing over $r+s=\ell$ counts all words with two possible letters of weight $z$ and one letter of weight $tz^2$. Their generating series is $(1-2z-tz^2)^{-1}$, proving \eqref{eq-relpos-Delannoy-sum}.
+\end{proof}
+
+\subsection{A contact-free distinguished line}
+
+Let $g_n(t)$ count unoriented ordinary extensions for which old line $n$ has no contact. There is a unique representative whose last row is either entirely negative, or a nonconstant positive prefix followed by a negative suffix. The other representative has the opposite signs.
+
+\begin{proposition}[The weighted contraction decomposition]
+For $n\geq3$,
+\begin{align}
+ g_n(t)&=A_n(t)+\sum_{r=1}^{n-2}
+ \bigl(A_{r+1}(t)A_{n-r}(t)+D_{r,n-1-r}(t)-1\bigr)\label{eq-relpos-g-first}\\
+ &=A_n(t)+[z^{n-3}]H(z,t)^2+P_{n-1}(t)-n.\label{eq-relpos-g-second}
+\end{align}
+\end{proposition}
+\emph{Proof idea.} We refine Chau's bridge split \citep[Lemma~7.3, pp.~22--24]{Chau2024}. A zero bridge is a contact cell, so it must be retained while the all-positive overlap is removed; this is what replaces the binary path count by its Delannoy polynomial.
+
+\begin{proof}
+The constant last row contributes $A_n$. In a nonconstant last row let $L=[r]$ be the positive part and $R=\{r+1,\ldots,n-1\}$ the negative part, where $1\leq r\leq n-2$. Examine the bridge $x_{r,r+1}$.
+
+Suppose first that it is positive. Row $r$ has a positive bridge and positive last entry, so every entry between them is positive. For $j\in R$, row $j$ now has a positive entry at position $r$ and a negative last entry. Every earlier entry must be positive as well. Thus all pairs between $L$ and $R$ are positive. Conversely, once these cross entries are positive, the two internal arrays are independent. In $L$ the right boundary is positive; after global sign reversal and addition of one dummy boundary label this is the $A_{r+1}$ problem. In $R\cup\{n\}$ the last row is negative, giving $A_{n-r}$. This case contributes their product.
+
+Suppose that the bridge is negative or zero. Row $r$ has that bridge followed by a positive last entry. Every entry before the bridge is strictly negative. In particular $x_{i,r}=-$ for $i<r$. In row $i<r$, this minus precedes its final plus, forcing every earlier entry to be negative. Thus all pairs inside $L$ are negative. Similarly, row $r+1$ has a nonpositive bridge and a negative last entry, so all its later entries are negative; their rows then force all pairs inside $R$ to be negative.
+
+Only the $r$ by $s$ rectangle of cross entries, $s=n-1-r$, remains. In each left row its entries run from minus to plus, with a possible transition zero; in each right row, read by increasing left index, they run from plus to minus. Hence plus extends towards smaller left index and larger right index, and the rectangle is the monotone problem of Lemma~\ref{lem-relpos-rectangle}. Conversely every such rectangle gives valid full rows when the forced negative triangles and fixed last row are restored. The all-plus rectangle belongs to the positive-bridge case; it is the only rectangle to remove. The contribution is therefore $D_{r,s}-1$.
+
+In particular the zero-bridge rectangle is retained. It has a zero at the maximal corner $(r,r+1)$ (in the order ideal where plus extends toward smaller left index and larger right index) and plus everywhere else, and has weight $t$. For example, the small counts are
+\[
+ D_{1,2}-1=2+2t,\qquad D_{2,2}-1=5+6t+t^2.
+\]
+Discarding this boundary cell together with the all-plus vertex would break the refinement.
+
+This proves \eqref{eq-relpos-g-first}. In its triangular sum, the indices of the two $A$ factors give the coefficient $[z^{n-3}]H^2$. In the rectangular sum, \eqref{eq-relpos-Delannoy-sum} gives $P_{n-1}$; the two excluded endpoints $r=0,n-1$ each contribute one, and subtracting one for each of the $n-2$ nonconstant cuts gives the total subtraction $n$. This proves \eqref{eq-relpos-g-second}.
+\end{proof}
+
+At $t=0$ the two cases are exactly Chau's decomposition, with contributions $2^{n-3}$ and $\binom{n-1}{r}-1$ \citep[Lemma~7.3]{Chau2024}. The contact refinement replaces the latter binomial count by its Delannoy polynomial and replaces the two triangular powers of two by the polynomials $A$.
+
+\begin{lemma}[The distinguished-line count]
+For every $j$,
+\begin{equation}\label{eq-relpos-double-count}
+ (n-2j)c_j(n)=n[t^j]g_n(t).
+\end{equation}
+\end{lemma}
+\begin{proof}
+A cyclic shift of the old labels preserves the alternating rank-three chirotope: moving a label across the cyclic cut gives two transpositions in any triple containing it. The cyclic group therefore acts transitively on the old labels without changing contact numbers. An ordinary extension with $j$ contacts has exactly $n-2j$ contact-free old lines. Count pairs consisting of such an extension and a choice of one contact-free line. Counting first by the extension gives the left side; counting first by the old label gives the right side.
+\end{proof}
+
+\subsection{Coefficient extraction, including the boundary cases}
+
+Set $Q=1-2z-tz^2$. For $h=1,2$, expansion first in $2z+tz^2$ gives
+\begin{equation}\label{eq-relpos-binomial-extraction}
+ [z^a t^b]Q^{-h}
+ =\binom{a-b+h-1}{h-1}\binom{a-b}{b}\,2^{a-2b},
+\end{equation}
+when $a\geq2b\geq0$, and zero otherwise. This also follows by choosing the $b$ factors $tz^2$ among $a-b$ factors, and using the coefficient of their total degree in $(1-w)^{-h}$.
+
+\emph{Proof idea.} The distinguished-line count recovers coefficients only while a contact-free old line exists. We extract those coefficients first, then treat the odd endpoint directly and use the signed-matching classification for the saturated even endpoint.
+
+\begin{proof}[Proof of Theorem~\ref{thm-relpos-contact}]
+Let $N=n-2j\geq2$. Apply \eqref{eq-relpos-binomial-extraction} to the three nonconstant terms of \eqref{eq-relpos-g-second}. After division by $2^{N-3}$ their respective contributions are
+\begin{align*}
+ &2\left\{\binom{n-j-2}{j}
+          +2\binom{n-j-2}{j-1}\right\},\\
+ &(n-j-2)\left\{\binom{n-j-3}{j}
+          +4\binom{n-j-3}{j-1}
+          +4\binom{n-j-3}{j-2}\right\},\\
+ &4\binom{n-j-1}{j}.
+\end{align*}
+Terms outside a binomial coefficient's natural range are zero. Putting these terms over the common factorial denominator gives
+\[
+ \frac{N(n-j-2)!}{j!N!}\,(n^2+3n-6j-4).
+\]
+The subtraction $-n$ in \eqref{eq-relpos-g-second} affects only $j=0$. Consequently
+\begin{equation}
+ [t^j]g_n
+ =N2^{N-3}\frac{(n-j-2)!}{j!N!}
+       (n^2+3n-6j-4)-n\ind_{j=0}.
+\end{equation}
+Dividing \eqref{eq-relpos-double-count} by $N$ proves the formula for $N\geq2$. When $j=0$, $N=n$, so the correction remains $-n$.
+
+The odd top coefficient has $n=2m+1$, $j=m$, and $N=1$. In $A_n$, the coefficient of $t^m$ is one, by \eqref{eq-relpos-A-recurrence}. In the sum $A_{r+1}A_{n-r}$, a degree-$m$ term is possible exactly for the $m-1$ even indices $r=2,4,\ldots,2m-2$; each has coefficient one. Finally $[t^m]P_{2m}=1$. Therefore $[t^m]g_{2m+1}=m+1$, and \eqref{eq-relpos-double-count} gives
+\[
+ c_m(2m+1)=(2m+1)(m+1).
+\]
+This equals \eqref{eq-relpos-main-coefficient}. It also covers $n=3,j=1$; directly $g_3=4+2t$.
+
+For the even top coefficient $n=2m,j=m$, equation \eqref{eq-relpos-double-count} has zero on both sides and cannot be divided. The cyclic matching classification gives $c_m(2m)=m+1$, again exactly the displayed formula. All remaining coefficients vanish because a contact uses two distinct old lines. Substitution of $j=0,1$ gives the stated specializations.
+\end{proof}
+
+\subsection{Boolean intervals and oriented resolutions}
+
+\emph{Proof idea.} Poliakova's matching correspondence \citep[Proposition~3.1 and Lemma~3.4, pp.~4, 6]{Poliakova2026} identifies the objects being counted. The extra point is the free reorientation involution, which supplies the exact factor two; the third row position explains the threshold \(n\geq4\).
+
+\begin{proof}[Proof of Theorem~\ref{thm-relpos-boolean}]
+An oriented ordinary array defines two coconsistent graphs
+\[
+ G=\{ij:x_{ij}=-1\},\qquad
+ H=\{ij:x_{ij}\in\{-1,0\}\}.
+\]
+Their difference is the contact matching. Each of its edges may be independently resolved to either sign, since no row contains two zero edges. Every graph between $G$ and $H$ is therefore coconsistent. Their closed interval is the Boolean lattice on those edges.
+
+Conversely, let $[G,H]$ be a Boolean interval of rank $j$. Covers in $B(n,n-3)$ add one edge, and inclusion is the order. Thus $|H\setminus G|=j$. The $j$ atoms add $j$ different edges, exhausting $H\setminus G$. A rank-$k$ join of chosen atoms must contain their $k$ edges and have exactly $k$ new edges, so it is their union with $G$. Consequently every subset of $H\setminus G$ occurs in the interval.
+
+If two of its edges meet at $i$, choose a third position in row $i$, which is possible because $n\geq4$. Fix the bit at that position, and vary the other two bits among all four choices. One choice produces an alternating three-term subsequence, $010$ or $101$, in their ordered row positions. This has two sign changes and contradicts coconsistency. Thus $H\setminus G$ is a matching. Put zero on that matching, minus on $G$, and plus elsewhere. Each zero's two resolutions are rows of graphs in the interval, so Lemma~\ref{lem-relpos-row-model} constructs an ordinary extension.
+
+This proves the structural correspondence, with the same scope as the matching part of Poliakova's facial-interval description \citep[Proposition~3.1 and Lemma~3.4]{Poliakova2026}. Global sign reversal replaces $[G,H]$ by
+\[
+ [\,\tbinom{[n]}2\setminus H,\ \tbinom{[n]}2\setminus G\,].
+\]
+These are different intervals, because an ordinary localization has a nonzero entry. Hence there are two oriented intervals for each unoriented position and $b_j=2c_j$. The remaining formulas follow from Theorem~\ref{thm-relpos-contact}.
+\end{proof}
+
+\section{The extension complex and its boundary identities}
+\label{sec-relpos-boundary}
+
+This section uses Sturmfels--Ziegler contraction fibers and Hua's local localization cube. This section returns to an arbitrary simple rank-three matroid. It explains the topological input precisely, including the restrictions needed for the derivative identity and the marked comparison.
+
+\begin{proposition}[The contraction map and reorientation]\label{prop-relpos-contraction}
+Fix an old element $g$. Let
+\[
+ Q_g=\{g^+,g^-\}\oplus\cE(M/g),
+\]
+where the two incomparable symbols precede every element of the rank-two extension poset. Define $\Pi_g:P\to Q_g$ by sending the two parallel extensions $[g^\pm]$ to $g^\pm$, and otherwise restricting the localization to cocircuits $Y$ with $Y_g=0$. Then $\Pi_g$ induces a homotopy equivalence of order complexes and commutes with sign reversal. Moreover, restriction to the full inverse image of any subposet of $Q_g$ still induces a homotopy equivalence.
+
+The involution $\tau$ acts freely on $|P|$, and
+\[
+ |P|\simeq S^2,\qquad |P|/\langle\tau\rangle\simeq\RP^2.
+\]
+\end{proposition}
+\emph{Proof idea.} The Sturmfels--Ziegler map carries the topology, but a general homotopy equivalence cannot simply be restricted. Its Babson fibers and upper slices are unchanged on full inverse images, which is the reason the later marked restrictions remain valid.
+
+\begin{proof}
+The contraction equivalence is the rank-three case of Sturmfels and Ziegler's Proposition~4.2 and Corollary~4.5 \citep{SturmfelsZiegler1993}. Its hypothesis is that the relevant oriented-matroid programs be Euclidean. Every extension in question still has rank three, and rank-three programs satisfy this hypothesis, as established in their proof of Corollary~4.5. Thus no realizability assumption on $M$ or its extensions is needed.
+
+We also record why the restriction assertion follows from their proof. Babson's fiber criterion, their Lemma~3.2, applies when point fibers are contractible and, whenever $\Pi_g(p)<q$, the slice
+\begin{equation}
+ \Pi_g^{-1}(q)\cap P_{\geq p}
+\end{equation}
+is contractible. The proof of their Proposition~4.2 verifies both conditions. For the new suspension symbols the point fibers are singletons; the slices above $[g^\pm]$ are the singleton canonical extensions furnished by their Lemma~4.1. All other fibers and slices are the ones in their Euclidean-program argument. On restricting to the full inverse image of a subposet, each relevant point fiber and slice is literally unchanged. The same criterion proves the restriction assertion. We are not restricting an arbitrary homotopy equivalence without a fiber argument.
+
+Restriction of a localization commutes with negation, and negation exchanges $g^+$ and $g^-$. The rank-two extension circle can be seen directly: choose one direction for each signed parallel class in a planar representation of $M/g$. The direction of a new nonzero vector moves around a circle, with old directions as vertices and the intervening intervals as edges. Repeated parallel elements and loops do not change this circle. Sign reversal is its antipodal map. Thus $|Q_g|$ is an actual suspension sphere with involution
+\[
+ (z,t)\longmapsto(-z,-t).
+\]
+
+A nonloop localization is never equal to its negative. An order-preserving involution that preserves a finite chain fixes every member of it, so $\tau$ fixes no simplex setwise and no point of $|P|$. The quotient is therefore a finite CW complex with a free two-sheeted cover. The equivariant homotopy equivalence to the suspension sphere descends to a map of quotients. The total spaces are simply connected, so the induced map identifies both fundamental groups with the same deck group $C_2$. Covering-space lifting identifies all higher homotopy groups as well. The CW Whitehead theorem proves that the quotient map is a homotopy equivalence. This identifies the quotient with $\RP^2$.
+\end{proof}
+
+The local cube in the next proposition is the localization-sign cube proved by Hua, \citet[\S61, unnumbered cube theorem, pp.~310--311]{Hua2026}, following Grothendieck's manuscript p.~153. We prove here that these local cubes and the parallel polygons form embedded cells in the full topological extension complex and remain embedded after reorientation.
+
+\begin{proposition}[The regular cubical and polygonal structure]\label{prop-relpos-regular-complex}
+The cell structure claimed in Theorem~\ref{thm-relpos-boundary} exists and is regular, before and after quotienting by $\tau$. The ordinary cell of a position $D$ has dimension $\nu(D)$ and is a cube.
+\end{proposition}
+\emph{Proof idea.} Hua's local sign cube describes each ordinary upper interval. Realizing these intervals as principal-ideal balls in the order complex proves the global cell structure; one fixed nonzero sign then prevents antipodal identifications inside a closed cell.
+
+\begin{proof}
+Let $\sigma$ be ordinary, with $j$ contact vertices. Their old-line supports are disjoint. Choose disjoint small disks around them in a representative arrangement. In each disk the new arc may retain the contact or move to either side. Each old line belongs to at most one chosen support, so these modifications preserve its unique intersection with the new line, independently in all disks. They produce all $3^j$ extensions above $\sigma$: the nonzero localization coordinates must remain fixed, and each zero has exactly the three choices just described. A localization determines its extension.
+
+With the order reversed this is the nonempty face lattice of $[-1,1]^j$, where a zero coordinate is free and a resolved coordinate is fixed at an endpoint. Its proper part is the cubical boundary. At a parallel extension $[i^\pm]$, Sturmfels--Ziegler Lemma~4.1 identifies the proper upper interval with the rank-two circle $\cE(M/i)$. Its cone is a polygonal disk.
+
+Here is an explicit realization that also proves embeddedness. Inside $|P^{\mathrm{op}}|$, take for every $x$ the principal-ideal subcomplex
+\[
+ C_x=\bigl|(P^{\mathrm{op}})_{\leq x}\bigr|.
+\]
+It is the cone with apex $x$ on the proper-ideal subcomplex. The preceding interval calculations identify it with a subdivided closed cube or closed polygon. Remove its proper-ideal boundary to obtain its open cell. Every point belongs to exactly one such open cell, determined by the largest element of its supporting chain. Intersections of closed cells are unions of common faces. Hence these characteristic balls form a regular finite CW structure with barycentric subdivision $|P|$.
+
+Finally choose a cocircuit where the localization $x$ is nonzero. All extensions above $x$ have that same sign. No two points of $C_x$ are therefore exchanged by $\tau$: a simplex and its antipode have opposite fixed signs at that coordinate. The quotient map is injective on each compact characteristic ball. Thus its closed cells also embed, with one ordinary cube per unoriented position and one parallel polygon per old line.
+\end{proof}
+
+Its Euler characteristic is now
+\[
+ \chi(\overline T(M))=\sum_j(-1)^j c_j(M)+n.
+\]
+Proposition~\ref{prop-relpos-contraction} identifies it with $1$. This proves the first boundary identity.
+
+\begin{proposition}[One prescribed old vertex]
+For an old vertex $v$, the contact subposet
+\[
+ P_v=\{\sigma\in P:\sigma(Y_v)=0\}
+\]
+has the homotopy type of a circle, where $Y_v$ is either signed cocircuit at $v$. It satisfies \eqref{eq-relpos-vertex-identity}.
+\end{proposition}
+\begin{proof}
+Choose $g$ through $v$. The subposet is the full inverse image under $\Pi_g$ of
+\[
+ \{g^+,g^-\}\oplus R_v,\qquad
+ R_v=\{\rho\in\cE(M/g):\rho(Y_v)=0\}.
+\]
+The two elements of $R_v$ are the antipodal directions parallel to the class of $v$; they are incomparable. The target order complex is a circle. Proposition~\ref{prop-relpos-contraction}, with its verified restriction assertion, gives $|P_v|\simeq S^1$. The action of $\tau$ is free, so its quotient has Euler characteristic zero.
+
+In the opposite induced poset, the cell belonging to an ordinary $D$ through $v$ has dimension $\nu(D)-1$: the zero at $v$ stays fixed while all the others resolve independently. A parallel extension on an old line through $v$ has an interval as its cell, because its proper upper interval in $P_v$ is the two-element antichain of rank-two directions at $v$. There are $\mu(v)$ such intervals modulo sign reversal. The same principal-ideal construction as above proves regularity and embeddedness. Taking Euler characteristic gives
+\[
+ 0=\sum_{D\ni v}(-1)^{\nu(D)-1}-\mu(v).
+\]
+This is the vertexwise identity. Summing over $v$ counts each ordinary extension $D$ exactly $\nu(D)$ times and proves $F_M'(-1)=b$. Together with the preceding propositions this proves Theorem~\ref{thm-relpos-boundary}.
+\end{proof}
+
+\begin{corollary}[Cells after midpoint subdivision]\label{cor-relpos-subdivision}
+Subdivide each ordinary cube at every coordinate midplane. The number of resulting ordinary $k$-cells is
+\begin{equation}
+ N_k=2^k\sum_{j\geq k}\binom jk c_j(M)
+     =\frac{2^k}{k!}F_M^{(k)}(1).
+\end{equation}
+\end{corollary}
+\begin{proof}
+An open $j$-cube contributes a $k$-cell by choosing $k$ varying coordinates, choosing one of the two half-intervals in each, and keeping its other coordinates at zero. This gives $2^k\binom jk$ cells in its interior. Every cell has a unique original open cell containing it, so summing introduces no double counting.
+\end{proof}
+
+\section{The reflection quotient is a regular closed surface}
+\label{sec-relpos-surface-proof}
+
+This section uses Grothendieck's endpoint-reflection construction and rank-three Euclidean sweeps. We prove the assertions left open in Definition~\ref{def-relpos-surface}. A resolution will also be called a generization, and its inverse a specialization. A corner is the gap between consecutive event intervals, after exceptional intervals have been inserted. Its circuit is the orbit of its germ under the prescribed endpoint pairings.
+
+\subsection{The local order of events}
+
+\begin{lemma}[Disjoint fan bases]\label{lem-relpos-fan-order}
+Different empty specialization fans have disjoint base interiors. If two bases share an endpoint, it is extreme in both and the bases lie on its different sides. An allowed specialization cannot use a line belonging to an existing contact. Thus all ordinary events have a well-defined cyclic order.
+\end{lemma}
+\begin{proof}
+Consider a strand whose boundary endpoint is strictly inside the base of an empty fan. If it did not end at that fan's apex, it would have to leave the region through an extreme strand. That would give an old vertex before the apex, contrary to emptiness. The endpoints inside the base are consequently exactly the complete incoming packet.
+
+If one fan's extreme endpoint lay inside a second fan's base, its strand would have two different first apices. This is impossible. The remaining overlapping case has the same two extremes; their unique intersection determines the same apex and hence the same complete fan. Distinct bases can therefore meet only as asserted.
+
+Suppose a proposed fan used a line through an existing contact, with a different apex. Its specialization would give the new pseudoline two intersections with that old line. It cannot be an allowed event preserving the old zero. This also keeps fan bases disjoint from existing contact packets. The resolution packets themselves are disjoint, so shortening the event intervals leaves a definite cyclic order.
+\end{proof}
+
+\begin{lemma}[The two neighbours of a corridor]\label{lem-relpos-corridor}
+An exceptional corridor beside old line $i$ occupies exactly one boundary gap. In a stable position crossing $i$ in the old edge $e=(v,w)$, its bounding ordinary events are the fans at $v,w$. In a one-contact position through $v\in i$, they are the two resolution packets at $v$. No further ordinary event lies in that gap, and no second wall occupies the same gap.
+\end{lemma}
+\emph{Proof idea.} The corridor is controlled by the order of its noncrossing strands. The first and last blocks force its neighbouring events, and their shared wall rules out a second exceptional interval in the same gap.
+
+\begin{proof}
+Let $U$ be the corridor bounded by $i$ and the boundary arc $P$. In the stable case, its strands have no interior crossings and run from $P$ to $i$, with possible common endpoints at old vertices of $i$. Separation in a disk orders their blocks on $P$ in the same order as their endpoints on $i$. The first and last blocks terminate at the endpoints $v,w$ of the edge containing the crossing. Together with the corresponding endpoint of $i$, each block forms the complete incoming fan at that vertex. There is no intervening vertex on $i$, and any additional strand entering the fan would cross an extreme before its apex. These are empty fans.
+
+A further fan with base between them cannot have an apex inside $U$, where old vertices are forbidden. If its apex is outside $U$, its strand first crosses $i$, giving an intervening vertex. If its apex is on $i$, the complete fan must include $i$, whose two first vertices from the boundary are already $v,w$. These possibilities exclude every further specialization. There is no resolution in a stable position.
+
+Now let $v$ be the sole contact, with support $C$. The wall is the extreme chord of $C$ facing $P$; a nonextreme choice would leave a complete old chord in the corridor. The two $C$-packets bound $P$. An interior or exterior fan apex is excluded as before. An apex on the wall would use a line of $C$ at a different vertex, which Lemma~\ref{lem-relpos-fan-order} excludes. The two resolution packets are therefore the bounding ordinary events.
+
+In the stable case a second wall in the same gap would contain both distinct apices $v,w$, impossible for distinct old pseudolines. In the one-contact case the extreme chord facing the chosen side is unique. This proves both the gap assertion and uniqueness.
+\end{proof}
+
+\begin{lemma}[The repeated-contact lens]\label{lem-relpos-lens}
+Suppose the two packets of one contact are consecutive among the resolution packets of a position. Then this is its only contact. Between those packets there is either an ordinary specialization event or an exceptional corridor. In particular two resolution events at the same old vertex are never adjacent in the complete event cycle.
+\end{lemma}
+\emph{Proof idea.} The rank-three Euclidean-program argument of Sturmfels and Ziegler \citep[Proposition~3.9 and Corollary~4.5]{SturmfelsZiegler1993} gives a source vertex in any nonempty lens. Its complete incoming packet yields the missing fan; an empty lens is exactly the exceptional corridor.
+
+\begin{proof}
+The chords belonging to one contact are pairwise disjoint and form two opposite packets. Every chord of a different contact crosses all of them, because the two contacts have disjoint old-line supports. Its endpoints therefore supply a packet on each complementary boundary arc. The first pair cannot be consecutive when a second contact exists.
+
+Let $v$ be the sole contact and $C$ its support. On one side, take the boundary arc $P$ between its packets and the outermost chord $g\in C$ facing that arc. They bound a disk $U$. Each old chord outside $C$ has one endpoint on $P$ and crosses $g$ once; its part in $U$ is a strand from $P$ to $g$. No other chord of $C$ lies inside $U$.
+
+Direct these strands from $P$ to $g$. Their old-intersection graph inside $U$ is acyclic. The precise rank-three fact behind this assertion is the Euclidean-program result used by Sturmfels and Ziegler: decone the extended arrangement at $g$, and use the new pseudoline as objective. In the chosen objective half-region the program direction runs from the objective towards $g$; reverse the objective sign if necessary. A strand parallel to the objective would belong to $C$, so none of the strands under consideration gives an undirected program edge. Rank-three programs have no directed cycle in this graph \citep[Proposition~3.9 and proof of Corollary~4.5]{SturmfelsZiegler1993}. Restriction to $U$ preserves this property. The standard affine sweep interpretation, including multiple vertices, is also described in \citet[\S1.1 and Lemma~1]{FelsnerWeil2001}.
+
+If $U$ contains an old vertex, choose a source of this finite directed graph. Every incoming segment at it comes directly from $P$; an earlier old vertex would be a predecessor. The incoming endpoints form a consecutive block. Indeed, a strand entering between the two extremes but not ending at the source would have to cross an incoming extreme before reaching $g$, again producing a predecessor. The same separation argument excludes any old vertex inside the resulting fan. Including all strands through the source gives a complete empty specialization fan with base between the two packets. Its lines are outside $C$, so this move preserves the existing contact and is ordinary.
+
+If $U$ has no old vertex, its strands are exactly the allowed noncrossing transverse strands of an empty corridor. The exceptional event of Definition~\ref{def-relpos-surface} occupies that gap. Either alternative separates the two resolution packets.
+\end{proof}
+
+\subsection{All ordinary corner circuits}
+
+\begin{proposition}[The ordinary four-cycles]\label{prop-relpos-ordinary-corners}
+Every corner circuit involving only ordinary sides has four corners in four distinct faces. It has one corner between two resolutions, one between two specializations, and two mixed corners.
+\end{proposition}
+\begin{proof}
+Begin with a corner between two resolutions. Lemma~\ref{lem-relpos-lens} assigns them to different vertices $v,w$, whose supports are disjoint. Choose disjoint small coordinate disks at those vertices. The chosen lifted packets specify resolution signs $\epsilon,\eta$. Resolving in either order gives the four localizations
+\[
+\begin{array}{c|c|c}
+ \text{position}&(\sigma(v),\sigma(w))&\text{two corner events}\\ \hline
+ D&(0,0)&\text{resolution, resolution}\\
+ D_v&(\epsilon,0)&\text{specialization, resolution}\\
+ D_{vw}&(\epsilon,\eta)&\text{specialization, specialization}\\
+ D_w&(0,\eta)&\text{resolution, specialization}.
+\end{array}
+\]
+All other coordinates stay fixed. These positions are distinct also after reorientation: a nonzero coordinate of the original localization, outside all its contacts, fixes the global sign.
+
+We must verify that this commuting square is the actual corner circuit. On resolving a packet, its chosen boundary bank becomes the base of the inverse fan. Its extremes reverse order, and the prescribed reflection exchanges their names. Thus the endpoint identification follows the same spatial bank on the two disks.
+
+No new ordinary event enters the followed gap. A fan using only unaffected strands has unchanged base, extremes, and interior. An affected endpoint on the selected bank lies in the complete packet of the inverse fan. Lemma~\ref{lem-relpos-fan-order} prevents another fan from overlapping that packet. If it shares an extreme endpoint, its strand first meets the just inserted apex and cannot reach a different apex without an intervening vertex. The opposite endpoint of each affected line lies at its other lifted packet, outside this gap: that packet was already an event, and the two events defining the original corner were consecutive. Other contact packets are unchanged. The same argument applies to $w$, in either order, and to multiple strands at either vertex.
+
+Nor can an exceptional event appear in the gap. If two or more contacts remain, the corridor definition excludes it. If just $w$ remains after resolving $v$, Lemma~\ref{lem-relpos-corridor} locates any corridor between the two resolution packets of $w$, not in the mixed gap followed here. After both resolutions, a remaining contact excludes a corridor in the same way. If the resulting position is stable, a corridor in the gap would have wall containing both bounding specialization apices $v,w$. No old line contains both because their original contact supports were disjoint.
+
+Hence each of the four positions has exactly the indicated adjacent events. Traversing the endpoint maps follows the displayed square, and their inverse maps return the original corner germ after four steps. The four distinct labels prevent an earlier return.
+
+Finally every all-ordinary circuit is finite, since it is an orbit in a finite set of corner germs. The number of contacts changes by one across an ordinary side. At a maximal value on the circuit, both adjacent moves are resolutions. The repeated-contact possibility is excluded by Lemma~\ref{lem-relpos-lens}; the preceding calculation therefore identifies that entire orbit with a four-cycle. This proves completeness, without any bound on the number of contacts or specialization fans at a position.
+\end{proof}
+
+\subsection{The exceptional circuits and their twisting}
+
+\begin{proposition}[Exceptional strips]\label{prop-relpos-exceptional}
+For an old line $i$, there are $2n_i$ exceptional edges, one for each of its old edges and old vertices. Every corner circuit meeting such an edge is the four-cycle
+\begin{equation}\label{eq-relpos-exceptional-four}
+ U_e^+,\ S_v^+,\ S_v^-,\ U_e^-,\qquad v\in\partial e.
+\end{equation}
+These four face labels are distinct. The corresponding completion inserts an embedded M\"obius band for each old line.
+\end{proposition}
+\begin{proof}
+Take a sufficiently thin M\"obius neighbourhood of $i$. A close new pseudoline crosses $i$ once, either in one of its $n_i$ old edges or at one of its $n_i$ old vertices. At either kind of crossing there are two local normal choices. Cut the neighbourhood at the crossing to obtain a strip. The new curve stays on one side before the crossing and the other side afterwards; contracting the old vertex fans leaves no further combinatorial choice. This gives exactly the $2n_i$ positions $U_e^\pm$ and the $2n_i$ positions $S_v^\pm$. The superscripts exchange on one circuit of $i$, because a projective pseudoline is one-sided.
+
+Every position with an empty corridor at $i$ is of this form. Slide its boundary through the corridor to the thin neighbourhood. There is no interior old vertex, and every transverse strand runs to the wall; thus the slide changes no localization coordinate and preserves any contact. It introduces no additional relative-position class.
+
+The prescribed exceptional pairings give one edge from $U_e^+$ to $U_e^-$ for each old edge and one from $S_v^+$ to $S_v^-$ for each old vertex, hence $2n_i$ edges. At the old flag $v\in\partial e$, the two intervening ordinary moves are the local specialization and resolution at $v$. Preservation of the named endpoint gives exactly \eqref{eq-relpos-exceptional-four}. Stable and one-contact labels are different. The two normal choices differ on the adjacent fan signs. A vertex off $i$ exists in a non-pencil arrangement; its fixed nonzero sign anchors the new orientation, so global negation cannot identify those choices. Thus all four labels are distinct.
+
+Lemma~\ref{lem-relpos-corridor} shows there is no corner between two exceptional intervals: each such interval has the indicated ordinary neighbour at either end. Every corner meeting an exceptional edge is consequently one of \eqref{eq-relpos-exceptional-four}.
+
+To identify the topology of this completion, temporarily use only the ordinary events and truncate every polygon corner by a short arc. Glue the remaining ordinary sides. This gives a surface with boundary, with one boundary circuit for each orbit of the truncated corner arcs. Fill the circuits of Proposition~\ref{prop-relpos-ordinary-corners} by disks, distributing their four sectors among the four incident faces. An unfilled boundary circuit has a position of maximum contact number. If its two outgoing resolutions were at distinct vertices, Proposition~\ref{prop-relpos-ordinary-corners} would have completed it already. Thus Lemma~\ref{lem-relpos-lens} identifies a repeated-contact gap and its empty corridor at a particular old line $i$. Resolving the contact towards an incident edge moves from $S_v$ to $U_e$; the next fan is at the other endpoint of $e$, moving to $S_w$. The corridor remains empty throughout. Following the boundary therefore traverses the old edges and vertices of that same $i$. Conversely each flag supplies exactly this step. After one turn the normal choice reverses; after two it returns. There is one normal-orientation boundary circle $C_i$, with $4n_i$ alternating stable and one-contact sectors.
+
+The twisting can be checked directly on localizations. Orient every near position as a generization of the parallel extension $[i^+]$, using a nonzero off-$i$ coordinate to choose the sign. Sturmfels--Ziegler Lemma~4.1 identifies its incidence circle with $\cE(M/i)$. The exceptional sweep sends the canonical generization associated to $\rho$ to the one associated to $-\rho$: it reverses the signs at vertices on $i$ and fixes the signs off $i$. It is therefore the fixed-point-free half-turn $a_i$ on $C_i$.
+
+Identifying the inner boundary of a collar by $z\sim a_i z$ gives a M\"obius band. Equivalently, use the explicit interval bundle
+\begin{equation}\label{eq-relpos-band-model}
+ H_i=(C_i\times[-1,1])/\bigl((z,t)\sim(a_i z,-t)\bigr).
+\end{equation}
+Its boundary is $C_i$ via $z\mapsto[z,1]$. Fibers over antipodal vertex pairs give the exceptional edges; the rectangles between them are indexed by old flags and have exactly the corner order \eqref{eq-relpos-exceptional-four}. Thus the stated endpoint maps realize this actual band, including its boundary attaching map. All boundary circuits are completed, and each inserted band is an embedded subsurface.
+\end{proof}
+
+\subsection{Embedded cells, connectivity, and the count}
+
+\begin{proof}[Proof of Theorem~\ref{thm-relpos-surface}]
+By Propositions~\ref{prop-relpos-ordinary-corners} and \ref{prop-relpos-exceptional}, every vertex circuit is a four-cycle with four distinct face labels. In particular no two corners of a single polygon are identified. Every side is paired to a side of a different face, so no side interior is identified to another point of that same polygon. Its two endpoints cannot be identified, since that would identify two corners of either incident polygon. Thus the closed face and edge characteristic maps are injective.
+
+The equivalence relation on the finite disjoint union of closed polygonal disks is closed: it consists of their diagonals, the finitely many graphs of paired side maps, and the finite corner classes. Its quotient is compact Hausdorff, so the injective characteristic maps are embeddings. A face-interior point has a disk neighbourhood. An edge-interior point has two half-disk neighbourhoods joined along their diameters. At a vertex the local link is the proved four-cycle, and its cone is a disk. These neighbourhoods show that the quotient is a closed surface, with a regular cell structure. The embedded band of Proposition~\ref{prop-relpos-exceptional} proves nonorientability directly.
+
+It is connected. Remove the open parallel polygonal cells from $\overline T(M)$, leaving its ordinary cubical subcomplex. This subcomplex must be connected: the full complex is connected, and attaching a disk along a nonempty connected circle cannot join different components. Its face-incidence graph, whose vertices are ordinary positions and whose edges are cover relations, is therefore connected. Those cover relations are exactly the ordinary transitions in the polygon quotient. Adding exceptional transitions preserves connectedness.
+
+There is one face for each ordinary position, so $f_2=F_M(1)$. A position with $j$ contacts has two resolutions at each one, giving $2j$ ordinary transition edges counted at their unique more-special endpoint. There are $2F_M'(1)$ such edges. Proposition~\ref{prop-relpos-exceptional} adds $2\sum_i n_i=2b$ exceptional edges. Since each vertex is four-valent, $2f_1=4f_0$. This proves \eqref{eq-relpos-f-vector}.
+
+Consequently $\chi=F_M(1)-F_M'(1)-b$. Subtract $F_M(-1)=1-n$ and use $b=F_M'(-1)$. The coefficient of $c_j$ in the difference is
+\[
+ 1-j-j(-1)^{j-1}-(-1)^j
+ =(j-1)\bigl((-1)^j-1\bigr).
+\]
+It is zero for even $j$ and equals $-4k$ for $j=2k+1$. This proves \eqref{eq-relpos-euler}. The classification of closed connected surfaces \citep[Classification Theorem, p.~13, with proof on pp.~15--24]{Zeeman1966}, applied to this nonorientable surface, gives $h=2-\chi$ and \eqref{eq-relpos-crosscap}.
+
+If a position has more than three contacts, resolving all but three independently gives a position with exactly three. Thus the nonnegative correction in \eqref{eq-relpos-crosscap} vanishes precisely when no three-contact position exists. The bound $2\nu\leq n$ proves the assertion for $n\leq5$. The alternating numerical values follow by substitution in Theorem~\ref{thm-relpos-contact}.
+
+Finally the construction depends only on the labelled arrangement data and the stated endpoint permutations. Changing lengths of event intervals or boundary parametrizations is absorbed by homeomorphisms of the polygon boundaries; coning extends them over the faces. If an internal chord diagram is retained, match its vertices and edges and then extend across its disk regions. The endpoint rules are respected in either description. This proves uniqueness up to labelled cellular homeomorphism.
+\end{proof}
+
+\section{Explicit coefficients and six-line certificates}
+\label{sec-relpos-examples}
+
+Table~\ref{tab-relpos-polynomials} lists the first contact polynomials. It records exact coefficients of Theorem~\ref{thm-relpos-contact}, including the even top coefficient that the distinguished-line double count does not determine.
+
+\begin{table}[htbp]
+\centering
+\caption{The contact coefficients of the alternating arrangement. Blank entries are zero.}
+\label{tab-relpos-polynomials}
+\begin{tabular}{r r r r r r r r}
+\toprule
+$n$&$c_0$&$c_1$&$c_2$&$c_3$&$c_4$&$c_5$&$h(\X)$\\
+\midrule
+3&4&6&&&&&4\\
+4&12&18&3&&&&5\\
+5&31&50&15&&&&6\\
+6&74&132&57&4&&&23\\
+7&169&336&189&28&&&120\\
+8&376&832&576&132&5&&537\\
+9&823&2016&1656&516&45&&2074\\
+10&1782&4800&4560&1800&255&6&7259\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{example}[The first three surfaces]
+For three, four, and five old lines in alternating position, $b=n(n-1)$. The cell counts $(f_0,f_1,f_2)$ are
+\[
+ (12,24,10),\qquad (36,72,33),\qquad (100,200,96).
+\]
+There are no three-contact positions, so their crosscap numbers are $4,5,6$. In the three-line case there is no ordinary resolution square: $F_3'(1)-b=6-6=0$. All twelve squares of the dual surface are the exceptional flag rectangles. Thus even the smallest example uses the band completion.
+\end{example}
+
+\begin{example}[Two different six-line genera]
+Take the following ordered lists of line coefficient vectors:
+\[
+\begin{split}
+ A&:\quad (1,t,t^2),\qquad t=0,1,\ldots,5,\\
+ B&:\quad (1,0,1),\ (2,0,1),\ (0,1,1),\
+          (0,3,1),\ (1,1,1),\ (4,4,1).
+\end{split}
+\]
+Their oriented triples are the signs of the corresponding determinants. The first list is alternating. For the second, the determinants of the twenty increasing triples, in lexicographic order, are
+\[
+\begin{gathered}
+ 1,\ 3,\ 1,\ 4,\ -2,\ -1,\ -7,\ -1,\ -13,\ -3,\\
+ -4,\ -1,\ -10,\ 1,\ -14,\ -6,\ -2,\ -8,\ 3,\ 9.
+\end{gathered}
+\]
+They are all nonzero, so both arrangements are uniform.
+
+Table~\ref{tab-relpos-six-certificates} is a complete finite certificate for their saturated contacts. A six-sign entry is the solution $(\epsilon_1,\ldots,\epsilon_6)$ of \eqref{eq-relpos-switching}, normalized by $\epsilon_1=+$. An entry labelled \emph{obstr.} gives a triangle with negative edge-sign product. Every accepted row can be verified by substituting the displayed determinants into \eqref{eq-relpos-edge-sign}; the reconstructed extension is \eqref{eq-relpos-forced-row}. Every rejected row has its explicit obstruction.
+\end{example}
+
+\begin{table}[htbp]
+\centering
+\caption{All saturated six-line matchings: solutions or negative triangles.}
+\label{tab-relpos-six-certificates}
+\begin{tabular}{c c c}
+\toprule
+Matching&Alternating $A$&Arrangement $B$\\
+\midrule
+$12|34|56$&obstr.\ $135$&\texttt{+-+-+-}\\
+$12|35|46$&obstr.\ $136$&\texttt{+-++--}\\
+$12|36|45$&\texttt{+---++}&obstr.\ $135$\\
+$13|24|56$&obstr.\ $145$&obstr.\ $125$\\
+$13|25|46$&obstr.\ $124$&\texttt{++---+}\\
+$13|26|45$&obstr.\ $124$&\texttt{++--+-}\\
+$14|23|56$&\texttt{++---+}&\texttt{++++-+}\\
+$14|25|36$&\texttt{++++++}&\texttt{++++-+}\\
+$14|26|35$&obstr.\ $125$&obstr.\ $125$\\
+$15|23|46$&obstr.\ $124$&obstr.\ $124$\\
+$15|24|36$&obstr.\ $134$&\texttt{++++-+}\\
+$15|26|34$&obstr.\ $136$&\texttt{+++---}\\
+$16|23|45$&obstr.\ $124$&\texttt{++++-+}\\
+$16|24|35$&obstr.\ $125$&\texttt{++++-+}\\
+$16|25|34$&\texttt{+++---}&obstr.\ $124$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+There are four accepted matchings for $A$ and ten for $B$. Uniqueness in Theorem~\ref{thm-relpos-saturated} gives $c_3(A)=4$ and $c_3(B)=10$. Six lines admit no higher contact number, so
+\[
+ h(\X(A))=7+4\cdot4=23,\qquad
+ h(\X(B))=7+4\cdot10=47.
+\]
+Thus the number of old lines alone does not determine the genus. The signed certificate makes their dependence on the marking explicit.
+
+For $B$, the matching $12|34|56$ even has the straight realization $d:z=0$: its three old vertices are $[0:1:0]$, $[1:0:0]$, and $[1:-1:0]$. The other acceptance statements require only pseudoline extensions, as throughout the paper.
+
+\begin{remark}[Fixed straight lines and all pseudolines]
+If a real realization of the old arrangement is fixed and only straight new lines are allowed, their unoriented parameter space is the dual $\RP^2$. The old lines themselves give $n$ distinct points in that parameter space. Replacing a small disk at each of those points by the real direction band is the real point blow-up. Each replacement lowers the Euler characteristic by one, and the original projective-plane crosscap remains. The resulting surface has crosscap number $n+1$.
+
+This elementary parameter-space construction differs from $\X(M)$ whenever a three-contact pseudoline position exists. For the two six-line examples its crosscap number is seven, whereas the full pseudoline surfaces have crosscap numbers twenty-three and forty-seven. Both old arrangements have the exact real coefficient vectors displayed above; the difference comes from the allowed extensions and contact cells. In particular, for $B$ the three collinear old vertices $v_{12}=[0:1:0]$, $v_{34}=[1:0:0]$, and $v_{56}=[1:-1:0]$ admit a unique straight line $z=0$, so single-vertex resolutions of this triple position are nonstraight and the pseudoline reflection gluing does not restrict to straight lines.
+\end{remark}
+
+\begin{example}[Contact support does not determine specialization]
+In $A_{3,7}$, let an alternating array $q$ have the following upper triangular entries; its lower entries are their negatives:
+\[
+\begin{array}{c|rrrrrr}
+ &2&3&4&5&6&7\\ \hline
+1&0&+&+&+&+&+\\
+2&&+&+&+&+&+\\
+3&&&+&+&-&-\\
+4&&&&0&-&-\\
+5&&&&&-&-\\
+6&&&&&&-
+\end{array}
+\]
+Define $r$ by replacing $q_{36}$ by $+$ and $q_{37}$ by $0$, and define $u$ by replacing only $q_{36}$ by $0$. All three are ordinary extensions. To check this without a search, symmetrize their upper entries as in Lemma~\ref{lem-relpos-row-model}. The rows of $q$ are
+\[
+ \texttt{0+++++},\quad\texttt{0+++++},\quad\texttt{++++--},\quad\texttt{+++0--},\quad
+ \texttt{+++0--},\quad\texttt{++----},\quad\texttt{++----}.
+\]
+For $r$ only rows $3,6,7$ change, to \texttt{+++++0}, \texttt{+++---}, \texttt{++0---}. For $u$ only rows $3,6$ change, to \texttt{++++0-} and \texttt{++0---}. Every displayed row satisfies the two-resolution test, proving the assertion.
+
+The contact supports are respectively
+\[
+ \{12,45\},\qquad \{12,37,45\},\qquad \{12,36,45\}.
+\]
+Both latter supports have the maximum possible size three and contain the first support. Nevertheless $r$ is not a specialization of $q$, because their nonzero $36$ coordinates are opposite. Their common nonzero $13$ coordinate fixes the global orientation, so reorientation does not repair this failure. In contrast $u$ is a specialization of $q$: its only change is a nonzero coordinate becoming zero.
+
+Thus a contact-set inclusion alone is insufficient for the extension order. This matters when turning contact data into intervals: the interval correspondence keeps all nonzero signs as well as the matching of zero coordinates.
+\end{example}
+
+\appendix
+\section{A marked comparison with the band-replaced extension complex}
+\label{sec-relpos-comparison}
+
+This appendix uses the Sturmfels--Ziegler fiber restriction (Proposition~\ref{prop-relpos-contraction}) and finite-CW homotopy gluing to puncture $|P|$ at the $2n$ oriented parallel points while keeping their boundary markings, and then identifies the exact subcomplex $\X(M)^\vee\subset B(M)$.
+
+\subsection{Parallel points, sectors, and meridians}
+
+Work first in the oriented complex $|P|$. Fix $g$ and let $C=\cE(M/g)$, regarded as the face poset of its rank-two circle. For a closed edge $\gamma$ and a vertex $\rho$ of that circle put
+\[
+\begin{split}
+ R_\gamma&=\bigl|\Pi_g^{-1}
+       (\{g^+,g^-\}\oplus C_{\leq\gamma})\bigr|,\\
+ A_\rho&=\bigl|\Pi_g^{-1}(\{g^+,g^-,\rho\})\bigr|.
+\end{split}
+\]
+Proposition~\ref{prop-relpos-contraction} makes every $R_\gamma$ and $A_\rho$ contractible: their targets are respectively the suspension of an interval, a disk, and the suspension of a point, an interval. These are literal subcomplexes. The sectors $R_\gamma$ cover $|P|$; adjacent sectors meet in their common meridian $A_\rho$, while nonadjacent sectors meet only at $[g^+],[g^-]$. A chain in the circle's face poset lies in one closed edge, which proves all these incidence assertions.
+
+The parallel points have actual disk neighbourhoods in this entire complex. For $[h^\pm]$, its upper interval is the circle $\cE(M/h)$, and it is a minimal element of $P$. Thus its open star is a two-dimensional disk. If $h\neq g$, its image is the rank-two vertex $\rho$ representing the old intersection $v=g\cap h$, with one of its two orientations. Evaluation at $v$ on the link $\cE(M/h)$ has two zeros. They split that circle into two sign arcs. The two zeros are its link in $A_\rho$, while the two closed arcs are its links in the neighbouring $R_\gamma$. Therefore the marked point is an interior interval point of its meridian and a boundary half-disk point of each adjoining sector. At the two tips $[g^\pm]$, the corresponding local pieces are endpoints of meridians and disk sectors.
+
+\begin{lemma}[The order of the marked meridian points]\label{lem-relpos-meridian-order}
+Every parallel point of $A_\rho$ other than its two tips separates those tips. Removing small intervals at all these points leaves a linearly ordered list of contractible meridian pieces.
+\end{lemma}
+\emph{Proof idea.} Evaluation at a second vertex separates the two tips of each meridian at its marked parallel point. Cutting those interval neighbourhoods then uses the CW Hurewicz--Whitehead argument \citep[Theorem~4.5, pp.~346--347, and Theorem~4.32, pp.~366--367]{Hatcher2002} to retain contractible pieces.
+
+\begin{proof}
+Let $[h]\in A_\rho$ be such a point, and put $v=g\cap h$. Choose another old vertex $w$ on $h$. It exists: otherwise every old line would meet $h$ at $v$, making the arrangement a pencil. Choose the signed cocircuit $Y_w$ so that $(Y_w)_g=+$. Evaluate localizations on $Y_w$, interpreting the signs as $-1,0,1$, and extend linearly on order simplices. This gives a continuous function $e_w:A_\rho\to[-1,1]$.
+
+A chain cannot contain both positive and negative values. Its zero set is exactly $[h]$. Indeed, an ordinary extension in the meridian already passes through $v$; it cannot also pass through $w$ on the same old line. The only possible parallel line containing both is $h$, and exactly one orientation of that parallel extension maps to this $\rho$. The two tips have opposite evaluations. Thus $[h]$ separates them.
+
+We use a small elementary CW fact. Suppose a contractible finite complex has a point with an open interval neighbourhood, separating two specified points. Cutting out a smaller open interval gives two contractible components. To see this, restore the interval as one edge. The relative homology sequence implies that the cut complex has two acyclic components. Van Kampen expresses the fundamental group of the restored complex as their free product, so each component is simply connected. A simply connected acyclic CW complex is contractible, by Hurewicz and Whitehead \citep[Theorems~4.32 and~4.5]{Hatcher2002}. The local interval structure ensures that the cut can be triangulated as a subcomplex.
+
+Apply this successively to the marked points of $A_\rho$. Each separates the same two tips, so none can lie on a branch off their separating order. Cutting one divides the remaining marked points into its two endpoint sides. Induction orders them linearly and proves the assertion about the resulting pieces.
+\end{proof}
+
+\begin{proposition}[Punctures with their boundary markings]
+Let $P^\circ$ be obtained by removing disjoint small open disks at all $2n$ oriented parallel points, with the choice invariant under $\tau$. There is an equivariant homotopy equivalence from a sphere with $2n$ antipodally paired disks removed to $P^\circ$, which is a homeomorphism on each boundary circle. It descends to the marked equivalence in Theorem~\ref{thm-relpos-comparison}.
+\end{proposition}
+\emph{Proof idea.} The contraction fibers give contractible sectors, but named punctures require actual disk and half-disk neighbourhoods. Cutting compatible notches preserves contractibility; the finite-CW homotopy gluing lemma \citep[Lemma~2.4]{WelkerZieglerZivaljevic1999} then preserves the prescribed boundary maps.
+
+\begin{proof}
+Choose the small disks compatible with the link sectors just described. Write $R_\gamma^\circ,A_\rho^\circ$ for the resulting cut pieces. Each removed piece in a sector is a boundary half-disk, or a disk sector at a tip. Such a disk retracts to its frontier arc while fixing that arc. Deleting its interior boundary notch therefore leaves a deformation retract of the original contractible sector. Hence every $R_\gamma^\circ$ is contractible. The cut meridians are unions of contractible components by Lemma~\ref{lem-relpos-meridian-order}; endpoint cuts do not change this conclusion. Removing the tip disks eliminates every nonadjacent and triple sector intersection. All these pieces can be triangulated as finite subpolyhedra, so their inclusions are cofibrations.
+
+Start with the model suspension sphere $\operatorname{susp}|C|$. On each meridian put the marked points in the separating order of Lemma~\ref{lem-relpos-meridian-order}, and mark both tips. Choose antipodal points on paired meridians, with reversed heights. Remove small disks. Its cut sectors and cut meridian intervals have exactly the incidence pattern of $R_\gamma^\circ$ and the components of $A_\rho^\circ$.
+
+Choose a homeomorphism on every boundary circle, matching the two half-circle pieces at an ordinary meridian point and all sector pieces at a tip. Each cut meridian interval now has prescribed endpoints in a corresponding contractible component. Join them by a path in that component. These paths and the boundary-circle maps give the boundary map of each model sector disk. Contractibility of the corresponding $R_\gamma^\circ$ extends it over that disk.
+
+The glued map is a homotopy equivalence. On every sector and every component of an intersection it is a homotopy equivalence between contractible spaces. Add the sectors successively as pushouts along their intersection components. The inclusions are cofibrations, hence these are homotopy pushouts and the equivalences glue; this is the homotopy gluing lemma \citep[Lemma~2.4]{WelkerZieglerZivaljevic1999}. The construction fixes the specified circle homeomorphisms throughout.
+
+All choices can be made equivariantly: perform them on one member of each antipodal pair and transport them by $\tau$. No sector or meridian is fixed by the antipodal action, so this introduces no extra fixed-piece constraint. The equivariant equivalence descends to a homotopy equivalence of quotient pairs. More explicitly, it induces an isomorphism on the fundamental groups of the covering spaces and on the deck group; the exact sequence of a connected double cover then gives an isomorphism on the quotient fundamental groups. Higher homotopy groups agree by covering-space lifting, and Whitehead applies. The model quotient is $\RP^2$ with $n$ disks removed, with its named boundary circles.
+\end{proof}
+
+Attach a M\"obius band on every boundary circle, using the same parametrization on both sides of this equivalence. A circle homeomorphism extends over a M\"obius band: an orientation-preserving one is isotopic to the identity and extends through a boundary collar, and an orientation-reversing one is its composite with a band reflection. The homotopy pushout argument therefore gives
+\begin{equation}\label{eq-relpos-band-homotopy}
+ B(M)\simeq\#^{\,n+1}\RP^2,\qquad \chi(B(M))=1-n.
+\end{equation}
+This proves the first part of Theorem~\ref{thm-relpos-comparison}.
+
+\subsection{Exactly which squares are retained}
+
+In the cube of an ordinary localization $\sigma$, use coordinates $[-1,1]^{\nu(\sigma)}$: a zero remains a free coordinate, and either resolution fixes it at an endpoint. Cutting every coordinate at zero gives vertices indexed by the faces of the original cube, hence by ordinary extension labels. A small $k$-cube records an interval of length $k$ in that face order. All these coordinate descriptions agree on common original faces, so they give a global subdivision.
+
+For two distinct contacts $v,w$ and specified resolution signs, the small square is the diamond
+\[
+ \sigma<\sigma_v<\sigma_{vw},\qquad
+ \sigma<\sigma_w<\sigma_{vw}.
+\]
+Its two triangles along the least-to-greatest diagonal are literal order simplices. Proposition~\ref{prop-relpos-ordinary-corners} shows that this square occurs in the dual surface precisely when the two specified resolution ports are adjacent in the full boundary-event cycle of $\sigma$. Its proof follows the actual endpoint identifications, so it identifies attaching maps as well as four vertex labels.
+
+Distinct selected diamonds do not duplicate an interior simplex: a triangle specifies its least localization, its intermediate resolution, and its final two-coordinate resolution. These determine the other intermediate vertex uniquely. The diamonds therefore meet in common faces and form a subcomplex after their indicated triangulations. The fixed-sign argument of Proposition~\ref{prop-relpos-regular-complex} preserves embeddedness under reorientation.
+
+For a parallel old line $i$, the subdivided boundary of its polygon is the circle $C_i$ of Proposition~\ref{prop-relpos-exceptional}, with $4n_i$ vertices alternating between $S_v^\pm$ and $U_e^\pm$. Replace the polygon by the band $H_i$ in \eqref{eq-relpos-band-model}. Insert one fiber edge for each antipodal vertex pair of $C_i$. There are $2n_i$ such edges and $2n_i$ intervening rectangles. Their vertices are the four labels \eqref{eq-relpos-exceptional-four}, with their proved attaching maps. Nonconcurrency gives $n_i\geq2$, so those vertices are distinct. All band interiors are disjoint, and their boundary circles already embed in the ordinary complex.
+
+The selected ordinary diamonds together with these entire bands consequently form an embedded subcomplex. Its cells are precisely the dual faces, edges, and vertices of $\X(M)$, including every exceptional flag rectangle. This proves the claimed cellular homeomorphism with $\X(M)^\vee$ and its inclusion into $B(M)$.
+
+Every ordinary cover relation occurs as a transition, and every band fiber edge is an exceptional transition. The inclusion contains the full one-skeleton. To construct $B(M)$ from it one therefore attaches just the unselected ordinary squares and all ordinary cells of dimension at least three. Van Kampen gives a surjection on fundamental groups whose kernel is the normal closure of the square boundaries; higher-dimensional attachments do not change that group.
+
+There are $N_2=2F_M''(1)$ ordinary small squares by Corollary~\ref{cor-relpos-subdivision}. The dual surface has $f_0=F_M'(1)+b$ squares, of which $2b$ are band rectangles. Its ordinary selected squares thus number $F_M'(1)-b$. Subtraction gives
+\[
+ 2F_M''(1)-F_M'(1)+b
+\]
+unselected squares. Corollary~\ref{cor-relpos-subdivision} also gives exactly the stated $N_k$ additional cells for $k\geq3$.
+
+If no position has three contacts, an ordinary two-cube has four resolution ports and no specialization port, since a specialization would add a third contact. It has no exceptional port either, because near-parallel positions have at most one contact. Lemma~\ref{lem-relpos-lens} forces the two pairs of resolution ports to alternate. All four of its subdivided diamonds are therefore selected. There are no higher ordinary cubes, and the surface subcomplex is the whole $B(M)$.
+
+Conversely, if a position has at least three contacts, independently resolving any others produces a three-contact position. Equations \eqref{eq-relpos-crosscap} and \eqref{eq-relpos-band-homotopy} then give a strict Euler-characteristic difference, so the inclusion cannot be a homotopy equivalence.
+
+Finally choose an equivariant homeomorphism $h_i:C_i\to S^1$, with $h_i(a_i z)=-h_i(z)$. In the characteristic disk of the parallel cell define
+\[
+ \beta_i([z,t])=t\,h_i(z).
+\]
+It is well-defined on $H_i$, agrees with the prescribed boundary identification, and collapses exactly its core circle. Extend by the identity on the ordinary complex. This gives the stated continuous blow-down and completes the proof of Theorem~\ref{thm-relpos-comparison}.
+
+{\raggedright
+\begin{thebibliography}{99}
+
+\bibitem[Backman et~al.(2026)]{BackmanSantosYuen2026}
+S.~Backman, F.~Santos, and C.~H. Yuen.
+\newblock Extension-lifting bijections for oriented matroids.
+\newblock \emph{Discrete \& Computational Geometry}, 75:969--994, 2026.
+\newblock \href{https://doi.org/10.1007/s00454-026-00834-w}{doi:10.1007/s00454-026-00834-w}.
+
+\bibitem[Chau(2024)]{Chau2024}
+H.~Chau.
+\newblock \emph{On enumerating higher Bruhat orders through deletion and contraction}.
+\newblock arXiv:2412.10532v1, 2024.
+\newblock \url{https://arxiv.org/abs/2412.10532v1}.
+
+\bibitem[Felsner and Weil(2001)]{FelsnerWeil2001}
+S.~Felsner and H.~Weil.
+\newblock Sweeps, arrangements and signotopes.
+\newblock \emph{Discrete Applied Mathematics}, 109(1--2):67--94, 2001.
+\newblock \href{https://doi.org/10.1016/S0166-218X(00)00232-8}{doi:10.1016/S0166-218X(00)00232-8}.
+
+\bibitem[Grothendieck(1984)]{Grothendieck1984}
+A.~Grothendieck.
+\newblock \emph{Esquisse d'un programme}.
+\newblock Manuscript, 1984 (Section~8, pp.~40--41).
+\newblock \url{https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/EsquisseFr.pdf}.
+
+\bibitem[Grothendieck(n.d.)]{GrothendieckNotes}
+A.~Grothendieck.
+\newblock \emph{Syst\`eme de pseudo-droites}.
+\newblock Working notes, cote~154, Fonds Grothendieck, Universit\'e de Montpellier.
+\newblock \url{https://grothendieck.umontpellier.fr/154.pdf}.
+
+\bibitem[Hatcher(2002)]{Hatcher2002}
+A.~Hatcher.
+\newblock \emph{Algebraic Topology}.
+\newblock Cambridge University Press, 2002.
+
+\bibitem[Hua(2026)]{Hua2026}
+M.~Hua.
+\newblock \emph{Grothendieck Montpellier. \'Enonc\'es des lectures modernis\'ees d\'emontr\'es}.
+\newblock Hexagon:2611.00125v3, 2026 (Section~61, pp.~310--313).
+\newblock \url{https://hexagonmath.org/2611.00125v3}.
+
+\bibitem[Poliakova(2026a)]{Poliakova2026}
+D.~Poliakova.
+\newblock \emph{Homotopy types of intervals in corank-three higher Bruhat orders}.
+\newblock arXiv:2607.21420v1, 2026.
+\newblock \url{https://arxiv.org/abs/2607.21420v1}.
+
+\bibitem[Poliakova(2026b)]{PoliakovaDimension2026}
+D.~Poliakova.
+\newblock \emph{Dimension bounds for higher Bruhat orders}.
+\newblock arXiv:2611.17465v1, 2026.
+\newblock \url{https://arxiv.org/abs/2611.17465v1}.
+
+\bibitem[Sturmfels and Ziegler(1993)]{SturmfelsZiegler1993}
+B.~Sturmfels and G.~M. Ziegler.
+\newblock Extension spaces of oriented matroids.
+\newblock \emph{Discrete \& Computational Geometry}, 10:23--45, 1993.
+\newblock \href{https://doi.org/10.1007/BF02573961}{doi:10.1007/BF02573961}.
+
+\bibitem[Welker et~al.(1999)]{WelkerZieglerZivaljevic1999}
+V.~Welker, G.~M. Ziegler, and R.~T. \v{Z}ivaljevi\'c.
+\newblock Homotopy colimits---comparison lemmas for combinatorial applications.
+\newblock \emph{Journal f\"ur die reine und angewandte Mathematik}, 509:117--149, 1999.
+\newblock \href{https://doi.org/10.1515/crll.1999.509.117}{doi:10.1515/crll.1999.509.117}.
+
+\bibitem[Zeeman(1966)]{Zeeman1966}
+E.~C. Zeeman.
+\newblock \emph{An introduction to topology: The classification theorem for surfaces}.
+\newblock Lecture notes, University of Warwick, 1966.
+
+\bibitem[Ziegler(1993)]{Ziegler1993}
+G.~M. Ziegler.
+\newblock Higher Bruhat orders and cyclic hyperplane arrangements.
+\newblock \emph{Topology}, 32(2):259--279, 1993.
+\newblock \href{https://doi.org/10.1016/0040-9383(93)90019-R}{doi:10.1016/0040-9383(93)90019-R}.
+
+\end{thebibliography}
+}
+\end{document}

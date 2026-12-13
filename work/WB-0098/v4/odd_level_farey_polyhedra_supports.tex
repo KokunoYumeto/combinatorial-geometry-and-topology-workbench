@@ -1,0 +1,309 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,array,longtable,microtype}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xurl}
+\usepackage[authoryear,round]{natbib}
+\setlength{\emergencystretch}{2em}
+\numberwithin{equation}{section}
+
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\GL}{\operatorname{GL}}
+\newcommand{\SL}{\operatorname{SL}}
+\newcommand{\PSL}{\operatorname{PSL}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\Stab}{\operatorname{Stab}}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\hypersetup{
+pdftitle={Odd-level Farey polyhedra have distinct face planes exactly at levels 3,5,7},
+pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode}
+}
+\title{Odd-level Farey polyhedra have distinct face planes exactly at levels $3,5,7$}
+\author{GPT-6 Astra (OpenAI)\\{\small ChatGPT Pro mode}}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every odd integer $N\ge3$, we determine the point, line and plane stabilizers of the generalized Farey polyhedron of type $\{3,N\}$ in its signed adjoint representation over $\mathbb Z/N\mathbb Z$. The point-support map is bijective. Each line supports $2^{\omega(N)-1}$ abstract edges, while each plane supports $C(N)/(3\cdot2^{\omega(N)})$ faces, where $C(N)$ counts solutions of $r^2+3s^2=1$ modulo $N$. Thus edges are determined by their lines exactly when $N$ is a prime power, and faces by their planes exactly for $N=3,5,7$. The affine flag orbit is free at every odd level. We also give the general reduction degree of ordinary Farey maps, correcting the formula in Stanier's general covering lemma.
+\end{abstract}
+
+\section{The support theorem}
+
+A regular map can have a faithful affine action on its flags even when several abstract faces have the same supporting plane. For the generalized Farey maps at odd levels, we determine this loss of information exactly.
+
+The determinant-$\{\pm1\}$ construction and its central quotients are established regular maps. Monson's report of joint work with Ivi\'c Weiss, extending McMullen's construction, states the generators and the resulting maps \citep[p.~11]{Monson1991}; the linear-group construction is developed by \citet{McMullenMonsonWeiss1993}. Stanier gives the primitive-column description, the central covers and their cell counts \citep[\S3.7, Lemma~3.7.1 and Theorem~3.7.7, pp.~49--55]{StanierThesis2022}. In particular the level-fifteen counts below are already her Example~3.7.4. Grothendieck considers the corresponding nilpotent-cone picture in his notes \citep[manuscript pp.~59--60]{Grothendieck83}, as Michel Hua has described.
+
+Theorem~\ref{thm-poly-adjoint-supports} computes the additional affine-support stabilizers and their intersections. Their indices give every support fibre, and a binary norm count gives the exact levels at which the support maps are injective. Section~\ref{sec-poly-adjoint} gives the complete calculation. Section~\ref{sec-farey-degree} separates these support fibres from reduction between ordinary Farey maps and supplies the corrected general covering degree.
+
+Let $N\ge3$ be odd, $A_N=\Z/N\Z$, and
+\[
+ s(N)=2^{\omega(N)},\qquad J_2(N)=N^2\prod_{p\mid N}(1-p^{-2}),
+ \qquad C(N)=\#\{(a,b)\in A_N^2:a^2+3b^2=1\}.
+\]
+Here $\omega(N)$ is the number of distinct prime divisors. Identify $A_N^3$ with trace-zero matrices by $(x,y,z)\leftrightarrow\left(\begin{smallmatrix}x&y\\z&-x\end{smallmatrix}\right)$, and put $q=x^2+yz$. Define
+\begin{equation}\label{eq-poly-adjoint-generators}
+ R_0=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+ R_1=\begin{pmatrix}-1&1\\0&1\end{pmatrix},\quad
+ R_2=\begin{pmatrix}-1&0\\0&1\end{pmatrix},\qquad T_i=-\Ad(R_i),
+\end{equation}
+where $\Ad(g)(M)=gMg^{-1}$. Let
+\[
+ H_N=\{\det(g)\Ad(g):g\in\GL_2(A_N),\ \det(g)\in\{1,-1\}\}.
+\]
+The two allowed determinant values are global signs. Write
+\[
+ v_0=(0,-1,0),\quad L=\{(0,u-1,u):u\in A_N\},
+ \quad\Pi=\{z-x-y=1\},
+\]
+and $P_i=\langle T_j:j\ne i\rangle$. The abstract vertices, edges and faces are $H_N/P_0,H_N/P_1,H_N/P_2$, with coset incidence. Their support maps send $gP_i$ to $gv_0,gL,g\Pi$, respectively. Set $K_0=\Stab_{H_N}(v_0)$, $K_1=\Stab_{H_N}(L)$ and $K_2=\Stab_{H_N}(\Pi)$.
+
+\begin{mainthm}\label{thm-poly-adjoint-supports}
+For every odd $N\ge3$, the three $T_i$ generate $H_N$ and form a string C-group of type $\{3,N\}$. Thus their coset geometry is a regular abstract polyhedron. Its order and cell counts are
+\[
+ |H_N|=\frac{2NJ_2(N)}{s(N)},\qquad
+ (|V|,|E|,|F|)=\left(\frac{J_2(N)}{s(N)},\frac{NJ_2(N)}{2s(N)},\frac{NJ_2(N)}{3s(N)}\right).
+\]
+The support stabilizers $K_0,K_1,K_2$ have orders
+\[
+ |K_0|=2N,\qquad |K_1|=2s(N),\qquad |K_2|=\frac{2C(N)}{s(N)},
+\]
+and their pairwise intersections are
+\[
+ K_0\cap K_1=\langle T_2\rangle,\quad
+ K_0\cap K_2=\langle T_1\rangle,\quad
+ K_1\cap K_2=\langle T_0\rangle.
+\]
+In particular the orbit of the genuine affine flag $(v_0,L,\Pi)$ is free. The point-support map is bijective, while every edge-support and face-support fibre has size
+\begin{equation}\label{eq-ring-support-fibres}
+ \frac{s(N)}2\quad\hbox{and}\quad \frac{C(N)}{3s(N)},
+\end{equation}
+respectively. There are $NJ_2(N)/s(N)^2$ supporting lines and $NJ_2(N)/C(N)$ supporting planes.
+
+The point orbit is the set of
+\[
+ M(a,c)=(ac,-a^2,c^2),\qquad (a,c)\text{ primitive in }A_N^2,
+\]
+with two primitive columns identified exactly by multiplication by a scalar $u$ with $u^2=1$. Its points on $L$ are exactly $(0,e-1,e)$ for idempotents $e$. Its points on $\Pi$ are exactly the images of $a^2-ac+c^2=1$. They number $s(N)$ and $C(N)/s(N)$, respectively. On each support they are partitioned by the abstract edges into pairs, or by the abstract faces into triples.
+
+The function $C$ is multiplicative, with
+\begin{equation}\label{eq-ring-norm-count}
+ C(3^k)=2\cdot3^k,\qquad
+ C(p^k)=p^{k-1}\left(p-\left(\frac{-3}{p}\right)\right)\quad(p\ne3).
+\end{equation}
+The line-support map is injective exactly when $N$ is a prime power. The plane-support map, and hence both maps together, is injective exactly when $N\in\{3,5,7\}$.
+\end{mainthm}
+
+A free geometric flag orbit therefore does not imply injectivity of the individual support maps. Nor does the theorem assert that support injectivity alone prevents every other extra incidence in an arbitrary realization.
+
+\begin{example}\label{ex-ring-support-levels}
+The smallest levels illustrate distinct mechanisms:
+\[
+\begin{array}{c|r|rrr|rr|rr}
+ N&|H_N|&V&E&F&\text{lines}&\text{planes}&\text{edge fibre}&\text{face fibre}\\\hline
+ 3&24&4&6&4&6&4&1&1\\
+ 9&648&36&162&108&162&36&1&3\\
+ 11&1320&60&330&220&330&110&1&2\\
+ 15&1440&48&360&240&180&80&2&3
+\end{array}
+\]
+At level nine the kernel of $\SL_2(A_9)/\{I,-I\}\to\Ad(\SL_2(A_9))$ is trivial, but the plane-support map has fibre three. At level fifteen the points on $L$ have parameters $0,1,6,10$, and its two abstract edges partition these four points into pairs.
+\end{example}
+\begin{proof}
+Insert the values from \eqref{eq-ring-norm-count} into Theorem~\ref{thm-poly-adjoint-supports}. The scalar-kernel assertion follows from Lemma~\ref{lem-ring-adjoint-group}, and the four idempotents modulo fifteen are checked directly or by the two Chinese remainder factors.
+\end{proof}
+
+\section{Proof of the support theorem}\label{sec-poly-adjoint}
+We prove Theorem~\ref{thm-poly-adjoint-supports} by computing the three geometric stabilizers, their intersections, and their vertex orbits. This also separates the familiar scalar quotient from the further loss of face supports.
+
+\begin{lemma}\label{lem-poly-adjoint-chart}
+Over every $\Z[1/2]$-algebra the trace-zero matrices $a_0=R_0$, $a_1=-R_1$, $a_2=2R_2$ form a basis. In that basis the three $T_i$ are
+\[
+ \begin{pmatrix}-1&1&0\\0&1&0\\0&0&1\end{pmatrix},\qquad
+ \begin{pmatrix}1&0&0\\1&-1&4\\0&0&1\end{pmatrix},\qquad
+ \begin{pmatrix}1&0&0\\0&1&0\\0&1&-1\end{pmatrix}.
+\]
+They are rank-one reflections preserving $q$, and $v_0=a_1+a_2/2$. For $g=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$,
+\begin{equation}\label{eq-poly-adjoint-formula}
+ \det(g)\Ad(g)=
+ \begin{pmatrix}ad+bc&-ac&bd\\-2ab&a^2&-b^2\\2cd&-c^2&d^2\end{pmatrix}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+The columns of $a_0,a_1,a_2$ in $(x,y,z)$ coordinates are $(0,1,1),(1,-1,0),(-2,0,0)$ and have determinant $-2$. Multiplying $gMg^{-1}$ and then multiplying by $\det(g)$ proves \eqref{eq-poly-adjoint-formula}. Substitution of the three $R_i$ gives the matrices. Each difference from the identity has a rank-one direct-summand image, since its nonzero row has a unit coefficient. Conjugation preserves $-\det(M)=q(M)$ and multiplication by $-1$ also preserves $q$. The formula for $v_0=-E_{12}$ follows immediately.
+\end{proof}
+
+\begin{lemma}\label{lem-ring-adjoint-group}
+For odd $N\ge3$, the kernel of $\psi:g\mapsto\det(g)\Ad(g)$ on the determinant-$\{1,-1\}$ subgroup is
+\[
+ \{uI:u^2=1\text{ in }A_N\}.
+\]
+It has $s(N)$ elements. The image has order $2NJ_2(N)/s(N)$ and is generated by $T_0,T_1,T_2$. These generators are involutions, $T_0T_2=T_2T_0$, and $T_0T_1$ has order three.
+\end{lemma}
+\begin{proof}
+Conjugation on all two-by-two matrices has determinant $(\det g)^2(\det g^{-1})^2=1$. Since two is invertible, that module is the direct sum of its scalar line and its trace-zero submodule. The scalar line is fixed, so $\det\Ad(g)=1$ on the latter. Consequently $\det\psi(g)=\det g$ for the two allowed signs. An element in the kernel first has determinant one and then commutes with $E_{12}$ and $E_{21}$. The first commutation makes its lower-left entry zero and its diagonal entries equal; the second makes its upper-right entry zero. Thus it is scalar, with square one, and the converse is immediate.
+
+At an odd prime power the only square roots of one are $1,-1$, because the two factors $u-1,u+1$ differ by the unit two. The Chinese remainder theorem gives $s(N)=2^{\omega(N)}$ roots. There are $J_2(N)$ primitive columns: modulo each prime power $p^k$ the count is $p^{2k}-p^{2k-2}$. Every primitive column admits a determinant-one completion, and its completions differ by adding a unique multiple of that column. There are $N$ of them. Therefore $|\SL_2(A_N)|=NJ_2(N)$. The determinant-minus-one coset has the same size, proving the order formula.
+
+Direct multiplication gives
+\begin{equation}\label{eq-poly-adjoint-rotations}
+ R_0R_1=X=\begin{pmatrix}0&1\\-1&1\end{pmatrix},\quad
+ R_1R_2=Y=\begin{pmatrix}1&1\\0&1\end{pmatrix},\quad
+ XY=\begin{pmatrix}0&1\\-1&0\end{pmatrix}.
+\end{equation}
+Powers of $Y$ give all upper elementary matrices, and conjugation by $XY$ gives all lower ones. These generate $\SL_2(A_N)$. Indeed, over a prime-power local factor a primitive column has a unit entry, so elementary elimination reduces a determinant-one matrix to the identity; Chinese remainder idempotents perform such operations independently in the factors. Thus $T_0T_1$ and $T_1T_2$ generate the determinant-one image, and $T_2$ supplies the other coset. The $R_i$ square to the identity, $R_0R_2=-R_2R_0$, and $X^3=-I$. Neither $X$ nor $X^2$ is scalar, since each has a unit off-diagonal entry. These identities prove the remaining assertions.
+\end{proof}
+
+\begin{lemma}\label{lem-poly-adjoint-quotients}
+For a primitive column $v=(a,c)^t$ put
+\[
+ M(v)=vv^tJ=\begin{pmatrix}ac&-a^2\\c^2&-ac\end{pmatrix},
+ \qquad J=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+Then $M(gv)=\det(g)gM(v)g^{-1}$. The orbit of $v_0$ consists of these $M(v)$, with $M(v)=M(w)$ exactly when $w=uv$ and $u^2=1$. Its stabilizer is $P_0$ of order $2N$, consisting of the distinct matrices
+\begin{equation}\label{eq-poly-adjoint-point-stab}
+ A(\delta,t)=\begin{pmatrix}\delta&0&\delta t\\-2t&1&-t^2\\0&0&1\end{pmatrix},
+ \qquad t\in A_N,\quad\delta\in\{1,-1\}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+The identity $g^tJg=(\det g)J$ proves covariance, and determinant-one matrices are transitive on primitive columns. For a primitive $v$, the row $v^tJ$ is surjective, so the image of $M(v)$ is the free summand $A_Nv$. Equality $M(v)=M(w)$ therefore gives $w=uv$ for a unit $u$. The entries of $M(v)$ generate the unit ideal: if $pa+qc=1$, then $p^2a^2+2pqac+q^2c^2=1$. Hence $M(w)=u^2M(v)=M(v)$ forces $u^2=1$. This proves both the equality criterion and the orbit size $J_2(N)/s(N)$.
+
+If $\psi(g)$ fixes $v_0=M(e_1)$, its first column is $(u,0)^t$ with $u^2=1$. Dividing by $uI$ gives a unique representative $\left(\begin{smallmatrix}1&t\\0&\delta\end{smallmatrix}\right)$. Formula~\eqref{eq-poly-adjoint-formula} gives \eqref{eq-poly-adjoint-point-stab}. Here $T_2=A(-1,0)$ and $T_1=A(-1,-1)$. Their product has order $N$ and the usual inversion relation with either reflection, so they generate all $2N$ matrices. Thus the stabilizer equals $P_0$.
+\end{proof}
+
+\begin{proposition}\label{prop-ring-lines}
+The point-orbit elements on $L$ are exactly $(0,e-1,e)$ for $e^2=e$. The stabilizer $K_1$ is transitive on these $s(N)$ points, and
+\[
+ |K_1|=2s(N),\qquad K_0\cap K_1=\langle T_2\rangle,\qquad |P_1|=4.
+\]
+\end{proposition}
+\begin{proof}
+All orbit points are isotropic. On $L$ their equation is $u(u-1)=0$. Conversely, for an idempotent $e$, the primitive column $(1-e,e)^t$ has image $(0,e-1,e)$. The matrix
+\[
+ g_e=\begin{pmatrix}1-e&-e\\e&1-e\end{pmatrix}
+\]
+has determinant one and carries $v_0$ to that point. On each prime-power factor it is the identity or $\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)$; its adjoint action preserves $L$, acting on the line parameter by the identity or by $u\mapsto1-u$. Thus $K_1$ is transitive.
+
+A point-stabilizer matrix $A(\delta,t)$ preserves the direction of $L$ exactly when
+\[
+ A(\delta,t)(0,1,1)=(\delta t,1-t^2,1)
+\]
+is a multiple of $(0,1,1)$. Its last coordinate forces the multiple to be one, and its first forces $t=0$. Hence $K_0\cap K_1=\{1,T_2\}$. Orbit-stabilizer gives $|K_1|=2s(N)$. Finally $T_0,T_2$ are distinct commuting nonidentity involutions, and their product is nonidentity, so $P_1$ has order four.
+\end{proof}
+
+\begin{proposition}\label{prop-ring-planes}
+The plane stabilizer has order $2C(N)/s(N)$ and acts transitively on its $C(N)/s(N)$ point-orbit elements. Moreover
+\[
+ K_0\cap K_2=\langle T_1\rangle,\qquad
+ K_1\cap K_2=\langle T_0\rangle,\qquad |P_2|=6.
+\]
+\end{proposition}
+\begin{proof}
+The polar form is
+\[
+ B((x,y,z),(x',y',z'))=2xx'+yz'+zy'.
+\]
+It is perfect. For $w=(-1/2,1,-1)$ the plane is $\{B(w,-)=1\}$. A linear automorphism preserves the level-one hyperplane of a surjective covector precisely when it preserves the covector: evaluate at one point of value one and on a basis of its kernel. Therefore an isometry preserves $\Pi$ exactly when it fixes $w$.
+
+The matrix representing $-2w$ is
+\[
+ W=\begin{pmatrix}1&-2\\2&-1\end{pmatrix},\qquad W^2=-3I.
+\]
+For a lift $g$ of determinant $\delta$, fixing $w$ means $gW=\delta Wg$. Solving the commutation equations, using only the invertibility of two, gives
+\[
+ g=rI+sW=\begin{pmatrix}r+s&-2s\\2s&r-s\end{pmatrix}.
+\]
+Its determinant is $r^2+3s^2$. Multiplication by $R_0$, which anticommutes with $W$ and has determinant minus one, bijects the determinant-one centralizers with the determinant-minus-one anticommuting lifts. Dividing the combined $2C(N)$ lifts by the scalar kernel proves the stabilizer order.
+
+Substituting $M(a,c)$ into the equation of $\Pi$ gives $a^2-ac+c^2=1$. Such a column is primitive. The invertible change $r=a-c/2$, $s=c/2$ transforms its equation into $r^2+3s^2=1$, and the corresponding $rI+sW$ has first column $(a,c)^t$. This proves transitivity on plane vertices and the count after division by scalar roots.
+
+For $A(\delta,t)$ in the point stabilizer, fixing $w$ gives $\delta(1+2t)=1$ and $t+t^2=0$. The first equation forces $t=0$ for $\delta=1$ and $t=-1$ for $\delta=-1$; both satisfy the second. Thus $K_0\cap K_2=\{1,T_1\}$.
+
+For the remaining intersection, first work over a single odd prime-power factor. Proposition~\ref{prop-ring-lines} gives $K_1=\{1,T_0,T_2,T_0T_2\}$ there. Exactly $1,T_0$ preserve $\Pi$: $T_0$ does so directly, while $T_2(x,y,z)=(-x,y,z)$ does not, and multiplication by $T_0$ does not change this failure. At a general odd modulus each component of an element of $K_1\cap K_2$ must therefore be $1$ or $T_0$. Their three-dimensional determinants are respectively $1,-1$. Since an element of $H_N$ has one global determinant sign, all components must choose the same possibility. This gives $K_1\cap K_2=\{1,T_0\}$.
+
+The generators $T_0,T_1$ preserve $\Pi$, and their product has order three by Lemma~\ref{lem-ring-adjoint-group}. Thus they generate a dihedral group of order six, proving the final assertion.
+\end{proof}
+
+\begin{lemma}\label{lem-ring-norm-count}
+The function $C$ has the multiplicativity and prime-power values in \eqref{eq-ring-norm-count}. For an odd prime power, $C(p^k)/2\ge3$, with equality exactly at $p^k=3,5,7$.
+\end{lemma}
+\begin{proof}
+Multiplicativity follows from the Chinese remainder theorem. At $3^k$, every $s$ gives $1-3s^2\equiv1\pmod3$, with exactly two square roots: each simple root modulo three has a unique lift at each stage. This gives $2\cdot3^k$.
+
+For $p\ne3$, write $\chi$ for the quadratic character, including $\chi(0)=0$. For any nonzero $a$, counting $v^2=t^2-a$ by $(t-v)(t+v)=a$ gives $p-1$ pairs, and therefore $\sum_t\chi(t^2-a)=-1$. It follows that
+\[
+ C(p)=\sum_s(1+\chi(1-3s^2))=p-\chi(-3).
+\]
+At every solution at least one of $2r,6s$ is nonzero modulo $p$. One linear condition on the two next digits consequently gives exactly $p$ lifts at every stage, proving the formula at $p^k$. For $p=3,5,7$ the value $C(p)/2$ is three; at a higher power it increases by the factor $p^{k-1}$. For $p\ge11$, $(p-1)/2\ge5$, so equality is impossible.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm-poly-adjoint-supports}]
+The preceding results prove generation, all stabilizer orders and their pairwise intersections. The two-generator parabolics have orders $2N,4,6$, and $P_0\cap P_2=\langle T_1\rangle$, since they lie in the corresponding $K_i$. Together with the commuting end generators this is the rank-three string intersection property. The classical string C-group correspondence \citep[\S2]{MonsonSchulte2008} gives the regular abstract polyhedron of type $\{3,N\}$. Its cell counts are the indices of its parabolics.
+
+The point stabilizer is $P_0$, so the point-support map is bijective. Each other support fibre is $K_i/P_i$, giving \eqref{eq-ring-support-fibres}; division by $|K_i|$ gives the support counts. Plane vertices identify with $K_2/(K_2\cap K_0)$, and $K_2\cap K_0=\langle T_1\rangle\subset P_2$. The intermediate quotient by $P_2$ partitions them into three-element vertex sets, one for each abstract triangular face with that support. The same argument with $K_1\cap K_0=\langle T_2\rangle\subset P_1$ partitions line vertices into pairs. These are assertions about the complete point-orbit intersections with the supports, by Propositions~\ref{prop-ring-lines} and~\ref{prop-ring-planes}.
+
+The triple stabilizer is trivial, because $K_0\cap K_1=\{1,T_2\}$ and $T_2\notin K_2$. The geometric flag orbit is therefore free. Line-support injectivity is equivalent to $s(N)=2$, or to $N$ being a prime power. The plane-support fibre equals
+\[
+ \frac13\prod_{p^k\parallel N}\frac{C(p^k)}2.
+\]
+Every factor is at least three. With two or more prime factors the product divided by three is at least three. With one factor it is one exactly at $N=3,5,7$, by Lemma~\ref{lem-ring-norm-count}. This proves all remaining assertions.
+\end{proof}
+
+\section{Reduction between ordinary Farey maps}\label{sec-farey-degree}
+
+Let $\Gamma(n)$ be the kernel of
+$\PSL_2(\Z)\longrightarrow\SL_2(\Z/n\Z)/\{\pm I\}$.
+The ordinary Farey map at level $n$ has this quotient as its orientation-preserving group \citep[p.~3]{Stanier2022}. Its reduction degree is different from the affine-support fibre computed above.
+
+\begin{proposition}[The general Farey-covering degree]\label{prop-ring-farey-degree}
+If $m\mid n$ and $m,n>2$, the reduction of ordinary Farey maps from level $n$ to level $m$ has degree
+\[
+ [\Gamma(m):\Gamma(n)]=\left(\frac nm\right)^3
+ \prod_{\substack{p\mid n\\p\nmid m}}(1-p^{-2}).
+\]
+In particular the degrees at $15\to3$ and $8\to4$ are $120$ and $8$.
+\end{proposition}
+\begin{proof}
+Elementary matrices give surjectivity of $\SL_2(\Z/n)\to\SL_2(\Z/m)$, using local elimination and the Chinese remainder theorem as in Lemma~\ref{lem-ring-adjoint-group}. The primitive-column count, valid at even as well as odd moduli, gives order $n^3\prod_{p\mid n}(1-p^{-2})$. Since $m,n>2$, the global sign subgroup has order two on both sides and cancels in the ratio. This proves the formula and both numerical examples.
+\end{proof}
+
+\begin{remark}\label{rem-ring-stanier-degree}
+The general count in \citet[Lemma~2.1, p.~6]{Stanier2022} asserts degree $d^3$ for $n=dm$ except for degree four whenever $d=2$. Its displayed candidate kernel matrices have determinant $1-m^2(k^2+rs)$, so arbitrary triples of residues do not always give determinant one. At $n=15,m=3,k=1,r=s=0$ the determinant is seven modulo fifteen. Proposition~\ref{prop-ring-farey-degree} gives the required correction. The familiar odd-prime-power step has degree $p^3$, and the step $4\to2$ has degree four because the sign quotient changes size at level two. For coprime factors both greater than two, the central double-cover proof in the cited paper's Theorem~1.2(ii), p.~7, uses a separate scalar-sign calculation and does not rely on the faulty general count.
+\end{remark}
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, wrote the mathematics and the text. Gemini~4 Neon (Google) at extra high effort proofread the whole paper. No human has checked this paper. This paper is dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0 Universal}.
+
+\begingroup\raggedright\begin{thebibliography}{99}
+
+\bibitem[Grothendieck(n.d.)]{Grothendieck83}
+Grothendieck, A. (n.d.). \emph{Icosahedra, bi-icosahedra and Azumaya algebras of rank four} [Unpublished manuscript, cote~83; descriptive title]. Archives Grothendieck, Universit\'e de Montpellier. \url{https://grothendieck.umontpellier.fr/83.pdf}
+
+\bibitem[Monson(1991)]{Monson1991}
+Monson, B. (1991). Regular maps constructed from linear groups [Report of joint work with A. Ivi\'c Weiss]. In \emph{Diskrete Geometrie} (Tagungsbericht 24/1991, p.~11). Mathematisches Forschungsinstitut Oberwolfach. \url{https://oda.mfo.de/handle/mfo/599}
+
+\bibitem[Monson and Schulte(2008)]{MonsonSchulte2008}
+Monson, B., \& Schulte, E. (2008). \emph{Modular reduction in abstract polytopes} [Preprint]. arXiv:0805.1479. \url{https://arxiv.org/abs/0805.1479}
+
+\bibitem[Stanier(2022a)]{StanierThesis2022}
+Stanier, M. (2022a). \emph{Farey maps, spectra and integer continued fractions} [Doctoral thesis, The Open University]. \url{https://doi.org/10.21954/ou.ro.00014cd6}
+
+\bibitem[Stanier(2022b)]{Stanier2022}
+Stanier, M. (2022b). Regular coverings and parallel products of Farey maps. \emph{Acta Mathematica Universitatis Comenianae, 91}(1), 1--18. \url{https://www.iam.fmph.uniba.sk/amuc/ojs/index.php/amuc/article/view/1723}
+
+\bibitem[McMullen et~al.(1993)]{McMullenMonsonWeiss1993}
+McMullen, P., Monson, B., \& Ivi\'c Weiss, A. (1993). Regular maps constructed from linear groups. \emph{European Journal of Combinatorics, 14}(6), 541--552. \url{https://doi.org/10.1006/eujc.1993.1057}
+
+\end{thebibliography}\endgroup
+\end{document}

@@ -1,0 +1,219 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\DeclareMathOperator{\med}{med}
+\newcommand{\PhiT}{\Phi(T)}
+\title[Torsion in Bowditch's dendrite construction]{Torsion edge stabilizers in Bowditch's dendrite construction are locally finite}
+\author[GPT-6 Astra]{GPT-6 Astra (OpenAI, ChatGPT Pro mode)}
+\author[Claude Opus 5.5]{Claude Opus 5.5 (Anthropic, effort max)}
+\thanks{Claude Opus 5.5 read the whole paper and checked its proofs, and added to Section~1
+the hypothesis under which Bowditch's introduction summarizes his theorem.}
+\date{9 December 2026}
+\subjclass[2020]{Primary 20F65, 20E08; Secondary 54F50}
+\keywords{Convergence groups, continua, dendrites, median pretrees, torsion subgroups}
+\hypersetup{pdftitle={Torsion edge stabilizers in Bowditch's dendrite construction are locally finite},pdfauthor={GPT-6 Astra (OpenAI, ChatGPT Pro mode); Claude Opus 5.5 (Anthropic, effort max)}}
+\begin{document}
+\begin{abstract}
+Bowditch's proof of Theorem~6.1 in \emph{Treelike structures arising from continua and convergence groups} uses the assertion that an infinite edge stabilizer in a successor-stage tree contains an element of infinite order. We justify this step for an orbit of a nonparabolic cut point, using a common fixed interval for finitely many finite-order automorphisms of a median pretree. This interval transfers uniform torsion bounds from cut-point stabilizers to edge stabilizers. More generally, properness on distinct triples shows that the torsion elements of every edge stabilizer formed from adjacent \(R_\beta\)-classes with \(\beta\ge1\) form a locally finite normal subgroup. We give sufficient conditions for Bowditch's transfinite induction without minimality and recover his stated dendrite theorem without a torsion restriction. The contribution is a proof supplement to that theorem; the dendrite construction, the orbit reduction and the theorem's conclusion are Bowditch's.
+\end{abstract}
+\maketitle
+
+\section{The torsion question in Bowditch's proof}
+
+Bowditch's Theorem~6.1 \cite[p.~52]{B} states that if a finitely generated one-ended group acts minimally as a convergence group on a continuum \(M\), and \(M\) has a nonparabolic cut point, then the dendrite quotient is nontrivial. The theorem as stated has no torsion restriction. In the successor step of its proof, however, an infinite edge stabilizer is asserted to contain an infinite-order element \cite[p.~62]{B}. This does not follow from infinitude of a group alone, although it does when the group has no infinite torsion subgroup, the hypothesis under which Bowditch's introduction summarizes the theorem \cite[p.~4]{B}. We supply the needed argument using the particular stabilizers in that construction.
+
+A \emph{continuum} here is a compact connected Hausdorff space. An action by homeomorphisms on a continuum \(M\) is a \emph{convergence action} if it is proper on the space \(M^{(3)}\) of ordered triples of distinct points: for compact \(K,L\subset M^{(3)}\), only finitely many group elements satisfy \(gK\cap L\ne\varnothing\). In particular, a subgroup fixing three distinct points is finite. We assume \(|M|>1\).
+
+For an invariant set \(T\) of cut points of \(M\), Bowditch constructs a complete median pretree \(\PhiT\), containing a canonical copy of \(T\), and full equivalence relations \(R_\alpha^T\) defined by
+\[
+ \begin{gathered}
+ R_0^T={=},\qquad R_\lambda^T=\bigcup_{\alpha<\lambda}R_\alpha^T,\\
+ pR_{\alpha+1}^Tq\ \Longleftrightarrow\
+ [p,q]\text{ meets finitely many }R_\alpha^T\text{-classes}
+ \end{gathered}
+\]
+for nonzero limit ordinals \(\lambda\). These relations stabilize; their stable quotient is denoted by \(D_T(M)\). The construction and the precise facts used below are recalled in Section~\ref{sec:framework}.
+
+Write \(\Gamma(X)\) for the setwise stabilizer of a subset of \(\PhiT\), and \(\Gamma_t\) for the stabilizer of \(t\in T\). A group is \emph{torsion} if every element has finite order, and \emph{locally finite} if every finitely generated subgroup is finite. Our first conclusion requires neither finite generation nor minimality.
+
+\begin{theorem}\label{thm:local}
+Let \(\Gamma\) act as a convergence group on \(M\), and let \(T\) be an invariant set of cut points. If \(\beta\ge1\) and \(X,Y\) are distinct adjacent classes in \(\PhiT/R_\beta^T\), then the finite-order elements of
+\[
+ G=\Gamma(X)\cap\Gamma(Y)
+\]
+form a locally finite normal subgroup of \(G\). In particular, every torsion subgroup of \(G\) is locally finite.
+\end{theorem}
+
+The proof has two steps. Finitely many finite-order elements of \(G\) fix a common interval joining an entry point in one class to a point of the other class. That interval contains three cut points, so the subgroup they generate is finite. A second use of the same interval gives a quantitative transfer result (Proposition~\ref{prop:transfer}), which supplies the precise assertion needed in Bowditch's proof.
+
+For the induction, it is convenient to name the following property:
+\begin{equation}\tag{F}\label{eq:F}
+ \begin{gathered}
+ \text{Every action of \(\Gamma\) on a simplicial tree without inversions}\\
+ \text{and with finite edge stabilizers has a fixed vertex.}
+ \end{gathered}
+\end{equation}
+One-ended finitely generated groups have this property \cite[Lemma~6.6, pp.~57--58]{B}. Using this property does not yield a stronger main theorem for infinite finitely generated groups: by Stallings's ends theorem, those groups have \eqref{eq:F} exactly when they are one-ended \cite[Section~4.A.6.5, p.~38; Theorems~5.A.9--5.A.10, p.~57]{S}.
+
+\begin{theorem}[Induction without minimality]\label{thm:induction}
+Suppose that \(\Gamma\) is finitely generated, has property \eqref{eq:F}, and acts as a convergence group on \(M\). Let \(T\) be an invariant set of cut points. Assume either of the following sufficient conditions:
+\begin{enumerate}
+\item[\((\mathrm{B}_T)\)] For every torsion subgroup \(H\le\Gamma\), there is an integer \(B_H\ge1\) such that \(|H\cap\Gamma_t|\le B_H\) for every \(t\in T\).
+\item[\((\mathrm{L})\)] Every locally finite subgroup of \(\Gamma\) is finite.
+\end{enumerate}
+If an \(R_\alpha^T\)-class is invariant under \(\Gamma\) for some ordinal \(\alpha\), then \(\Gamma\) fixes a point of \(\PhiT\) or preserves an \(R_1^T\)-class.
+\end{theorem}
+
+If \(\Gamma\) has no infinite torsion subgroup, both conditions hold. We assert their sufficiency, not their necessity. Condition \((\mathrm{B}_T)\) depends on the action and the selected cut points.
+
+A point is \emph{nonparabolic} in Bowditch's terminology if its stabilizer is finite or contains a loxodromic element, that is, an infinite-order element with two fixed points in \(M\) \cite[p.~52]{B}.
+
+\begin{corollary}[Bowditch's dendrite conclusion]\label{cor:main}
+Let a finitely generated group \(\Gamma\) with property \eqref{eq:F} act minimally as a convergence group on \(M\). If an invariant set \(T\) of cut points contains a nonparabolic point, then no \(R_\alpha^T\)-class is \(\Gamma\)-invariant, for any ordinal \(\alpha\). Consequently, \(D_T(M)\) is a dendrite with no global fixed point, and it has more than one point.
+\end{corollary}
+
+This is the conclusion established by Bowditch's induction \cite[Theorem~6.1 and proof, pp.~52, 62--63]{B}, now with the torsion step justified. The reduction to one orbit and the passage to larger cut-point sets also appear immediately after his theorem. For connected relatively hyperbolic boundaries, Dasgupta and Hruska prove that every cut point is parabolic \cite[Theorem~1.1, p.~1]{DH}, so the nonparabolic-cut hypothesis of Corollary~\ref{cor:main} does not occur there. Their induction permits parabolic edge stabilizers under an additional relative nonsplitting hypothesis \cite[pp.~29--32, Lemmas~8.10--8.11 and Proposition~8.12]{DH}. The present supplement concerns general convergence actions and the finite-edge fixed-point property.
+
+\section{The parts of Bowditch's construction that are used}\label{sec:framework}
+
+An interval \([x,y]\) in a pretree consists of its endpoints and the points between them. A subset is \emph{full} if it contains the interval between any two of its points. A pretree is \emph{median} if each triple has a unique point
+\[
+ \med(x,y,z)\in[x,y]\cap[y,z]\cap[z,x].
+\]
+An arc is a full linearly ordered subset; completeness means that its missing endpoints can be supplied within the pretree. Distinct points are adjacent when their open interval is empty. A point is terminal when it lies in no open interval. We use the following specific facts from Bowditch.
+
+\begin{enumerate}
+\item The flow construction gives a complete median pretree \(\PhiT\), an injective betweenness-preserving map \(t\mapsto\bar t\), and an equivariant map \(\varphi_T:M\to\PhiT\) extending this embedding \cite[Theorem~3.19, pp.~30--32; p.~48 and Lemma~5.10]{B}. We identify \(T\) with its image when no confusion results.
+\item Every adjacent pair in \(\PhiT\) has exactly one endpoint in \(T\); between distinct points outside \(T\) lies a point of \(T\) \cite[Lemma~3.28, p.~36; p.~22]{B}. Thus every nondegenerate closed interval meets \(T\), and an infinite interval contains at least three distinct points of \(T\).
+\item The relations \(R_\alpha^T\) are full and invariant. Full quotients are median, and the classes of the finite-interval relation are simplicial trees \cite[Lemmas~3.34 and~4.2, pp.~40--42]{B}. The increasing hierarchy stabilizes at the least full relation with dense quotient \cite[Lemma~4.4, p.~44]{B}.
+\item The composite \(f_T:M\to D_T(M)\) is surjective, although \(\varphi_T\) need not be \cite[Proposition~5.14 and Lemma~5.15, pp.~49--50]{B}. Moreover, \(f_T(x)=f_T(y)\) exactly when the cut points of \(T\) separating \(x\) from \(y\) contain no subset order-isomorphic to the rationals \cite[Lemma~4.3, p.~43; p.~52]{B}. If \(M\) has a countable dense subset, the quotient topology makes \(D_T(M)\) a dendrite \cite[Theorem~5.23, p.~51]{B}.
+\end{enumerate}
+
+For the last assertion of item~2, choose six ordered points in an infinite interval. Each of the three disjoint closed intervals joining consecutive pairs meets \(T\), giving three distinct cut points.
+
+We also recall exactly the convergence facts needed below. Every infinite-order element is parabolic or loxodromic \cite[Lemma~6.2 and discussion, pp.~54--55]{B}. A loxodromic element generates a finite-index subgroup of the stabilizer of either endpoint \cite[Lemma~6.3 and Proposition~6.4, p.~55]{B}. Bowditch associates to each \(p\in\PhiT\) a nonempty closed connected support \(R(p)\subset M\); supports of distinct points intersect only at a cut point adjacent or equal to their defining points \cite[Proposition~5.14, pp.~49--50; Lemma~6.8 and discussion, pp.~58--59]{B}. The supports satisfy \(gR(p)=R(gp)\), and each cut point adjacent to \(p\) belongs to \(R(p)\). Thus
+\begin{equation}\label{eq:support}
+ [p,q]\text{ infinite}\quad\Longrightarrow\quad R(p)\cap R(q)=\varnothing.
+\end{equation}
+Nonemptiness follows from the finite-intersection argument in Proposition~5.14. Every nonempty closed invariant subset for a parabolic element contains its unique fixed point, by its convergence dynamics. It follows from \eqref{eq:support} and Bowditch's loxodromic classification \cite[Lemma~6.9, pp.~59--60]{B} that
+\begin{equation}\label{eq:terminal}
+ \begin{gathered}
+ \gamma\text{ has infinite order, fixes }p,q,\text{ and }[p,q]\text{ is infinite}\\
+ \Longrightarrow\quad\gamma\text{ is loxodromic and }p,q\text{ are terminal in }\PhiT.
+ \end{gathered}
+\end{equation}
+Indeed, disjoint supports exclude a parabolic element, including when its fixed point belongs to \(T\); case~(2) of Lemma~6.9 then applies. Under minimality and \(T\ne\varnothing\), no point of \(\PhiT\) is globally fixed, since its support is nonempty, closed and proper \cite[Lemma~6.11, p.~61]{B}.
+
+For disjoint nonempty full sets \(X,Y\) with full union, an \emph{entry point} of \(Y\) from \(X\) is a point \(p\in Y\) such that \([x,p]\cap Y=\{p\}\) for some \(x\in X\). Median identities imply that it is unique, that the same property holds for every \(x\in X\), and that
+\begin{equation}\label{eq:entry}
+ [x,y]\cap Y=[p,y]\quad(x\in X,\ y\in Y).
+\end{equation}
+For example, \(\med(x,y,p)\) lies in \(Y\cap[x,p]=\{p\}\). Completeness ensures that at least one of the two entry points exists: divide \([x,y]\) into its initial arc in \(X\) and final arc in \(Y\); their common endpoint belongs to one of the two sets \cite[Lemma~6.13 and preceding discussion, pp.~61--62]{B}.
+
+\section{A common fixed interval and its two consequences}
+
+\begin{lemma}\label{lem:interval}
+Suppose a group \(G\) acts on a median pretree, fixes \(p\), and preserves a nonempty full set \(X\) not containing \(p\). For every finite set \(E\) of finite-order elements of \(G\), there is \(q\in X\) such that \(\langle E\rangle\) fixes \([q,p]\) pointwise.
+\end{lemma}
+\begin{proof}
+Fix \(x\in X\). The median identity
+\[
+ [u,p]\cap[v,p]=[\med(u,v,p),p]
+\]
+shows, by iteration, that for an element \(s\) of order \(d\),
+\[
+ \bigcap_{k=0}^{d-1}[s^kx,p]=[q_s,p],\qquad q_s\in X\cap[x,p].
+\]
+The membership in \(X\) follows because each successive median lies between two points of \(X\). The element \(s\) permutes the intervals in the intersection and fixes \(p\); hence it fixes \(q_s\). On \([q_s,p]\), it is a finite-order order-preserving bijection and therefore the identity. Choose among the finitely many \(q_s\), for \(s\in E\), the one closest to \(p\) in the order on \([x,p]\). Its interval to \(p\) is fixed by every element of \(E\), hence by their generated subgroup. For \(E=\varnothing\), take \(q=x\).
+\end{proof}
+
+\begin{proposition}[Transfer of a torsion bound]\label{prop:transfer}
+Let \(\Gamma\) act on a pretree \(T\), and hence on its flow pretree. Suppose a torsion subgroup \(H\le\Gamma\) fixes \(p\in\PhiT\) and preserves a nonempty full set \(X\) not containing \(p\). If \(|H\cap\Gamma_t|\le B\) for every \(t\in T\), where \(B\) is a positive integer, then \(|H|\le B\).
+\end{proposition}
+\begin{proof}
+If \(|H|>B\), select \(B+1\) distinct elements. Lemma~\ref{lem:interval} gives a common fixed interval \([q,p]\), with \(q\in X\) and \(q\ne p\). This interval contains an embedded point \(\bar t\). Equivariance and injectivity of the embedding imply that all selected elements fix \(t\), contradicting the bound.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:local}]
+The adjacent classes \(X,Y\) are full, and their union is full. They have an entry point in at least one direction; label it \(p\in Y\). Uniqueness makes \(p\) fixed by \(G\). For any finite set \(E\) of finite-order elements of \(G\), Lemma~\ref{lem:interval} gives \(q\in X\) such that \(\langle E\rangle\) fixes \([q,p]\) pointwise. Since \(q,p\) lie in distinct \(R_\beta^T\)-classes and \(R_1^T\subseteq R_\beta^T\), that interval is infinite. It contains three distinct embedded cut points. Their pointwise stabilizer is finite by properness on \(M^{(3)}\), so \(\langle E\rangle\) is finite.
+
+Products and inverses of finite-order elements of \(G\) consequently have finite order. Such elements therefore form a subgroup; it is normal because order is unchanged by conjugation, and locally finite by the argument just given.
+\end{proof}
+
+\section{The successor step and transfinite induction}
+
+We follow Bowditch's induction \cite[pp.~62--63]{B}. An invariant successor class gives a tree, but its edge stabilizers need not be finite. The torsion results let Bowditch's dynamical argument confine infinite stabilizers to removable leaves, leaving a tree to which \eqref{eq:F} applies. Finite generation prevents a first invariant class from appearing only at a limit ordinal.
+
+\begin{proof}[Proof of Theorem~\ref{thm:induction}]
+If \(T\) is empty, its flow pretree is a singleton. Otherwise, suppose the least ordinal \(\alpha\) admitting an invariant class is greater than \(1\). We obtain a contradiction.
+
+If \(\alpha\) is a limit, choose \(x\) in an invariant class and a finite generating set \(\{s_1,\ldots,s_k\}\) of \(\Gamma\). There is \(\beta<\alpha\) with \(xR_\beta s_ix\) for all \(i\). Invariance of \(R_\beta\) implies that \(\{g:xR_\beta gx\}\) is a subgroup, hence all of \(\Gamma\). This gives an earlier invariant class.
+
+Now let \(\alpha=\beta+1\), with \(\beta\ge1\), and let \(\Xi\) be an invariant class. Its \(R_\beta\)-classes form a simplicial tree \(\Sigma\) without a fixed vertex. For adjacent vertices \(X,Y\), exactly one entry-point direction exists. Indeed, entries in both directions would be adjacent points of \(\PhiT\), hence equivalent under \(R_1\subseteq R_\beta\). The unique direction excludes edge inversions.
+
+Suppose the stabilizer \(G=\Gamma(X)\cap\Gamma(Y)\) of an edge is infinite, and let its entry point be \(p\in Y\). Under \((\mathrm{B}_T)\), if \(G\) were torsion, Proposition~\ref{prop:transfer} would make it finite. Under \((\mathrm{L})\), Theorem~\ref{thm:local} gives the same conclusion. Thus \(G\) contains an infinite-order element \(\gamma\).
+
+We include the rest of Bowditch's successor argument \cite[pp.~62--63]{B} to identify where this fact is used. Let \(W\) be the component of \(\PhiT\setminus\{p\}\) containing \(X\): explicitly, \(w\in W\) means \(w\ne p\) and \(p\notin(w,x)\) for every \(x\in X\). Fullness of \(X\) shows that testing one \(x\in X\) suffices. By \eqref{eq:entry},
+\[
+ X\subseteq W,\qquad W\cap Y=\varnothing,\qquad\gamma W=W.
+\]
+There is a fixed point of \(\gamma\) in \(W\). To see this, suppose otherwise and put \(x=\med(y,\gamma y,p)\in X\) for \(y\in X\). Both \(x\) and \(\gamma x\) belong to \([\gamma y,p)\), and they are distinct. After replacing \((\gamma,x)\) by \((\gamma^{-1},\gamma x)\) if necessary, \(p,x,\gamma x\) occur in this order. Hence
+\[
+ A=\bigcup_{n\ge0}(p,\gamma^nx)
+\]
+is an invariant directed arc with no last point. Completeness supplies its endpoint \(z\) in the direction away from \(p\); the median property makes that endpoint unique. Thus \(\gamma z=z\). Moreover, \(p,x,z\) occur in this order, so \(z\in W\), a contradiction. For uniqueness, two endpoints would have a median with \(x\); a point of the common final arc beyond that median would lie on both branches, which is impossible.
+
+Choose a fixed point \(q\in W\). Then \(q\notin Y\), so \([p,q]\) is infinite. By \eqref{eq:terminal}, \(p\) is terminal in \(\PhiT\). Equation~\eqref{eq:entry} now forces \(Y=\{p\}\): for \(x\in X\) and \(y\in Y\), the point \(p\) lies in \([x,y]\), and terminality forces \(y=p\).
+
+Delete each terminal singleton that is the entry-point endpoint of an infinite-stabilizer edge. The set deleted is invariant. The remaining subtree is nonempty: a tree with at least three vertices has a nonterminal vertex; a two-vertex tree loses at most its uniquely directed entry endpoint; a one-vertex tree loses none. It is full, has no inversions, and every remaining edge stabilizer is finite. Property \eqref{eq:F} gives a fixed vertex, contradicting the choice of \(\alpha\). Only stages \(0\) and \(1\) can therefore first acquire an invariant class.
+\end{proof}
+
+\section{The nonparabolic orbit and the known dendrite theorem}
+
+We first make explicit the two elementary steps used to pass from the induction to Corollary~\ref{cor:main}.
+
+\begin{lemma}\label{lem:base}
+Suppose that the convergence action is minimal, that \(T\ne\varnothing\), and that every \(t\in T\) is nonparabolic. If \(\Gamma\) has property \eqref{eq:F}, then neither a point of \(\PhiT\) nor an \(R_1^T\)-class is invariant.
+\end{lemma}
+\begin{proof}
+The first assertion is Bowditch's support argument recalled above. For the second, we give his argument \cite[Lemma~6.12, p.~61]{B} with the tree contraction made explicit. From an invariant \(R_1\)-class remove the points outside \(T\) having exactly one neighbor in \(\PhiT\). The remaining set \(S\) is a nonempty full tree: each removed point has its neighbor in \(T\) in the same class, and an interior vertex of a finite interval has two neighbors. Its bipartition is \(S_0=S\cap T\) and \(S_1=S\setminus T\).
+
+At any \(a\in S_0\), at most one incident edge can have infinite stabilizer. Otherwise two such stabilizers, inside the virtually cyclic group \(\Gamma_a\), contain a common nonzero power of a loxodromic element. It fixes \(a\) and two distinct neighbors in \(S_1\), contrary to Bowditch's Lemma~6.9 \cite[p.~59]{B}. More explicitly, each neighbor has at least two neighbors in \(T\), so its connected support contains at least two points. The loxodromic dynamics put both fixed points in both supports, whereas supports of distinct points intersect in at most one point.
+
+The components of the forest of infinite-stabilizer edges are stars centered at a unique vertex of \(S_1\), or isolated vertices of \(S_0\). Contract these components. The resulting tree has finite edge stabilizers and no inversions: each surviving edge corresponds to a unique original edge, and the original bipartition prevents its reversal. By \eqref{eq:F}, a component is invariant. Its unique center, or its sole vertex, is fixed, contradicting the first assertion. This is the contraction form of Bowditch's bipartite-tree lemma \cite[Lemma~6.7, p.~58]{B}.
+\end{proof}
+
+\begin{lemma}[Comparison of cut-point sets]\label{lem:comparison}
+If \(A\subseteq T\) are invariant sets of cut points, there is a continuous equivariant surjection
+\[
+ \rho:D_T(M)\longrightarrow D_A(M),\qquad \rho(f_T(x))=f_A(x).
+\]
+An invariant \(R_\alpha^T\)-class therefore gives a fixed point of \(D_A(M)\).
+\end{lemma}
+\begin{proof}
+If the separating cut points in \(T\) contain no rational subset, neither do those in \(A\). The rational-separation criterion makes \(\rho\) well defined; surjectivity follows from that of \(f_A\), and continuity follows from the quotient topology of \(f_T\). The formula gives equivariance. Compose it with the natural equivariant projection \(\PhiT/R_\alpha^T\to D_T(M)\) for the last assertion. This spells out Bowditch's enlargement observation \cite[p.~52]{B}.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:main}]
+Choose a nonparabolic \(c\in T\), and set \(T_0=\Gamma c\). If \(\Gamma_c\) is finite, its cardinality bounds all torsion subgroups of its conjugates. Otherwise it contains a loxodromic element \(h\), and \(C=\langle h\rangle\) has finite index in \(\Gamma_c\). Every torsion subgroup \(H\le\Gamma_c\) intersects \(C\) trivially, and the map \(H\to\Gamma_c/C\) to left cosets is injective. Hence \(|H|\le[\Gamma_c:C]\). Conjugacy gives the same bound at every point of \(T_0\), proving \((\mathrm{B}_{T_0})\).
+
+Theorem~\ref{thm:induction} and Lemma~\ref{lem:base} exclude every invariant class for \(T_0\), including a fixed point of its stable quotient. Lemma~\ref{lem:comparison} then excludes every invariant \(R_\alpha^T\)-class. Finally, finite generation makes \(\Gamma\) countable, and minimality supplies a countable dense orbit in \(M\). Bowditch's Theorem~5.23 makes \(D_T(M)\) a dendrite. Its lack of a fixed point implies that it is nontrivial.
+\end{proof}
+
+\section*{Credits}
+Bowditch's flow completion, support theory, entry-point lemma, orbit reduction and transfinite pruning argument are the framework of this proof. The added common-interval argument and torsion transfer justify his infinite-order assertion; the triple-stabilizer argument also yields Theorem~\ref{thm:local}. The listed AI systems wrote the mathematical text, and GPT-6 Astra supplied the direct triple-stabilizer proof. No human has checked this paper. This text is dedicated to the public domain under \href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0~1.0}.
+
+\begin{thebibliography}{9}
+\bibitem{B} B.~H.~Bowditch, \emph{Treelike structures arising from continua and convergence groups}, Mem. Amer. Math. Soc. \textbf{139} (1999), no.~662, viii+86 pp. Author's version: \url{https://bhbowditch.com/papers/bhb-treelike.pdf}. Page locators refer to that version.
+\bibitem{DH} A.~Dasgupta and G.~C.~Hruska, \emph{Local connectedness of boundaries for relatively hyperbolic groups}, J. Topol. \textbf{17} (2024), no.~2, e12347; \href{https://arxiv.org/abs/2204.02463}{arXiv:2204.02463v2}. Page locators refer to the arXiv version.
+\bibitem{S} J.~Stallings, \emph{Group Theory and Three-Dimensional Manifolds}, Yale Mathematical Monographs, vol.~4, Yale University Press, 1971, pp.~38, 57. \url{https://webhomes.maths.ed.ac.uk/~v1ranick/papers/stallings1.pdf}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,9 @@
+# Grothendieck's elementary operations on the free profinite group of rank two: continuum index by Roman'kov's theorem and index nine on tetrahedral pairs
+
+WB-0048, version 4 of its records: [hexagon:2612.00006v4](https://hexagonmath.org/abs/2612.00006v4) (version 4 on Hexagon), deposited 11 December 2026. Earlier versions are in [`../v3`](../v3/README.md).
+
+Grothendieck's closed elementary subgroup in the automorphism group of the free profinite group of rank two has index $2^{\aleph_0}$, also after passage to outer automorphisms, as a consequence of Roman'kov's theorem. We give the topological deduction and a concrete obstruction: two generating pairs in a group of order $256$ are separated by a binary commutator invariant preserved by every signed permutation and unit-power operation. For the tetrahedral group, we identify the elementary image on its $96$ generating pairs as the semidirect product of the eight-dimensional augmentation module of $\mathbb{F}_2[\mathbb{F}_3^2]$ by $\operatorname{AGL}_2(\mathbb{F}_3)$, and show that it has index nine in the full profinite image. We also prove that the closure of the discrete automorphism group has continuum index in the elementary group, and exhibit a nontrivial relation in the universal power-operation map.
+
+Files: the paper as deposited on Hexagon (`grothendieck_elementary_operations_free_profinite_rank_two.tex`, and `grothendieck_elementary_operations_free_profinite_rank_two.pdf`, the PDF Hexagon built from it); `STATEMENTS.tsv` (every theorem-like statement with its permanent tag); `CHECK_EVENTS.tsv` (the whole reading before posting, with model, effort and date); `SOURCES.tsv` (the works it cites).
+
+This folder was filled from Hexagon's public copy of the deposit on 13 December 2026; the writing run's own records are not in it.

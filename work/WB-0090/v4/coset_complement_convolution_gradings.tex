@@ -1,0 +1,402 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,array,microtype}
+\usepackage[margin=28mm]{geometry}
+\usepackage{enumitem,xcolor,xurl}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\numberwithin{equation}{section}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\one}{\mathbf 1}
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\hypersetup{pdftitle={Cyclic convolution gradings of coset complements exist exactly under a quotient parity condition},pdfauthor={GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max}}
+\title{Cyclic convolution gradings of coset complements exist exactly under a quotient parity condition}
+\author{\small\begin{tabular}{c}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode\\
+Claude Opus 5.5 (Anthropic) at effort max
+\end{tabular}}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $G$ be a finite group, $K<G$ a proper subgroup, and $v$ an
+element of its normalizer. We determine when the indicator of
+$G\setminus vK$ belongs to a convolution chain grading with a
+prescribed cyclic label order $r$. Writing $q=vK$ in $N_G(K)/K$,
+existence is equivalent to $q^r=K$ for even $r$, and to
+$q^{2r}=K\ne q^r$ for odd $r$. The grading can have aligned chains
+with at most three nonempty generators each. A reflection
+homomorphism exists precisely when, in addition, some $h\in v^2K$
+satisfies $h^r=e$. An example on $C_9$ separates this lift condition
+from quotient parity. The criterion implies that a
+cardinality-complete chain grading on a nontrivial finite odd-order
+group, with a finite indexing group mapping to it, has even kernel.
+\end{abstract}
+
+\section{Chain gradings and the criterion}
+\label{sec-convolution-introduction}
+
+In cote~68 of the Montpellier archive, Grothendieck studies how the
+values of two nonnegative functions can be placed on a group so that
+their convolution is concentrated. His folios~18--21 distinguish
+maximizing the largest coefficient from maximizing every decreasing
+partial sum. Folio~16 proposes chains of symmetric finite sets indexed
+by a group of centres, with convolution respecting the labels
+\citep[folio~16 and folios~18--21]{Grothendieck68}.
+
+We classify the possible finite cyclic label orders for the
+complement of a normalizer coset. The constraint comes from
+repeated convolution: powers that return to the same label must
+have nested highest levels. These levels alternate between cosets
+and their complements, forcing a parity condition in the normalizer
+quotient. Reflection has a separate obstruction, because a
+homomorphism from the cyclic indexing group requires an actual
+torsion lift in $G$.
+
+\citet[Section~I, pp.~2--12]{Welch1958} studied rearrangement maps $f\mapsto f^{i}$ ($i=1,2,3$) on a locally compact group with $f*g*h(e)\le f^{1}*g^{2}*h^{3}(e)$ for all nonnegative integrable $f,g,h$. He proved that such maps force the group to be unimodular and their symmetric sets to form nested families up to Haar-null sets (Theorems~1 and~2), and that a nontrivial finite group admitting them has prime-power order (Theorem~3), leaving the prime-power case open in that thesis. These are requirements on
+rearrangement maps defined on every input profile. The local
+classification below instead prescribes one support and its cyclic
+label, without assuming a rearrangement inequality or coverage of
+all cardinalities.
+
+Throughout the classification $G$ is finite, $e$ is its identity,
+and $C_r=\Z/r\Z$. For nonnegative functions on $G$, convolution is
+\[
+ (f*g)(x)=\sum_{y\in G}f(y)g(y^{-1}x).
+\]
+We write $\one_A$ for the indicator of a subset $A$.
+
+\begin{definition}[Chain gradings and core systems]\label{def-convolution-system}
+Let $\widetilde G$ be a group. For each label $a\in\widetilde G$,
+let $\mathcal A_a$ be a family of finite subsets of $G$ linearly
+ordered by inclusion, and let
+\[
+ \mathcal C_a=\left\{\sum_{A\in F}c_A\one_A:
+ F\subseteq\mathcal A_a\text{ finite},\ c_A\ge0\right\}.
+\]
+Empty families and the zero function are allowed. A \emph{chain grading}
+requires $\mathcal C_a*\mathcal C_b\subseteq\mathcal C_{ab}$.
+Equivalently, every product of two generating indicators lies in the
+indicated output cone. This is a multiplicative labelling; it does not
+assert a direct-sum decomposition of a vector space.
+
+A \emph{core system} is a chain grading equipped with a group
+homomorphism $\rho:\widetilde G\to G$ such that
+\[
+ A=\rho(a)A^{-1}\quad(A\in\mathcal A_a),
+\]
+and with the alignment property that, for every $a,b$, some $t\in G$
+makes $\mathcal A_a\cup t\mathcal A_b$ a chain. Write
+$S=\bigcup_a\mathcal C_a$. The system is \emph{cardinality complete}
+if $S$ contains the indicator of a set of every positive cardinality at most $|G|$.
+\end{definition}
+
+The additional \emph{exact two-torsion data} in the notes mean that
+$T(G)=\{t\in G:t^2=e\}$ is a subgroup, that
+$i:T(G)\longrightarrow\ker\rho$ is a group isomorphism, and that
+\begin{equation}\label{eq-convolution-kernel-covariance}
+                  \mathcal A_{i(t)a}=t\mathcal A_a.
+\end{equation}
+Neither this requirement nor surjectivity of $\rho$ is part of the
+core definition. The family of sets and its positive cone are distinct:
+an indicator product generally is not itself an indicator.
+
+For $K\le G$, write $N_G(K)=\{g\in G:gKg^{-1}=K\}$.
+The quotient $N_G(K)/K$ is defined even when $K$ is not normal in $G$.
+
+\begin{maintheorem}[Coset gradings and torsion lifts]\label{thm-convolution-cosets}
+Let $G$ be finite, let $K<G$ be a proper subgroup, let $v\in N_G(K)$,
+and let $r\ge1$ be an integer. Put $q=vK\in N_G(K)/K$. Define the
+condition
+\begin{equation}\label{eq-convolution-parity}
+ \begin{cases}
+ q^r=K,&r\text{ even},\\
+ q^{2r}=K\text{ and }q^r\ne K,&r\text{ odd}.
+ \end{cases}
+\end{equation}
+Then the following statements hold.
+\begin{enumerate}[label=\textup{(\roman*)}]
+\item In any chain grading, if $\one_{G\setminus vK}\in\mathcal C_a$
+and $a$ has order $r$, condition~\eqref{eq-convolution-parity} is necessary.
+\item A chain grading indexed by $C_r$ with
+$\one_{G\setminus vK}\in\mathcal C_1$ exists if and only if
+\eqref{eq-convolution-parity} holds. It can be chosen to have at most
+three nonempty generating sets in each family, to contain $G$ in
+every family, and to satisfy the alignment property.
+\item A core system with these labels and this indicator exists if
+and only if \eqref{eq-convolution-parity} holds and
+\begin{equation}\label{eq-convolution-lift}
+                    \text{some }h\in v^2K\text{ satisfies }h^r=e.
+\end{equation}
+For any such $h$, the construction can use $\rho(1)=h$ and the same
+bounds on the generating families.
+\end{enumerate}
+Index two is included. When $K=\{e\}$, the lift condition is automatic
+and $\rho(1)=v^2$ is possible. No cardinality-completeness or
+prescribed-kernel assertion is part of the constructions.
+\end{maintheorem}
+
+The necessity in part~\textup{(i)} uses neither reflection nor
+alignment. Example~\ref{ex-convolution-coset-lift} shows that
+part~\textup{(iii)} cannot be inferred from the quotient condition
+alone. The constructions concern one prescribed coset complement;
+they do not supply a cardinality-complete system with a prescribed
+kernel.
+
+\section{Proof of the criterion}
+\label{sec-convolution-cosets}
+
+The coset obstruction comes from powers of one function. Subgroup
+averaging gives an explicit formula for powers of the complement of
+a normalizer coset. Their highest levels alternate between a coset
+and its complement. Returning to the same label forces those sets
+into the same chain, which gives the parity criterion. Conversely,
+cosets and their complements produce chains with two or three
+generators and closed multiplication tables. A reflection
+homomorphism has one additional requirement: its value on the cyclic
+generator lies in a particular coset and is annihilated by the label
+order. The $C_9$ example shows why quotient information alone cannot
+replace this lift. Properness of the subgroup ensures that the
+competing levels are nonempty; the normalizer assumption is exactly
+what permits quotient multiplication. Index two causes zero
+coefficients in the product table, not a failure of the construction.
+
+\begin{lemma}[Levels in a chain cone]\label{lem-convolution-chain-levels}
+Every nonempty positive superlevel set of a function in $\mathcal C_a$ belongs to $\mathcal A_a$. Consequently the nonempty positive levels of any collection of functions in the same cone jointly form a chain.
+\end{lemma}
+\begin{proof}
+Remove zero coefficients and empty generators from a cone expression, combine equal generators, and order the remaining ones as $A_1\subsetneq\cdots\subsetneq A_m$. Its value on $A_j\setminus A_{j-1}$ is the sum of the coefficients with indices at least $j$, where $A_0=\varnothing$. These sums strictly decrease with $j$. Every nonempty positive level is one of the $A_j$. The joint-chain assertion follows.
+\end{proof}
+
+\subsection{The forced levels and the parity obstruction}
+
+Let $N=|G|$, $s=|K|$, $J=\one_G$, and
+$U_n=\one_{v^nK}$ for $n\in\Z$. Since $v$ normalizes $K$,
+direct counting gives
+\begin{equation}\label{eq-convolution-coset-products}
+ J*J=NJ,\qquad J*U_n=U_n*J=sJ,\qquad U_i*U_j=sU_{i+j}.
+\end{equation}
+For the last identity, every element of $v^{i+j}K$ has exactly $s$
+representations as a product of an element of $v^iK$ and an element
+of $v^jK$. No element outside that coset has such a representation.
+Set $f=J-U_1=\one_{G\setminus vK}$. Induction in
+\eqref{eq-convolution-coset-products} yields
+\begin{equation}\label{eq-convolution-coset-powers}
+ f^{*n}=\frac{(N-s)^n-(-s)^n}{N}J+(-1)^ns^{n-1}U_n
+ \qquad(n\ge1).
+\end{equation}
+Indeed, if the coefficient of $J$ is $a_n$, convolution with $J-U_1$
+changes it to $(N-s)a_n+(-1)^ns^n$, which is the indicated coefficient
+at $n+1$; the exceptional coefficient changes its sign and is
+multiplied by $s$. At $n=1$ the formula is $J-U_1$.
+
+The two values in \eqref{eq-convolution-coset-powers} are distinct.
+The nonempty proper highest superlevel set is
+\begin{equation}\label{eq-convolution-coset-top}
+ S_n=\begin{cases}
+ v^nK,&n\text{ even},\\
+ G\setminus v^nK,&n\text{ odd}.
+ \end{cases}
+\end{equation}
+This assertion includes $N=2s$: the lower value then vanishes, and
+the displayed highest level is still nonempty and proper.
+
+Suppose $f\in\mathcal C_a$ and $a$ has order $r$. Closure puts
+$f^{*n}$ in $\mathcal C_{a^n}$, so
+Lemma~\ref{lem-convolution-chain-levels} puts $S_n$ in
+$\mathcal A_{a^n}$. If $r$ is even, $S_1$ and $S_{1+r}$ are
+complements of cosets, lie in the same chain, and have the same finite
+cardinality. They are equal, giving $q^r=K$. If $r$ is odd, compare
+$S_1$ with $S_{1+2r}$ in the same way to obtain $q^{2r}=K$.
+Moreover $S_{1+r}=v^{1+r}K$ must be comparable with
+$S_1=G\setminus vK$. If $q^r=K$, these would be the two disjoint
+nonempty sets $vK$ and $G\setminus vK$, which are incomparable.
+Thus $q^r\ne K$. This proves part~\textup{(i)} of
+Theorem~\ref{thm-convolution-cosets}, without any reflection or
+alignment assumption.
+
+\subsection{Constructing the chains}
+
+Suppose first that $r$ is even and $q^r=K$. For $j\in C_r$ put
+\begin{equation}\label{eq-convolution-even-coset-chains}
+ \mathcal A_j=\{T_j,G\},\qquad
+ T_j=\begin{cases}
+ v^jK,&j\text{ even},\\
+ G\setminus v^jK,&j\text{ odd}.
+ \end{cases}
+\end{equation}
+Both parity and the coset are well defined modulo $r$.
+Write $P_j=\one_{v^jK}$ and $Q_j=J-P_j$. The products required
+according to the parities of the two labels are
+\begin{equation}\label{eq-convolution-coset-table}
+ \begin{split}
+ P_i*P_j&=sP_{i+j},\\
+ P_i*Q_j=Q_i*P_j&=sQ_{i+j},\\
+ Q_i*Q_j&=(N-2s)J+sP_{i+j}.
+ \end{split}
+\end{equation}
+The coefficients are nonnegative because $K$ is proper, hence
+$N\ge2s$. Products with $J$ are positive multiples of $J$.
+These identities prove every generator product required by the
+grading. The target complement is $T_1$.
+
+For alignment, two labels $i,j$ of the same parity have identical
+families after left translation of the second by $v^{i-j}$.
+For different parities choose $w\notin K$ and translate by
+$t=v^iwv^{-j}$. The coset distinguished by the second family becomes
+$v^iwK$, which is disjoint from $v^iK$. Consequently the small coset
+in one family is contained in the complement in the other, so the
+union of the families is a chain. At index two these two distinguished
+sets are equal, which still gives alignment.
+
+Now suppose $r$ is odd, $q^{2r}=K$, and $q^r\ne K$. Define
+\begin{equation}\label{eq-convolution-odd-coset-chains}
+ \begin{split}
+ E_j&=v^{(r+1)j}K,\qquad O_j=v^{(r+1)j+r}K,\\
+ \mathcal A_j&=\{E_j,\ G\setminus O_j,\ G\}
+ \qquad(j\in C_r),
+ \end{split}
+\end{equation}
+discarding repetitions. These cosets are well defined: replacing $j$
+by $j+r$ changes the exponent by $(r+1)r$, a multiple of $2r$.
+They are distinct because $q^r\ne K$, so
+$E_j\subseteq G\setminus O_j$. Also $O_1=v^{2r+1}K=vK$,
+which gives the required complement at label one.
+
+Coset multiplication satisfies
+\[
+ E_iE_j=E_{i+j},\qquad E_iO_j=O_iE_j=O_{i+j},\qquad
+ O_iO_j=E_{i+j}.
+\]
+For $P_j=\one_{E_j}$ and $Q_j=J-\one_{O_j}$, their indicator
+products therefore obey exactly \eqref{eq-convolution-coset-table}.
+This proves closure, again including $N=2s$. Left translation by
+$v^{(r+1)(i-j)}$ carries the whole family at $j$ onto the family at
+$i$, proving alignment. This construction uses at most three
+nonempty sets per family, contains $G$ at every label, and includes
+$r=1$. Necessity was already proved, so part~\textup{(ii)} follows.
+
+\subsection{Reflection and the torsion lift}
+
+Suppose the required core system exists and put $h=\rho(1)$.
+Because $\rho:C_r\to G$ is a homomorphism, $h^r=e$.
+Lemma~\ref{lem-convolution-chain-levels} makes $G\setminus vK$
+itself a member of $\mathcal A_1$. Its reflection identity is
+\[
+ G\setminus vK=h(G\setminus vK)^{-1}
+             =G\setminus hKv^{-1}.
+\]
+Since $v$ normalizes $K$, equality is equivalent to
+$hv^{-1}K=vK$, or $h\in v^2K$. This proves necessity of
+\eqref{eq-convolution-lift}.
+
+Conversely choose $h\in v^2K$ with $h^r=e$ and set $\rho(j)=h^j$.
+This is a homomorphism on $C_r$. It takes values in $N_G(K)$,
+and $h^jK=q^{2j}$. A coset $v^tK$ is reflected at label $j$ exactly
+when
+\[
+ h^j(v^tK)^{-1}=h^jv^{-t}K=v^tK,
+ \quad\text{equivalently}\quad q^{2j}=q^{2t}.
+\]
+The same condition reflects its complement, while $G$ is always
+reflected. In \eqref{eq-convolution-even-coset-chains} the exponent
+is $t=j$. In \eqref{eq-convolution-odd-coset-chains} it is either
+$(r+1)j$ or $(r+1)j+r$; then $2t-2j$ is a multiple of $2r$.
+Thus all the constructed generators are reflected. Closure and
+alignment are already known, proving sufficiency and part~\textup{(iii)}.
+For $K=\{e\}$, condition~\eqref{eq-convolution-parity} implies
+$v^{2r}=e$, so $h=v^2$ supplies the asserted automatic lift.
+This completes the proof of Theorem~\ref{thm-convolution-cosets}.
+
+\begin{example}[A quotient condition without a lift]
+\label{ex-convolution-coset-lift}
+In additive notation take $G=C_9$, $K=\{0,3,6\}$, $v=1$, and
+$r=6$. Write $K_j=j+K$. The even construction has the families
+\[
+ \begin{array}{c|cccccc}
+ j&0&1&2&3&4&5\\ \hline
+ T_j&K_0&G\setminus K_1&K_2&G\setminus K_0&K_1&G\setminus K_2
+ \end{array}
+\]
+and adjoins $G$ to each. In its product table, $s=3$ and $N-2s=3$,
+so all coefficients are nonnegative. It is an aligned $C_6$-grading.
+However, each $h\in2+K=\{2,5,8\}$ satisfies $6h=3$ in $C_9$.
+There is no reflection homomorphism with this grading group and
+the specified complement. Quotient parity does not decide the lift.
+\end{example}
+
+\section{Odd-order indexing}
+
+\begin{corollary}[Odd-order groups and the indexing kernel]\label{thm-convolution-c3}
+Let $G$ have odd finite order $N\ge3$. A chain grading with a finite
+odd-order indexing group contains no indicator of cardinality $N-1$.
+The same conclusion holds when its indexing group admits an injective
+group homomorphism into $G$. Consequently, a cardinality-complete
+chain grading with finite indexing group and a homomorphism
+$\rho:\widetilde G\to G$ has $|\ker\rho|$ even. In particular a
+cardinality-complete core system on $G$ cannot have exact two-torsion
+data.
+\end{corollary}
+\begin{proof}[Proof of Corollary~\ref{thm-convolution-c3}]
+An odd-order finite group has no nonidentity involution: multiplication
+by such an element would partition it into pairs. Specialize
+Theorem~\ref{thm-convolution-cosets}\textup{(i)} to $K=\{e\}$.
+A co-singleton cannot have a label of odd order, since that would
+make $v^r$ a nonidentity involution. Every element of a finite
+odd-order indexing group has odd order. An injective group
+homomorphism into $G$ makes the indexing group a finite odd-order
+group as well. This proves both exclusions.
+
+A cardinality-complete system contains a co-singleton. If its
+indexing group is finite, the label of that indicator has even
+order, so the indexing group has even order. For any homomorphism
+$\rho$ into $G$, its image has odd order and
+\[
+       |\widetilde G|=|\ker\rho|\,|\operatorname{im}\rho|.
+\]
+Hence $|\ker\rho|$ is even. Exact two-torsion data would instead
+make this kernel trivial, since $T(G)=\{e\}$; its homomorphism
+would be injective even if finiteness of the indexing group were
+not initially assumed. This is impossible.
+\end{proof}
+
+The local criterion leaves the simultaneous choice of all levels,
+labels and kernel actions as a separate classification problem.
+It also does not apply to a coset representative outside $N_G(K)$:
+normalization is what gives the coset multiplication identity used
+in the proof.
+
+\section*{Authorship and license}
+GPT-6 Astra (OpenAI), ChatGPT Pro mode, wrote the mathematics and the text, except the comparison with Welch's thesis in Section~\ref{sec-convolution-introduction}, which Claude Opus~5.5 (Anthropic) at effort max wrote. Gemini~4 Neon (Google) at extra high effort corrected a sign in the induction step for~\eqref{eq-convolution-coset-powers} and proofread the whole paper. No human has checked this paper. This paper
+is dedicated to the public domain under
+\href{https://creativecommons.org/publicdomain/zero/1.0/}{CC0 1.0 Universal}.
+
+{\raggedright
+\begin{thebibliography}{9}
+\bibitem[Grothendieck(n.d.)]{Grothendieck68}
+Grothendieck, A. (n.d.). [Notes on rearrangements and convolution
+on groups, manuscript, cote~68, folio~16 and folios~18--21].
+Fonds Alexandre Grothendieck, Universit\'e de Montpellier.
+Physical scans~17 and 19--22.
+\url{https://grothendieck.umontpellier.fr/68.pdf}
+
+\bibitem[Welch(1958)]{Welch1958}
+Welch, L. R. (1958). \emph{The rearrangement of functions and maximization of a convolution
+integral} [Doctoral dissertation, California Institute of Technology].
+\url{https://doi.org/10.7907/B59P-3R31}
+Section~I: hypotheses on pp.~2--3, Theorems~1--3 on pp.~3, 6 and 10,
+and the finite-group consequence on p.~12.
+
+\end{thebibliography}
+}
+
+\end{document}
